@@ -171,7 +171,7 @@ function renderTable() {
     pricedRows + " of " + totalRows + " items have verified prices so far — the rest get priced as checks come in. " +
     "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. " +
     "Target is the NW store, 9100 Rosedale Hwy. " +
-    "Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet.";
+    "Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'.";
 }
 
 /* ---------- Basket builder ---------- */
