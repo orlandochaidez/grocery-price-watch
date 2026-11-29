@@ -660,7 +660,7 @@ const GPW_BAKERSFIELD = {
       itemId: "chicken", storeId: "albertsons", price: 1.39, was: 4.99,
       type: "clip", dealType: "monthly",
       title: "Chicken breast, service counter — $1.39/lb",
-      terms: "Save All Month clipped deal, service counter only. This is the one from Orlando's order — he paid $5.35 for a ~3.5 lb pack with this clip on Nov 29. DIES TOMORROW (Nov 30).",
+      terms: "Save All Month clipped deal, service counter only. From a Nov 29 order — paid $5.35 for a ~3.5 lb pack with this clip. DIES TOMORROW (Nov 30).",
       qty: "No limit shown", expires: "2026-11-30T23:59:00-08:00", verified: "2026-11-29"
     },
     {
@@ -674,7 +674,7 @@ const GPW_BAKERSFIELD = {
       itemId: "groundbeef", storeId: "albertsons", price: 4.99, was: 9.99,
       type: "clip", dealType: "weekly",
       title: "Ground beef 85% lean, 1 lb — $4.99",
-      terms: "Digital Only coupon, 16 oz packs. Orlando paid $9.98 for 2 packs on Nov 29. Ends with the ad.",
+      terms: "Digital Only coupon, 16 oz packs. Paid $9.98 for 2 packs on Nov 29. Ends with the ad.",
       qty: "Limit 4", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
@@ -716,7 +716,7 @@ const GPW_BAKERSFIELD = {
       itemId: "watergal", storeId: "albertsons", price: 0.89, was: 3.00,
       type: "clip", dealType: "monthly",
       title: "Water gallon, Signature SELECT refreshe — 89¢",
-      terms: "Save All Month clipped deal, unlimited, in-store + online. Orlando paid $1.78 for 2 gallons on Nov 29. DIES TOMORROW (Nov 30) — same as the chicken clip.",
+      terms: "Save All Month clipped deal, unlimited, in-store + online. Paid $1.78 for 2 gallons on Nov 29. DIES TOMORROW (Nov 30) — same as the chicken clip.",
       qty: "Unlimited", expires: "2026-11-30T23:59:00-08:00", verified: "2026-11-29"
     },
     {

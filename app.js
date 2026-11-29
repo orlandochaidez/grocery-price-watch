@@ -94,7 +94,7 @@ function updateSearchCount() {
   const n = GPW.items.filter(matchesSearch).length;
   el.hidden = false;
   el.textContent = n
-    ? n + " item" + (n === 1 ? "" : "s") + " match \u201C" + searchQuery + "\u201D"
+    ? n + (n === 1 ? " item matches " : " items match ") + "\u201C" + searchQuery + "\u201D"
     : "No items match \u201C" + searchQuery + "\u201D — try another word.";
 }
 
