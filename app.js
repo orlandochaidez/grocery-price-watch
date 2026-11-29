@@ -14,7 +14,11 @@ function priceEntry(itemId, storeId) {
 }
 
 /* Unit price: divide by the item's locked unit, or by the override size
-   when a store sells a different pack (e.g. Aldi Doritos 9.25 oz). */
+   when a store sells a different pack (e.g. Aldi Doritos 9.25 oz).
+   Bulk prices Hank recorded are already normalized to the standard amount
+   (the note gives the real bulk price, e.g. "18 ct $13.79") — those divide
+   by the item's unit as usual. Only REAL pack prices divide by the pack
+   count: a "20 ct" tortilla pack at $1.85 is $0.09/tortilla, not $1.85. */
 function unitDivisor(item, entry) {
   if (entry && entry.size) {
     const m = entry.size.match(/([\d.]+)\s*(oz|lb|ct|egg|bottle)/i);
@@ -25,6 +29,15 @@ function unitDivisor(item, entry) {
       if ((u === "oz" && want === "oz") || (u === "lb" && want === "lb") ||
           (u === "egg" && want === "egg") ||
           (u === "bottle" && want === "bottle")) return qty;
+      // Count packs ("20 ct", "40 ct"): the count is the number of pieces
+      // when the item is priced per piece (tortillas, eggs).
+      if (u === "ct" && (want === "tortilla" || want === "egg")) return qty;
+    }
+    // "2 dozen" = 24 pieces, for piece-priced items.
+    const dm = entry.size.match(/([\d.]+)\s*dozen/i);
+    if (dm) {
+      const want = item.unitLabel.toLowerCase();
+      if (want === "tortilla" || want === "egg") return parseFloat(dm[1]) * 12;
     }
   }
   return item.unit;
@@ -41,6 +54,18 @@ function cheapestStore(item) {
     const e = priceEntry(item.id, s.id);
     const up = unitPrice(item, e);
     if (up != null && (best == null || up < best.up)) best = { store: s, entry: e, up };
+  }
+  return best;
+}
+
+/* Lowest total dollars out the door (the pack price itself, any size) —
+   different from cheapestStore, which is best PER unit. A 40 ct pack can
+   be cheapest per tortilla while an 8 ct pack is cheapest to walk out with. */
+function lowestTotal(item) {
+  let best = null;
+  for (const s of GPW.stores) {
+    const e = priceEntry(item.id, s.id);
+    if (e && (best == null || e.p < best.entry.p)) best = { store: s, entry: e };
   }
   return best;
 }
@@ -177,7 +202,7 @@ function renderAdGrid() {
       const dealLine = deal ? `<div class="ad-deal">🔥 ${deal.title} — ${countdownText(deal.expires).text}</div>` : "";
       html += `<div class="item-card" data-item="${item.id}">${img}` +
         (savePct != null ? `<span class="ad-save">SAVE ${savePct}%</span>` : "") +
-        `<div class="ad-name">${item.name}</div><div class="ad-size">${item.size}</div>` +
+        `<div class="ad-name">${item.name}</div><div class="ad-size">${best.entry.size || item.size}</div>` +
         `<div class="ad-price-row"><span class="ad-price">${money(best.entry.p)}</span>${was}` +
         `<span class="ad-unit">${money(best.up)}/${item.unitLabel}</span></div>` +
         `<div class="ad-store">at ${best.store.name}${tag}</div>` +
@@ -331,9 +356,22 @@ function renderAdCycles() {
   ).join("");
 }
 
-/* ---------- Item detail modal: tap any item, compare every store ---------- */
+/* ---------- Item detail modal: tap any item, compare every store ----------
+   Two ways to win: best PER unit (bulk can win even if the pack costs more)
+   or lowest TOTAL out the door. Default sort is best per unit — that's the
+   winner the ad grid shows. The sort sticks while you browse items. */
+let modalSort = "unit"; // "unit" | "total"
+let modalItemId = null;
+
 function openItemDetail(itemId) {
-  const item = itemById(itemId);
+  modalItemId = itemId;
+  renderItemDetail();
+  document.getElementById("item-modal").hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function renderItemDetail() {
+  const item = itemById(modalItemId);
   if (!item) return;
   const rows = [];
   for (const s of GPW.stores) {
@@ -341,20 +379,36 @@ function openItemDetail(itemId) {
     const up = unitPrice(item, e);
     if (up != null) rows.push({ store: s, entry: e, up });
   }
-  rows.sort((a, b) => a.up - b.up);
-  const bestUp = rows.length ? rows[0].up : null;
+  const bestUp = rows.length ? Math.min(...rows.map(r => r.up)) : null;
+  const bestTotal = rows.length ? Math.min(...rows.map(r => r.entry.p)) : null;
+  rows.sort((a, b) => modalSort === "total" ? a.entry.p - b.entry.p : a.up - b.up);
+  const bestUpRow = rows.find(r => r.up === bestUp);
+  const bestTotalRow = rows.find(r => r.entry.p === bestTotal);
   let html = `<h3 class="modal-title">${item.name}</h3>` +
     (item.img ? `<img class="modal-img" src="${item.img}" alt="${item.name}">` : "") +
-    `<p class="modal-sub">${item.size} · compared on unit price · cheapest first</p>`;
+    `<p class="modal-sub">${item.size} · ${rows.length} store${rows.length === 1 ? "" : "s"} priced</p>`;
+  if (bestUpRow) {
+    html += `<p class="modal-summary">★ Best per ${item.unitLabel}: <strong>${money(bestUpRow.up)}/${item.unitLabel} at ${bestUpRow.store.name}</strong> (${bestUpRow.entry.size || item.size}, ${money(bestUpRow.entry.p)} total)</p>`;
+  }
+  if (bestTotalRow && bestTotalRow !== bestUpRow) {
+    html += `<p class="modal-summary">💰 Lowest total: <strong>${money(bestTotalRow.entry.p)} at ${bestTotalRow.store.name}</strong> (${bestTotalRow.entry.size || item.size}, ${money(bestTotalRow.up)}/${item.unitLabel})</p>`;
+  }
+  html += `<div class="modal-sort">` +
+    `<button class="sort-btn${modalSort === "unit" ? " on" : ""}" data-sort="unit">Best per ${item.unitLabel}</button>` +
+    `<button class="sort-btn${modalSort === "total" ? " on" : ""}" data-sort="total">Lowest total</button></div>`;
   for (const r of rows) {
-    const isBest = r.up === bestUp;
+    const isBestUp = r.up === bestUp;
+    const isBestTotal = r.entry.p === bestTotal;
+    const isFirst = (modalSort === "total" && isBestTotal) || (modalSort !== "total" && isBestUp);
     const tag = r.entry.t === "clip" ? ' <span class="tag tag-clip">CLIP</span>'
       : r.entry.t === "online" ? ' <span class="tag tag-online">ONLINE</span>'
       : r.entry.t === "member" ? ' <span class="tag tag-member">MEMBER</span>' : "";
     const sizeNote = r.entry.size ? `<span class="modal-note">${r.entry.size}</span>` : "";
     const note = r.entry.note ? `<span class="modal-note">${r.entry.note}</span>` : "";
-    html += `<div class="modal-row${isBest ? " best" : ""}">` +
-      `<div class="modal-store">${r.store.name}${isBest ? ' <span class="modal-best-tag">★ Cheapest</span>' : ""}${tag}` +
+    html += `<div class="modal-row${isFirst ? " best" : ""}">` +
+      `<div class="modal-store">${r.store.name}` +
+      (isBestUp ? ' <span class="modal-best-tag">★ Cheapest per ' + item.unitLabel + '</span>' : "") +
+      (isBestTotal ? ' <span class="modal-best-tag">💰 Lowest total</span>' : "") + `${tag}` +
       `<span class="addr">${r.store.address}${r.store.member ? " · member-only" : ""}</span></div>` +
       `<div class="modal-price">${money(r.entry.p)}` +
       `<span class="unit-price">${money(r.up)}/${item.unitLabel}</span>` +
@@ -369,8 +423,9 @@ function openItemDetail(itemId) {
       `<div class="modal-price">—</div></div>`;
   }
   document.getElementById("item-modal-body").innerHTML = html;
-  document.getElementById("item-modal").hidden = false;
-  document.body.style.overflow = "hidden";
+  document.querySelectorAll("#item-modal-body .sort-btn").forEach(btn => {
+    btn.addEventListener("click", () => { modalSort = btn.getAttribute("data-sort"); renderItemDetail(); });
+  });
 }
 
 function closeItemDetail() {

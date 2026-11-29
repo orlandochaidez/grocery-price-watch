@@ -229,3 +229,12 @@ td.item-cell[data-item]:hover { color: var(--red-dark); }
 .modal-price .unit-price { display: block; text-align: right; }
 .modal-note { display: block; font-size: 0.78rem; font-weight: 400; color: var(--muted); text-align: right; }
 .modal-best-tag { font-size: 0.7rem; font-weight: 800; color: var(--green); text-transform: uppercase; letter-spacing: 0.05em; }
+
+/* Modal sort: best per unit vs lowest total */
+.modal-summary { margin: 6px 0; font-size: 0.9rem; }
+.modal-sort { display: flex; gap: 8px; margin: 12px 0 4px; }
+.sort-btn {
+  border: 1px solid var(--border); background: #fff; border-radius: 999px;
+  padding: 6px 12px; font-size: 0.85rem; font-weight: 700; cursor: pointer; font-family: inherit;
+}
+.sort-btn.on { background: var(--red); border-color: var(--red); color: #fff; }

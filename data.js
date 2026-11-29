@@ -48,8 +48,8 @@ const GPW = {
     { id: "oil",       name: "Cooking oil, vegetable, 48 oz", img: "https://i5.walmartimages.com/seo/Great-Value-Vegetable-Oil-48-fl-oz_442d7376-6c1e-437a-b7ff-9a6b7b25210f.08fc3c061a0b9ee2c379f122c98484c5.jpeg", cat: "Staples", size: "48 oz", unit: 48,  unitLabel: "oz",   staple: true },
     { id: "bustelo",   name: "Cafe Bustelo brick", img: "https://i5.walmartimages.com/seo/Cafe-Bustelo-Espresso-Style-Dark-Roast-Ground-Coffee-Vacuum-Packed-10-oz-Brick_4c3fb1f7-6418-4a7f-a5d1-fe1f4f4731b0.eba0f86bcfee48952cc30ca52f971e30.jpeg",     cat: "Staples", size: "10 oz",        unit: 10,   unitLabel: "oz",   staple: true },
     { id: "cheddar",   name: "Shredded cheddar, 8 oz", img: "https://i5.walmartimages.com/seo/Great-Value-Finely-Shredded-Sharp-Cheddar-Cheese-8-oz_3f490f17-2f67-4e06-9080-4d1c1aa9312e.783aa9b49dcdb9e518be4f97f7a4f158.jpeg", cat: "Staples", size: "8 oz",         unit: 8,    unitLabel: "oz",   staple: true },
-    { id: "tortflour", name: "Tortillas, flour", img: "https://i5.walmartimages.com/seo/Mission-Super-Soft-Flour-Tortillas-Soft-Taco-Size-10-Count_059d072a-c60d-493e-9a5c-9175c2849cba.783f703a9193e81b7efe8980cb332508.jpeg",       cat: "Staples", size: "cheapest pack", unit: 1,   unitLabel: "pack", staple: true },
-    { id: "tortcorn",  name: "Tortillas, corn", img: "https://i5.walmartimages.com/seo/Mission-Super-Soft-White-Corn-Tortillas-30-Count_36fadb9c-982d-4bbf-b8e1-a5dbaa61a790.a69c2e88aa9e1bd4258e5de746d58948.jpeg",        cat: "Staples", size: "cheapest pack", unit: 1,   unitLabel: "pack", staple: true },
+    { id: "tortflour", name: "Tortillas, flour", img: "https://i5.walmartimages.com/seo/Mission-Super-Soft-Flour-Tortillas-Soft-Taco-Size-10-Count_059d072a-c60d-493e-9a5c-9175c2849cba.783f703a9193e81b7efe8980cb332508.jpeg",       cat: "Staples", size: "per tortilla", unit: 1,   unitLabel: "tortilla", staple: true },
+    { id: "tortcorn",  name: "Tortillas, corn", img: "https://i5.walmartimages.com/seo/Mission-Super-Soft-White-Corn-Tortillas-30-Count_36fadb9c-982d-4bbf-b8e1-a5dbaa61a790.a69c2e88aa9e1bd4258e5de746d58948.jpeg",        cat: "Staples", size: "per tortilla", unit: 1,   unitLabel: "tortilla", staple: true },
     { id: "doritos",   name: "Doritos, party size", img: "https://i5.walmartimages.com/seo/Doritos-Nacho-Cheese-Tortilla-Snack-Chips-Party-Size-14-5-Ounce-Bag_e5f41929-fd15-43ec-bf70-fe0b4a554257.910461210dd12b19bad6d943cb5a8fac.jpeg",    cat: "Staples", size: "14.5 oz",      unit: 14.5, unitLabel: "oz",   staple: true },
     { id: "funyuns",   name: "Funyuns, party size", img: "https://i5.walmartimages.com/seo/Funyuns-Onion-Flavored-Rings-Original-Snacks-Party-Size-8-25-oz-Bag_c74bacae-304f-4b7f-bcd7-3a4b7638d952.558ffdb346212f946f028db96af2c6a1.jpeg",    cat: "Staples", size: "8.25 oz",      unit: 8.25, unitLabel: "oz",   staple: true },
     // ---- Produce ----
@@ -118,7 +118,7 @@ const GPW = {
       walmart:    { p: 2.47, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 3.69, t: "shelf", v: "2026-11-29", note: "Rosedale #377 + coupon screen; was not listed at Brundage Nov 28" },
       target:     { p: 2.49, t: "shelf", v: "2026-11-28" },
-      sams:        { p: 3.62, t: "member", v: "2026-11-29", size: "24 ct", note: "Member's Mark cage free 2 dozen $4.82 — 18ct only pasture-raised organic $6.62" },
+      sams:        { p: 4.82, t: "member", v: "2026-11-29", size: "24 ct", note: "Member's Mark cage free 2 dozen $4.82 — 18ct only pasture-raised organic $6.62" },
       smartfinal:  { p: 2.89, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 2.98, t: "online", v: "2026-11-29" },
       vons:        { p: 4.39, t: "shelf", v: "2026-11-29", note: "Low price everyday" }
@@ -236,7 +236,7 @@ const GPW = {
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", size: "Calidad Burrito 10 ct" },
       costco:     { p: 5.99, t: "online", v: "2026-11-29", size: "Guerrero 40 ct", note: "costco.com online" },
       sams:        { p: 5.68, t: "member", v: "2026-11-29", size: "40 ct" },
-      smartfinal:  { p: 4.99, t: "shelf", v: "2026-11-29", note: "Guerrero 24 ct, sale was $6.39, ends Dec 2" },
+      smartfinal:  { p: 4.99, t: "shelf", v: "2026-11-29", size: "Guerrero 24 ct", note: "sale was $6.39, ends Dec 2" },
       foodmaxx:    { p: 1.69, t: "online", v: "2026-11-29", size: "8 ct" },
       vons:        { p: 4.29, t: "shelf", v: "2026-11-29", size: "20 ct" }
     },
@@ -248,7 +248,7 @@ const GPW = {
       groceryoutlet: { p: 1.79, t: "online", v: "2026-11-29", size: "Guerrero 18 ct" },
       costco:     { p: 5.99, t: "online", v: "2026-11-29", size: "Guerrero 100 ct", note: "costco.com online" },
       sams:        { p: 4.98, t: "member", v: "2026-11-29", size: "110 ct" },
-      smartfinal:  { p: 2.79, t: "shelf", v: "2026-11-29", note: "Guerrero King Size 30 ct, sale was $2.99, ends Dec 2" },
+      smartfinal:  { p: 2.79, t: "shelf", v: "2026-11-29", size: "Guerrero King Size 30 ct", note: "sale was $2.99, ends Dec 2" },
       foodmaxx:    { p: 1.49, t: "online", v: "2026-11-29", size: "24 ct" },
       vons:        { p: 2.99, t: "shelf", v: "2026-11-29", size: "30 ct" }
     },
