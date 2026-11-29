@@ -7,15 +7,19 @@
 // (switched from Ming 2901 on Nov 29 — Hank's fresh Nov 28 data) · Albertsons
 // 1520 Brundage Ln (Orlando's store; gaps filled from Rosedale #377, marked).
 
-const GPW = {
+const GPW_BAKERSFIELD = {
   meta: {
     city: "Bakersfield, CA",
+    kicker: "BAKERSFIELD, CALIFORNIA · UPDATED BY HAND",
     updated: "2026-11-29",
     updatedLabel: "Prices last checked Nov 28–29, 2026 — all 10 stores priced by Hank",
     // Albertsons/Vons current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad).
     // Ads run Wed–Tue, so the rollover is Tue 11:59pm.
     adRollover: "2026-12-01T23:59:00-08:00",
-    adRolloverLabel: "Albertsons / Vons ad ends Tue Dec 1, 11:59pm"
+    adRolloverLabel: "⏰ DEAL CLOCK — ALBERTSONS / VONS AD ENDS",
+    clockSub: "Current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad). New ad drops Wednesday. Prices in your cart can go UP Tuesday at midnight — check out before then.",
+    pricesSub: "Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 10 stores side by side; green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. <span class=\"tag tag-online\">ONLINE</span> means online-only — the shelf price may differ.",
+    tableNote: "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. Target is the NW store, 9100 Rosedale Hwy. Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'."
   },
 
   stores: [

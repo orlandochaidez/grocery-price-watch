@@ -108,6 +108,9 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
   padding: 7px 14px; font-size: 0.9rem; font-weight: 700; cursor: pointer; font-family: inherit;
 }
 .view-btn.on { background: var(--red); border-color: var(--red); color: #fff; }
+
+/* City toggle — Bakersfield / Columbus (Easton), under the tagline */
+.city-toggle { display: flex; gap: 8px; margin: 14px 0 0; justify-content: center; }
 .item-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 @media (min-width: 700px) { .item-grid { grid-template-columns: repeat(3, 1fr); } }
 .ad-cat {

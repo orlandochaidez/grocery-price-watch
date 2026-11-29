@@ -5,24 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Grocery Price Watch — Bakersfield</title>
 <meta name="description" content="Every grocery price in Bakersfield, checked by hand. Cheapest store per item, timed deals with real countdowns, and a basket that tells you where to shop.">
-<link rel="stylesheet" href="styles.css?v=4">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
 
 <header class="masthead">
   <div class="masthead-inner">
-    <p class="kicker">BAKERSFIELD, CALIFORNIA &middot; UPDATED BY HAND</p>
+    <p class="kicker" id="city-kicker">BAKERSFIELD, CALIFORNIA &middot; UPDATED BY HAND</p>
     <h1>Grocery Price Watch</h1>
     <p class="tagline">Every price checked in person or online by a real human. No bots, no Instacart markups, no fake urgency — if a deal has a countdown, it has a real end date.</p>
+    <div class="city-toggle">
+      <button id="city-bakersfield" class="view-btn on">Bakersfield</button>
+      <button id="city-columbus" class="view-btn">Columbus (Easton)</button>
+    </div>
     <p class="updated" id="updated-label"></p>
   </div>
 </header>
 
 <section class="deal-clock" id="deal-clock">
   <div class="deal-clock-inner">
-    <p class="clock-label">⏰ DEAL CLOCK — ALBERTSONS / VONS AD ENDS</p>
+    <p class="clock-label" id="clock-label">⏰ DEAL CLOCK — ALBERTSONS / VONS AD ENDS</p>
     <p class="clock-time" id="clock-countdown">—</p>
-    <p class="clock-sub">Current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad). New ad drops Wednesday. Prices in your cart can go UP Tuesday at midnight — check out before then.</p>
+    <p class="clock-sub" id="clock-sub">Current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad). New ad drops Wednesday. Prices in your cart can go UP Tuesday at midnight — check out before then.</p>
   </div>
 </section>
 
@@ -42,7 +46,7 @@
 
   <section class="ad-page" id="prices-section">
     <h2>🛒 Every Item, Every Store</h2>
-    <p class="section-sub">Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 10 stores side by side; green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class="tag tag-clip">CLIP</span> means clip a coupon first. <span class="tag tag-online">ONLINE</span> means online-only — the shelf price may differ.</p>
+    <p class="section-sub" id="prices-sub">Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 10 stores side by side; green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class="tag tag-clip">CLIP</span> means clip a coupon first. <span class="tag tag-online">ONLINE</span> means online-only — the shelf price may differ.</p>
     <div class="view-toggle">
       <button id="view-ad" class="view-btn on">📰 Ad view</button>
       <button id="view-table" class="view-btn">📋 Table view</button>
@@ -92,8 +96,9 @@
   <p class="fineprint">Membership stores (Costco, Sam's Club) need a membership. Online prices can differ from in-store prices. Always check the shelf tag.</p>
 </footer>
 
-<script src="data.js?v=5"></script>
-<script src="app.js?v=5"></script>
+<script src="data.js?v=6"></script>
+<script src="data-columbus.js?v=1"></script>
+<script src="app.js?v=6"></script>
 
 <!-- Item detail: tap any item to compare every store's price for it -->
 <div class="modal-backdrop" id="item-modal" hidden>

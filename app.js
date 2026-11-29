@@ -70,6 +70,41 @@ function lowestTotal(item) {
   return best;
 }
 
+/* ---------- Cities: Bakersfield + Columbus (Easton) ----------
+   One dataset per city, same 56 items. GPW is the ACTIVE dataset — every
+   render function reads it, so switching cities is just re-point + re-render.
+   The choice sticks in localStorage; Bakersfield is the default. */
+let GPW = GPW_BAKERSFIELD;
+let CITY = "bakersfield";
+const CITIES = { bakersfield: GPW_BAKERSFIELD, columbus: GPW_COLUMBUS };
+
+function renderAll() {
+  renderHotDeals();
+  renderTimedDeals();
+  renderAdGrid();
+  renderTable();
+  renderAdCycles();
+  renderBasketChips();
+  renderBasketResults();
+}
+
+function switchCity(city) {
+  if (!CITIES[city]) city = "bakersfield";
+  CITY = city;
+  GPW = CITIES[city];
+  try { localStorage.setItem("gpw-city", city); } catch (e) {}
+  document.title = "Grocery Price Watch — " + GPW.meta.city;
+  document.getElementById("city-kicker").textContent = GPW.meta.kicker;
+  document.getElementById("updated-label").textContent = GPW.meta.updatedLabel;
+  document.getElementById("clock-label").textContent = GPW.meta.adRolloverLabel;
+  document.getElementById("clock-sub").textContent = GPW.meta.clockSub;
+  document.getElementById("prices-sub").innerHTML = GPW.meta.pricesSub;
+  document.getElementById("city-bakersfield").classList.toggle("on", city === "bakersfield");
+  document.getElementById("city-columbus").classList.toggle("on", city === "columbus");
+  tickCountdowns();
+  renderAll();
+}
+
 function fmtDateShort(iso) {
   const d = new Date(iso + "T12:00:00-08:00");
   return d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
@@ -122,7 +157,12 @@ function renderHotDeals() {
   }
   scored.sort((a, b) => b.savePct - a.savePct);
   const top = scored.slice(0, 6);
-  document.getElementById("hot-deals").innerHTML = top.map(d =>
+  const el = document.getElementById("hot-deals");
+  if (!top.length) {
+    el.innerHTML = "<p class='section-sub'>No verified prices yet in this city — checks are in progress.</p>";
+    return;
+  }
+  el.innerHTML = top.map(d =>
     `<div class="deal-card hot" data-item="${d.item.id}">` +
     (d.item.img ? `<img class="deal-img" src="${d.item.img}" alt="${d.item.name}" loading="lazy">` : "") +
     `<div class="deal-store">${d.lo.store.name} · ${d.lo.store.address}</div>` +
@@ -260,9 +300,7 @@ function renderTable() {
   document.getElementById("price-body").innerHTML = html;
   document.getElementById("table-note").textContent =
     pricedRows + " of " + totalRows + " items have verified prices so far — the rest get priced as checks come in. " +
-    "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. " +
-    "Target is the NW store, 9100 Rosedale Hwy. " +
-    "Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'.";
+    GPW.meta.tableNote;
 }
 
 /* ---------- Basket builder ---------- */
@@ -443,16 +481,14 @@ document.addEventListener("keydown", (e) => {
 });
 
 /* ---------- Boot ---------- */
-document.getElementById("updated-label").textContent =
-  GPW.meta.updatedLabel;
-renderHotDeals();
-renderTimedDeals();
-renderAdGrid();
-renderTable();
-setView("ad");
+let savedCity = "bakersfield";
+try { savedCity = localStorage.getItem("gpw-city") || "bakersfield"; } catch (e) {}
+document.getElementById("city-bakersfield").addEventListener("click", () => switchCity("bakersfield"));
+document.getElementById("city-columbus").addEventListener("click", () => switchCity("columbus"));
 document.getElementById("view-ad").addEventListener("click", () => setView("ad"));
 document.getElementById("view-table").addEventListener("click", () => setView("table"));
-renderBasketChips();
+setView("ad");
+switchCity(savedCity);
 renderBasketResults();
 renderAdCycles();
 tickCountdowns();
