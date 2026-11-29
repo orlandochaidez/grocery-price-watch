@@ -490,6 +490,10 @@ document.addEventListener("click", (e) => {
   const hit = e.target.closest("[data-item]");
   if (hit) { openItemDetail(hit.getAttribute("data-item")); return; }
   if (e.target.id === "item-modal-close" || e.target.id === "item-modal") closeItemDetail();
+  // Drawer close lives here too (same proven path as the modal close):
+  // the drawer's own listeners did not fire in the live browser across
+  // three checks, so the document handler is the reliable close path.
+  if (e.target.id === "cart-drawer" || e.target.closest("#cart-close")) closeCart();
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") { closeItemDetail(); closeCart(); }
