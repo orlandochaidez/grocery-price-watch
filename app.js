@@ -323,7 +323,8 @@ function renderBasketChips() {
       `data-item="${item.id}" ${hasPrice ? "" : "disabled"}>${item.name}</button>`;
   }).join("");
   el.querySelectorAll(".basket-chip").forEach(btn => {
-    btn.addEventListener("click", () => {
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
       const id = btn.getAttribute("data-item");
       if (basket.has(id)) basket.delete(id); else basket.add(id);
       renderBasketChips();
@@ -606,18 +607,18 @@ function renderCartDrawer() {
     return `<div class="cart-line">` +
       `<div class="cart-line-info"><div class="cart-line-name">${item.name}</div>` +
       `<div class="cart-line-size">${item.size}</div>` +
-      `<select class="cart-store" data-item="${id}">${opts}</select></div>` +
+      `<select class="cart-store" data-cart-item="${id}">${opts}</select></div>` +
       `<div class="cart-line-right">` +
-      `<div class="cart-qty"><button class="cart-qty-btn" data-item="${id}" data-delta="-1" aria-label="One less">−</button>` +
+      `<div class="cart-qty"><button class="cart-qty-btn" data-cart-item="${id}" data-delta="-1" aria-label="One less">−</button>` +
       `<span class="cart-qty-num">${line.qty}</span>` +
-      `<button class="cart-qty-btn" data-item="${id}" data-delta="1" aria-label="One more">+</button></div>` +
+      `<button class="cart-qty-btn" data-cart-item="${id}" data-delta="1" aria-label="One more">+</button></div>` +
       `<div class="cart-line-total">${money(e ? e.p * line.qty : null)}</div>` +
-      `<button class="cart-remove" data-item="${id}" aria-label="Remove">✕</button>` +
+      `<button class="cart-remove" data-cart-item="${id}" aria-label="Remove">✕</button>` +
       `</div></div>`;
   }).join("");
   linesEl.querySelectorAll(".cart-qty-btn").forEach(btn => {
     btn.addEventListener("click", () => {
-      const id = btn.getAttribute("data-item");
+      const id = btn.getAttribute("data-cart-item");
       cart[id].qty += parseInt(btn.getAttribute("data-delta"), 10);
       if (cart[id].qty <= 0) delete cart[id];
       saveCart();
@@ -627,7 +628,7 @@ function renderCartDrawer() {
   });
   linesEl.querySelectorAll(".cart-store").forEach(sel => {
     sel.addEventListener("change", () => {
-      const id = sel.getAttribute("data-item");
+      const id = sel.getAttribute("data-cart-item");
       cart[id].storeId = sel.value;
       saveCart();
       renderCartDrawer();
@@ -635,7 +636,7 @@ function renderCartDrawer() {
   });
   linesEl.querySelectorAll(".cart-remove").forEach(btn => {
     btn.addEventListener("click", () => {
-      delete cart[btn.getAttribute("data-item")];
+      delete cart[btn.getAttribute("data-cart-item")];
       saveCart();
       renderCartButton();
       renderCartDrawer();
