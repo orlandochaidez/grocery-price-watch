@@ -597,25 +597,32 @@ const GPW = {
       albertsons: { p: 1.99, t: "member", v: "2026-11-29", note: "RED HOT DEAL, bone-in, sold in the bag" }
     },
     salmon: {
-      albertsons: { p: 4.99, t: "member", v: "2026-11-29", note: "5 oz portion, farm raised" }
+      albertsons: { p: 4.99, t: "member", v: "2026-11-29", note: "5 oz portion, farm raised" },
+      walmart:    { p: 3.43, t: "shelf", v: "2026-11-29", size: "0.95–1.2 lb pack", note: "Marketside fillets $11.81 for ~1.1 lb — 5 oz portion ≈ $3.43 (Walmart connector, ZIP 93309)" }
     },
     saladkits: {
-      albertsons: { p: 3.00, t: "member", v: "2026-11-29", note: "2 for $6 when you buy 2 or more" }
+      albertsons: { p: 3.00, t: "member", v: "2026-11-29", note: "2 for $6 when you buy 2 or more" },
+      walmart:    { p: 3.97, t: "shelf", v: "2026-11-29", note: "Taylor Farms kit $3.97 — Mediterranean Crunch 10.89 oz (Walmart connector, ZIP 93309)" }
     },
     sausage: {
-      albertsons: { p: 4.99, t: "member", v: "2026-11-29", note: "Johnsonville 19 oz or Nathan's Beef Franks" }
+      albertsons: { p: 4.99, t: "member", v: "2026-11-29", note: "Johnsonville 19 oz or Nathan's Beef Franks" },
+      walmart:    { p: 6.92, t: "shelf", v: "2026-11-29", note: "Johnsonville Brats 19 oz $6.92 (Walmart connector, ZIP 93309)" }
     },
     tostitos: {
-      albertsons: { p: 2.49, t: "clip", v: "2026-11-29", note: "$2.49 ea when you buy 3, limit 2 offers/household — was $5.49" }
+      albertsons: { p: 2.49, t: "clip", v: "2026-11-29", note: "$2.49 ea when you buy 3, limit 2 offers/household — was $5.49" },
+      walmart:    { p: 4.34, t: "shelf", v: "2026-11-29", note: "Hint of Lime 11 oz $4.34 (Walmart connector, ZIP 93309)" }
     },
     cheetos: {
-      albertsons: { p: 5.49, t: "shelf", v: "2026-11-29", note: "8.5 oz Crunchy Flamin' Hot; also Pretzels 10 oz $5.49 (OOS)" }
+      albertsons: { p: 5.49, t: "shelf", v: "2026-11-29", note: "8.5 oz Crunchy Flamin' Hot; also Pretzels 10 oz $5.49 (OOS)" },
+      walmart:    { p: 3.97, t: "shelf", v: "2026-11-29", note: "Crunchy Flamin' Hot 8.5 oz $3.97 (Walmart connector, ZIP 93309)" }
     },
     ruffles: {
-      albertsons: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Sea Salt 6 oz" }
+      albertsons: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Sea Salt 6 oz" },
+      walmart:    { p: 3.64, t: "shelf", v: "2026-11-29", note: "Simply Ruffles Sea Salt 6 oz $3.64 (Walmart connector, ZIP 93309)" }
     },
     bricecream: {
-      albertsons: { p: 3.00, t: "clip", v: "2026-11-29", note: "with app coupons, was $5.49; Cotton Candy + World Class Chocolate" }
+      albertsons: { p: 3.00, t: "clip", v: "2026-11-29", note: "with app coupons, was $5.49; Cotton Candy + World Class Chocolate" },
+      walmart:    { p: 3.58, t: "shelf", v: "2026-11-29", note: "Pralines n Cream 14 oz $3.58 (Walmart connector, ZIP 93309)" }
     }
     // Everything else: not priced yet anywhere. Rows show as "not priced yet".
   },
