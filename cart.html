@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Cart — Grocery Price Watch</title>
+<meta name="description" content="Your Grocery Price Watch cart — every item with its photo, store and price, and the cheapest total.">
+<link rel="stylesheet" href="styles.css?v=8">
+</head>
+<body>
+
+<header class="cart-page-head">
+  <a class="cart-back" href="index.html">&lsaquo; Back to prices</a>
+  <h1>🛒 Your Cart</h1>
+  <div class="city-toggle">
+    <button id="city-bakersfield" class="view-btn on">Bakersfield</button>
+    <button id="city-columbus" class="view-btn">Columbus (Easton)</button>
+  </div>
+  <p class="updated" id="updated-label"></p>
+</header>
+
+<main class="cart-page">
+  <div id="cart-page-lines"></div>
+  <div id="cart-page-totals"></div>
+  <section id="saved-section" hidden>
+    <h2>Saved for later</h2>
+    <div id="saved-lines"></div>
+  </section>
+  <p class="cart-note" id="cart-page-note"></p>
+</main>
+
+<div class="cart-sticky-bar" id="cart-sticky-bar" hidden>
+  <div class="cart-sticky-inner">
+    <div class="cart-sticky-total"><span>Estimated total</span><strong id="cart-sticky-amount">$0.00</strong></div>
+    <button class="cart-checkout" id="cart-checkout" disabled>Checkout — coming soon</button>
+    <p class="cart-sticky-note">Checkout isn't live yet — this is the total so you know what you're walking into.</p>
+  </div>
+</div>
+
+<script src="data.js?v=6"></script>
+<script src="data-columbus.js?v=3"></script>
+<script src="cart.js?v=1"></script>
+</body>
+</html>

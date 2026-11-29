@@ -578,6 +578,7 @@ function cartTotals() {
 
 function renderCartButton() {
   const badge = document.getElementById("cart-count");
+  if (!badge) return;
   const n = cartCount();
   badge.textContent = n;
   badge.hidden = n === 0;
@@ -587,6 +588,7 @@ function renderCartDrawer() {
   const linesEl = document.getElementById("cart-lines");
   const totalsEl = document.getElementById("cart-totals");
   const subEl = document.getElementById("cart-sub");
+  if (!linesEl || !totalsEl || !subEl) return;
   const ids = Object.keys(cart);
   if (!ids.length) {
     subEl.textContent = "Nothing in here yet — tap + Add on any item.";
@@ -662,17 +664,21 @@ function renderCartDrawer() {
     html += `<p class="basket-total-line">One stop wins this time — <strong>${t.bestSingle.store.name} at ${money(t.bestSingle.total)}</strong>.</p>`;
   }
   html += `<p class="cart-note">Totals only for now — no checkout yet.</p>`;
+  html += `<p class="cart-note"><a href="cart.html">View full cart &rarr;</a></p>`;
   totalsEl.innerHTML = html;
 }
 
 function openCart() {
   renderCartDrawer();
-  document.getElementById("cart-drawer").hidden = false;
+  const d = document.getElementById("cart-drawer");
+  if (!d) return;
+  d.hidden = false;
   document.body.style.overflow = "hidden";
 }
 
 function closeCart() {
-  document.getElementById("cart-drawer").hidden = true;
+  const d = document.getElementById("cart-drawer");
+  if (d) d.hidden = true;
   document.body.style.overflow = "";
 }
 
@@ -702,10 +708,15 @@ document.getElementById("city-bakersfield").addEventListener("click", () => swit
 document.getElementById("city-columbus").addEventListener("click", () => switchCity("columbus"));
 document.getElementById("view-ad").addEventListener("click", () => setView("ad"));
 document.getElementById("view-table").addEventListener("click", () => setView("table"));
-document.getElementById("cart-btn").addEventListener("click", openCart);
-document.getElementById("cart-close").addEventListener("click", closeCart);
-document.getElementById("cart-drawer").addEventListener("click", (e) => {
-  if (e.target.id === "cart-drawer") closeCart();
+const cartBtn = document.getElementById("cart-btn");
+if (cartBtn) cartBtn.addEventListener("click", openCart);
+const cartClose = document.getElementById("cart-close");
+if (cartClose) cartClose.addEventListener("click", closeCart);
+const cartDrawer = document.getElementById("cart-drawer");
+if (cartDrawer) cartDrawer.addEventListener("click", (e) => {
+  // Tap-away closes the drawer; the X is also caught here by delegation,
+  // so the drawer closes even if the direct listener above never attached.
+  if (e.target.id === "cart-drawer" || e.target.closest("#cart-close")) closeCart();
 });
 setView("ad");
 switchCity(savedCity);
