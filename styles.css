@@ -308,6 +308,34 @@ td.item-cell[data-item]:hover { color: var(--red-dark); }
 .add-btn.row-add { display: block; margin: 6px 0 0 auto; padding: 4px 10px; font-size: 0.8rem; }
 .add-btn.modal-add { margin: 0 0 6px; }
 
+/* Search the catalog */
+.search-row { display: flex; gap: 8px; align-items: center; margin: 12px 0 4px; }
+#item-search {
+  flex: 1; font-family: inherit; font-size: 1rem; padding: 10px 14px;
+  border: 1.5px solid var(--border); border-radius: 999px; background: #fff; min-width: 0;
+}
+#item-search:focus { outline: none; border-color: var(--red); }
+.search-clear {
+  border: 1px solid var(--border); background: #fff; border-radius: 50%;
+  width: 34px; height: 34px; font-size: 0.9rem; cursor: pointer; font-family: inherit; flex-shrink: 0;
+}
+.search-clear[hidden] { display: none; }
+.search-count { font-size: 0.9rem; color: var(--muted); margin: 4px 0 0; }
+.search-count[hidden] { display: none; }
+
+/* Add-to-cart qty stepper — shows the count right where you tapped Add */
+.add-stepper {
+  display: inline-flex; align-items: center; gap: 10px; margin-top: 8px;
+  border: 1.5px solid var(--red); border-radius: 999px; padding: 4px 6px;
+  background: #fff; color: var(--red); font-weight: 800; font-size: 0.85rem;
+}
+.add-stepper .qty-btn {
+  width: 26px; height: 26px; border-radius: 50%; border: 0; background: var(--red);
+  color: #fff; font-size: 1rem; font-weight: 800; cursor: pointer; font-family: inherit; line-height: 1;
+}
+.add-stepper .qty-num { min-width: 64px; text-align: center; }
+.add-stepper.row-add { display: flex; margin: 6px 0 0 auto; width: max-content; }
+
 /* Full cart page (cart.html) — Walmart-cart style: photo left, price + name right */
 .cart-page-head { background: var(--paper); border-bottom: 1px solid var(--border); padding: 14px 16px 12px; text-align: center; }
 .cart-page-head h1 { margin: 0 0 4px; font-size: 1.5rem; }

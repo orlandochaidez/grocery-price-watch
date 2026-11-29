@@ -15,7 +15,7 @@ function priceEntry(itemId, storeId) {
 
 /* Unit price: divide by the item's locked unit, or by the override size
    when a store sells a different pack (e.g. Aldi Doritos 9.25 oz).
-   Bulk prices Hank recorded are already normalized to the standard amount
+   Bulk prices are already normalized to the standard amount
    (the note gives the real bulk price, e.g. "18 ct $13.79") — those divide
    by the item's unit as usual. Only REAL pack prices divide by the pack
    count: a "20 ct" tortilla pack at $1.85 is $0.09/tortilla, not $1.85. */
@@ -78,6 +78,62 @@ let GPW = GPW_BAKERSFIELD;
 let CITY = "bakersfield";
 const CITIES = { bakersfield: GPW_BAKERSFIELD, columbus: GPW_COLUMBUS };
 
+/* ---------- Search: filter the catalog by item name ---------- */
+let searchQuery = "";
+function matchesSearch(item) {
+  if (!searchQuery) return true;
+  const q = searchQuery;
+  return item.name.toLowerCase().includes(q)
+    || item.cat.toLowerCase().includes(q)
+    || (item.aka || "").toLowerCase().includes(q);
+}
+function updateSearchCount() {
+  const el = document.getElementById("search-count");
+  if (!el) return;
+  if (!searchQuery) { el.hidden = true; return; }
+  const n = GPW.items.filter(matchesSearch).length;
+  el.hidden = false;
+  el.textContent = n
+    ? n + " item" + (n === 1 ? "" : "s") + " match \u201C" + searchQuery + "\u201D"
+    : "No items match \u201C" + searchQuery + "\u201D — try another word.";
+}
+
+/* ---------- Add-to-cart controls: + Add, or a qty stepper when the item
+   is already in the cart, so the number shows right where you tapped. ---------- */
+function addControlHTML(itemId, storeId, kind) {
+  const line = cart[itemId];
+  const storeAttr = storeId ? ` data-store="${storeId}"` : "";
+  if (line) {
+    return `<span class="add-stepper${kind === "row" ? " row-add" : ""}" data-add="${itemId}"${storeAttr}>` +
+      `<button class="qty-btn" data-qty="-1" aria-label="One less">\u2212</button>` +
+      `<span class="qty-num">${line.qty} in cart</span>` +
+      `<button class="qty-btn" data-qty="1" aria-label="One more">+</button></span>`;
+  }
+  const label = kind === "row" ? "+ Add"
+    : kind === "modal" ? "+ Add to cart — cheapest at " + (storeId ? storeById(storeId).name : "")
+    : "+ Add to cart";
+  return `<button class="add-btn${kind === "row" ? " row-add" : kind === "modal" ? " modal-add" : ""}" data-add="${itemId}"${storeAttr}>${label}</button>`;
+}
+function changeCartQty(itemId, delta) {
+  const line = cart[itemId];
+  if (!line) { if (delta > 0) addToCart(itemId); return; }
+  line.qty += delta;
+  if (line.qty <= 0) delete cart[itemId];
+  saveCart();
+  renderCartButton();
+  renderCartDrawer();
+  refreshAddControls();
+}
+function refreshAddControls() {
+  renderHotDeals();
+  renderTimedDeals();
+  renderAdGrid();
+  renderTable();
+  const modalEl = document.getElementById("item-modal");
+  if (modalItemId && modalEl && !modalEl.hidden) renderItemDetail();
+}
+
+
 function renderAll() {
   renderHotDeals();
   renderTimedDeals();
@@ -86,7 +142,6 @@ function renderAll() {
   renderAdCycles();
   renderBasketChips();
   renderBasketResults();
-  wireAddButtons(document);
 }
 
 function switchCity(city) {
@@ -175,7 +230,7 @@ function renderHotDeals() {
     `<span class="deal-was">${money(d.hi.entry.p)} at ${d.hi.store.name}</span>` +
     `<span class="deal-save">SAVE ${d.savePct}%</span></div>` +
     `<p class="deal-terms">${d.item.size} · ${money(d.lo.up)}/${d.item.unitLabel} vs ${money(d.hi.up)}/${d.item.unitLabel} at ${d.hi.store.name}. Last verified ${fmtDateShort(d.lo.entry.v)}.</p>` +
-    `<button class="add-btn" data-add="${d.item.id}" data-store="${d.lo.store.id}">+ Add to cart</button>` +
+    addControlHTML(d.item.id, d.lo.store.id, "grid") +
     `<span class="tap-hint">Tap to compare all stores ›</span>` +
     `</div>`
   ).join("");
@@ -199,7 +254,7 @@ function renderTimedDeals() {
       `<span class="deal-qty">${d.qty} · ${typeLabel}</span>` +
       `<p class="deal-countdown${c.expired ? " expired" : ""}" data-countdown="${d.expires}">${c.text}</p>` +
       `<p class="deal-terms">Verified ${fmtDateShort(d.verified)}</p>` +
-      `<button class="add-btn" data-add="${d.itemId}" data-store="${d.storeId}">+ Add to cart</button>` +
+      addControlHTML(d.itemId, d.storeId, "grid") +
       `<span class="tap-hint">Tap to compare all stores ›</span>` +
       `</div>`;
   }).join("");
@@ -215,10 +270,18 @@ function renderAdGrid() {
     if (!byCat[item.cat]) { byCat[item.cat] = []; groups.push(item.cat); }
     byCat[item.cat].push(item);
   }
+  const shown = GPW.items.filter(matchesSearch);
+  if (!shown.length) {
+    document.getElementById("ad-grid").innerHTML = "<p class='section-sub'>No items match your search — try another word.</p>";
+    updateSearchCount();
+    return;
+  }
   let html = "";
   for (const cat of groups) {
+    const catItems = byCat[cat].filter(matchesSearch);
+    if (!catItems.length) continue;
     html += `<h3 class="ad-cat">${cat}</h3><div class="item-grid">`;
-    for (const item of byCat[cat]) {
+    for (const item of catItems) {
       const best = cheapestStore(item);
       const deal = GPW.deals.find(d => d.itemId === item.id && new Date(d.expires).getTime() > Date.now());
       let savePct = null;
@@ -254,12 +317,13 @@ function renderAdGrid() {
         `<div class="ad-store">at ${best.store.name}${tag}</div>` +
         dealLine +
         `<div class="ad-verified">verified ${fmtDateShort(best.entry.v)}</div>` +
-        `<button class="add-btn" data-add="${item.id}">+ Add to cart</button>` +
+        addControlHTML(item.id, null, "grid") +
         `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
     }
     html += "</div>";
   }
   document.getElementById("ad-grid").innerHTML = html;
+  updateSearchCount();
 }
 
 function setView(view) {
@@ -280,7 +344,7 @@ function renderTable() {
   let html = "";
   let currentCat = null;
   let pricedRows = 0, totalRows = 0;
-  for (const item of GPW.items) {
+  for (const item of GPW.items.filter(matchesSearch)) {
     totalRows++;
     if (item.cat !== currentCat) {
       currentCat = item.cat;
@@ -303,6 +367,11 @@ function renderTable() {
         `<span class="verified">verified ${fmtDateShort(e.v)}</span>${sizeNote}${note}</td>`;
     }).join("");
     html += `<tr><td class="item-cell" data-item="${item.id}">${item.name}<span class="item-size">${item.size}</span></td>${cells}</tr>`;
+  }
+  if (!totalRows) {
+    document.getElementById("price-body").innerHTML = `<tr><td colspan="${GPW.stores.length + 1}">No items match your search — try another word.</td></tr>`;
+    document.getElementById("table-note").textContent = "";
+    return;
   }
   document.getElementById("price-body").innerHTML = html;
   document.getElementById("table-note").textContent =
@@ -436,7 +505,7 @@ function renderItemDetail() {
     (item.img ? `<img class="modal-img" src="${item.img}" alt="${item.name}">` : "") +
     `<p class="modal-sub">${item.size} · ${rows.length} store${rows.length === 1 ? "" : "s"} priced</p>`;
   if (bestUpRow) {
-    html += `<button class="add-btn modal-add" data-add="${item.id}" data-store="${bestUpRow.store.id}">+ Add to cart — cheapest at ${bestUpRow.store.name}</button>`;
+    html += addControlHTML(item.id, bestUpRow.store.id, "modal");
   }
   if (bestUpRow) {
     html += `<p class="modal-summary">★ Best per ${item.unitLabel}: <strong>${money(bestUpRow.up)}/${item.unitLabel} at ${bestUpRow.store.name}</strong> (${bestUpRow.entry.size || item.size}, ${money(bestUpRow.entry.p)} total)</p>`;
@@ -464,7 +533,7 @@ function renderItemDetail() {
       `<div class="modal-price">${money(r.entry.p)}` +
       `<span class="unit-price">${money(r.up)}/${item.unitLabel}</span>` +
       `<span class="modal-note">verified ${fmtDateShort(r.entry.v)}</span>${sizeNote}${note}` +
-      `<button class="add-btn row-add" data-add="${item.id}" data-store="${r.store.id}">+ Add</button></div>` +
+      addControlHTML(item.id, r.store.id, "row") + `</div>` +
       `</div>`;
   }
   const pricedIds = new Set(rows.map(r => r.store.id));
@@ -478,7 +547,6 @@ function renderItemDetail() {
   document.querySelectorAll("#item-modal-body .sort-btn").forEach(btn => {
     btn.addEventListener("click", () => { modalSort = btn.getAttribute("data-sort"); renderItemDetail(); });
   });
-  wireAddButtons(document.getElementById("item-modal-body"));
 }
 
 function closeItemDetail() {
@@ -487,6 +555,15 @@ function closeItemDetail() {
 }
 
 document.addEventListener("click", (e) => {
+  // Add-to-cart controls live inside [data-item] cards, so they are checked
+  // FIRST — otherwise the tap would open the comparison modal instead.
+  const addEl = e.target.closest("[data-add]");
+  if (addEl) {
+    const qtyBtn = e.target.closest("[data-qty]");
+    if (qtyBtn) changeCartQty(addEl.getAttribute("data-add"), parseInt(qtyBtn.getAttribute("data-qty"), 10));
+    else addToCart(addEl.getAttribute("data-add"), addEl.getAttribute("data-store"));
+    return;
+  }
   const hit = e.target.closest("[data-item]");
   if (hit) { openItemDetail(hit.getAttribute("data-item")); return; }
   if (e.target.id === "item-modal-close" || e.target.id === "item-modal") closeItemDetail();
@@ -542,6 +619,7 @@ function addToCart(itemId, storeId) {
   saveCart();
   renderCartButton();
   renderCartDrawer();
+  refreshAddControls();
 }
 
 function cartLinePrice(itemId) {
@@ -630,6 +708,7 @@ function renderCartDrawer() {
       saveCart();
       renderCartButton();
       renderCartDrawer();
+      refreshAddControls();
     });
   });
   linesEl.querySelectorAll(".cart-store").forEach(sel => {
@@ -638,6 +717,7 @@ function renderCartDrawer() {
       cart[id].storeId = sel.value;
       saveCart();
       renderCartDrawer();
+      refreshAddControls();
     });
   });
   linesEl.querySelectorAll(".cart-remove").forEach(btn => {
@@ -646,6 +726,7 @@ function renderCartDrawer() {
       saveCart();
       renderCartButton();
       renderCartDrawer();
+      refreshAddControls();
     });
   });
 
@@ -686,30 +767,30 @@ function closeCart() {
   document.body.style.overflow = "";
 }
 
-/* Add-to-cart buttons live inside [data-item] cards, which open the modal
-   on click — so each button gets its own listener that stops the click
-   from bubbling up to the document handler. Buttons are re-created on
-   every render, so a _cartWired flag keeps a re-render from double-wiring. */
-function wireAddButtons(root) {
-  root.querySelectorAll(".add-btn").forEach(btn => {
-    if (btn._cartWired) return;
-    btn._cartWired = true;
-    btn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      e.preventDefault();
-      addToCart(btn.getAttribute("data-add"), btn.getAttribute("data-store"));
-      const old = btn.textContent;
-      btn.textContent = "✓ Added";
-      setTimeout(() => { btn.textContent = old; }, 900);
-    });
-  });
-}
-
 /* ---------- Boot ---------- */
 let savedCity = "bakersfield";
 try { savedCity = localStorage.getItem("gpw-city") || "bakersfield"; } catch (e) {}
 document.getElementById("city-bakersfield").addEventListener("click", () => switchCity("bakersfield"));
 document.getElementById("city-columbus").addEventListener("click", () => switchCity("columbus"));
+const searchInput = document.getElementById("item-search");
+if (searchInput) {
+  searchInput.addEventListener("input", () => {
+    searchQuery = searchInput.value.trim().toLowerCase();
+    const clearBtn = document.getElementById("search-clear");
+    if (clearBtn) clearBtn.hidden = !searchInput.value;
+    renderAdGrid();
+    renderTable();
+  });
+}
+const searchClearBtn = document.getElementById("search-clear");
+if (searchClearBtn) searchClearBtn.addEventListener("click", () => {
+  if (searchInput) searchInput.value = "";
+  searchQuery = "";
+  searchClearBtn.hidden = true;
+  renderAdGrid();
+  renderTable();
+  if (searchInput) searchInput.focus();
+});
 document.getElementById("view-ad").addEventListener("click", () => setView("ad"));
 document.getElementById("view-table").addEventListener("click", () => setView("table"));
 const cartBtn = document.getElementById("cart-btn");

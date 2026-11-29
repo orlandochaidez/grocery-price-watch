@@ -1,7 +1,7 @@
 # 🛒 Grocery Price Watch — v1 (Bakersfield)
 
 A weekly-ad-style website that compares grocery prices across Bakersfield stores.
-**Every price is verified by hand — no bots, no Instacart markups, no fake urgency.**
+**Every price is verified — no bots, no Instacart markups, no fake urgency.**
 
 ## What's on the site (v1)
 - **🔥 Smokin' Hot Deals** — biggest real savings, computed live from verified prices
@@ -16,7 +16,7 @@ A weekly-ad-style website that compares grocery prices across Bakersfield stores
 - A price only ships if it was verified by a human check. `null` = not priced yet.
 - Target prices were last verified Nov 25, 2026 (bot-blocked Nov 28). Walmart, Aldi, Albertsons verified Nov 28.
 - Dollar General prices exist in the basket checks but DG is NOT a v1 launch store (dollar stores come later).
-- Hank's Nov 28 Walmart + Target CSVs (emailed to museagent69@gmail.com) replace these seeds when they land.
+- Nov 28 Walmart + Target CSVs (emailed to museagent69@gmail.com) replace these seeds when they land.
 
 ## Put it on GitHub Pages (free hosting, ~5 min)
 1. On github.com, create a new **public** repo (e.g. `grocery-price-watch`)

@@ -261,7 +261,7 @@ function renderTotals() {
   const ids = Object.keys(cart);
   if (!ids.length) {
     el.innerHTML = "";
-    noteEl.textContent = "Prices are verified by hand, one store at a time. Quantities are in standard sizes (1 lb, 12 ct, 6-pack, etc.).";
+    noteEl.textContent = "Prices are verified, one store at a time. Quantities are in standard sizes (1 lb, 12 ct, 6-pack, etc.).";
     return;
   }
   const t = cartTotals();
@@ -283,7 +283,7 @@ function renderTotals() {
     html += `<p class="basket-total-line">One stop wins this time — <strong>${t.bestSingle.store.name} at ${money(t.bestSingle.total)}</strong>.</p>`;
   }
   el.innerHTML = html;
-  noteEl.textContent = "Prices are verified by hand, one store at a time. Quantities are in standard sizes (1 lb, 12 ct, 6-pack, etc.).";
+  noteEl.textContent = "Prices are verified, one store at a time. Quantities are in standard sizes (1 lb, 12 ct, 6-pack, etc.).";
 }
 
 function renderSticky() {
