@@ -99,6 +99,7 @@ function renderHotDeals() {
   const top = scored.slice(0, 6);
   document.getElementById("hot-deals").innerHTML = top.map(d =>
     `<div class="deal-card hot" data-item="${d.item.id}">` +
+    (d.item.img ? `<img class="deal-img" src="${d.item.img}" alt="${d.item.name}" loading="lazy">` : "") +
     `<div class="deal-store">${d.lo.store.name} · ${d.lo.store.address}</div>` +
     `<div class="deal-item">${d.item.name}</div>` +
     `<div class="deal-price-row"><span class="deal-price">${money(d.lo.entry.p)}</span>` +
@@ -119,6 +120,7 @@ function renderTimedDeals() {
     const c = countdownText(d.expires);
     const typeLabel = d.dealType === "monthly" ? "Monthly deal" : d.dealType === "daily" ? "Daily deal" : "Weekly deal";
     return `<div class="deal-card" data-item="${d.itemId}">` +
+      (item.img ? `<img class="deal-img" src="${item.img}" alt="${item.name}" loading="lazy">` : "") +
       `<div class="deal-store">${store.name} · ${store.address}</div>` +
       `<div class="deal-item">${d.title}</div>` +
       `<div class="deal-price-row"><span class="deal-price">${money(d.price)}</span>` +
@@ -130,6 +132,66 @@ function renderTimedDeals() {
       `<span class="tap-hint">Tap to compare all stores ›</span>` +
       `</div>`;
   }).join("");
+}
+
+/* ---------- Ad view: weekly-ad grid, big photo + giant cheapest price ---------- */
+function renderAdGrid() {
+  let html = "";
+  let currentCat = null;
+  let open = false;
+  for (const item of GPW.items) {
+    if (item.cat !== currentCat) {
+      if (open) html += "</div>";
+      currentCat = item.cat;
+      html += `<h3 class="ad-cat">${currentCat}</h3><div class="ad-grid">`;
+      open = true;
+    }
+    const best = cheapestStore(item);
+    const deal = GPW.deals.find(d => d.itemId === item.id && new Date(d.expires).getTime() > Date.now());
+    let savePct = null;
+    const ups = [];
+    for (const s of GPW.stores) {
+      const e = priceEntry(item.id, s.id);
+      const up = unitPrice(item, e);
+      if (up != null) ups.push(up);
+    }
+    if (ups.length >= 2) {
+      const pct = Math.round((1 - Math.min(...ups) / Math.max(...ups)) * 100);
+      if (pct >= 10) savePct = pct;
+    }
+    const img = item.img ? `<img class="ad-img" src="${item.img}" alt="${item.name}" loading="lazy">` : "";
+    if (!best) {
+      html += `<div class="ad-card" data-item="${item.id}">${img}` +
+        `<div class="ad-name">${item.name}</div><div class="ad-size">${item.size}</div>` +
+        `<div class="ad-unpriced">Not priced yet</div>` +
+        `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
+      continue;
+    }
+    const tag = best.entry.t === "clip" ? ' <span class="tag tag-clip">CLIP</span>'
+      : best.entry.t === "online" ? ' <span class="tag tag-online">ONLINE</span>'
+      : best.entry.t === "member" ? ' <span class="tag tag-member">MEMBER</span>' : "";
+    const was = deal && deal.price === best.entry.p && deal.was != null
+      ? `<span class="ad-was">${money(deal.was)}</span>` : "";
+    html += `<div class="ad-card" data-item="${item.id}">${img}` +
+      (savePct != null ? `<span class="ad-save">SAVE ${savePct}%</span>` : "") +
+      `<div class="ad-name">${item.name}</div><div class="ad-size">${item.size}</div>` +
+      `<div class="ad-price-row"><span class="ad-price">${money(best.entry.p)}</span>${was}` +
+      `<span class="ad-unit">${money(best.up)}/${item.unitLabel}</span></div>` +
+      `<div class="ad-store">at ${best.store.name}${tag}</div>` +
+      (deal ? `<div class="ad-deal">🔥 ${deal.title} — ends ${fmtDateShort(deal.expires)}</div>` : "") +
+      `<div class="ad-verified">verified ${fmtDateShort(best.entry.v)}</div>` +
+      `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
+  }
+  if (open) html += "</div>";
+  document.getElementById("ad-grid").innerHTML = html;
+}
+
+function setView(view) {
+  const ad = view === "ad";
+  document.getElementById("ad-grid").hidden = !ad;
+  document.getElementById("table-wrap").hidden = ad;
+  document.getElementById("view-ad").classList.toggle("on", ad);
+  document.getElementById("view-table").classList.toggle("on", !ad);
 }
 
 /* ---------- Price table ---------- */
@@ -278,6 +340,7 @@ function openItemDetail(itemId) {
   rows.sort((a, b) => a.up - b.up);
   const bestUp = rows.length ? rows[0].up : null;
   let html = `<h3 class="modal-title">${item.name}</h3>` +
+    (item.img ? `<img class="modal-img" src="${item.img}" alt="${item.name}">` : "") +
     `<p class="modal-sub">${item.size} · compared on unit price · cheapest first</p>`;
   for (const r of rows) {
     const isBest = r.up === bestUp;
@@ -325,7 +388,11 @@ document.getElementById("updated-label").textContent =
   GPW.meta.updatedLabel;
 renderHotDeals();
 renderTimedDeals();
+renderAdGrid();
 renderTable();
+setView("ad");
+document.getElementById("view-ad").addEventListener("click", () => setView("ad"));
+document.getElementById("view-table").addEventListener("click", () => setView("table"));
 renderBasketChips();
 renderBasketResults();
 renderAdCycles();

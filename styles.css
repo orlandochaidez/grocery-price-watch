@@ -101,6 +101,40 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 .tag-online { background: #ede9fe; color: #6d28d9; }
 .tag-member { background: #fef3c7; color: #92400e; }
 
+/* Ad view toggle + weekly-ad grid (like the mail ad: big photo, giant price) */
+.view-toggle { display: flex; gap: 8px; margin: 0 0 14px; }
+.view-btn {
+  border: 1px solid var(--border); background: #fff; border-radius: 999px;
+  padding: 7px 14px; font-size: 0.9rem; font-weight: 700; cursor: pointer; font-family: inherit;
+}
+.view-btn.on { background: var(--red); border-color: var(--red); color: #fff; }
+.ad-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+@media (min-width: 700px) { .ad-grid { grid-template-columns: repeat(3, 1fr); } }
+.ad-cat {
+  margin: 18px 0 10px; font-size: 0.85rem; letter-spacing: 0.08em;
+  text-transform: uppercase; color: var(--muted);
+}
+.ad-cat:first-child { margin-top: 0; }
+.ad-card { position: relative; border: 1px solid var(--border); border-radius: 12px; padding: 12px; background: #fff; }
+.ad-card:hover { border-color: var(--red); }
+.ad-img { width: 100%; height: 140px; object-fit: contain; background: #fff; border-radius: 8px; }
+.ad-name { font-weight: 800; font-size: 0.98rem; margin-top: 8px; line-height: 1.25; }
+.ad-size { font-size: 0.8rem; color: var(--muted); }
+.ad-price-row { display: flex; align-items: baseline; gap: 6px; margin: 4px 0 2px; flex-wrap: wrap; }
+.ad-price { font-size: 2rem; font-weight: 800; color: var(--red); letter-spacing: -0.02em; line-height: 1; }
+.ad-was { color: var(--muted); text-decoration: line-through; font-size: 0.95rem; }
+.ad-unit { font-size: 0.85rem; color: var(--muted); font-weight: 700; }
+.ad-store { font-weight: 800; font-size: 0.9rem; }
+.ad-deal { margin-top: 4px; font-size: 0.8rem; font-weight: 800; color: var(--red-dark); }
+.ad-verified { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
+.ad-unpriced { margin-top: 8px; color: var(--muted); font-weight: 700; }
+.ad-save {
+  position: absolute; top: 10px; right: 10px; background: var(--green-bg); color: var(--green);
+  font-weight: 800; font-size: 0.75rem; border-radius: 999px; padding: 3px 8px;
+}
+.deal-img { width: 100%; height: 110px; object-fit: contain; background: #fff; border-radius: 8px; margin-bottom: 6px; }
+.modal-img { width: 100%; max-height: 180px; object-fit: contain; background: #fff; border-radius: 10px; margin: 4px 0 10px; }
+
 /* Price table */
 .table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
 table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }

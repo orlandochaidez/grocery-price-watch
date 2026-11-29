@@ -42,8 +42,13 @@
 
   <section class="ad-page" id="prices-section">
     <h2>🛒 Every Item, Every Store</h2>
-    <p class="section-sub">Green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class="tag tag-clip">CLIP</span> means clip a coupon first. <span class="tag tag-online">ONLINE</span> means online-only — the shelf price may differ. <strong>Tap any item</strong> to see every store's price for it, cheapest first.</p>
-    <div class="table-wrap">
+    <p class="section-sub">Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 10 stores side by side; green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class="tag tag-clip">CLIP</span> means clip a coupon first. <span class="tag tag-online">ONLINE</span> means online-only — the shelf price may differ.</p>
+    <div class="view-toggle">
+      <button id="view-ad" class="view-btn on">📰 Ad view</button>
+      <button id="view-table" class="view-btn">📋 Table view</button>
+    </div>
+    <div id="ad-grid"></div>
+    <div class="table-wrap" id="table-wrap" hidden>
       <table id="price-table">
         <thead><tr id="price-head"></tr></thead>
         <tbody id="price-body"></tbody>
