@@ -108,15 +108,15 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
   padding: 7px 14px; font-size: 0.9rem; font-weight: 700; cursor: pointer; font-family: inherit;
 }
 .view-btn.on { background: var(--red); border-color: var(--red); color: #fff; }
-.ad-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
-@media (min-width: 700px) { .ad-grid { grid-template-columns: repeat(3, 1fr); } }
+.item-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+@media (min-width: 700px) { .item-grid { grid-template-columns: repeat(3, 1fr); } }
 .ad-cat {
   margin: 18px 0 10px; font-size: 0.85rem; letter-spacing: 0.08em;
   text-transform: uppercase; color: var(--muted);
 }
 .ad-cat:first-child { margin-top: 0; }
-.ad-card { position: relative; border: 1px solid var(--border); border-radius: 12px; padding: 12px; background: #fff; }
-.ad-card:hover { border-color: var(--red); }
+.item-card { position: relative; border: 1px solid var(--border); border-radius: 12px; padding: 12px; background: #fff; }
+.item-card:hover { border-color: var(--red); }
 .ad-img { width: 100%; height: 140px; object-fit: contain; background: #fff; border-radius: 8px; }
 .ad-name { font-weight: 800; font-size: 0.98rem; margin-top: 8px; line-height: 1.25; }
 .ad-size { font-size: 0.8rem; color: var(--muted); }

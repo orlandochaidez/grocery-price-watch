@@ -136,54 +136,57 @@ function renderTimedDeals() {
 
 /* ---------- Ad view: weekly-ad grid, big photo + giant cheapest price ---------- */
 function renderAdGrid() {
-  let html = "";
-  let currentCat = null;
-  let open = false;
+  // Group by category in first-appearance order — the 8 ad items sit at the
+  // end of the list, so a straight pass would repeat the Meat/Produce headings.
+  const groups = [];
+  const byCat = {};
   for (const item of GPW.items) {
-    if (item.cat !== currentCat) {
-      if (open) html += "</div>";
-      currentCat = item.cat;
-      html += `<h3 class="ad-cat">${currentCat}</h3><div class="ad-grid">`;
-      open = true;
-    }
-    const best = cheapestStore(item);
-    const deal = GPW.deals.find(d => d.itemId === item.id && new Date(d.expires).getTime() > Date.now());
-    let savePct = null;
-    const ups = [];
-    for (const s of GPW.stores) {
-      const e = priceEntry(item.id, s.id);
-      const up = unitPrice(item, e);
-      if (up != null) ups.push(up);
-    }
-    if (ups.length >= 2) {
-      const pct = Math.round((1 - Math.min(...ups) / Math.max(...ups)) * 100);
-      if (pct >= 10) savePct = pct;
-    }
-    const img = item.img ? `<img class="ad-img" src="${item.img}" alt="${item.name}" loading="lazy">` : "";
-    if (!best) {
-      html += `<div class="ad-card" data-item="${item.id}">${img}` +
-        `<div class="ad-name">${item.name}</div><div class="ad-size">${item.size}</div>` +
-        `<div class="ad-unpriced">Not priced yet</div>` +
-        `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
-      continue;
-    }
-    const tag = best.entry.t === "clip" ? ' <span class="tag tag-clip">CLIP</span>'
-      : best.entry.t === "online" ? ' <span class="tag tag-online">ONLINE</span>'
-      : best.entry.t === "member" ? ' <span class="tag tag-member">MEMBER</span>' : "";
-    const was = deal && deal.price === best.entry.p && deal.was != null
-      ? `<span class="ad-was">${money(deal.was)}</span>` : "";
-    const dealLine = deal ? `<div class="ad-deal">🔥 ${deal.title} — ${countdownText(deal.expires).text}</div>` : "";
-    html += `<div class="ad-card" data-item="${item.id}">${img}` +
-      (savePct != null ? `<span class="ad-save">SAVE ${savePct}%</span>` : "") +
-      `<div class="ad-name">${item.name}</div><div class="ad-size">${item.size}</div>` +
-      `<div class="ad-price-row"><span class="ad-price">${money(best.entry.p)}</span>${was}` +
-      `<span class="ad-unit">${money(best.up)}/${item.unitLabel}</span></div>` +
-      `<div class="ad-store">at ${best.store.name}${tag}</div>` +
-      dealLine +
-      `<div class="ad-verified">verified ${fmtDateShort(best.entry.v)}</div>` +
-      `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
+    if (!byCat[item.cat]) { byCat[item.cat] = []; groups.push(item.cat); }
+    byCat[item.cat].push(item);
   }
-  if (open) html += "</div>";
+  let html = "";
+  for (const cat of groups) {
+    html += `<h3 class="ad-cat">${cat}</h3><div class="item-grid">`;
+    for (const item of byCat[cat]) {
+      const best = cheapestStore(item);
+      const deal = GPW.deals.find(d => d.itemId === item.id && new Date(d.expires).getTime() > Date.now());
+      let savePct = null;
+      const ups = [];
+      for (const s of GPW.stores) {
+        const e = priceEntry(item.id, s.id);
+        const up = unitPrice(item, e);
+        if (up != null) ups.push(up);
+      }
+      if (ups.length >= 2) {
+        const pct = Math.round((1 - Math.min(...ups) / Math.max(...ups)) * 100);
+        if (pct >= 10) savePct = pct;
+      }
+      const img = item.img ? `<img class="ad-img" src="${item.img}" alt="${item.name}" loading="lazy">` : "";
+      if (!best) {
+        html += `<div class="item-card" data-item="${item.id}">${img}` +
+          `<div class="ad-name">${item.name}</div><div class="ad-size">${item.size}</div>` +
+          `<div class="ad-unpriced">Not priced yet</div>` +
+          `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
+        continue;
+      }
+      const tag = best.entry.t === "clip" ? ' <span class="tag tag-clip">CLIP</span>'
+        : best.entry.t === "online" ? ' <span class="tag tag-online">ONLINE</span>'
+        : best.entry.t === "member" ? ' <span class="tag tag-member">MEMBER</span>' : "";
+      const was = deal && deal.price === best.entry.p && deal.was != null
+        ? `<span class="ad-was">${money(deal.was)}</span>` : "";
+      const dealLine = deal ? `<div class="ad-deal">🔥 ${deal.title} — ${countdownText(deal.expires).text}</div>` : "";
+      html += `<div class="item-card" data-item="${item.id}">${img}` +
+        (savePct != null ? `<span class="ad-save">SAVE ${savePct}%</span>` : "") +
+        `<div class="ad-name">${item.name}</div><div class="ad-size">${item.size}</div>` +
+        `<div class="ad-price-row"><span class="ad-price">${money(best.entry.p)}</span>${was}` +
+        `<span class="ad-unit">${money(best.up)}/${item.unitLabel}</span></div>` +
+        `<div class="ad-store">at ${best.store.name}${tag}</div>` +
+        dealLine +
+        `<div class="ad-verified">verified ${fmtDateShort(best.entry.v)}</div>` +
+        `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
+    }
+    html += "</div>";
+  }
   document.getElementById("ad-grid").innerHTML = html;
 }
 
