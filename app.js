@@ -1,0 +1,275 @@
+/* Grocery Price Watch v1 — renders from data.js (verified prices only).
+   No price is ever guessed: null = not priced yet at that store. */
+
+function money(n) { return n == null ? "—" : "$" + n.toFixed(2); }
+
+function storeById(id) { return GPW.stores.find(s => s.id === id); }
+function itemById(id) { return GPW.items.find(i => i.id === id); }
+
+function priceEntry(itemId, storeId) {
+  const row = GPW.prices[itemId];
+  if (!row) return null;
+  const e = row[storeId];
+  return (e && e.p != null) ? e : null;
+}
+
+/* Unit price: divide by the item's locked unit, or by the override size
+   when a store sells a different pack (e.g. Aldi Doritos 9.25 oz). */
+function unitDivisor(item, entry) {
+  if (entry && entry.size) {
+    const m = entry.size.match(/([\d.]+)\s*(oz|lb|ct|egg|bottle)/i);
+    if (m) {
+      const qty = parseFloat(m[1]);
+      const u = m[2].toLowerCase();
+      const want = item.unitLabel.toLowerCase();
+      if ((u === "oz" && want === "oz") || (u === "lb" && want === "lb") ||
+          (u === "egg" && want === "egg") ||
+          (u === "bottle" && want === "bottle")) return qty;
+    }
+  }
+  return item.unit;
+}
+
+function unitPrice(item, entry) {
+  if (!entry) return null;
+  return entry.p / unitDivisor(item, entry);
+}
+
+function cheapestStore(item) {
+  let best = null;
+  for (const s of GPW.stores) {
+    const e = priceEntry(item.id, s.id);
+    const up = unitPrice(item, e);
+    if (up != null && (best == null || up < best.up)) best = { store: s, entry: e, up };
+  }
+  return best;
+}
+
+function fmtDateShort(iso) {
+  const d = new Date(iso + "T12:00:00-08:00");
+  return d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+}
+
+/* ---------- Countdowns ---------- */
+function countdownText(expiresIso) {
+  const end = new Date(expiresIso).getTime();
+  const now = Date.now();
+  const ms = end - now;
+  if (ms <= 0) return { text: "Ended", expired: true };
+  const totalMin = Math.floor(ms / 60000);
+  const d = Math.floor(totalMin / 1440);
+  const h = Math.floor((totalMin % 1440) / 60);
+  const m = totalMin % 60;
+  if (d > 0) return { text: "ends in " + d + "d " + h + "h " + m + "m", expired: false };
+  if (h > 0) return { text: "ends in " + h + "h " + m + "m", expired: false };
+  return { text: "ends in " + m + "m", expired: false };
+}
+
+function tickCountdowns() {
+  document.querySelectorAll("[data-countdown]").forEach(el => {
+    const c = countdownText(el.getAttribute("data-countdown"));
+    el.textContent = c.text;
+    el.classList.toggle("expired", c.expired);
+  });
+  const clock = document.getElementById("clock-countdown");
+  if (clock) {
+    const c = countdownText(GPW.meta.adRollover);
+    clock.textContent = c.text.replace("ends in ", "") + " left";
+  }
+}
+
+/* ---------- Hot deals: biggest real savings, computed from verified prices ---------- */
+function renderHotDeals() {
+  const scored = [];
+  for (const item of GPW.items) {
+    const priced = [];
+    for (const s of GPW.stores) {
+      const e = priceEntry(item.id, s.id);
+      const up = unitPrice(item, e);
+      if (up != null) priced.push({ store: s, entry: e, up });
+    }
+    if (priced.length < 2) continue;
+    priced.sort((a, b) => a.up - b.up);
+    const lo = priced[0], hi = priced[priced.length - 1];
+    const savePct = Math.round((1 - lo.up / hi.up) * 100);
+    if (savePct < 5) continue;
+    scored.push({ item, lo, hi, savePct });
+  }
+  scored.sort((a, b) => b.savePct - a.savePct);
+  const top = scored.slice(0, 6);
+  document.getElementById("hot-deals").innerHTML = top.map(d =>
+    `<div class="deal-card hot">` +
+    `<div class="deal-store">${d.lo.store.name} · ${d.lo.store.address}</div>` +
+    `<div class="deal-item">${d.item.name}</div>` +
+    `<div class="deal-price-row"><span class="deal-price">${money(d.lo.entry.p)}</span>` +
+    `<span class="deal-was">${money(d.hi.entry.p)} at ${d.hi.store.name}</span>` +
+    `<span class="deal-save">SAVE ${d.savePct}%</span></div>` +
+    `<p class="deal-terms">${d.item.size} · ${money(d.lo.up)}/${d.item.unitLabel} vs ${money(d.hi.up)}/${d.item.unitLabel} at ${d.hi.store.name}. Last verified ${fmtDateShort(d.lo.entry.v)}.</p>` +
+    `</div>`
+  ).join("");
+}
+
+/* ---------- Timed deals ---------- */
+function renderTimedDeals() {
+  const el = document.getElementById("timed-deals");
+  if (!GPW.deals.length) { el.innerHTML = "<p class='section-sub'>No timed deals right now.</p>"; return; }
+  el.innerHTML = GPW.deals.map(d => {
+    const item = itemById(d.itemId), store = storeById(d.storeId);
+    const c = countdownText(d.expires);
+    const typeLabel = d.dealType === "monthly" ? "Monthly deal" : d.dealType === "daily" ? "Daily deal" : "Weekly deal";
+    return `<div class="deal-card">` +
+      `<div class="deal-store">${store.name} · ${store.address}</div>` +
+      `<div class="deal-item">${d.title}</div>` +
+      `<div class="deal-price-row"><span class="deal-price">${money(d.price)}</span>` +
+      (d.was != null ? `<span class="deal-was">${money(d.was)}</span>` : "") + `</div>` +
+      `<p class="deal-terms">${d.terms}</p>` +
+      `<span class="deal-qty">${d.qty} · ${typeLabel}</span>` +
+      `<p class="deal-countdown${c.expired ? " expired" : ""}" data-countdown="${d.expires}">${c.text}</p>` +
+      `<p class="deal-terms">Verified ${fmtDateShort(d.verified)}</p>` +
+      `</div>`;
+  }).join("");
+}
+
+/* ---------- Price table ---------- */
+function renderTable() {
+  document.getElementById("price-head").innerHTML =
+    "<th>Item</th>" + GPW.stores.map(s =>
+      `<th>${s.name}${s.member ? ' <span class="tag tag-member">MEMBER</span>' : ""}</th>`
+    ).join("");
+
+  let html = "";
+  let currentCat = null;
+  let pricedRows = 0, totalRows = 0;
+  for (const item of GPW.items) {
+    totalRows++;
+    if (item.cat !== currentCat) {
+      currentCat = item.cat;
+      html += `<tr class="cat-row"><td colspan="${GPW.stores.length + 1}">${currentCat}</td></tr>`;
+    }
+    const best = cheapestStore(item);
+    if (best) pricedRows++;
+    const cells = GPW.stores.map(s => {
+      const e = priceEntry(item.id, s.id);
+      if (!e) return `<td class="notpriced">—</td>`;
+      const up = unitPrice(item, e);
+      const isBest = best && best.store.id === s.id;
+      const tag = e.t === "clip" ? ' <span class="tag tag-clip">CLIP</span>'
+        : e.t === "online" ? ' <span class="tag tag-online">ONLINE</span>'
+        : e.t === "member" ? ' <span class="tag tag-member">MEMBER</span>' : "";
+      const sizeNote = e.size ? `<span class="verified">${e.size}</span>` : "";
+      const note = e.note ? `<span class="verified">${e.note}</span>` : "";
+      return `<td${isBest ? ' class="best"' : ""}>${money(e.p)}${tag}` +
+        `<span class="unit-price">${money(up)}/${item.unitLabel}</span>` +
+        `<span class="verified">verified ${fmtDateShort(e.v)}</span>${sizeNote}${note}</td>`;
+    }).join("");
+    html += `<tr><td class="item-cell">${item.name}<span class="item-size">${item.size}</span></td>${cells}</tr>`;
+  }
+  document.getElementById("price-body").innerHTML = html;
+  document.getElementById("table-note").textContent =
+    pricedRows + " of " + totalRows + " items have verified prices so far — the rest get priced as checks come in. " +
+    "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. " +
+    "Target is the NW store, 9100 Rosedale Hwy.";
+}
+
+/* ---------- Basket builder ---------- */
+const basket = new Set();
+
+function renderBasketChips() {
+  const el = document.getElementById("basket-items");
+  el.innerHTML = GPW.items.map(item => {
+    const hasPrice = cheapestStore(item) != null;
+    return `<button class="basket-chip${basket.has(item.id) ? " on" : ""}" ` +
+      `data-item="${item.id}" ${hasPrice ? "" : "disabled"}>${item.name}</button>`;
+  }).join("");
+  el.querySelectorAll(".basket-chip").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const id = btn.getAttribute("data-item");
+      if (basket.has(id)) basket.delete(id); else basket.add(id);
+      renderBasketChips();
+      renderBasketResults();
+    });
+  });
+}
+
+function renderBasketResults() {
+  const el = document.getElementById("basket-results");
+  if (basket.size === 0) {
+    el.innerHTML = '<p class="basket-empty">Tap items on the left to build your basket.</p>';
+    return;
+  }
+  const ids = [...basket];
+  // Per-store totals (only over items that store carries)
+  const storeTotals = GPW.stores.map(s => {
+    let total = 0, count = 0;
+    for (const id of ids) {
+      const e = priceEntry(id, s.id);
+      if (e) { total += e.p; count++; }
+    }
+    return { store: s, total, count, full: count === ids.length };
+  });
+  const fullStores = storeTotals.filter(t => t.full).sort((a, b) => a.total - b.total);
+  const bestSingle = fullStores[0] || null;
+
+  // Best 2-store split: every item must be carried by at least one of the pair
+  let bestSplit = null;
+  for (let i = 0; i < GPW.stores.length; i++) {
+    for (let j = i + 1; j < GPW.stores.length; j++) {
+      const a = GPW.stores[i], b = GPW.stores[j];
+      let total = 0; const assign = {};
+      let ok = true;
+      for (const id of ids) {
+        const ea = priceEntry(id, a.id), eb = priceEntry(id, b.id);
+        if (!ea && !eb) { ok = false; break; }
+        if (ea && (!eb || ea.p <= eb.p)) { total += ea.p; (assign[a.id] = assign[a.id] || []).push(id); }
+        else { total += eb.p; (assign[b.id] = assign[b.id] || []).push(id); }
+      }
+      if (ok && (!bestSplit || total < bestSplit.total)) bestSplit = { a, b, total, assign };
+    }
+  }
+
+  let html = "<p><strong>" + ids.length + " item" + (ids.length > 1 ? "s" : "") + "</strong> · 1 unit of each item's standard size</p>";
+  storeTotals.sort((x, y) => (y.full - x.full) || (x.total - y.total));
+  for (const t of storeTotals) {
+    if (t.count === 0) continue;
+    const cls = bestSingle && t.store.id === bestSingle.store.id ? " best" : "";
+    html += `<div class="basket-line${cls}"><span>${t.store.name} ` +
+      `<span class="count">${t.count}/${ids.length} items${t.full ? "" : " — partial"}</span></span>` +
+      `<span>${money(t.total)}${bestSingle && t.store.id === bestSingle.store.id ? " · cheapest one-stop" : ""}</span></div>`;
+  }
+  if (!bestSingle) {
+    html += `<p class="basket-total-line">No single store carries everything on your list yet — the split below is the move.</p>`;
+  }
+  // Only pitch a split when it saves real money (>= 50c) — a 1-cent split is noise.
+  if (bestSplit && (!bestSingle || bestSplit.total < bestSingle.total - 0.50)) {
+    const save = bestSingle ? bestSingle.total - bestSplit.total : null;
+    const parts = [bestSplit.a, bestSplit.b].map(s => {
+      const names = (bestSplit.assign[s.id] || []).map(id => itemById(id).name).join(", ");
+      return `<strong>${s.name}</strong>: ${names}`;
+    }).join("<br>");
+    html += `<div class="basket-split">🪓 <strong>Split it:</strong> ${money(bestSplit.total)} across two stops` +
+      (save != null ? ` — saves ${money(save)} vs one store` : "") + `<br>${parts}</div>`;
+  } else if (bestSingle) {
+    html += `<p class="basket-total-line">One stop wins this time — <strong>${bestSingle.store.name} at ${money(bestSingle.total)}</strong>.</p>`;
+  }
+  el.innerHTML = html;
+}
+
+/* ---------- Ad cycles ---------- */
+function renderAdCycles() {
+  document.getElementById("ad-cycles").innerHTML = GPW.stores.map(s =>
+    `<div class="ad-card"><div class="store">${s.name}${s.member ? ' <span class="tag tag-member">MEMBER</span>' : ""}</div>` +
+    `<div class="cycle">${s.cycle}</div><div class="src">${s.address} · ${s.source}</div></div>`
+  ).join("");
+}
+
+/* ---------- Boot ---------- */
+document.getElementById("updated-label").textContent =
+  GPW.meta.updatedLabel;
+renderHotDeals();
+renderTimedDeals();
+renderTable();
+renderBasketChips();
+renderBasketResults();
+renderAdCycles();
+tickCountdowns();
+setInterval(tickCountdowns, 1000);

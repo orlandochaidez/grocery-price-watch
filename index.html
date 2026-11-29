@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grocery Price Watch — Bakersfield</title>
+<meta name="description" content="Every grocery price in Bakersfield, checked by hand. Cheapest store per item, timed deals with real countdowns, and a basket that tells you where to shop.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BAKERSFIELD, CALIFORNIA &middot; UPDATED BY HAND</p>
+    <h1>Grocery Price Watch</h1>
+    <p class="tagline">Every price checked in person or online by a real human. No bots, no Instacart markups, no fake urgency — if a deal has a countdown, it has a real end date.</p>
+    <p class="updated" id="updated-label"></p>
+  </div>
+</header>
+
+<section class="deal-clock" id="deal-clock">
+  <div class="deal-clock-inner">
+    <p class="clock-label">⏰ DEAL CLOCK — ALBERTSONS / VONS AD ENDS</p>
+    <p class="clock-time" id="clock-countdown">—</p>
+    <p class="clock-sub">Current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad). New ad drops Wednesday. Prices in your cart can go UP Tuesday at midnight — check out before then.</p>
+  </div>
+</section>
+
+<main>
+
+  <section class="ad-page" id="hot-deals-section">
+    <h2>🔥 Smokin' Hot Deals</h2>
+    <p class="section-sub">The biggest real savings right now — cheapest verified price vs. the most expensive store on the same item. No coupons needed unless it says so.</p>
+    <div class="deal-grid" id="hot-deals"></div>
+  </section>
+
+  <section class="ad-page" id="timed-deals-section">
+    <h2>⏳ Timed Deals — They Die When The Clock Does</h2>
+    <p class="section-sub">Every deal below has a real end date. When the timer hits zero, the deal is gone — no extensions, no "while supplies last" games.</p>
+    <div class="deal-grid" id="timed-deals"></div>
+  </section>
+
+  <section class="ad-page" id="prices-section">
+    <h2>🛒 Every Item, Every Store</h2>
+    <p class="section-sub">Green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class="tag tag-clip">CLIP</span> means clip a coupon first. <span class="tag tag-online">ONLINE</span> means online-only — the shelf price may differ.</p>
+    <div class="table-wrap">
+      <table id="price-table">
+        <thead><tr id="price-head"></tr></thead>
+        <tbody id="price-body"></tbody>
+      </table>
+    </div>
+    <p class="table-note" id="table-note"></p>
+  </section>
+
+  <section class="ad-page" id="basket-section">
+    <h2>🧺 Basket Builder — Where Should You Actually Shop?</h2>
+    <p class="section-sub">Tap the items on your list. We total them at every store, show you the cheapest single stop — and the cheapest split across two stores, if splitting saves real money.</p>
+    <div class="basket-layout">
+      <div class="basket-items" id="basket-items"></div>
+      <div class="basket-results" id="basket-results">
+        <p class="basket-empty">Tap items on the left to build your basket.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ad-page" id="ads-section">
+    <h2>📰 Weekly Ad Cycles</h2>
+    <p class="section-sub">When each store's ad turns over — so a price never surprises you at midnight again.</p>
+    <div class="ad-grid" id="ad-cycles"></div>
+  </section>
+
+  <section class="ad-page" id="upload-section">
+    <h2>📸 Found a Deal? Upload It.</h2>
+    <p class="section-sub">Snap a photo of the shelf tag or your receipt and send it in. Every upload needs three things: the photo, the store location, and when you saw it.</p>
+    <div class="upload-card">
+      <p><strong>Email it to <a href="mailto:museagent69@gmail.com?subject=Grocery%20Price%20Watch%20—%20deal%20upload">museagent69@gmail.com</a></strong> with the photo attached, or send it to us here in chat.</p>
+      <p>What to include: <strong>1)</strong> photo of the shelf tag or receipt &nbsp; <strong>2)</strong> store name + address &nbsp; <strong>3)</strong> date + time you saw it.</p>
+      <p class="upload-rules">How it gets on the site: we approve it by hand — or it goes up automatically once <strong>3 different people</strong> report the same deal within 48 hours. A deal expires unless somebody re-confirms it, so stale prices die on their own.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p><strong>Grocery Price Watch</strong> — Bakersfield first, then Columbus, then everywhere.</p>
+  <p>Prices are checked by hand, one store at a time, a few times a week. If a price is wrong, it's because a store changed it — tell us and we'll fix it. Never scraped by bots, never Instacart prices.</p>
+  <p class="fineprint">Membership stores (Costco, Sam's Club) need a membership. Online prices can differ from in-store prices. Always check the shelf tag.</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
