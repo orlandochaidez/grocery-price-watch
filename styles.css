@@ -109,8 +109,14 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 }
 .view-btn.on { background: var(--red); border-color: var(--red); color: #fff; }
 
-/* City toggle — Bakersfield / Columbus (Easton), under the tagline */
+/* City toggle — Bakersfield / Columbus (Easton), under the tagline.
+   NOTE: the masthead is red, so the shared .view-btn rules read backwards
+   here — default white pill = inactive, red .on pill = invisible. Scoped
+   rules: active city gets the white pill with red text, inactive is a
+   ghost outline. */
 .city-toggle { display: flex; gap: 8px; margin: 14px 0 0; justify-content: center; }
+.city-toggle .view-btn { background: transparent; border-color: rgba(255,255,255,.6); color: #fff; }
+.city-toggle .view-btn.on { background: #fff; border-color: #fff; color: var(--red); }
 .item-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 @media (min-width: 700px) { .item-grid { grid-template-columns: repeat(3, 1fr); } }
 .ad-cat {
