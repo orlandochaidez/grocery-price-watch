@@ -98,13 +98,14 @@ function renderHotDeals() {
   scored.sort((a, b) => b.savePct - a.savePct);
   const top = scored.slice(0, 6);
   document.getElementById("hot-deals").innerHTML = top.map(d =>
-    `<div class="deal-card hot">` +
+    `<div class="deal-card hot" data-item="${d.item.id}">` +
     `<div class="deal-store">${d.lo.store.name} · ${d.lo.store.address}</div>` +
     `<div class="deal-item">${d.item.name}</div>` +
     `<div class="deal-price-row"><span class="deal-price">${money(d.lo.entry.p)}</span>` +
     `<span class="deal-was">${money(d.hi.entry.p)} at ${d.hi.store.name}</span>` +
     `<span class="deal-save">SAVE ${d.savePct}%</span></div>` +
     `<p class="deal-terms">${d.item.size} · ${money(d.lo.up)}/${d.item.unitLabel} vs ${money(d.hi.up)}/${d.item.unitLabel} at ${d.hi.store.name}. Last verified ${fmtDateShort(d.lo.entry.v)}.</p>` +
+    `<span class="tap-hint">Tap to compare all stores ›</span>` +
     `</div>`
   ).join("");
 }
@@ -117,7 +118,7 @@ function renderTimedDeals() {
     const item = itemById(d.itemId), store = storeById(d.storeId);
     const c = countdownText(d.expires);
     const typeLabel = d.dealType === "monthly" ? "Monthly deal" : d.dealType === "daily" ? "Daily deal" : "Weekly deal";
-    return `<div class="deal-card">` +
+    return `<div class="deal-card" data-item="${d.itemId}">` +
       `<div class="deal-store">${store.name} · ${store.address}</div>` +
       `<div class="deal-item">${d.title}</div>` +
       `<div class="deal-price-row"><span class="deal-price">${money(d.price)}</span>` +
@@ -126,6 +127,7 @@ function renderTimedDeals() {
       `<span class="deal-qty">${d.qty} · ${typeLabel}</span>` +
       `<p class="deal-countdown${c.expired ? " expired" : ""}" data-countdown="${d.expires}">${c.text}</p>` +
       `<p class="deal-terms">Verified ${fmtDateShort(d.verified)}</p>` +
+      `<span class="tap-hint">Tap to compare all stores ›</span>` +
       `</div>`;
   }).join("");
 }
@@ -162,13 +164,14 @@ function renderTable() {
         `<span class="unit-price">${money(up)}/${item.unitLabel}</span>` +
         `<span class="verified">verified ${fmtDateShort(e.v)}</span>${sizeNote}${note}</td>`;
     }).join("");
-    html += `<tr><td class="item-cell">${item.name}<span class="item-size">${item.size}</span></td>${cells}</tr>`;
+    html += `<tr><td class="item-cell" data-item="${item.id}">${item.name}<span class="item-size">${item.size}</span></td>${cells}</tr>`;
   }
   document.getElementById("price-body").innerHTML = html;
   document.getElementById("table-note").textContent =
     pricedRows + " of " + totalRows + " items have verified prices so far — the rest get priced as checks come in. " +
     "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. " +
-    "Target is the NW store, 9100 Rosedale Hwy.";
+    "Target is the NW store, 9100 Rosedale Hwy. " +
+    "Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet.";
 }
 
 /* ---------- Basket builder ---------- */
@@ -261,6 +264,61 @@ function renderAdCycles() {
     `<div class="cycle">${s.cycle}</div><div class="src">${s.address} · ${s.source}</div></div>`
   ).join("");
 }
+
+/* ---------- Item detail modal: tap any item, compare every store ---------- */
+function openItemDetail(itemId) {
+  const item = itemById(itemId);
+  if (!item) return;
+  const rows = [];
+  for (const s of GPW.stores) {
+    const e = priceEntry(item.id, s.id);
+    const up = unitPrice(item, e);
+    if (up != null) rows.push({ store: s, entry: e, up });
+  }
+  rows.sort((a, b) => a.up - b.up);
+  const bestUp = rows.length ? rows[0].up : null;
+  let html = `<h3 class="modal-title">${item.name}</h3>` +
+    `<p class="modal-sub">${item.size} · compared on unit price · cheapest first</p>`;
+  for (const r of rows) {
+    const isBest = r.up === bestUp;
+    const tag = r.entry.t === "clip" ? ' <span class="tag tag-clip">CLIP</span>'
+      : r.entry.t === "online" ? ' <span class="tag tag-online">ONLINE</span>'
+      : r.entry.t === "member" ? ' <span class="tag tag-member">MEMBER</span>' : "";
+    const sizeNote = r.entry.size ? `<span class="modal-note">${r.entry.size}</span>` : "";
+    const note = r.entry.note ? `<span class="modal-note">${r.entry.note}</span>` : "";
+    html += `<div class="modal-row${isBest ? " best" : ""}">` +
+      `<div class="modal-store">${r.store.name}${isBest ? ' <span class="modal-best-tag">★ Cheapest</span>' : ""}${tag}` +
+      `<span class="addr">${r.store.address}${r.store.member ? " · member-only" : ""}</span></div>` +
+      `<div class="modal-price">${money(r.entry.p)}` +
+      `<span class="unit-price">${money(r.up)}/${item.unitLabel}</span>` +
+      `<span class="modal-note">verified ${fmtDateShort(r.entry.v)}</span>${sizeNote}${note}</div>` +
+      `</div>`;
+  }
+  const pricedIds = new Set(rows.map(r => r.store.id));
+  for (const s of GPW.stores) {
+    if (pricedIds.has(s.id)) continue;
+    html += `<div class="modal-row unpriced">` +
+      `<div class="modal-store">${s.name}<span class="addr">${s.address}${s.member ? " · member-only" : ""}</span></div>` +
+      `<div class="modal-price">—</div></div>`;
+  }
+  document.getElementById("item-modal-body").innerHTML = html;
+  document.getElementById("item-modal").hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeItemDetail() {
+  document.getElementById("item-modal").hidden = true;
+  document.body.style.overflow = "";
+}
+
+document.addEventListener("click", (e) => {
+  const hit = e.target.closest("[data-item]");
+  if (hit) { openItemDetail(hit.getAttribute("data-item")); return; }
+  if (e.target.id === "item-modal-close" || e.target.id === "item-modal") closeItemDetail();
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") closeItemDetail();
+});
 
 /* ---------- Boot ---------- */
 document.getElementById("updated-label").textContent =

@@ -42,7 +42,7 @@
 
   <section class="ad-page" id="prices-section">
     <h2>🛒 Every Item, Every Store</h2>
-    <p class="section-sub">Green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class="tag tag-clip">CLIP</span> means clip a coupon first. <span class="tag tag-online">ONLINE</span> means online-only — the shelf price may differ.</p>
+    <p class="section-sub">Green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class="tag tag-clip">CLIP</span> means clip a coupon first. <span class="tag tag-online">ONLINE</span> means online-only — the shelf price may differ. <strong>Tap any item</strong> to see every store's price for it, cheapest first.</p>
     <div class="table-wrap">
       <table id="price-table">
         <thead><tr id="price-head"></tr></thead>
@@ -89,5 +89,13 @@
 
 <script src="data.js"></script>
 <script src="app.js"></script>
+
+<!-- Item detail: tap any item to compare every store's price for it -->
+<div class="modal-backdrop" id="item-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Item prices">
+    <button class="modal-close" id="item-modal-close" aria-label="Close">✕</button>
+    <div id="item-modal-body"></div>
+  </div>
+</div>
 </body>
 </html>

@@ -156,3 +156,42 @@ td.best .unit-price { color: var(--green); }
 footer { max-width: 860px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 0.85rem; text-align: center; }
 footer p { margin: 6px 0; }
 .fineprint { font-size: 0.78rem; }
+
+/* Item detail modal — tap any item to compare all stores */
+[data-item] { cursor: pointer; }
+.deal-card[data-item]:hover { border-color: var(--red); }
+td.item-cell[data-item]:hover { color: var(--red-dark); }
+.tap-hint { display: block; margin-top: 6px; font-size: 0.75rem; font-weight: 700; color: var(--muted); }
+.modal-backdrop {
+  position: fixed; inset: 0; background: rgba(28, 26, 23, 0.55);
+  display: flex; align-items: flex-end; justify-content: center; z-index: 50;
+}
+.modal-backdrop[hidden] { display: none; }
+.modal {
+  background: var(--paper); border-radius: 16px 16px 0 0; width: 100%; max-width: 560px;
+  max-height: 85vh; overflow-y: auto; padding: 20px 18px 28px; position: relative;
+  box-shadow: 0 -4px 24px rgba(0,0,0,0.25);
+}
+@media (min-width: 700px) {
+  .modal-backdrop { align-items: center; padding: 20px; }
+  .modal { border-radius: 16px; }
+}
+.modal-close {
+  position: absolute; top: 10px; right: 12px; border: 0; background: transparent;
+  font-size: 1.2rem; cursor: pointer; color: var(--muted); padding: 6px;
+}
+.modal-title { margin: 0 28px 2px 0; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.01em; }
+.modal-sub { margin: 0 0 12px; color: var(--muted); font-size: 0.88rem; }
+.modal-row {
+  display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+  padding: 10px 2px; border-bottom: 1px solid var(--border);
+}
+.modal-row.best { background: var(--green-bg); border-radius: 8px; padding: 10px 8px; }
+.modal-row.best .modal-price { color: var(--green); }
+.modal-row.unpriced { opacity: 0.55; }
+.modal-store { font-weight: 700; }
+.modal-store .addr { display: block; font-weight: 400; font-size: 0.78rem; color: var(--muted); }
+.modal-price { font-weight: 800; font-size: 1.1rem; white-space: nowrap; }
+.modal-price .unit-price { display: block; text-align: right; }
+.modal-note { display: block; font-size: 0.78rem; font-weight: 400; color: var(--muted); text-align: right; }
+.modal-best-tag { font-size: 0.7rem; font-weight: 800; color: var(--green); text-transform: uppercase; letter-spacing: 0.05em; }
