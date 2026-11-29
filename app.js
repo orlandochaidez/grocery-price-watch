@@ -86,6 +86,7 @@ function renderAll() {
   renderAdCycles();
   renderBasketChips();
   renderBasketResults();
+  wireAddButtons(document);
 }
 
 function switchCity(city) {
@@ -103,6 +104,9 @@ function switchCity(city) {
   document.getElementById("city-columbus").classList.toggle("on", city === "columbus");
   tickCountdowns();
   renderAll();
+  loadCart();
+  renderCartButton();
+  renderCartDrawer();
 }
 
 function fmtDateShort(iso) {
@@ -171,6 +175,7 @@ function renderHotDeals() {
     `<span class="deal-was">${money(d.hi.entry.p)} at ${d.hi.store.name}</span>` +
     `<span class="deal-save">SAVE ${d.savePct}%</span></div>` +
     `<p class="deal-terms">${d.item.size} · ${money(d.lo.up)}/${d.item.unitLabel} vs ${money(d.hi.up)}/${d.item.unitLabel} at ${d.hi.store.name}. Last verified ${fmtDateShort(d.lo.entry.v)}.</p>` +
+    `<button class="add-btn" data-add="${d.item.id}" data-store="${d.lo.store.id}">+ Add to cart</button>` +
     `<span class="tap-hint">Tap to compare all stores ›</span>` +
     `</div>`
   ).join("");
@@ -194,6 +199,7 @@ function renderTimedDeals() {
       `<span class="deal-qty">${d.qty} · ${typeLabel}</span>` +
       `<p class="deal-countdown${c.expired ? " expired" : ""}" data-countdown="${d.expires}">${c.text}</p>` +
       `<p class="deal-terms">Verified ${fmtDateShort(d.verified)}</p>` +
+      `<button class="add-btn" data-add="${d.itemId}" data-store="${d.storeId}">+ Add to cart</button>` +
       `<span class="tap-hint">Tap to compare all stores ›</span>` +
       `</div>`;
   }).join("");
@@ -248,6 +254,7 @@ function renderAdGrid() {
         `<div class="ad-store">at ${best.store.name}${tag}</div>` +
         dealLine +
         `<div class="ad-verified">verified ${fmtDateShort(best.entry.v)}</div>` +
+        `<button class="add-btn" data-add="${item.id}">+ Add to cart</button>` +
         `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
     }
     html += "</div>";
@@ -299,7 +306,9 @@ function renderTable() {
   }
   document.getElementById("price-body").innerHTML = html;
   document.getElementById("table-note").textContent =
-    pricedRows + " of " + totalRows + " items have verified prices so far — the rest get priced as checks come in. " +
+    (pricedRows === totalRows
+      ? "All " + totalRows + " items have verified prices — more stores get priced as checks come in. "
+      : pricedRows + " of " + totalRows + " items have verified prices so far — the rest get priced as checks come in. ") +
     GPW.meta.tableNote;
 }
 
@@ -426,6 +435,9 @@ function renderItemDetail() {
     (item.img ? `<img class="modal-img" src="${item.img}" alt="${item.name}">` : "") +
     `<p class="modal-sub">${item.size} · ${rows.length} store${rows.length === 1 ? "" : "s"} priced</p>`;
   if (bestUpRow) {
+    html += `<button class="add-btn modal-add" data-add="${item.id}" data-store="${bestUpRow.store.id}">+ Add to cart — cheapest at ${bestUpRow.store.name}</button>`;
+  }
+  if (bestUpRow) {
     html += `<p class="modal-summary">★ Best per ${item.unitLabel}: <strong>${money(bestUpRow.up)}/${item.unitLabel} at ${bestUpRow.store.name}</strong> (${bestUpRow.entry.size || item.size}, ${money(bestUpRow.entry.p)} total)</p>`;
   }
   if (bestTotalRow && bestTotalRow !== bestUpRow) {
@@ -450,7 +462,8 @@ function renderItemDetail() {
       `<span class="addr">${r.store.address}${r.store.member ? " · member-only" : ""}</span></div>` +
       `<div class="modal-price">${money(r.entry.p)}` +
       `<span class="unit-price">${money(r.up)}/${item.unitLabel}</span>` +
-      `<span class="modal-note">verified ${fmtDateShort(r.entry.v)}</span>${sizeNote}${note}</div>` +
+      `<span class="modal-note">verified ${fmtDateShort(r.entry.v)}</span>${sizeNote}${note}` +
+      `<button class="add-btn row-add" data-add="${item.id}" data-store="${r.store.id}">+ Add</button></div>` +
       `</div>`;
   }
   const pricedIds = new Set(rows.map(r => r.store.id));
@@ -464,6 +477,7 @@ function renderItemDetail() {
   document.querySelectorAll("#item-modal-body .sort-btn").forEach(btn => {
     btn.addEventListener("click", () => { modalSort = btn.getAttribute("data-sort"); renderItemDetail(); });
   });
+  wireAddButtons(document.getElementById("item-modal-body"));
 }
 
 function closeItemDetail() {
@@ -477,8 +491,208 @@ document.addEventListener("click", (e) => {
   if (e.target.id === "item-modal-close" || e.target.id === "item-modal") closeItemDetail();
 });
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") closeItemDetail();
+  if (e.key === "Escape") { closeItemDetail(); closeCart(); }
 });
+
+
+/* ---------- My Cart — add items as you browse, totals by store ----------
+   One cart per city (prices differ), saved in localStorage. Each line keeps
+   a quantity (in the item's standard size: 1 lb, 12 ct, etc.) and a store —
+   default is the cheapest store for that item; the drawer lets you switch
+   stores per line. No checkout yet — totals only. */
+let cart = {}; // itemId -> { qty, storeId }
+
+function cartKey() { return "gpw-cart-" + CITY; }
+
+function loadCart() {
+  cart = {};
+  try {
+    const raw = localStorage.getItem(cartKey());
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      if (parsed && typeof parsed === "object") cart = parsed;
+    }
+  } catch (e) {}
+  for (const id of Object.keys(cart)) {
+    const item = itemById(id);
+    const best = item && cheapestStore(item);
+    if (!best) { delete cart[id]; continue; }
+    if (!priceEntry(id, cart[id].storeId)) cart[id].storeId = best.store.id;
+    cart[id].qty = Math.max(1, parseInt(cart[id].qty, 10) || 1);
+  }
+}
+
+function saveCart() { try { localStorage.setItem(cartKey(), JSON.stringify(cart)); } catch (e) {} }
+
+function cartCount() { return Object.values(cart).reduce((n, l) => n + l.qty, 0); }
+
+function addToCart(itemId, storeId) {
+  const item = itemById(itemId);
+  if (!item) return;
+  const best = cheapestStore(item);
+  if (!best) return;
+  const sid = (storeId && priceEntry(itemId, storeId)) ? storeId : best.store.id;
+  if (cart[itemId]) { cart[itemId].qty += 1; if (storeId) cart[itemId].storeId = sid; }
+  else cart[itemId] = { qty: 1, storeId: sid };
+  saveCart();
+  renderCartButton();
+  renderCartDrawer();
+}
+
+function cartLinePrice(itemId) {
+  const line = cart[itemId];
+  const e = line && priceEntry(itemId, line.storeId);
+  return e ? e.p * line.qty : null;
+}
+
+function cartTotals() {
+  const ids = Object.keys(cart);
+  let mix = 0;
+  for (const id of ids) mix += cartLinePrice(id) || 0;
+  const storeTotals = GPW.stores.map(s => {
+    let total = 0, count = 0;
+    for (const id of ids) {
+      const e = priceEntry(id, s.id);
+      if (e) { total += e.p * cart[id].qty; count++; }
+    }
+    return { store: s, total, count, full: count === ids.length };
+  });
+  const fullStores = storeTotals.filter(t => t.full).sort((a, b) => a.total - b.total);
+  let bestSplit = null;
+  for (let i = 0; i < GPW.stores.length; i++) {
+    for (let j = i + 1; j < GPW.stores.length; j++) {
+      const a = GPW.stores[i], b = GPW.stores[j];
+      let total = 0, ok = true;
+      for (const id of ids) {
+        const ea = priceEntry(id, a.id), eb = priceEntry(id, b.id);
+        if (!ea && !eb) { ok = false; break; }
+        if (ea && (!eb || ea.p <= eb.p)) total += ea.p * cart[id].qty;
+        else total += eb.p * cart[id].qty;
+      }
+      if (ok && (!bestSplit || total < bestSplit.total)) bestSplit = { a, b, total };
+    }
+  }
+  return { ids, mix, storeTotals, bestSingle: fullStores[0] || null, bestSplit };
+}
+
+function renderCartButton() {
+  const badge = document.getElementById("cart-count");
+  const n = cartCount();
+  badge.textContent = n;
+  badge.hidden = n === 0;
+}
+
+function renderCartDrawer() {
+  const linesEl = document.getElementById("cart-lines");
+  const totalsEl = document.getElementById("cart-totals");
+  const subEl = document.getElementById("cart-sub");
+  const ids = Object.keys(cart);
+  if (!ids.length) {
+    subEl.textContent = "Nothing in here yet — tap + Add on any item.";
+    linesEl.innerHTML = "";
+    totalsEl.innerHTML = "";
+    return;
+  }
+  subEl.textContent = ids.length + " item" + (ids.length > 1 ? "s" : "") + " · " + GPW.meta.city + " · quantities are in standard sizes";
+  linesEl.innerHTML = ids.map(id => {
+    const item = itemById(id);
+    const line = cart[id];
+    const e = priceEntry(id, line.storeId);
+    const opts = GPW.stores.map(s => {
+      const pe = priceEntry(id, s.id);
+      if (!pe) return "";
+      return `<option value="${s.id}"${s.id === line.storeId ? " selected" : ""}>${s.name} — ${money(pe.p)}</option>`;
+    }).join("");
+    return `<div class="cart-line">` +
+      `<div class="cart-line-info"><div class="cart-line-name">${item.name}</div>` +
+      `<div class="cart-line-size">${item.size}</div>` +
+      `<select class="cart-store" data-item="${id}">${opts}</select></div>` +
+      `<div class="cart-line-right">` +
+      `<div class="cart-qty"><button class="cart-qty-btn" data-item="${id}" data-delta="-1" aria-label="One less">−</button>` +
+      `<span class="cart-qty-num">${line.qty}</span>` +
+      `<button class="cart-qty-btn" data-item="${id}" data-delta="1" aria-label="One more">+</button></div>` +
+      `<div class="cart-line-total">${money(e ? e.p * line.qty : null)}</div>` +
+      `<button class="cart-remove" data-item="${id}" aria-label="Remove">✕</button>` +
+      `</div></div>`;
+  }).join("");
+  linesEl.querySelectorAll(".cart-qty-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const id = btn.getAttribute("data-item");
+      cart[id].qty += parseInt(btn.getAttribute("data-delta"), 10);
+      if (cart[id].qty <= 0) delete cart[id];
+      saveCart();
+      renderCartButton();
+      renderCartDrawer();
+    });
+  });
+  linesEl.querySelectorAll(".cart-store").forEach(sel => {
+    sel.addEventListener("change", () => {
+      const id = sel.getAttribute("data-item");
+      cart[id].storeId = sel.value;
+      saveCart();
+      renderCartDrawer();
+    });
+  });
+  linesEl.querySelectorAll(".cart-remove").forEach(btn => {
+    btn.addEventListener("click", () => {
+      delete cart[btn.getAttribute("data-item")];
+      saveCart();
+      renderCartButton();
+      renderCartDrawer();
+    });
+  });
+
+  const t = cartTotals();
+  let html = `<div class="cart-total-row"><span>Cheapest mix total</span><strong>${money(t.mix)}</strong></div>`;
+  html += `<p class="cart-note">Mix = each item at the store you picked above (cheapest by default).</p>`;
+  const sorted = t.storeTotals.filter(x => x.count > 0).sort((a, b) => (b.full - a.full) || (a.total - b.total));
+  for (const st of sorted) {
+    const isBest = t.bestSingle && st.store.id === t.bestSingle.store.id;
+    html += `<div class="basket-line${isBest ? " best" : ""}"><span>${st.store.name} ` +
+      `<span class="count">${st.count}/${t.ids.length} items${st.full ? "" : " — partial"}</span></span>` +
+      `<span>${money(st.total)}${isBest ? " · cheapest one-stop" : ""}</span></div>`;
+  }
+  if (!t.bestSingle) html += `<p class="cart-note">No single store carries everything in your cart yet.</p>`;
+  if (t.bestSplit && (!t.bestSingle || t.bestSplit.total < t.bestSingle.total - 0.50)) {
+    const save = t.bestSingle ? t.bestSingle.total - t.bestSplit.total : null;
+    html += `<div class="basket-split">🪓 <strong>Split it:</strong> ${money(t.bestSplit.total)} across ${t.bestSplit.a.name} + ${t.bestSplit.b.name}` +
+      (save != null ? ` — saves ${money(save)} vs one store` : "") + `</div>`;
+  } else if (t.bestSingle) {
+    html += `<p class="basket-total-line">One stop wins this time — <strong>${t.bestSingle.store.name} at ${money(t.bestSingle.total)}</strong>.</p>`;
+  }
+  html += `<p class="cart-note">Totals only for now — no checkout yet.</p>`;
+  totalsEl.innerHTML = html;
+}
+
+function openCart() {
+  renderCartDrawer();
+  document.getElementById("cart-drawer").hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeCart() {
+  document.getElementById("cart-drawer").hidden = true;
+  document.body.style.overflow = "";
+}
+
+/* Add-to-cart buttons live inside [data-item] cards, which open the modal
+   on click — so each button gets its own listener that stops the click
+   from bubbling up to the document handler. Buttons are re-created on
+   every render, so a _cartWired flag keeps a re-render from double-wiring. */
+function wireAddButtons(root) {
+  root.querySelectorAll(".add-btn").forEach(btn => {
+    if (btn._cartWired) return;
+    btn._cartWired = true;
+    btn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      e.preventDefault();
+      addToCart(btn.getAttribute("data-add"), btn.getAttribute("data-store"));
+      const old = btn.textContent;
+      btn.textContent = "✓ Added";
+      setTimeout(() => { btn.textContent = old; }, 900);
+    });
+  });
+}
 
 /* ---------- Boot ---------- */
 let savedCity = "bakersfield";
@@ -487,6 +701,11 @@ document.getElementById("city-bakersfield").addEventListener("click", () => swit
 document.getElementById("city-columbus").addEventListener("click", () => switchCity("columbus"));
 document.getElementById("view-ad").addEventListener("click", () => setView("ad"));
 document.getElementById("view-table").addEventListener("click", () => setView("table"));
+document.getElementById("cart-btn").addEventListener("click", openCart);
+document.getElementById("cart-close").addEventListener("click", closeCart);
+document.getElementById("cart-drawer").addEventListener("click", (e) => {
+  if (e.target.id === "cart-drawer") closeCart();
+});
 setView("ad");
 switchCity(savedCity);
 renderBasketResults();

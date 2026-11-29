@@ -5,9 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Grocery Price Watch — Bakersfield</title>
 <meta name="description" content="Every grocery price in Bakersfield, checked by hand. Cheapest store per item, timed deals with real countdowns, and a basket that tells you where to shop.">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
+
+<!-- My Cart — fixed top-right, opens the cart drawer -->
+<button id="cart-btn" class="cart-btn" aria-label="Open your cart">🛒 Cart <span class="cart-count" id="cart-count" hidden>0</span></button>
 
 <header class="masthead">
   <div class="masthead-inner">
@@ -98,13 +101,24 @@
 
 <script src="data.js?v=6"></script>
 <script src="data-columbus.js?v=3"></script>
-<script src="app.js?v=6"></script>
+<script src="app.js?v=7"></script>
 
 <!-- Item detail: tap any item to compare every store's price for it -->
 <div class="modal-backdrop" id="item-modal" hidden>
   <div class="modal" role="dialog" aria-modal="true" aria-label="Item prices">
     <button class="modal-close" id="item-modal-close" aria-label="Close">✕</button>
     <div id="item-modal-body"></div>
+  </div>
+</div>
+
+<!-- My Cart: add items as you browse, totals by store (no checkout yet) -->
+<div class="cart-backdrop" id="cart-drawer" hidden>
+  <div class="cart-panel" role="dialog" aria-modal="true" aria-label="Your cart">
+    <button class="modal-close" id="cart-close" aria-label="Close">✕</button>
+    <h3 class="modal-title">🛒 Your Cart</h3>
+    <p class="modal-sub" id="cart-sub"></p>
+    <div id="cart-lines"></div>
+    <div id="cart-totals"></div>
   </div>
 </div>
 </body>
