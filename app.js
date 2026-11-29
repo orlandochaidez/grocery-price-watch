@@ -4,6 +4,9 @@
 function money(n) { return n == null ? "—" : "$" + n.toFixed(2); }
 
 function storeById(id) { return GPW.stores.find(s => s.id === id); }
+/* Stores with shelf prices — WinCo is deals-only (no shelf prices online),
+   so it stays out of the price table, the modal and the store picker. */
+function pricedStores() { return GPW.stores.filter(s => !s.dealsOnly); }
 function itemById(id) { return GPW.items.find(i => i.id === id); }
 
 function priceEntry(itemId, storeId) {
@@ -337,7 +340,7 @@ function setView(view) {
 /* ---------- Price table ---------- */
 function renderTable() {
   document.getElementById("price-head").innerHTML =
-    "<th>Item</th>" + GPW.stores.map(s =>
+    "<th>Item</th>" + pricedStores().map(s =>
       `<th>${s.name}${s.member ? ' <span class="tag tag-member">MEMBER</span>' : ""}</th>`
     ).join("");
 
@@ -348,11 +351,11 @@ function renderTable() {
     totalRows++;
     if (item.cat !== currentCat) {
       currentCat = item.cat;
-      html += `<tr class="cat-row"><td colspan="${GPW.stores.length + 1}">${currentCat}</td></tr>`;
+      html += `<tr class="cat-row"><td colspan="${pricedStores().length + 1}">${currentCat}</td></tr>`;
     }
     const best = cheapestStore(item);
     if (best) pricedRows++;
-    const cells = GPW.stores.map(s => {
+    const cells = pricedStores().map(s => {
       const e = priceEntry(item.id, s.id);
       if (!e) return `<td class="notpriced">—</td>`;
       const up = unitPrice(item, e);
@@ -369,7 +372,7 @@ function renderTable() {
     html += `<tr><td class="item-cell" data-item="${item.id}">${item.name}<span class="item-size">${item.size}</span></td>${cells}</tr>`;
   }
   if (!totalRows) {
-    document.getElementById("price-body").innerHTML = `<tr><td colspan="${GPW.stores.length + 1}">No items match your search — try another word.</td></tr>`;
+    document.getElementById("price-body").innerHTML = `<tr><td colspan="${pricedStores().length + 1}">No items match your search — try another word.</td></tr>`;
     document.getElementById("table-note").textContent = "";
     return;
   }
@@ -537,7 +540,7 @@ function renderItemDetail() {
       `</div>`;
   }
   const pricedIds = new Set(rows.map(r => r.store.id));
-  for (const s of GPW.stores) {
+  for (const s of pricedStores()) {
     if (pricedIds.has(s.id)) continue;
     html += `<div class="modal-row unpriced">` +
       `<div class="modal-store">${s.name}<span class="addr">${s.address}${s.member ? " · member-only" : ""}</span></div>` +

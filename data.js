@@ -2,7 +2,7 @@
 // Every price below is VERIFIED from live human checks.
 // No price is ever guessed. null = not priced yet at that store.
 // Sources: basket runs (Nov 28) + emailed store CSVs (Nov 28–29) + Orlando's
-// Albertsons order/ad/coupon screenshots (Nov 29).
+// Albertsons order/ad/coupon screenshots (Nov 29) + WinCo specials + digital coupons (Nov 29).
 // Store anchors: Walmart #2557 8400 Rosedale · Target NW #1384 9100 Rosedale
 // (switched from Ming 2901 on Nov 29 — fresh Nov 28 data) · Albertsons
 // 1520 Brundage Ln (Orlando's store; gaps filled from Rosedale #377, marked).
@@ -19,7 +19,7 @@ const GPW_BAKERSFIELD = {
     adRolloverLabel: "⏰ DEAL CLOCK — ALBERTSONS / VONS AD ENDS",
     clockSub: "Current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad). New ad drops Wednesday. Prices in your cart can go UP Tuesday at midnight — check out before then.",
     pricesSub: "Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 10 stores side by side; green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. <span class=\"tag tag-online\">ONLINE</span> means online-only — the shelf price may differ.",
-    tableNote: "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. Target is the NW store, 9100 Rosedale Hwy. Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'."
+    tableNote: "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. Target is the NW store, 9100 Rosedale Hwy. Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'. WinCo has no shelf prices online and no weekly ad — it shows here only for its timed specials and digital coupons (food deals only)."
   },
 
   stores: [
@@ -32,7 +32,8 @@ const GPW_BAKERSFIELD = {
     { id: "sams",       name: "Sam's Club",     address: "5625 Gosford Rd",    source: "samsclub.com",             cycle: "Monthly",                  member: true },
     { id: "aldi",       name: "Aldi",           address: "5190 Stockdale Hwy", source: "aldi.us",              cycle: "Weekly ad",                member: false },
     { id: "foodmaxx",    name: "FoodMaxx",       address: "4400 Ming Ave",      source: "shop.foodmaxx.com",        cycle: "Wed–Tue",                  member: false },
-    { id: "smartfinal",  name: "Smart & Final",  address: "2749 Calloway Dr",   source: "smartandfinal.com",        cycle: "Wed–Tue",                  member: false }
+    { id: "smartfinal",  name: "Smart & Final",  address: "2749 Calloway Dr",   source: "smartandfinal.com",        cycle: "Wed–Tue",                  member: false },
+    { id: "winco",       name: "WinCo",          address: "6801 Panama Ln",     source: "wincofoods.com",           cycle: "No weekly ad — specials in store", member: false, dealsOnly: true }
   ],
 
   // size = the ONE locked standard size per item. unit = what the unit price divides by.
@@ -429,6 +430,7 @@ const GPW_BAKERSFIELD = {
       walmart:    { p: 3.68, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 5.49, t: "shelf", v: "2026-11-29", note: "Rosedale #377; $1 off w/ buy Oreo clip avail" },
       aldi:       { p: 3.68, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
+      target:     { p: 4.19, t: "shelf", v: "2026-11-29", note: "Good & Gather Vitamin D whole milk" },
       groceryoutlet: { p: 4.19, t: "online", v: "2026-11-29", note: "LadyLee" },
       sams:        { p: 4.47, t: "member", v: "2026-11-29" },
       smartfinal:  { p: 4.79, t: "shelf", v: "2026-11-29" },
@@ -482,6 +484,7 @@ const GPW_BAKERSFIELD = {
     rice: {
       walmart:    { p: 3.52, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 4.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
+      aldi:       { p: 3.99, t: "online", v: "2026-11-29", note: "Earthly Grains parboiled long grain — only 5 lb white rice at Aldi; aldi.us online price" },
       target:     { p: 3.79, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.69, t: "online", v: "2026-11-29", note: "SimplyGO" },
       costco:     { p: 3.20, t: "online", v: "2026-11-29", size: "bulk bag", note: "Supreme 25 lb $15.99; Homai Calrose 25 lb $17.99 — costco.com online" },
@@ -491,6 +494,7 @@ const GPW_BAKERSFIELD = {
     },
     spaghetti: {
       walmart:    { p: 1.36, t: "shelf", v: "2026-11-28" },
+      aldi:       { p: 1.65, t: "online", v: "2026-11-29", note: "Priano bronze cut — aldi.us online price" },
       target:     { p: 1.39, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.19, t: "online", v: "2026-11-29", note: "SimplyGO" },
       costco:     { p: 1.59, t: "online", v: "2026-11-29", size: "8 × 17.6 oz", note: "Garofalo organic, 8.8 lb $13.99 — costco.com online" },
@@ -502,6 +506,7 @@ const GPW_BAKERSFIELD = {
     blackbeans: {
       walmart:    { p: 0.92, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
+      aldi:       { p: 0.85, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 0.99, t: "shelf", v: "2026-11-28", size: "15.5 oz can" },
       groceryoutlet: { p: 1.19, t: "online", v: "2026-11-29", note: "SimplyGO Organic" },
       costco:     { p: 1.31, t: "online", v: "2026-11-29", size: "8 × 15 oz", note: "S&W organic 8-pack $10.49 — costco.com online" },
@@ -513,6 +518,7 @@ const GPW_BAKERSFIELD = {
     tuna: {
       walmart:    { p: 0.96, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
+      aldi:       { p: 0.95, t: "online", v: "2026-11-29", note: "Northern Catch chunk light in water — aldi.us online price" },
       target:     { p: 1.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 0.89, t: "online", v: "2026-11-29", note: "Duchess" },
       costco:     { p: 1.25, t: "online", v: "2026-11-29", size: "12 × 7 oz", note: "Chicken of the Sea 12-pack $20.99; Kirkland albacore 8×7oz $20.99 — costco.com online" },
@@ -522,6 +528,7 @@ const GPW_BAKERSFIELD = {
     },
     peanutbutter: {
       walmart:    { p: 2.24, t: "shelf", v: "2026-11-28" },
+      aldi:       { p: 1.49, t: "online", v: "2026-11-29", note: "Peanut Delight no-stir creamy — aldi.us online price" },
       target:     { p: 2.29, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 2.99, t: "online", v: "2026-11-29", size: "Skippy 16.3 oz" },
       costco:     { p: 2.16, t: "online", v: "2026-11-29", size: "2 × 48 oz", note: "Skippy 96 oz $12.99 — costco.com online" },
@@ -542,6 +549,7 @@ const GPW_BAKERSFIELD = {
     sugar: {
       walmart:    { p: 2.97, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377, was $5.39; coupon avail" },
+      aldi:       { p: 2.79, t: "online", v: "2026-11-29", note: "Baker's Corner granulated — aldi.us online price" },
       target:     { p: 3.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.29, t: "online", v: "2026-11-29", note: "SimplyGO" },
       costco:     { p: 5.60, t: "online", v: "2026-11-29", size: "organic bulk", note: "Kirkland organic 10 lb $13.99 — no plain white listed — costco.com online" },
@@ -553,6 +561,7 @@ const GPW_BAKERSFIELD = {
     flour: {
       walmart:    { p: 1.97, t: "shelf", v: "2026-11-28", note: "Rollback, was $2.38" },
       albertsons: { p: 3.29, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
+      aldi:       { p: 1.85, t: "online", v: "2026-11-29", note: "Baker's Corner; sale, was $1.95, no end date — aldi.us online price" },
       target:     { p: 2.39, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", note: "SimplyGO" },
       costco:     { p: 5.00, t: "online", v: "2026-11-29", size: "organic bulk", note: "Kirkland organic 2 × 10 lb $19.99 — costco.com online" },
@@ -563,6 +572,7 @@ const GPW_BAKERSFIELD = {
     },
     frozenpizza: {
       walmart:    { p: 4.46, t: "shelf", v: "2026-11-28", note: "Rollback, was $4.97; Red Baron 17.89 oz $4.82" },
+      aldi:       { p: 2.99, t: "online", v: "2026-11-29", note: "Mama Cozzi's thin crust pepperoni — aldi.us online price" },
       target:     { p: 4.99, t: "shelf", v: "2026-11-28", note: "Red Baron 20.61 oz; Circle Buy 1 get 1 25% off select" },
       groceryoutlet: { p: 2.99, t: "online", v: "2026-11-29", size: "8.5 oz", note: "small DiGiorno; SimplyGO Margherita 15.5 oz $4.99 also" },
       costco:     { p: 3.75, t: "online", v: "2026-11-29", size: "4 × 21.52 oz", note: "Kirkland Artisan Crust 4-pack $14.99 — costco.com online" },
@@ -573,6 +583,7 @@ const GPW_BAKERSFIELD = {
     },
     water24: {
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-28" },
+      aldi:       { p: 3.15, t: "online", v: "2026-11-29", note: "Puraqua spring water 24 × 16.9 fl oz — aldi.us online price" },
       target:     { p: 4.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.49, t: "online", v: "2026-11-29" },
       sams:        { p: 2.57, t: "member", v: "2026-11-29", size: "40 pk", note: "40-pack $4.28" },
@@ -583,6 +594,7 @@ const GPW_BAKERSFIELD = {
     watergal: {
       walmart:    { p: 1.47, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 0.89, t: "clip", v: "2026-11-29", note: "Save All Month clip, was $3.00" },
+      aldi:       { p: 1.35, t: "online", v: "2026-11-29", note: "Puraqua purified gallon — aldi.us online price" },
       target:     { p: 1.49, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.29, t: "online", v: "2026-11-29" },
       sams:        { p: 0.98, t: "member", v: "2026-11-29", size: "6 × 1 gal", note: "6-pack $5.88" },
@@ -860,6 +872,13 @@ const GPW_BAKERSFIELD = {
       title: "Lucerne Cage Free Eggs, 18-ct — $1.99",
       terms: "For U clip deal, limit 2. Shelf $4.39. Ends with the ad (Dec 1).",
       qty: "Limit 2", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
+    },
+    {
+      itemId: "bacon", storeId: "winco", price: 6.98, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hempler's center cut bacon, 20 oz — $6.98",
+      terms: "WinCo Breakfast Special, valid Nov 27 – Dec 8. WinCo has no weekly ad — this is from their online specials list.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-11-29"
     }
   ]
 };
