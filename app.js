@@ -172,13 +172,14 @@ function renderAdGrid() {
       : best.entry.t === "member" ? ' <span class="tag tag-member">MEMBER</span>' : "";
     const was = deal && deal.price === best.entry.p && deal.was != null
       ? `<span class="ad-was">${money(deal.was)}</span>` : "";
+    const dealLine = deal ? `<div class="ad-deal">🔥 ${deal.title} — ${countdownText(deal.expires).text}</div>` : "";
     html += `<div class="ad-card" data-item="${item.id}">${img}` +
       (savePct != null ? `<span class="ad-save">SAVE ${savePct}%</span>` : "") +
       `<div class="ad-name">${item.name}</div><div class="ad-size">${item.size}</div>` +
       `<div class="ad-price-row"><span class="ad-price">${money(best.entry.p)}</span>${was}` +
       `<span class="ad-unit">${money(best.up)}/${item.unitLabel}</span></div>` +
       `<div class="ad-store">at ${best.store.name}${tag}</div>` +
-      (deal ? `<div class="ad-deal">🔥 ${deal.title} — ends ${fmtDateShort(deal.expires)}</div>` : "") +
+      dealLine +
       `<div class="ad-verified">verified ${fmtDateShort(best.entry.v)}</div>` +
       `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
   }
