@@ -8,6 +8,9 @@
   --orange: #f59e0b;
   --green: #15803d;
   --green-bg: #dcfce7;
+  --masthead: #2e7d32;
+  --masthead-dark: #1b5e20;
+  --strip-bg: #e8f5e9;
   --border: #e8ddd0;
   --blue: #1d4ed8;
 }
@@ -21,32 +24,32 @@ body {
   color: var(--ink);
   -webkit-text-size-adjust: 100%;
   line-height: 1.45;
+  overflow-wrap: break-word;
 }
 
-/* Masthead — like the front page of the weekly ad */
+/* Masthead — fresh grocery green, slim: lang toggle left, cart right,
+   kicker + title + city pills below. No tagline / updated line up here —
+   those live in the About section below the items. */
 .masthead {
-  background: var(--red);
+  background: var(--masthead);
   color: #fff;
-  padding: 14px 16px 12px;
+  padding: 10px 14px 12px;
   text-align: center;
-  border-bottom: 3px solid var(--red-dark);
 }
 .masthead-inner { max-width: 860px; margin: 0 auto; }
-.kicker { margin: 0 0 4px; font-size: 0.75rem; letter-spacing: 0.14em; font-weight: 700; opacity: 0.9; }
-.masthead h1 { margin: 0 0 4px; font-size: 1.55rem; line-height: 1.05; letter-spacing: -0.02em; }
-.tagline { margin: 0 auto; max-width: 560px; font-size: 0.85rem; opacity: 0.95; }
+.masthead-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
+.masthead-top .view-btn { background: transparent; border-color: rgba(255,255,255,.65); color: #fff; flex-shrink: 0; }
+.kicker { margin: 0 0 2px; font-size: 0.75rem; letter-spacing: 0.14em; font-weight: 700; opacity: 0.9; }
+.masthead h1 { margin: 0 0 4px; font-size: clamp(1.35rem, 6vw, 1.9rem); line-height: 1.05; letter-spacing: -0.02em; }
 .updated { margin: 8px 0 0; font-size: 0.8rem; font-weight: 600; }
 
-/* Deal Clock banner */
-.deal-clock {
-  background: #1c1a17;
-  color: #fff;
-  padding: 16px;
-  text-align: center;
-}
-.clock-label { margin: 0 0 2px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.1em; color: #fbbf24; }
-.clock-time { margin: 0; font-size: 1.9rem; font-weight: 800; font-variant-numeric: tabular-nums; }
-.clock-sub { margin: 6px auto 0; max-width: 560px; font-size: 0.85rem; opacity: 0.85; }
+/* Deal clock strip — light green, one line: label + live countdown.
+   Wraps to at most two lines on a tiny screen; the countdown keeps
+   ticking every second (tickCountdowns writes #clock-countdown). */
+.clock-strip { background: var(--strip-bg); padding: 8px 14px; text-align: center; }
+.clock-line { margin: 0 auto; max-width: 860px; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 2px 8px; font-size: 0.85rem; }
+.clock-label { font-weight: 800; letter-spacing: 0.06em; color: var(--masthead-dark); }
+.clock-time { font-weight: 800; color: var(--masthead-dark); font-variant-numeric: tabular-nums; }
 
 main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 
@@ -60,6 +63,11 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 }
 .ad-page h2 { margin: 0 0 4px; font-size: 1.3rem; letter-spacing: -0.01em; }
 .section-sub { margin: 0 0 14px; color: var(--muted); font-size: 0.9rem; }
+
+/* About this site — the long texts, below the items where they belong. */
+.about-lead { margin: 0 0 8px; font-size: 1rem; font-weight: 700; line-height: 1.4; }
+.about-updated { margin: 0 0 8px; font-size: 0.85rem; font-weight: 600; color: var(--muted); }
+.about-note { margin: 0; font-size: 0.9rem; color: var(--muted); }
 
 /* Deal cards */
 .deal-grid {
@@ -107,16 +115,31 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
   border: 1px solid var(--border); background: #fff; border-radius: 999px;
   padding: 7px 14px; font-size: 0.9rem; font-weight: 700; cursor: pointer; font-family: inherit;
 }
-.view-btn.on { background: var(--red); border-color: var(--red); color: #fff; }
+.view-btn.on { background: var(--green); border-color: var(--green); color: #fff; }
 
-/* City toggle — Bakersfield / Columbus (Easton), under the tagline.
-   NOTE: the masthead is red, so the shared .view-btn rules read backwards
-   here — default white pill = inactive, red .on pill = invisible. Scoped
-   rules: active city gets the white pill with red text, inactive is a
-   ghost outline. */
-.city-toggle { display: flex; gap: 8px; margin: 10px 0 0; justify-content: center; }
+/* City toggle — Bakersfield / Columbus (Easton) / Youngstown, under the
+   title. The masthead is green, so the shared .view-btn rules read
+   backwards here — default white pill = inactive, green .on pill =
+   invisible. Scoped rules: active city gets the white pill with green
+   text, inactive is a ghost outline. */
+.city-toggle { display: flex; gap: 8px; margin: 8px 0 0; justify-content: center; flex-wrap: wrap; }
 .city-toggle .view-btn { background: transparent; border-color: rgba(255,255,255,.6); color: #fff; }
-.city-toggle .view-btn.on { background: #fff; border-color: #fff; color: var(--red); }
+.city-toggle .view-btn.on { background: #fff; border-color: #fff; color: var(--masthead-dark); }
+
+/* Small screens: tighter pills so all three cities always fit, and the
+   Columbus label shortens to "Columbus" at 360px (CSS only — the button
+   text is untouched; the kicker above still says COLUMBUS (EASTON)). */
+@media (max-width: 480px) {
+  .masthead, .cart-page-head { padding: 8px 12px 10px; }
+  .city-toggle { gap: 6px; }
+  .city-toggle .view-btn { padding: 6px 9px; font-size: 0.78rem; }
+  .masthead-top .view-btn, .cart-btn { padding: 6px 11px; font-size: 0.85rem; }
+  .masthead-top .cart-back { padding: 6px 11px; font-size: 0.85rem; }
+}
+@media (max-width: 380px) {
+  #city-columbus { font-size: 0; }
+  #city-columbus::after { content: "Columbus"; font-size: 0.78rem; }
+}
 .item-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 @media (min-width: 700px) { .item-grid { grid-template-columns: repeat(3, 1fr); } }
 .ad-cat {
@@ -125,7 +148,7 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 }
 .ad-cat:first-child { margin-top: 0; }
 .item-card { position: relative; border: 1px solid var(--border); border-radius: 12px; padding: 12px; background: #fff; }
-.item-card:hover { border-color: var(--red); }
+.item-card:hover { border-color: var(--green); }
 .ad-img { width: 100%; height: 140px; object-fit: contain; background: #fff; border-radius: 8px; }
 .ad-name { font-weight: 800; font-size: 0.98rem; margin-top: 8px; line-height: 1.25; }
 .ad-size { font-size: 0.8rem; color: var(--muted); }
@@ -171,8 +194,8 @@ td.best .unit-price { color: var(--green); }
   border: 1px solid var(--border); background: #fff; border-radius: 999px;
   padding: 6px 11px; font-size: 0.85rem; cursor: pointer; font-family: inherit;
 }
-.basket-chip:hover { border-color: var(--red); }
-.basket-chip.on { background: var(--red); border-color: var(--red); color: #fff; font-weight: 700; }
+.basket-chip:hover { border-color: var(--green); }
+.basket-chip.on { background: var(--green); border-color: var(--green); color: #fff; font-weight: 700; }
 .basket-chip:disabled { opacity: 0.45; cursor: default; }
 .basket-results { background: #fffdf8; border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
 .basket-empty { color: var(--muted); margin: 0; }
@@ -193,7 +216,7 @@ td.best .unit-price { color: var(--green); }
 
 /* Upload */
 .upload-card { background: #fffdf8; border: 1px dashed var(--orange); border-radius: 10px; padding: 14px; }
-.upload-card a { color: var(--red-dark); font-weight: 700; }
+.upload-card a { color: var(--masthead-dark); font-weight: 700; }
 .upload-rules { color: var(--muted); font-size: 0.9rem; }
 
 footer { max-width: 860px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 0.85rem; text-align: center; }
@@ -202,8 +225,8 @@ footer p { margin: 6px 0; }
 
 /* Item detail modal — tap any item to compare all stores */
 [data-item] { cursor: pointer; }
-.deal-card[data-item]:hover { border-color: var(--red); }
-td.item-cell[data-item]:hover { color: var(--red-dark); }
+.deal-card[data-item]:hover { border-color: var(--green); }
+td.item-cell[data-item]:hover { color: var(--masthead-dark); }
 .tap-hint { display: block; margin-top: 6px; font-size: 0.75rem; font-weight: 700; color: var(--muted); }
 .modal-backdrop {
   position: fixed; inset: 0; background: rgba(28, 26, 23, 0.55);
@@ -232,7 +255,7 @@ td.item-cell[data-item]:hover { color: var(--red-dark); }
 .modal-row.best { background: var(--green-bg); border-radius: 8px; padding: 10px 8px; }
 .modal-row.best .modal-price { color: var(--green); }
 .modal-row.unpriced { opacity: 0.55; }
-.modal-store { font-weight: 700; }
+.modal-store { font-weight: 700; min-width: 0; }
 .modal-store .addr { display: block; font-weight: 400; font-size: 0.78rem; color: var(--muted); }
 .modal-price { font-weight: 800; font-size: 1.1rem; white-space: nowrap; }
 .modal-price .unit-price { display: block; text-align: right; }
@@ -246,18 +269,18 @@ td.item-cell[data-item]:hover { color: var(--red-dark); }
   border: 1px solid var(--border); background: #fff; border-radius: 999px;
   padding: 6px 12px; font-size: 0.85rem; font-weight: 700; cursor: pointer; font-family: inherit;
 }
-.sort-btn.on { background: var(--red); border-color: var(--red); color: #fff; }
+.sort-btn.on { background: var(--green); border-color: var(--green); color: #fff; }
 
-/* My Cart — fixed button top-right + slide-in drawer */
+/* My Cart — white pill in the masthead top row, opposite the lang toggle.
+   (It used to be a fixed red button floating top-right.) */
 .cart-btn {
-  position: fixed; top: 12px; right: 12px; z-index: 60;
-  background: var(--red); color: #fff; border: 2px solid #fff;
-  border-radius: 999px; padding: 9px 14px; font-size: 0.95rem; font-weight: 800;
-  cursor: pointer; font-family: inherit; box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+  background: #fff; color: var(--masthead-dark); border: 2px solid #fff;
+  border-radius: 999px; padding: 7px 13px; font-size: 0.9rem; font-weight: 800;
+  cursor: pointer; font-family: inherit; flex-shrink: 0;
 }
-.cart-btn:hover { background: var(--red-dark); }
+.cart-btn:hover { background: var(--strip-bg); }
 .cart-count {
-  display: inline-block; background: #fff; color: var(--red);
+  display: inline-block; background: var(--masthead-dark); color: #fff;
   border-radius: 999px; min-width: 20px; padding: 1px 6px; margin-left: 4px;
   font-size: 0.8rem; font-weight: 800;
 }
@@ -276,6 +299,7 @@ td.item-cell[data-item]:hover { color: var(--red-dark); }
   display: flex; justify-content: space-between; gap: 10px;
   padding: 12px 0; border-bottom: 1px solid var(--border);
 }
+.cart-line-info { flex: 1; min-width: 0; }
 .cart-line-name { font-weight: 800; font-size: 0.95rem; }
 .cart-line-size { font-size: 0.78rem; color: var(--muted); }
 .cart-store {
@@ -289,7 +313,7 @@ td.item-cell[data-item]:hover { color: var(--red-dark); }
   width: 28px; height: 28px; border-radius: 50%; border: 1px solid var(--border);
   background: #fff; font-size: 1rem; font-weight: 800; cursor: pointer; font-family: inherit;
 }
-.cart-qty-btn:hover { border-color: var(--red); color: var(--red); }
+.cart-qty-btn:hover { border-color: var(--green); color: var(--green); }
 .cart-qty-num { font-weight: 800; min-width: 18px; text-align: center; }
 .cart-line-total { font-weight: 800; font-size: 1.05rem; margin-top: 4px; }
 .cart-remove { border: 0; background: transparent; color: var(--muted); cursor: pointer; font-size: 0.8rem; padding: 2px; }
@@ -300,11 +324,11 @@ td.item-cell[data-item]:hover { color: var(--red-dark); }
 }
 .cart-note { font-size: 0.85rem; color: var(--muted); margin: 8px 0 0; }
 .add-btn {
-  display: inline-block; margin-top: 8px; border: 1.5px solid var(--red); background: #fff;
-  color: var(--red); border-radius: 999px; padding: 6px 12px; font-size: 0.85rem;
+  display: inline-block; margin-top: 8px; border: 1.5px solid var(--green); background: #fff;
+  color: var(--green); border-radius: 999px; padding: 6px 12px; font-size: 0.85rem;
   font-weight: 800; cursor: pointer; font-family: inherit;
 }
-.add-btn:hover { background: var(--red); color: #fff; }
+.add-btn:hover { background: var(--green); color: #fff; }
 .add-btn.row-add { display: block; margin: 6px 0 0 auto; padding: 4px 10px; font-size: 0.8rem; }
 .add-btn.modal-add { margin: 0 0 6px; }
 
@@ -314,7 +338,7 @@ td.item-cell[data-item]:hover { color: var(--red-dark); }
   flex: 1; font-family: inherit; font-size: 1rem; padding: 10px 14px;
   border: 1.5px solid var(--border); border-radius: 999px; background: #fff; min-width: 0;
 }
-#item-search:focus { outline: none; border-color: var(--red); }
+#item-search:focus { outline: none; border-color: var(--green); }
 .search-clear {
   border: 1px solid var(--border); background: #fff; border-radius: 50%;
   width: 34px; height: 34px; font-size: 0.9rem; cursor: pointer; font-family: inherit; flex-shrink: 0;
@@ -326,22 +350,24 @@ td.item-cell[data-item]:hover { color: var(--red-dark); }
 /* Add-to-cart qty stepper — shows the count right where you tapped Add */
 .add-stepper {
   display: inline-flex; align-items: center; gap: 10px; margin-top: 8px;
-  border: 1.5px solid var(--red); border-radius: 999px; padding: 4px 6px;
-  background: #fff; color: var(--red); font-weight: 800; font-size: 0.85rem;
+  border: 1.5px solid var(--green); border-radius: 999px; padding: 4px 6px;
+  background: #fff; color: var(--green); font-weight: 800; font-size: 0.85rem;
 }
 .add-stepper .qty-btn {
-  width: 26px; height: 26px; border-radius: 50%; border: 0; background: var(--red);
+  width: 26px; height: 26px; border-radius: 50%; border: 0; background: var(--green);
   color: #fff; font-size: 1rem; font-weight: 800; cursor: pointer; font-family: inherit; line-height: 1;
 }
 .add-stepper .qty-num { min-width: 64px; text-align: center; }
 .add-stepper.row-add { display: flex; margin: 6px 0 0 auto; width: max-content; }
 
-/* Full cart page (cart.html) — Walmart-cart style: photo left, price + name right */
-.cart-page-head { background: var(--paper); border-bottom: 1px solid var(--border); padding: 14px 16px 12px; text-align: center; }
-.cart-page-head h1 { margin: 0 0 4px; font-size: 1.5rem; }
-.cart-back { display: block; text-align: left; max-width: 860px; margin: 0 auto 6px; color: var(--red-dark); font-weight: 700; text-decoration: none; font-size: 0.9rem; }
-.cart-page-head .city-toggle .view-btn { background: #fff; border-color: var(--border); color: var(--ink); }
-.cart-page-head .city-toggle .view-btn.on { background: var(--red); border-color: var(--red); color: #fff; }
+/* Full cart page (cart.html) — Walmart-cart style: photo left, price + name right.
+   Header matches the home page: green, slim, lang toggle top-left,
+   back link top-right, city pills below the title. */
+.cart-page-head { background: var(--masthead); color: #fff; padding: 10px 14px 12px; text-align: center; }
+.cart-head-inner { max-width: 860px; margin: 0 auto; }
+.cart-page-head h1 { margin: 8px 0 4px; font-size: clamp(1.3rem, 5.5vw, 1.5rem); }
+.cart-back { color: #fff; font-weight: 700; text-decoration: none; font-size: 0.9rem; }
+.masthead-top .cart-back { border: 1px solid rgba(255,255,255,.65); border-radius: 999px; padding: 7px 13px; }
 .cart-page { max-width: 860px; margin: 0 auto; padding: 12px 12px 150px; }
 .cart-page-line { display: flex; gap: 12px; background: var(--paper); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin: 10px 0; }
 .cart-page-img { width: 90px; height: 90px; object-fit: contain; flex-shrink: 0; background: #fff; border-radius: 8px; }
@@ -352,7 +378,7 @@ td.item-cell[data-item]:hover { color: var(--red-dark); }
 .cart-page-size { font-size: 0.8rem; color: var(--muted); margin-top: 2px; }
 .cart-page-actions { display: flex; gap: 16px; margin-top: 8px; }
 .cart-link-btn { border: 0; background: transparent; padding: 0; font: inherit; font-size: 0.88rem; color: var(--ink); text-decoration: underline; cursor: pointer; }
-.cart-link-btn:hover { color: var(--red); }
+.cart-link-btn:hover { color: var(--masthead-dark); }
 .cart-page-right { text-align: right; flex-shrink: 0; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; }
 .cart-empty { background: var(--paper); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin: 10px 0; text-align: center; }
 .cart-sticky-bar {

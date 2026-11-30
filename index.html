@@ -5,34 +5,28 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Grocery Price Watch — Bakersfield</title>
 <meta name="description" content="Every grocery price in Bakersfield, verified. Cheapest store per item, timed deals with real countdowns, and a basket that tells you where to shop.">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 
-<!-- My Cart — fixed top-right, opens the cart drawer -->
-<button id="cart-btn" class="cart-btn" aria-label="Open your cart"><span id="cart-btn-label">🛒 Cart</span> <span class="cart-count" id="cart-count" hidden>0</span></button>
-
 <header class="masthead">
   <div class="masthead-inner">
+    <div class="masthead-top">
+      <button class="view-btn" id="lang-toggle" type="button">Español</button>
+      <button id="cart-btn" class="cart-btn" aria-label="Open your cart"><span id="cart-btn-label">🛒 Cart</span> <span class="cart-count" id="cart-count" hidden>0</span></button>
+    </div>
     <p class="kicker" id="city-kicker">BAKERSFIELD, CALIFORNIA</p>
     <h1>Grocery Price Watch</h1>
-    <p class="tagline" id="tagline">Every price verified. No bots, no Instacart markups, no fake urgency — if a deal has a countdown, it has a real end date.</p>
     <div class="city-toggle">
       <button id="city-bakersfield" class="view-btn on">Bakersfield</button>
       <button id="city-columbus" class="view-btn">Columbus (Easton)</button>
       <button id="city-youngstown" class="view-btn">Youngstown</button>
-      <button class="view-btn" id="lang-toggle" type="button">Español</button>
     </div>
-    <p class="updated" id="updated-label"></p>
   </div>
 </header>
 
-<section class="deal-clock" id="deal-clock">
-  <div class="deal-clock-inner">
-    <p class="clock-label" id="clock-label">⏰ DEAL CLOCK — ALBERTSONS / VONS AD ENDS</p>
-    <p class="clock-time" id="clock-countdown">—</p>
-    <p class="clock-sub" id="clock-sub">Current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad). New ad drops Wednesday. Prices in your cart can go UP Tuesday at midnight — check out before then.</p>
-  </div>
+<section class="clock-strip" id="deal-clock">
+  <p class="clock-line"><span class="clock-label" id="clock-label">⏰ DEAL CLOCK — ALBERTSONS / VONS AD ENDS</span> <span class="clock-time" id="clock-countdown">—</span></p>
 </section>
 
 <main>
@@ -86,6 +80,12 @@
     <h2 id="cycles-h">📰 Weekly Ad Cycles</h2>
     <p class="section-sub" id="cycles-sub">When each store's ad turns over — so a price never surprises you at midnight again.</p>
     <div class="ad-grid" id="ad-cycles"></div>
+  </section>
+
+  <section class="ad-page about-page" id="about-section">
+    <p class="about-lead" id="tagline">Every price verified. No bots, no Instacart markups, no fake urgency — if a deal has a countdown, it has a real end date.</p>
+    <p class="about-updated" id="updated-label"></p>
+    <p class="about-note" id="clock-sub">Current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad). New ad drops Wednesday. Prices in your cart can go UP Tuesday at midnight — check out before then.</p>
   </section>
 
   <section class="ad-page" id="upload-section">

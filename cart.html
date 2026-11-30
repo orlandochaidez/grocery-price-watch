@@ -5,20 +5,24 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Your Cart — Grocery Price Watch</title>
 <meta name="description" content="Your Grocery Price Watch cart — every item with its photo, store and price, and the cheapest total.">
-<link rel="stylesheet" href="styles.css?v=10">
+<link rel="stylesheet" href="styles.css?v=11">
 </head>
 <body>
 
 <header class="cart-page-head">
-  <a class="cart-back" id="cart-back" href="index.html">&lsaquo; Back to prices</a>
-  <h1 id="cart-page-h1">🛒 Your Cart</h1>
-  <div class="city-toggle">
-    <button id="city-bakersfield" class="view-btn on">Bakersfield</button>
-    <button id="city-columbus" class="view-btn">Columbus (Easton)</button>
-    <button id="city-youngstown" class="view-btn">Youngstown</button>
-    <button class="view-btn" id="lang-toggle" type="button">Español</button>
+  <div class="cart-head-inner">
+    <div class="masthead-top">
+      <button class="view-btn" id="lang-toggle" type="button">Español</button>
+      <a class="cart-back" id="cart-back" href="index.html">&lsaquo; Back to prices</a>
+    </div>
+    <h1 id="cart-page-h1">🛒 Your Cart</h1>
+    <div class="city-toggle">
+      <button id="city-bakersfield" class="view-btn on">Bakersfield</button>
+      <button id="city-columbus" class="view-btn">Columbus (Easton)</button>
+      <button id="city-youngstown" class="view-btn">Youngstown</button>
+    </div>
+    <p class="updated" id="updated-label"></p>
   </div>
-  <p class="updated" id="updated-label"></p>
 </header>
 
 <main class="cart-page">
