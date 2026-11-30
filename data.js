@@ -122,9 +122,9 @@ const GPW_BAKERSFIELD = {
     eggs12: {
       walmart:    { p: 1.67, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 2.49, t: "shelf", v: "2026-11-28" },
-      aldi:       { p: 1.66, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 1.69, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.99, t: "online", v: "2026-11-29", note: "pasture-raised, not like-for-like" },
+      aldi:       { p: 1.66, t: "shelf", v: "2026-11-30", note: "Goldhen Large Grade A Eggs, 12 ct — Aldi (API.SH)" },
       smartfinal:  { p: 1.99, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 1.99, t: "online", v: "2026-11-29", note: "40% off promo in weekly ad, ends Dec 1 — may be lower at checkout" },
       vons:        { p: 2.49, t: "shelf", v: "2026-11-29" }
@@ -141,9 +141,9 @@ const GPW_BAKERSFIELD = {
     milkhalf: {
       walmart:    { p: 2.22, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 2.99, t: "shelf", v: "2026-11-28", note: "$1 off w/ buy Oreo clip avail" },
-      aldi:       { p: 2.08, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 2.59, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 2.99, t: "online", v: "2026-11-29", note: "Crystal" },
+      aldi:       { p: 2.08, t: "shelf", v: "2026-11-30", note: "Friendly Farms Vitamin D Whole Milk, 0.5 gal — Aldi (API.SH)" },
       smartfinal:  { p: 2.99, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 2.69, t: "online", v: "2026-11-29" },
       vons:        { p: 2.99, t: "shelf", v: "2026-11-29", note: "$1 off w/ buy Oreo clip avail" }
@@ -158,9 +158,9 @@ const GPW_BAKERSFIELD = {
     chicken: {
       walmart:    { p: 2.57, t: "shelf", v: "2026-11-28", note: "fresh tray, ~$12.85 avg pack; frozen 8 lb bag $2.50/lb Rollback" },
       albertsons: { p: 4.99, t: "shelf", v: "2026-11-28", note: "value pack, ~$17.47 / 3.5 lb" },
-      aldi:       { p: 2.69, t: "online", v: "2026-11-29", note: "family pack, ~$11.30 / 4.2 lb — aldi.us online price" },
       target:     { p: 2.59, t: "shelf", v: "2026-11-28", note: "value pack, max $12.95" },
       groceryoutlet: { p: 2.59, t: "online", v: "2026-11-29", note: "Foster Farms family pack ~3.52 lb, $9.12 est" },
+      aldi:       { p: 2.69, t: "shelf", v: "2026-11-30", note: "Boneless Skinless Chicken Breasts Family Pack, $2.69/lb — Aldi (API.SH)" },
       costco:     { p: 2.50, t: "online", v: "2026-11-29", note: "thin sliced, 10 lb $24.99 — costco.com online" },
       sams:        { p: 2.88, t: "member", v: "2026-11-29", note: "fresh, ~6.9 lb $19.84; frozen 10 lb $24.97 ($2.50/lb)" },
       smartfinal:  { p: 2.99, t: "shelf", v: "2026-11-29", note: "value pack ~3.89 lb $11.63, sale was $13.58" },
@@ -179,8 +179,8 @@ const GPW_BAKERSFIELD = {
     broccoli: {
       walmart:    { p: 2.58, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 2.99, t: "shelf", v: "2026-11-28", note: "sale ended, was $2.50" },
-      aldi:       { p: 2.49, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", note: "Taylor Farms" },
+      aldi:       { p: 1.15, t: "shelf", v: "2026-11-30", note: "Season's Choice Frozen Steamed Broccoli Florets, 12 oz — Aldi (API.SH)" },
       costco:     { p: 1.74, t: "online", v: "2026-11-29", size: "4 × 1 lb", note: "Kirkland organic 4 lb $9.29 — costco.com online" },
       sams:        { p: 1.23, t: "member", v: "2026-11-29", size: "2 lb", note: "2 lb $3.28" },
       smartfinal:  { p: 2.25, t: "shelf", v: "2026-11-29", size: "2 lb", note: "fresh 2 lb $5.99; frozen First Street 32 oz $3.99 sale to Dec 1" },
@@ -191,7 +191,7 @@ const GPW_BAKERSFIELD = {
     benjerrys: {
       walmart:    { p: 5.12, t: "shelf", v: "2026-11-28", note: "all flavors same price" },
       albertsons: { p: 6.49, t: "shelf", v: "2026-11-28", note: "orig $6.99" },
-      aldi:       { p: 4.99, t: "online", v: "2026-11-29", note: "Cherry Garcia — aldi.us online price" },
+      aldi:       { p: 4.99, t: "shelf", v: "2026-11-30", note: "Ben & Jerry's Half Baked Ice Cream, 16 oz — Aldi (API.SH)" },
       target:     { p: 5.19, t: "shelf", v: "2026-11-28", note: "Buy 2 for $8" },
       smartfinal:  { p: 5.99, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 5.79, t: "online", v: "2026-11-29", note: "was $5.99, ends Dec 1" },
@@ -216,9 +216,9 @@ const GPW_BAKERSFIELD = {
     oil: {
       walmart:    { p: 4.18, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 4.69, t: "shelf", v: "2026-11-28", note: "orig $5.49" },
-      aldi:       { p: 2.99, t: "online", v: "2026-11-29", note: "Carlini — aldi.us online price" },
       target:     { p: 4.49, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 4.19, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      aldi:       { p: 2.99, t: "shelf", v: "2026-11-30", note: "Carlini Pure Vegetable Oil, 48 fl oz — Aldi (API.SH)" },
       costco:     { p: 3.87, t: "online", v: "2026-11-29", size: "2 × 3 qt", note: "Kirkland 6 qt $15.49; canola 2×3qt $14.99 — costco.com online" },
       sams:        { p: 3.75, t: "member", v: "2026-11-29", size: "192 fl oz", note: "Member's Mark canola 192 oz $14.98" },
       smartfinal:  { p: 4.49, t: "shelf", v: "2026-11-29", note: "canola, sale was $4.99, ends Dec 2" },
@@ -236,9 +236,9 @@ const GPW_BAKERSFIELD = {
     cheddar: {
       walmart:    { p: 1.97, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 3.59, t: "shelf", v: "2026-11-28", note: "orig $3.99" },
-      aldi:       { p: 2.79, t: "online", v: "2026-11-29", size: "12 oz", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 1.99, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.99, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      aldi:       { p: 1.65, t: "shelf", v: "2026-11-30", size: "bulk pack", note: "Happy Farms Shredded Mild Cheddar, 16 oz $3.29; 8 oz equiv $1.65 — Aldi (API.SH)" },
       smartfinal:  { p: 2.49, t: "shelf", v: "2026-11-29", note: "32 oz $5.99 was $7.99" },
       foodmaxx:    { p: 2.49, t: "online", v: "2026-11-29" },
       vons:        { p: 3.49, t: "shelf", v: "2026-11-29", note: "clip $2.99 ea limit 4, expires Dec 15; was $4.99" }
@@ -246,9 +246,9 @@ const GPW_BAKERSFIELD = {
     tortflour: {
       walmart:    { p: 2.12, t: "shelf", v: "2026-11-28", size: "GV Small Fajita 20 ct", note: "lowest unit price at #2557" },
       albertsons: { p: 1.99, t: "shelf", v: "2026-11-28", size: "La Comadre 8 ct" },
-      aldi:       { p: 1.85, t: "online", v: "2026-11-29", size: "Pueblo Lindo 20 ct", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 2.99, t: "shelf", v: "2026-11-28", size: "Mission Taco 10 ct" },
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", size: "Calidad Burrito 10 ct" },
+      aldi:       { p: 1.85, t: "shelf", v: "2026-11-30", size: "20 ct", note: "Pueblo Lindo Small Fajita Flour Tortillas, 20 ct — Aldi (API.SH); 10 ct $1.95" },
       costco:     { p: 5.99, t: "online", v: "2026-11-29", size: "Guerrero 40 ct", note: "costco.com online" },
       sams:        { p: 5.68, t: "member", v: "2026-11-29", size: "40 ct" },
       smartfinal:  { p: 4.99, t: "shelf", v: "2026-11-29", size: "Guerrero 24 ct", note: "sale was $6.39, ends Dec 2" },
@@ -258,9 +258,9 @@ const GPW_BAKERSFIELD = {
     tortcorn: {
       walmart:    { p: 1.56, t: "shelf", v: "2026-11-28", size: "Romero's whole grain 24 ct", note: "GV 30 ct $1.98 also listed" },
       albertsons: { p: 1.99, t: "shelf", v: "2026-11-28", size: "La Comadre white corn 24 ct" },
-      aldi:       { p: 1.95, t: "online", v: "2026-11-29", size: "Pueblo Lindo 30 ct", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 2.19, t: "shelf", v: "2026-11-28", size: "Guerrero white corn 18 ct" },
       groceryoutlet: { p: 1.79, t: "online", v: "2026-11-29", size: "Guerrero 18 ct" },
+      aldi:       { p: 1.95, t: "shelf", v: "2026-11-30", size: "30 ct", note: "Pueblo Lindo White Corn Tortillas, 30 ct — Aldi (API.SH)" },
       costco:     { p: 5.99, t: "online", v: "2026-11-29", size: "Guerrero 100 ct", note: "costco.com online" },
       sams:        { p: 4.98, t: "member", v: "2026-11-29", size: "110 ct" },
       smartfinal:  { p: 2.79, t: "shelf", v: "2026-11-29", size: "Guerrero King Size 30 ct", note: "sale was $2.99, ends Dec 2" },
@@ -270,9 +270,9 @@ const GPW_BAKERSFIELD = {
     doritos: {
       walmart:    { p: 4.94, t: "shelf", v: "2026-11-28", note: "Rollback, was $5.94" },
       albertsons: { p: 5.99, t: "shelf", v: "2026-11-28", note: "orig $7.29" },
-      aldi:       { p: 3.97, t: "online", v: "2026-11-29", size: "9.25 oz", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 6.69, t: "shelf", v: "2026-11-28", note: "Buy 2 for $10" },
       groceryoutlet: { p: 5.49, t: "online", v: "2026-11-29", note: "spend $30 save $6 online promo" },
+      aldi:       { p: 3.97, t: "shelf", v: "2026-11-30", size: "9.25 oz", note: "Doritos Nacho Cheese, 9.25 oz — Aldi (API.SH)" },
       costco:     { p: 5.95, t: "online", v: "2026-11-29", size: "64 snack bags", note: "64 × 1.75 oz bags, $45.99 — costco.com online" },
       sams:        { p: 3.53, t: "member", v: "2026-11-29", size: "large bag", note: "18.38 oz $4.48" },
       smartfinal:  { p: 4.99, t: "shelf", v: "2026-11-29", note: "must buy 2, was $6.49, ends Dec 2" },
@@ -291,9 +291,9 @@ const GPW_BAKERSFIELD = {
     },
     bananas: {
       walmart:    { p: 0.47, t: "shelf", v: "2026-11-28", note: "each ~$0.18, was $0.20" },
-      aldi:       { p: 0.73, t: "online", v: "2026-11-29", note: "organic only, ~$0.24 each; conventional not seen — aldi.us online price" },
       target:     { p: 0.90, t: "shelf", v: "2026-11-28", note: "2 lb organic bag $1.79" },
       groceryoutlet: { p: 0.59, t: "online", v: "2026-11-29", note: "each ~$0.26, ~0.44 lb" },
+      aldi:       { p: 0.46, t: "shelf", v: "2026-11-30", note: "Bananas, $0.46/lb — Aldi (API.SH); organic $0.73/lb" },
       costco:     { p: 0.50, t: "online", v: "2026-11-29", note: "3 lb $1.49 — costco.com online" },
       sams:        { p: 0.49, t: "member", v: "2026-11-29", note: "3 lb $1.47" },
       smartfinal:  { p: 0.59, t: "shelf", v: "2026-11-29" },
@@ -301,9 +301,9 @@ const GPW_BAKERSFIELD = {
     },
     tomatoes: {
       walmart:    { p: 1.27, t: "shelf", v: "2026-11-28", note: "Roma, each $0.29" },
-      aldi:       { p: 2.69, t: "online", v: "2026-11-29", note: "organic Roma 1 lb; Beefsteak $2.99 — aldi.us online price" },
       target:     { p: 2.99, t: "shelf", v: "2026-11-28", note: "organic Roma 1 lb" },
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", note: "Roma per lb" },
+      aldi:       { p: 1.93, t: "shelf", v: "2026-11-30", size: "24 oz", note: "Tomatoes On the Vine, 24 oz $2.89 ($1.93/lb) — Aldi (API.SH)" },
       costco:     { p: 3.00, t: "online", v: "2026-11-29", note: "Campari 2 lb — no round tomatoes listed — costco.com online" },
       sams:        { p: 1.66, t: "member", v: "2026-11-29", note: "on the vine, 3 lb $4.97" },
       smartfinal:  { p: 2.49, t: "shelf", v: "2026-11-29" },
@@ -312,8 +312,8 @@ const GPW_BAKERSFIELD = {
     onions: {
       walmart:    { p: 0.74, t: "shelf", v: "2026-11-28", note: "each $0.56, was $0.71; 3 lb bag $2.04" },
       albertsons: { p: 1.33, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 3 lb bag $3.99" },
-      aldi:       { p: 0.80, t: "online", v: "2026-11-29", note: "3 lb bag $2.39 — aldi.us online price" },
       groceryoutlet: { p: 0.83, t: "online", v: "2026-11-29", note: "3 lb bag $2.49" },
+      aldi:       { p: 0.8, t: "shelf", v: "2026-11-30", note: "Fresh Yellow Onions, 3 lb bag $2.39 — Aldi (API.SH)" },
       sams:        { p: 0.68, t: "member", v: "2026-11-29", note: "10 lb $6.82" },
       smartfinal:  { p: 1.49, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 1.19, t: "online", v: "2026-11-29", note: "3 lb bag $2.99" },
@@ -322,9 +322,9 @@ const GPW_BAKERSFIELD = {
     potatoes: {
       walmart:    { p: 0.40, t: "shelf", v: "2026-11-28", note: "5 lb bag $2.00, was $3.84" },
       albertsons: { p: 0.60, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 5 lb bag $2.99, was $3.99" },
-      aldi:       { p: 0.36, t: "online", v: "2026-11-29", note: "10 lb bag $3.59; no 5 lb russet — aldi.us online price" },
       target:     { p: 0.50, t: "shelf", v: "2026-11-28", note: "5 lb bag $2.49, was $3.29" },
       groceryoutlet: { p: 0.35, t: "online", v: "2026-11-29", note: "10 lb bag $3.49; no 5 lb russet" },
+      aldi:       { p: 0.36, t: "shelf", v: "2026-11-30", note: "Russet Potatoes, 10 lb bag $3.59 — Aldi (API.SH)" },
       costco:     { p: 0.50, t: "online", v: "2026-11-29", note: "10 lb $4.99 — costco.com online" },
       sams:        { p: 0.5, t: "member", v: "2026-11-29", note: "10 lb $4.98" },
       smartfinal:  { p: 0.6, t: "shelf", v: "2026-11-29", note: "5 lb $2.99; 10 lb $3.99" },
@@ -333,9 +333,9 @@ const GPW_BAKERSFIELD = {
     },
     lettuce: {
       walmart:    { p: 2.57, t: "shelf", v: "2026-11-28" },
-      aldi:       { p: 2.19, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 2.79, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.49, t: "online", v: "2026-11-29" },
+      aldi:       { p: 2.19, t: "shelf", v: "2026-11-30", note: "Iceberg Lettuce, each — Aldi (API.SH)" },
       sams:        { p: 1.28, t: "member", v: "2026-11-29", size: "2 heads", note: "2 heads $2.56" },
       smartfinal:  { p: 2.49, t: "shelf", v: "2026-11-29", note: "was $3.49" },
       foodmaxx:    { p: 2.79, t: "online", v: "2026-11-29" },
@@ -343,9 +343,9 @@ const GPW_BAKERSFIELD = {
     },
     carrots: {
       walmart:    { p: 0.93, t: "shelf", v: "2026-11-28", note: "Rollback, was $1.32" },
-      aldi:       { p: 0.89, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 0.99, t: "shelf", v: "2026-11-28", note: "was $1.39" },
       groceryoutlet: { p: 1.49, t: "online", v: "2026-11-29", note: "Dole 16 oz" },
+      aldi:       { p: 0.89, t: "shelf", v: "2026-11-30", note: "Baby Peeled Carrots, 16 oz — Aldi (API.SH)" },
       costco:     { p: 1.32, t: "online", v: "2026-11-29", note: "organic 4 lb $5.29 — costco.com online" },
       sams:        { p: 1.32, t: "member", v: "2026-11-29", note: "organic 3 lb $3.96" },
       smartfinal:  { p: 1.49, t: "shelf", v: "2026-11-29" },
@@ -354,9 +354,9 @@ const GPW_BAKERSFIELD = {
     },
     avocados: {
       walmart:    { p: 0.73, t: "shelf", v: "2026-11-28" },
-      aldi:       { p: 0.65, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 1.19, t: "shelf", v: "2026-11-28", note: "West Pak Large Hass" },
       groceryoutlet: { p: 1.99, t: "online", v: "2026-11-29", note: "Hass each; Mission 4 ct $3.99" },
+      aldi:       { p: 0.65, t: "shelf", v: "2026-11-30", note: "Large Avocados, each — Aldi (API.SH)" },
       sams:        { p: 1.29, t: "member", v: "2026-11-29", note: "5 ct $6.46" },
       smartfinal:  { p: 0.5, t: "shelf", v: "2026-11-29", note: "was $0.59" },
       foodmaxx:    { p: 0.88, t: "online", v: "2026-11-29", note: "was $0.99, ends Dec 1" },
@@ -364,9 +364,9 @@ const GPW_BAKERSFIELD = {
     },
     peppers: {
       walmart:    { p: 0.73, t: "shelf", v: "2026-11-28", note: "was $0.94" },
-      aldi:       { p: 0.90, t: "online", v: "2026-11-29", note: "sold 3 ct, $2.69 — aldi.us online price" },
       target:     { p: 0.95, t: "shelf", v: "2026-11-28", note: "sold 2 ct, $1.89" },
       groceryoutlet: { p: 1.29, t: "online", v: "2026-11-29" },
+      aldi:       { p: 0.9, t: "shelf", v: "2026-11-30", size: "3 ct", note: "Freshire Farms Green Peppers, 3 ct $2.69 — Aldi (API.SH)" },
       costco:     { p: 1.00, t: "online", v: "2026-11-29", note: "mixed, 6 ct $5.99 — costco.com online" },
       sams:        { p: 0.58, t: "member", v: "2026-11-29", note: "6 ct $3.45" },
       smartfinal:  { p: 0.99, t: "shelf", v: "2026-11-29" },
@@ -376,9 +376,9 @@ const GPW_BAKERSFIELD = {
     groundbeef: {
       walmart:    { p: 4.99, t: "shelf", v: "2026-11-28", note: "Rollback, 5 lb roll $24.93; 1 lb roll $6.43" },
       albertsons: { p: 5.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377 sale, was $8.99 — beats Walmart's 1 lb roll, not the 5 lb roll" },
-      aldi:       { p: 4.69, t: "online", v: "2026-11-29", note: "~2.25 lb pack $10.55 est — aldi.us online price" },
       target:     { p: 7.39, t: "shelf", v: "2026-11-28", note: "1 lb" },
       groceryoutlet: { p: 5.99, t: "online", v: "2026-11-29", note: "BIR 1 lb" },
+      aldi:       { p: 4.69, t: "shelf", v: "2026-11-30", note: "80% Lean 20% Fat Ground Beef, $4.69/lb — Aldi (API.SH)" },
       sams:        { p: 5.92, t: "member", v: "2026-11-29", note: "~3.2 lb $18.94" },
       smartfinal:  { p: 6.99, t: "shelf", v: "2026-11-29", note: "family pack ~3.36 lb $23.49" },
       foodmaxx:    { p: 6.79, t: "online", v: "2026-11-29", note: "Maxx Pack ~3 lb $20.37 est" }
@@ -386,9 +386,9 @@ const GPW_BAKERSFIELD = {
     thighs: {
       walmart:    { p: 1.19, t: "shelf", v: "2026-11-28", note: "drumsticks, 5 lb bag $5.94" },
       albertsons: { p: 2.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377, drumstick value pack 4.5 lb $12.56" },
-      aldi:       { p: 1.29, t: "online", v: "2026-11-29", note: "drumsticks family pack; thighs $1.49/lb — aldi.us online price" },
       target:     { p: 2.29, t: "shelf", v: "2026-11-28", note: "Foster Farms drumsticks; G&G drumsticks $2.49/lb, thighs $2.79/lb" },
       groceryoutlet: { p: 1.89, t: "online", v: "2026-11-29", note: "Foster Farms jumbo thighs ~4.69 lb, $8.86 est" },
+      aldi:       { p: 1.49, t: "shelf", v: "2026-11-30", note: "Family Pack Bone-In Skin-On Chicken Thighs, $1.49/lb — Aldi (API.SH)" },
       sams:        { p: 0.98, t: "member", v: "2026-11-29", note: "drumsticks, ~5.8 lb $5.72 pack" },
       smartfinal:  { p: 1.79, t: "shelf", v: "2026-11-29", note: "drumsticks ~4 lb $7.16" },
       foodmaxx:    { p: 1.59, t: "online", v: "2026-11-29", note: "Maxx Pack ~5.5 lb $8.74 est, was $14.24, ends Dec 1" },
@@ -397,9 +397,9 @@ const GPW_BAKERSFIELD = {
     porkchops: {
       walmart:    { p: 2.87, t: "shelf", v: "2026-11-28", note: "Rollback, tray avg $13.60" },
       albertsons: { p: 8.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, boneless top loin 1.5 lb $13.49" },
-      aldi:       { p: 2.99, t: "online", v: "2026-11-29", note: "center cut bone-in ~1.6 lb $4.78 est — aldi.us online price" },
       target:     { p: 6.39, t: "shelf", v: "2026-11-28", note: "boneless center, ~1.03 lb max $6.58" },
       groceryoutlet: { p: 5.99, t: "online", v: "2026-11-29", note: "boneless loin ~0.89 lb, $5.33 est" },
+      aldi:       { p: 2.99, t: "shelf", v: "2026-11-30", note: "Center Cut Pork Chops, $2.99/lb — Aldi (API.SH); assorted $3.89/lb; boneless center cut $5.59/lb" },
       sams:        { p: 2.98, t: "member", v: "2026-11-29", note: "~5.5 lb $16.39" },
       smartfinal:  { p: 2.99, t: "shelf", v: "2026-11-29", note: "~3.12 lb $9.33" },
       foodmaxx:    { p: 9.73, t: "online", v: "2026-11-29", size: "11.5 oz", note: "Smithfield boneless 11.5 oz $6.99" },
@@ -408,13 +408,13 @@ const GPW_BAKERSFIELD = {
     steak: {
       foodsco: { p: 15.99, t: "shelf", v: "2026-11-29", note: "thin cut family pack, about 1.07 lb $17.11" },
       walmart: { p: 14.87, t: "shelf", v: "2026-11-29", note: "Choice Angus 1 per pack 0.6–1.5 lb $13.38" },
-      aldi: { p: 13.99, t: "online", v: "2026-11-29", note: "USDA grass-fed boneless, ~1.56 lb pkg $21.82 est." },
+      aldi:    { p: 13.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Boneless New York Strip Steak, $13.99/lb — Aldi (API.SH)" },
       target:     { p: 17.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Choice Angus NY Strip, priced per lb (thin-sliced $18.49/lb also listed)" },
       vons:        { p: 20.99, t: "shelf", v: "2026-11-29", note: "NY strip 1 lb approx" }
     },
     ribeye: {
       foodsco: { p: 15.99, t: "shelf", v: "2026-11-29", note: "Choice bone-in, about 2.6 lb $41.57" },
-      aldi: { p: 13.99, t: "online", v: "2026-11-29", note: "USDA Choice, ~1.08 lb pkg $15.11 est." },
+      aldi:    { p: 13.99, t: "shelf", v: "2026-11-30", note: "USDA Choice Premium Beef Ribeye Steak, $13.99/lb — Aldi (API.SH); grass-fed ribeye $14.99/lb" },
       target: { p: 19.99, t: "shelf", v: "2026-11-29", note: "Good & Gather Choice Angus ribeye, priced per lb (thin sliced $20.99/lb also listed)" },
       walmart:    { p: 15.87, t: "shelf", v: "2026-11-28", note: "ribeye, 0.9–1.6 lb pack $17.46" },
       albertsons: { p: 18.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, ribeye 1.5 lb $28.49, was $34.49" },
@@ -425,23 +425,23 @@ const GPW_BAKERSFIELD = {
     },
     sirloin: {
       walmart: { p: 12.94, t: "shelf", v: "2026-11-29", note: "Choice Angus top sirloin 1 per tray 0.65–1.8 lb $12.29" },
-      aldi: { p: 6.59, t: "online", v: "2026-11-29", note: "thin-sliced sirloin tip, ~2.0 lb pkg $13.18 est." },
+      aldi:    { p: 9.99, t: "shelf", v: "2026-11-30", note: "Premium Beef USDA Choice Top Sirloin Steak, $9.99/lb — Aldi (API.SH)" },
       target: { p: 12.99, t: "shelf", v: "2026-11-29", note: "Good & Gather top sirloin, was $14.99/lb, new lower price" }
     },
     chuckroast: {
       foodsco: { p: 6.99, t: "shelf", v: "2026-11-29", note: "Beef Select boneless, about 2.74 lb, sale $19.15 (was $24.63)" },
       walmart: { p: 7.97, t: "shelf", v: "2026-11-29", note: "Choice Angus 1.6–2.85 lb $17.93" },
-      aldi: { p: 5.79, t: "online", v: "2026-11-29", note: "USDA Choice seasoned, ~2.35 lb pkg $13.61 est." }
+      aldi:    { p: 6.89, t: "shelf", v: "2026-11-30", note: "USDA Premium Beef Chuck Roast, $6.89/lb — Aldi (API.SH); seasoned chuck roast $5.79/lb" }
     },
     wings: {
       foodsco: { p: 2, t: "shelf", v: "2026-11-29", note: "Championship frozen 40 oz, sale $5.00 (was $7.99)" },
       walmart: { p: 2.97, t: "shelf", v: "2026-11-29", note: "Foster Farms value pack 4.25–4.75 lb $12.86, rollback" },
-      aldi: { p: 2.9, t: "online", v: "2026-11-29", note: "Kirkwood frozen 64 oz $11.59; fresh family pack $4.19/lb out of stock" },
+      aldi:    { p: 2.9, t: "shelf", v: "2026-11-30", size: "64 oz", note: "Kirkwood Chicken Wings, frozen 64 oz $11.59 — Aldi (API.SH); fresh family pack $4.19/lb out of stock" },
       target: { p: 4.49, t: "shelf", v: "2026-11-29", note: "Foster Farms party wings 1–2.5 lb, max $6.74" }
     },
     wholechicken: {
       foodsco: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Sanderson twin pack, about 11 lb $19.78 (single $1.89/lb)" },
-      aldi: { p: 1.49, t: "online", v: "2026-11-29", note: "Sanderson Farms, ~5.0 lb pkg $7.45 est." }
+      aldi:    { p: 1.49, t: "shelf", v: "2026-11-30", note: "Sanderson Farms Whole Young Chicken, $1.49/lb — Aldi (API.SH)" }
     },
     rotisserie: {
       foodsco: { p: 8.99, t: "shelf", v: "2026-11-29", note: "Private Selection hot, 32 oz" },
@@ -450,9 +450,9 @@ const GPW_BAKERSFIELD = {
     bacon: {
       walmart:    { p: 4.54, t: "shelf", v: "2026-11-28", size: "16 oz", note: "12 oz $4.28" },
       albertsons: { p: 5.99, t: "shelf", v: "2026-11-29", size: "12 oz", note: "Farmer John, was $9.99 — Rosedale #377" },
-      aldi:       { p: 4.49, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 4.99, t: "shelf", v: "2026-11-28", size: "16 oz" },
       groceryoutlet: { p: 4.99, t: "online", v: "2026-11-29", size: "12 oz", note: "Smithfield" },
+      aldi:       { p: 4.15, t: "shelf", v: "2026-11-30", note: "Appleton Farms Thick Cut Bacon, 16 oz — Aldi (API.SH); Premium Sliced $4.49" },
       sams:        { p: 3.49, t: "member", v: "2026-11-29", size: "3 lb", note: "3 lb $10.47" },
       smartfinal:  { p: 4.99, t: "shelf", v: "2026-11-29", size: "12 oz", note: "Bar S, sale was $6.99, ends Dec 2" },
       foodmaxx:    { p: 4.99, t: "online", v: "2026-11-29", size: "12 oz", note: "Farmer John, was $6.99, ends Dec 1" },
@@ -460,9 +460,9 @@ const GPW_BAKERSFIELD = {
     },
     turkey: {
       walmart:    { p: 1.98, t: "shelf", v: "2026-11-28", note: "FESTIVE frozen 1 lb roll" },
-      aldi:       { p: 4.58, t: "online", v: "2026-11-29", note: "Kirkwood 19.2 oz pack $5.49 — aldi.us online price" },
       target:     { p: 5.29, t: "shelf", v: "2026-11-28", note: "93/7, 1 lb" },
       groceryoutlet: { p: 3.99, t: "online", v: "2026-11-29", note: "Butterball 90/10, 16 oz" },
+      aldi:       { p: 2.19, t: "shelf", v: "2026-11-30", note: "Kirkwood Ground Turkey, 16 oz — Aldi (API.SH); 19.2 oz $5.49; 48 oz $9.95" },
       sams:        { p: 4.55, t: "member", v: "2026-11-29", note: "Jennie-O 93/7, 5 lb $22.77" },
       smartfinal:  { p: 3.99, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 5.99, t: "online", v: "2026-11-29" },
@@ -471,9 +471,9 @@ const GPW_BAKERSFIELD = {
     milkgal: {
       walmart:    { p: 3.68, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 5.49, t: "shelf", v: "2026-11-29", note: "Rosedale #377; $1 off w/ buy Oreo clip avail" },
-      aldi:       { p: 3.68, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 4.19, t: "shelf", v: "2026-11-29", note: "Good & Gather Vitamin D whole milk" },
       groceryoutlet: { p: 4.19, t: "online", v: "2026-11-29", note: "LadyLee" },
+      aldi:       { p: 3.68, t: "shelf", v: "2026-11-30", note: "Friendly Farms Whole Milk, 1 gal — Aldi (API.SH)" },
       sams:        { p: 4.47, t: "member", v: "2026-11-29" },
       smartfinal:  { p: 4.79, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 4.79, t: "online", v: "2026-11-29" },
@@ -482,9 +482,9 @@ const GPW_BAKERSFIELD = {
     butter: {
       walmart:    { p: 2.96, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 4.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, Lucerne" },
-      aldi:       { p: 1.99, t: "online", v: "2026-11-29", note: "sale, was $2.89, no end date — aldi.us online price" },
       target:     { p: 3.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 2.99, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      aldi:       { p: 1.99, t: "shelf", v: "2026-11-30", note: "Countryside Creamery Salted Butter Quarters, 16 oz — was $2.89 — Aldi (API.SH)" },
       costco:     { p: 5.50, t: "online", v: "2026-11-29", size: "4 × 8 oz", note: "Kirkland grass-fed, 2 lb $10.99 — costco.com online" },
       sams:        { p: 2.24, t: "member", v: "2026-11-29", size: "4 lb", note: "16 sticks, 4 lb $8.94" },
       smartfinal:  { p: 3.99, t: "shelf", v: "2026-11-29", note: "unsalted European style" },
@@ -492,8 +492,8 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 6.49, t: "shelf", v: "2026-11-29", note: "clip avail, unlimited, expires Dec 15" }
     },
     slicedcheese: {
+      aldi:       { p: 1.59, t: "shelf", v: "2026-11-30", note: "Happy Farms Deli Sliced Sharp Cheddar, 8 oz — Aldi (API.SH); American singles 12 oz $1.85" },
       walmart:    { p: 2.48, t: "shelf", v: "2026-11-28", size: "16 oz / 24 slices" },
-      aldi:       { p: 1.85, t: "online", v: "2026-11-29", size: "12 oz", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 3.99, t: "shelf", v: "2026-11-28", size: "12 oz / 16 slices" },
       costco:     { p: 1.50, t: "online", v: "2026-11-29", size: "96 slices / 4 lb", note: "Kraft 4 lb $11.99 — costco.com online" },
       sams:        { p: 1.59, t: "member", v: "2026-11-29", size: "72 ct / 3 lb", note: "Kraft 3 lb $9.54" },
@@ -504,9 +504,9 @@ const GPW_BAKERSFIELD = {
     whitebread: {
       walmart:    { p: 1.52, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 3.29, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 24 oz Country White, was $4.49" },
-      aldi:       { p: 1.49, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 1.49, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.39, t: "online", v: "2026-11-29", note: "Old Home 20 oz" },
+      aldi:       { p: 1.49, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Classic White Bread, 20 oz — Aldi (API.SH)" },
       sams:        { p: 2.49, t: "member", v: "2026-11-29", size: "2 × 20 oz", note: "Instant Savings, was $5.38, ends Nov 30" },
       smartfinal:  { p: 2.79, t: "shelf", v: "2026-11-29", note: "Bimbo 20 oz, sale was $3.99, ends Dec 2" },
       foodmaxx:    { p: 1.99, t: "online", v: "2026-11-29", size: "16 oz" },
@@ -515,9 +515,9 @@ const GPW_BAKERSFIELD = {
     buns: {
       walmart:    { p: 1.58, t: "shelf", v: "2026-11-28", size: "8 ct" },
       albertsons: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 14 oz" },
-      aldi:       { p: 1.45, t: "online", v: "2026-11-29", size: "11 oz", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 1.69, t: "shelf", v: "2026-11-28", size: "8 ct" },
       groceryoutlet: { p: 1.59, t: "online", v: "2026-11-29", note: "Old Home 8 ct, 11 oz" },
+      aldi:       { p: 2.99, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Artisanal Hamburger Buns, 8 count, 18 oz — Aldi (API.SH)" },
       sams:        { p: 1.92, t: "member", v: "2026-11-29", size: "16 ct", note: "16 ct $3.84" },
       smartfinal:  { p: 2, t: "shelf", v: "2026-11-29", note: "24-ct $4.49 must buy 2" },
       foodmaxx:    { p: 1.49, t: "online", v: "2026-11-29" },
@@ -526,9 +526,9 @@ const GPW_BAKERSFIELD = {
     rice: {
       walmart:    { p: 3.52, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 4.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
-      aldi:       { p: 3.99, t: "online", v: "2026-11-29", note: "Earthly Grains parboiled long grain — only 5 lb white rice at Aldi; aldi.us online price" },
       target:     { p: 3.79, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.69, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      aldi:       { p: 3.99, t: "shelf", v: "2026-11-30", size: "5 lb", note: "Earthly Grains Enriched Parboiled Long Grain Rice, 5 lb $3.99 — Aldi (API.SH); 3 lb long grain $2.65" },
       costco:     { p: 3.20, t: "online", v: "2026-11-29", size: "bulk bag", note: "Supreme 25 lb $15.99; Homai Calrose 25 lb $17.99 — costco.com online" },
       sams:        { p: 2.3, t: "member", v: "2026-11-29", size: "bulk bag", note: "50 lb $22.98; Minute Instant 72 oz $5.84 sale ends Dec 15" },
       foodmaxx:    { p: 7.45, t: "online", v: "2026-11-29", size: "16 oz", note: "16 oz $1.49" },
@@ -536,9 +536,9 @@ const GPW_BAKERSFIELD = {
     },
     spaghetti: {
       walmart:    { p: 1.36, t: "shelf", v: "2026-11-28" },
-      aldi:       { p: 1.65, t: "online", v: "2026-11-29", note: "Priano bronze cut — aldi.us online price" },
       target:     { p: 1.39, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.19, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      aldi:       { p: 0.95, t: "shelf", v: "2026-11-30", size: "32 oz", note: "Reggano Spaghetti, 32 oz $1.89 — Aldi (API.SH)" },
       costco:     { p: 1.59, t: "online", v: "2026-11-29", size: "8 × 17.6 oz", note: "Garofalo organic, 8.8 lb $13.99 — costco.com online" },
       sams:        { p: 0.91, t: "member", v: "2026-11-29", size: "6 × 1 lb", note: "6-pack $5.48" },
       smartfinal:  { p: 1.49, t: "shelf", v: "2026-11-29", note: "sale, was $1.79, ends Dec 2" },
@@ -548,9 +548,9 @@ const GPW_BAKERSFIELD = {
     blackbeans: {
       walmart:    { p: 0.92, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
-      aldi:       { p: 0.85, t: "online", v: "2026-11-29", note: "aldi.us online price — may differ from shelf" },
       target:     { p: 0.99, t: "shelf", v: "2026-11-28", size: "15.5 oz can" },
       groceryoutlet: { p: 1.19, t: "online", v: "2026-11-29", note: "SimplyGO Organic" },
+      aldi:       { p: 0.85, t: "shelf", v: "2026-11-30", note: "ALDI Black Beans, 15 oz — Aldi (API.SH)" },
       costco:     { p: 1.31, t: "online", v: "2026-11-29", size: "8 × 15 oz", note: "S&W organic 8-pack $10.49 — costco.com online" },
       sams:        { p: 0.87, t: "member", v: "2026-11-29", size: "8 × 15.5 oz", note: "Instant Savings $1.50 off, was $8.48, ends Dec 14" },
       smartfinal:  { p: 1.29, t: "shelf", v: "2026-11-29" },
@@ -560,9 +560,9 @@ const GPW_BAKERSFIELD = {
     tuna: {
       walmart:    { p: 0.96, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
-      aldi:       { p: 0.95, t: "online", v: "2026-11-29", note: "Northern Catch chunk light in water — aldi.us online price" },
       target:     { p: 1.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 0.89, t: "online", v: "2026-11-29", note: "Duchess" },
+      aldi:       { p: 0.95, t: "shelf", v: "2026-11-30", note: "Northern Catch Chunk Light Tuna in Water, 5 oz — Aldi (API.SH)" },
       costco:     { p: 1.25, t: "online", v: "2026-11-29", size: "12 × 7 oz", note: "Chicken of the Sea 12-pack $20.99; Kirkland albacore 8×7oz $20.99 — costco.com online" },
       smartfinal:  { p: 0.99, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 0.99, t: "online", v: "2026-11-29", note: "was $1.79, ends Dec 1" },
@@ -570,9 +570,9 @@ const GPW_BAKERSFIELD = {
     },
     peanutbutter: {
       walmart:    { p: 2.24, t: "shelf", v: "2026-11-28" },
-      aldi:       { p: 1.49, t: "online", v: "2026-11-29", note: "Peanut Delight no-stir creamy — aldi.us online price" },
       target:     { p: 2.29, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 2.99, t: "online", v: "2026-11-29", size: "Skippy 16.3 oz" },
+      aldi:       { p: 1.49, t: "shelf", v: "2026-11-30", note: "Peanut Delight No-Stir Creamy Peanut Butter, 16 oz — Aldi (API.SH); 18 oz $1.59" },
       costco:     { p: 2.16, t: "online", v: "2026-11-29", size: "2 × 48 oz", note: "Skippy 96 oz $12.99 — costco.com online" },
       sams:        { p: 1.56, t: "member", v: "2026-11-29", size: "2 × 40 oz", note: "Member's Mark natural creamy 80 oz $7.78" },
       smartfinal:  { p: 2.99, t: "shelf", v: "2026-11-29", size: "18 oz" },
@@ -591,9 +591,9 @@ const GPW_BAKERSFIELD = {
     sugar: {
       walmart:    { p: 2.97, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377, was $5.39; coupon avail" },
-      aldi:       { p: 2.79, t: "online", v: "2026-11-29", note: "Baker's Corner granulated — aldi.us online price" },
       target:     { p: 3.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.29, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      aldi:       { p: 2.79, t: "shelf", v: "2026-11-30", note: "Baker's Corner Granulated Sugar, 4 lb — Aldi (API.SH)" },
       costco:     { p: 5.60, t: "online", v: "2026-11-29", size: "organic bulk", note: "Kirkland organic 10 lb $13.99 — no plain white listed — costco.com online" },
       sams:        { p: 2.99, t: "member", v: "2026-11-29", size: "bulk bag", note: "C&H 10 lb $7.48" },
       smartfinal:  { p: 3.89, t: "shelf", v: "2026-11-29", note: "sale, was $4.59" },
@@ -603,9 +603,9 @@ const GPW_BAKERSFIELD = {
     flour: {
       walmart:    { p: 1.97, t: "shelf", v: "2026-11-28", note: "Rollback, was $2.38" },
       albertsons: { p: 3.29, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
-      aldi:       { p: 1.85, t: "online", v: "2026-11-29", note: "Baker's Corner; sale, was $1.95, no end date — aldi.us online price" },
       target:     { p: 2.39, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      aldi:       { p: 1.85, t: "shelf", v: "2026-11-30", note: "Baker's Corner All Purpose Flour, 5 lb — was $1.95 — Aldi (API.SH)" },
       costco:     { p: 5.00, t: "online", v: "2026-11-29", size: "organic bulk", note: "Kirkland organic 2 × 10 lb $19.99 — costco.com online" },
       sams:        { p: 2.08, t: "member", v: "2026-11-29", size: "bulk bag", note: "25 lb $10.38" },
       smartfinal:  { p: 2.69, t: "shelf", v: "2026-11-29" },
@@ -614,9 +614,9 @@ const GPW_BAKERSFIELD = {
     },
     frozenpizza: {
       walmart:    { p: 4.46, t: "shelf", v: "2026-11-28", note: "Rollback, was $4.97; Red Baron 17.89 oz $4.82" },
-      aldi:       { p: 2.99, t: "online", v: "2026-11-29", note: "Mama Cozzi's thin crust pepperoni — aldi.us online price" },
       target:     { p: 4.99, t: "shelf", v: "2026-11-28", note: "Red Baron 20.61 oz; Circle Buy 1 get 1 25% off select" },
       groceryoutlet: { p: 2.99, t: "online", v: "2026-11-29", size: "8.5 oz", note: "small DiGiorno; SimplyGO Margherita 15.5 oz $4.99 also" },
+      aldi:       { p: 2.99, t: "shelf", v: "2026-11-30", note: "Mama Cozzi's Original Thin Crust Pepperoni Pizza — Aldi (API.SH)" },
       costco:     { p: 3.75, t: "online", v: "2026-11-29", size: "4 × 21.52 oz", note: "Kirkland Artisan Crust 4-pack $14.99 — costco.com online" },
       sams:        { p: 4.59, t: "member", v: "2026-11-29", size: "3 pk", note: "3-pack $13.76" },
       smartfinal:  { p: 5.79, t: "shelf", v: "2026-11-29" },
@@ -625,9 +625,9 @@ const GPW_BAKERSFIELD = {
     },
     water24: {
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-28" },
-      aldi:       { p: 3.15, t: "online", v: "2026-11-29", note: "Puraqua spring water 24 × 16.9 fl oz — aldi.us online price" },
       target:     { p: 4.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.49, t: "online", v: "2026-11-29" },
+      aldi:       { p: 3.15, t: "shelf", v: "2026-11-30", note: "Puraqua Natural Spring Water, 24 pack — Aldi (API.SH); purified 24 pack $3.19" },
       sams:        { p: 2.57, t: "member", v: "2026-11-29", size: "40 pk", note: "40-pack $4.28" },
       smartfinal:  { p: 5.99, t: "shelf", v: "2026-11-29", note: "Dasani, must buy 2, was $6.99, ends Dec 31" },
       foodmaxx:    { p: 3.78, t: "online", v: "2026-11-29", note: "was $4.49, ends Dec 1" },
@@ -636,9 +636,9 @@ const GPW_BAKERSFIELD = {
     watergal: {
       walmart:    { p: 1.47, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 0.89, t: "clip", v: "2026-11-29", note: "Save All Month clip, was $3.00" },
-      aldi:       { p: 1.35, t: "online", v: "2026-11-29", note: "Puraqua purified gallon — aldi.us online price" },
       target:     { p: 1.49, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.29, t: "online", v: "2026-11-29" },
+      aldi:       { p: 1.35, t: "shelf", v: "2026-11-30", note: "Puraqua Purified Gallon Water, 1 gal — Aldi (API.SH)" },
       sams:        { p: 0.98, t: "member", v: "2026-11-29", size: "6 × 1 gal", note: "6-pack $5.88" },
       smartfinal:  { p: 1.99, t: "shelf", v: "2026-11-29", note: "Arrowhead" },
       foodmaxx:    { p: 1, t: "online", v: "2026-11-29", note: "was $1.29, ends Dec 1" }
@@ -647,6 +647,7 @@ const GPW_BAKERSFIELD = {
       walmart:    { p: 4.27, t: "shelf", v: "2026-11-28" },
       target:     { p: 4.19, t: "shelf", v: "2026-11-28", size: "52 fl oz", note: "no 64 oz listed at #1384; Tropicana 46 oz $4.19" },
       groceryoutlet: { p: 5.19, t: "online", v: "2026-11-29", note: "Crystal Creamery" },
+      aldi:       { p: 3.75, t: "shelf", v: "2026-11-30", size: "52 oz", note: "Nature's Nectar Pulp Free Orange Juice, 52 fl oz $3.75 — Aldi (API.SH)" },
       sams:        { p: 4.52, t: "member", v: "2026-11-29", size: "2 × 52 fl oz", note: "2-pack $7.34" },
       smartfinal:  { p: 4.49, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 3.69, t: "online", v: "2026-11-29", note: "Bayview Farms 64 oz $3.69; Sunnyside 16 oz $1.49" }
@@ -656,18 +657,19 @@ const GPW_BAKERSFIELD = {
     },
     salmon: {
       albertsons: { p: 4.99, t: "member", v: "2026-11-29", note: "5 oz portion, farm raised" },
+      aldi:       { p: 2.81, t: "shelf", v: "2026-11-30", size: "5 oz", note: "Fresh Never Frozen Atlantic Salmon Portion, $8.99/lb; 5 oz portion — Aldi (API.SH)" },
       walmart:    { p: 3.43, t: "shelf", v: "2026-11-29", size: "0.95–1.2 lb pack", note: "Marketside fillets $11.81 for ~1.1 lb — 5 oz portion ≈ $3.43 (Walmart connector, ZIP 93309)" }
     },
     shrimp: {
       foodsco: { p: 7.99, t: "shelf", v: "2026-11-29", note: "Kroger P&D 2 lb, sale $15.98 (was $17.98)" },
       walmart: { p: 9.01, t: "shelf", v: "2026-11-29", note: "Great Value small P&D 12 oz $6.76" },
-      aldi: { p: 8.39, t: "online", v: "2026-11-29", note: "Fremont medium EZ peel 12 oz $6.29" },
+      aldi:    { p: 9.49, t: "shelf", v: "2026-11-30", note: "Peeled, Deveined & Tail-Off Raw Shrimp, $9.49/lb — Aldi (API.SH); EZ Peel 12 oz $6.29 ($8.39/lb); Extra Jumbo Raw 32 oz $13.99 ($6.99/lb)" },
       target: { p: 10.49, t: "shelf", v: "2026-11-29", note: "Good & Gather 31/40 16 oz $10.49" }
     },
     tilapia: {
       foodsco: { p: 5, t: "shelf", v: "2026-11-29", note: "Kroger frozen 2 lb $10.00" },
       walmart: { p: 6.28, t: "shelf", v: "2026-11-29", note: "Great Value frozen 1 lb bag" },
-      aldi: { p: 6.79, t: "online", v: "2026-11-29", note: "fresh fillets, ~0.75 lb each $5.09 est." },
+      aldi:    { p: 4.43, t: "shelf", v: "2026-11-30", size: "32 oz", note: "Fremont Fish Market Tilapia Fillets, 32 oz $8.85 — Aldi (API.SH); fresh fillets $6.79/lb" },
       target: { p: 6.66, t: "shelf", v: "2026-11-29", note: "Good & Gather frozen fillets 24 oz $9.99" }
     },
     saladkits: {
@@ -676,14 +678,17 @@ const GPW_BAKERSFIELD = {
     },
     sausage: {
       albertsons: { p: 4.99, t: "member", v: "2026-11-29", note: "Johnsonville 19 oz or Nathan's Beef Franks" },
+      aldi:       { p: 5.45, t: "shelf", v: "2026-11-30", size: "12 oz", note: "Nathan's Bun-Length Beef Franks, 8 pack, 12 oz; Johnsonville 19 oz not carried — Aldi (API.SH)" },
       walmart:    { p: 6.92, t: "shelf", v: "2026-11-29", note: "Johnsonville Brats 19 oz $6.92 (Walmart connector, ZIP 93309)" }
     },
     tostitos: {
       albertsons: { p: 2.49, t: "clip", v: "2026-11-29", note: "$2.49 ea when you buy 3, limit 2 offers/household — was $5.49" },
+      aldi:       { p: 5.94, t: "shelf", v: "2026-11-30", size: "17 oz", note: "Tostitos Hint of Lime Bite Size Rounds, 17 oz — Aldi (API.SH)" },
       walmart:    { p: 4.34, t: "shelf", v: "2026-11-29", note: "Hint of Lime 11 oz $4.34 (Walmart connector, ZIP 93309)" }
     },
     cheetos: {
       albertsons: { p: 5.49, t: "shelf", v: "2026-11-29", note: "8.5 oz Crunchy Flamin' Hot; also Pretzels 10 oz $5.49 (OOS)" },
+      aldi:       { p: 5.94, t: "shelf", v: "2026-11-30", size: "15 oz", note: "Cheetos Flamin' Hot Crunchy, 15 oz — Aldi (API.SH); Flamin Hot Limon 8.5 oz $3.97" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-29", note: "Crunchy Flamin' Hot 8.5 oz $3.97 (Walmart connector, ZIP 93309)" }
     },
     ruffles: {
