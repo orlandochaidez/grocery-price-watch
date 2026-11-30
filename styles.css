@@ -6,11 +6,14 @@
   --red: #d92b1f;
   --red-dark: #a81f15;
   --orange: #f59e0b;
-  --green: #15803d;
-  --green-bg: #dcfce7;
-  --masthead: #2e7d32;
-  --masthead-dark: #1b5e20;
-  --strip-bg: #e8f5e9;
+  /* Brand blue, sampled from Orlando's photo (lid #02aff9, deepened a touch
+     for white-text contrast). The --green* names are kept so the 40+
+     usages don't churn — they hold blue now, not green. */
+  --green: #017eb3;
+  --green-bg: #ebf9ff;
+  --masthead: #029adb;
+  --masthead-dark: #0172a2;
+  --strip-bg: #ebf9ff;
   --border: #e8ddd0;
   --blue: #1d4ed8;
 }
@@ -27,7 +30,7 @@ body {
   overflow-wrap: break-word;
 }
 
-/* Masthead — fresh grocery green, slim: lang toggle left, cart right,
+/* Masthead — bright brand blue, slim: lang toggle left, cart right,
    kicker + title + city pills below. No tagline / updated line up here —
    those live in the About section below the items. */
 .masthead {
@@ -43,7 +46,7 @@ body {
 .masthead h1 { margin: 0 0 4px; font-size: clamp(1.35rem, 6vw, 1.9rem); line-height: 1.05; letter-spacing: -0.02em; }
 .updated { margin: 8px 0 0; font-size: 0.8rem; font-weight: 600; }
 
-/* Deal clock strip — light green, one line: label + live countdown.
+/* Deal clock strip — light blue, one line: label + live countdown.
    Wraps to at most two lines on a tiny screen; the countdown keeps
    ticking every second (tickCountdowns writes #clock-countdown). */
 .clock-strip { background: var(--strip-bg); padding: 8px 14px; text-align: center; }
@@ -118,9 +121,9 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 .view-btn.on { background: var(--green); border-color: var(--green); color: #fff; }
 
 /* City toggle — Bakersfield / Columbus (Easton) / Youngstown, under the
-   title. The masthead is green, so the shared .view-btn rules read
-   backwards here — default white pill = inactive, green .on pill =
-   invisible. Scoped rules: active city gets the white pill with green
+   title. The masthead is blue, so the shared .view-btn rules read
+   backwards here — default white pill = inactive, blue .on pill =
+   invisible. Scoped rules: active city gets the white pill with blue
    text, inactive is a ghost outline. */
 .city-toggle { display: flex; gap: 8px; margin: 8px 0 0; justify-content: center; flex-wrap: wrap; }
 .city-toggle .view-btn { background: transparent; border-color: rgba(255,255,255,.6); color: #fff; }
@@ -361,7 +364,7 @@ td.item-cell[data-item]:hover { color: var(--masthead-dark); }
 .add-stepper.row-add { display: flex; margin: 6px 0 0 auto; width: max-content; }
 
 /* Full cart page (cart.html) — Walmart-cart style: photo left, price + name right.
-   Header matches the home page: green, slim, lang toggle top-left,
+   Header matches the home page: blue, slim, lang toggle top-left,
    back link top-right, city pills below the title. */
 .cart-page-head { background: var(--masthead); color: #fff; padding: 10px 14px 12px; text-align: center; }
 .cart-head-inner { max-width: 860px; margin: 0 auto; }
