@@ -74,7 +74,7 @@ function lowestTotal(item) {
 }
 
 /* ---------- Cities: Bakersfield + Columbus (Easton) ----------
-   One dataset per city, same 56 items. GPW is the ACTIVE dataset — every
+   One dataset per city, same 64 items. GPW is the ACTIVE dataset — every
    render function reads it, so switching cities is just re-point + re-render.
    The choice sticks in localStorage; Bakersfield is the default. */
 let GPW = GPW_BAKERSFIELD;
