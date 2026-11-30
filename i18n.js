@@ -267,13 +267,60 @@ var UNIT_ES = {
 };
 
 /* Render-time only: the stored size string is never changed (unitDivisor
-   parses it), so only these exact display forms translate. */
-var SIZE_ES = {
-  "per lb": "por lb",
-  "each": "c/u",
-  "1 chicken": "1 pollo",
-  "per tortilla": "por tortilla"
-};
+   parses it), so sizeText() translates the WORDS at display time instead.
+   Phrases first (longest first), then single words — all with word
+   boundaries, so brand names (Guerrero, Mission, Skippy, Romero's) and
+   units (oz, lb, fl oz) are never touched. Numbers and "×" pass through. */
+var SIZE_WORDS = [
+  ["whole hot chicken", "pollo entero caliente"],
+  ["snack bags", "bolsas de botana"],
+  ["twin pack", "paquete doble"],
+  ["family size", "tamaño familiar"],
+  ["whole grain", "grano entero"],
+  ["white corn", "maíz blanco"],
+  ["small fajita", "fajita pequeña"],
+  ["soft taco", "taco suave"],
+  ["king size", "tamaño king"],
+  ["large bag", "bolsa grande"],
+  ["large box", "caja grande"],
+  ["bulk bag", "bolsa a granel"],
+  ["bulk box", "caja a granel"],
+  ["bulk pack", "paquete a granel"],
+  ["per tortilla", "por tortilla"],
+  ["per lb", "por lb"],
+  ["quarters", "cuartos"],
+  ["chicken", "pollo"],
+  ["precut", "precortado"],
+  ["organic", "orgánico"],
+  ["family", "familiar"],
+  ["slices", "rebanadas"],
+  ["sticks", "barras"],
+  ["bricks", "bloques"],
+  ["brick", "bloque"],
+  ["heads", "cabezas"],
+  ["head", "cabeza"],
+  ["fresh", "fresco"],
+  ["whole", "entero"],
+  ["hot", "caliente"],
+  ["loaf", "pan"],
+  ["pint", "pinta"],
+  ["bags", "bolsas"],
+  ["bag", "bolsa"],
+  ["pouch", "bolsa"],
+  ["snack", "botana"],
+  ["dozen", "docena"],
+  ["count", "uds."],
+  ["each", "c/u"],
+  ["bulk", "a granel"],
+  ["pack", "paquete"],
+  ["pkg", "paq."],
+  ["can", "lata"],
+  ["jar", "frasco"],
+  ["box", "caja"],
+  ["doz", "doc."],
+  ["ct", "uds."],
+  ["pk", "paq."]
+];
 
 var CYCLE_ES = {
   "Wed–Tue": "mié–mar",
@@ -328,7 +375,32 @@ function unitLabelFor(u) {
 }
 
 function sizeText(s) {
-  return GPW_LANG === "es" ? (SIZE_ES[s] || s) : s;
+  if (GPW_LANG !== "es" || !s) return s;
+  var out = s;
+  // "20oz" / "14.5oz" / "16oz" -> "20 oz" / "14.5 oz" / "16 oz" first,
+  // so the word rules below see a clean token.
+  out = out.replace(/(\d)(oz|lb|ct|pk)\b/gi, "$1 $2");
+  // "4-pack" / "8-pack" -> "paquete de 4" / "paquete de 8" (not "4-paquete").
+  out = out.replace(/(\d+)-pack\b/gi, "paquete de $1");
+  for (var i = 0; i < SIZE_WORDS.length; i++) {
+    var from = SIZE_WORDS[i][0], to = SIZE_WORDS[i][1];
+    out = out.replace(new RegExp("\\b" + from.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\b", "gi"), to);
+  }
+  return out;
+}
+
+/* Deal qty strings ("Buy 2", "Limit 6", "No limit shown", ...) are data
+   values, so they translate at render time too. Compound forms first. */
+function qtyText(q) {
+  if (GPW_LANG !== "es" || !q) return q;
+  var out = q;
+  out = out.replace(/No limit shown/gi, "Sin límite indicado");
+  out = out.replace(/Unlimited/gi, "Sin límite");
+  out = out.replace(/Buy (\d+) \(BOGO\)/gi, "Compra $1 (BOGO)");
+  out = out.replace(/Buy (\d+) · Limit (\d+) offers\/household/gi, "Compra $1 · Límite de $2 ofertas por hogar");
+  out = out.replace(/Buy (\d+)/gi, "Compra $1");
+  out = out.replace(/Limit (\d+)/gi, "Límite de $1");
+  return out;
 }
 
 function cycleText(c) {

@@ -77,9 +77,9 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 .deal-card.hot { border-left-color: var(--red); }
 .deal-store { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.05em; font-weight: 700; }
 .deal-item { font-weight: 800; font-size: 1.05rem; margin: 2px 0; }
-.deal-price-row { display: flex; align-items: baseline; gap: 8px; margin: 4px 0; }
+.deal-price-row { display: flex; align-items: baseline; gap: 8px; margin: 4px 0; flex-wrap: wrap; }
 .deal-price { font-size: 1.6rem; font-weight: 800; color: var(--red); }
-.deal-was { color: var(--muted); text-decoration: line-through; font-size: 0.95rem; }
+.deal-was { color: var(--muted); text-decoration: line-through; font-size: 0.95rem; white-space: nowrap; }
 .deal-save { background: var(--green-bg); color: var(--green); font-weight: 800; font-size: 0.8rem; border-radius: 999px; padding: 2px 8px; }
 .deal-terms { font-size: 0.85rem; color: var(--muted); margin: 6px 0 0; }
 .deal-countdown {
@@ -95,7 +95,7 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 /* Tags */
 .tag {
   display: inline-block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.03em;
-  border-radius: 4px; padding: 1px 5px; vertical-align: middle;
+  border-radius: 4px; padding: 1px 5px; vertical-align: middle; margin-left: 4px;
 }
 .tag-clip { background: #dbeafe; color: var(--blue); }
 .tag-online { background: #ede9fe; color: #6d28d9; }

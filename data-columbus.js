@@ -253,9 +253,9 @@ const GPW_COLUMBUS = {
       itemId: "coke", storeId: "sams", price: 4, was: 4.45,
       type: "member", dealType: "monthly",
       title: "Coca-Cola, 6-pack bottles — $4.00 each (24-pack)",
-      titleEs: "Coca-Cola, botellas de 6-pack — $4.00 c/u (paquete de 24)",
+      titleEs: "Coca-Cola, botellas en paquete de 6 — $4.00 c/u (paquete de 24)",
       terms: "Instant Savings $1.80 off the 24-pack (was $17.78), ends Jan 3. 6-pack equiv $4.00.",
-      termsEs: "Instant Savings de $1.80 en el paquete de 24 (antes $17.78), termina el 3 de ene. Equivale a $4.00 por 6-pack.",
+      termsEs: "Instant Savings de $1.80 en el paquete de 24 (antes $17.78), termina el 3 de ene. Equivale a $4.00 por paquete de 6.",
       qty: "No limit shown", expires: "2027-01-03T23:59:00-05:00", verified: "2026-11-29"
     },
     {

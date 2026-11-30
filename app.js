@@ -287,7 +287,7 @@ function renderHotDeals() {
     `<div class="deal-store">${d.lo.store.name} · ${d.lo.store.address}</div>` +
     `<div class="deal-item">${itemName(d.item)}</div>` +
     `<div class="deal-price-row"><span class="deal-price">${money(d.lo.entry.p)}</span>` +
-    `<span class="deal-was">${money(d.hi.entry.p)} at ${d.hi.store.name}</span>` +
+    `<span class="deal-was">${money(d.hi.entry.p)} ${tf("atStore", { store: d.hi.store.name })}</span>` +
     `<span class="deal-save">${tf("savePct", { n: d.savePct })}</span></div>` +
     `<p class="deal-terms">${sizeText(d.item.size)} · ${money(d.lo.up)}/${unitLabelFor(d.item.unitLabel)} vs ${money(d.hi.up)}/${unitLabelFor(d.item.unitLabel)} ${tf("atStore", { store: d.hi.store.name })}. ${tf("lastVerified", { d: fmtDateShort(d.lo.entry.v) })}.</p>` +
     addControlHTML(d.item.id, d.lo.store.id, "grid") +
@@ -311,7 +311,7 @@ function renderTimedDeals() {
       `<div class="deal-price-row"><span class="deal-price">${money(d.price)}</span>` +
       (d.was != null ? `<span class="deal-was">${money(d.was)}</span>` : "") + `</div>` +
       `<p class="deal-terms">${dealTerms(d)}</p>` +
-      `<span class="deal-qty">${d.qty} · ${typeLabel}</span>` +
+      `<span class="deal-qty">${qtyText(d.qty)} · ${typeLabel}</span>` +
       `<p class="deal-countdown${c.expired ? " expired" : ""}" data-countdown="${d.expires}">${c.text}</p>` +
       `<p class="deal-terms">${tf("verifiedOn", { d: fmtDateShort(d.verified) })}</p>` +
       addControlHTML(d.itemId, d.storeId, "grid") +

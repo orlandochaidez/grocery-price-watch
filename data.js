@@ -714,9 +714,9 @@ const GPW_BAKERSFIELD = {
       itemId: "coke", storeId: "albertsons", price: 5.49, was: 7.99,
       type: "clip", dealType: "weekly",
       title: "Coke 6-pack bottles — $5.49 each when you buy 2",
-      titleEs: "Botellas de Coca-Cola, 6-pack — $5.49 c/u al comprar 2",
+      titleEs: "Botellas de Coca-Cola, paquete de 6 — $5.49 c/u al comprar 2",
       terms: "Clip the Just For You coupon in the Albertsons app, then buy 2. Single 6-pack $7.99. Verified Nov 28 at Brundage — the Rosedale #377 store doesn't carry 6-pack bottles, so this may be Brundage-only.",
-      termsEs: "Recorta el cupón Just For You en la app de Albertsons y compra 2. Un 6-pack solo cuesta $7.99. Verificado el 28 de nov. en Brundage — la tienda Rosedale #377 no vende botellas de 6-pack, así que puede ser solo en Brundage.",
+      termsEs: "Recorta el cupón Just For You en la app de Albertsons y compra 2. Un paquete de 6 solo cuesta $7.99. Verificado el 28 de nov. en Brundage — la tienda Rosedale #377 no vende botellas en paquete de 6, así que puede ser solo en Brundage.",
       qty: "Buy 2", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-28"
     },
     {
@@ -870,7 +870,7 @@ const GPW_BAKERSFIELD = {
       itemId: "coke", storeId: "sams", price: 4, was: 4.45,
       type: "member", dealType: "monthly",
       title: "Coke 16.9 oz bottles, 24-pack — $15.98 ($4.00 per 6-pack)",
-      titleEs: "Botellas de Coca-Cola 16.9 oz, paquete de 24 — $15.98 ($4.00 por 6-pack)",
+      titleEs: "Botellas de Coca-Cola 16.9 oz, paquete de 24 — $15.98 ($4.00 por paquete de 6)",
       terms: "Instant Savings, was $17.78 for the 24-pack. Ends Jan 3.",
       termsEs: "Instant Savings, antes $17.78 por el paquete de 24. Termina el 3 de ene.",
       qty: "No limit shown", expires: "2027-01-03T23:59:00-08:00", verified: "2026-11-29"
