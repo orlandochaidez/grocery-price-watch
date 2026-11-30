@@ -18,13 +18,18 @@ const GPW_COLUMBUS = {
     city: "Columbus (Easton), OH",
     kicker: "COLUMBUS (EASTON), OHIO",
     updated: "2026-11-29",
-    updatedLabel: "All 64 items priced Nov 29, 2026 at 8 of 9 Easton stores, plus 5 Polaris-area stores spot-checked on 15 items (12–15 priced each) — Kroger 64, Walmart 63, Target 55, Meijer 53, Giant Eagle 51, Sam's 45, Whole Foods 36, Costco 28; Aldi still to come",
+    updatedLabel: "All 64 items priced Nov 29, 2026 at 9 of 9 Easton stores, plus 5 Polaris-area stores spot-checked on 15 items (12–15 priced each) — Kroger 64, Walmart 63, Target 55, Meijer 53, Giant Eagle 51, Sam's 45, Whole Foods 36, Costco 28, Aldi 51 (priced Nov 30)",
+    updatedLabelEs: "Los 64 artículos con precio el 29 de nov. de 2026 en las 9 tiendas de Easton, más 5 tiendas del área de Polaris revisadas en 15 artículos (12–15 con precio cada una) — Kroger 64, Walmart 63, Target 55, Meijer 53, Giant Eagle 51, Sam's 45, Whole Foods 36, Costco 28, Aldi 51 (con precio el 30 de nov.)",
     // Kroger ads run Wed–Tue, so the rollover is Tue 11:59pm ET.
     adRollover: "2026-12-01T23:59:00-05:00",
     adRolloverLabel: "⏰ DEAL CLOCK — KROGER AD ENDS",
-    clockSub: "Kroger's weekly ad turns over Tuesdays — new ad drops Wednesday. Target Circle deals end tonight; Sam’s spaghetti + flour Instant Savings end tonight. Aldi is the only Easton store still unpriced.",
+    adRolloverLabelEs: "⏰ RELOJ DE OFERTAS — TERMINA EL ANUNCIO DE KROGER",
+    clockSub: "Kroger's weekly ad turns over Tuesdays — new ad drops Wednesday. Target Circle deals end tonight; Sam’s spaghetti + flour Instant Savings end tonight. Aldi is now priced too (51 items, Nov 30).",
+    clockSubEs: "El anuncio semanal de Kroger cambia los martes — el nuevo anuncio sale el miércoles. Las ofertas de Target Circle terminan esta noche; los Instant Savings de espagueti + harina de Sam's terminan esta noche. Aldi ya también tiene precio (51 artículos, 30 de nov.).",
     pricesSub: "Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 14 stores side by side (9 Easton + 5 Polaris-area, spot-checked on 15 items, 12–15 priced each); green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. <span class=\"tag tag-online\">ONLINE</span> means online-only — the shelf price may differ.",
-    tableNote: "Kroger (free official API), Giant Eagle, Meijer, Walmart, Target, Costco, Sam's Club and Whole Foods are priced as of Nov 29. Kroger is the Easton-area anchor, 3675 E Broad St, Whitehall — the nearest Kroger to Easton, confirmed by the API. Giant Eagle is 2900 Stelzer Rd, Meijer is 5050 Hamilton Rd, Walmart #2098 is 3900 Morse Rd, Target is 4199 Morse Crossing, Costco is 3888 Stelzer Rd, Sam's Club is 3950 Morse Rd, Whole Foods is 4100 Easton Gateway Dr, Aldi is 5531 N Hamilton Rd (not priced yet — aldi.us would not switch stores without a sign-in). Online prices can differ from in-store prices. Meijer items pork chops through rice are first-pass captures — meijer.com blocked the re-check. Kroger’s 8 meat & seafood prices are now priced at the E Broad anchor (3675 E Broad St, Whitehall) via Scavio, Nov 30. Polaris-area stores were spot-checked Nov 29 on 15 items each: Target Polaris 1485 Polaris Pkwy, Walmart Lewis Center 8659 Columbus Pike, Meijer Lewis Center 8870 Columbus Pike, Giant Eagle Westerville 650 N State St, Kroger Polaris 1177 Polaris Pkwy. Prices run basically the same chain-wide — the only real diffs: Meijer Lewis Center milk $2.39 vs $2.74, Walmart Lewis Center milk $2.54 vs $2.94, Kroger Polaris milk $2.39 vs $2.89, Walmart Lewis Center ground beef $4.73/lb (4 lb tray) vs $4.99."
+    pricesSubEs: "La vista de anuncio muestra cada artículo como un anuncio semanal — foto, precio más barato en grande, toca cualquier tarjeta para comparar todas las tiendas. La vista de tabla tiene las 14 tiendas lado a lado (9 de Easton + 5 del área de Polaris, revisadas en 15 artículos, 12–15 con precio cada una); verde = precio verificado más barato de ese artículo. Los precios se comparan por precio unitario ($/lb, $/oz, $/huevo) con un solo tamaño fijo por artículo. <span class=\"tag tag-clip\">CUPÓN</span> significa que primero hay que recortar un cupón. <span class=\"tag tag-online\">EN LÍNEA</span> significa solo en línea — el precio en tienda puede ser diferente.",
+    tableNote: "Kroger (free official API), Giant Eagle, Meijer, Walmart, Target, Costco, Sam's Club and Whole Foods are priced as of Nov 29. Kroger is the Easton-area anchor, 3675 E Broad St, Whitehall — the nearest Kroger to Easton, confirmed by the API. Giant Eagle is 2900 Stelzer Rd, Meijer is 5050 Hamilton Rd, Walmart #2098 is 3900 Morse Rd, Target is 4199 Morse Crossing, Costco is 3888 Stelzer Rd, Sam's Club is 3950 Morse Rd, Whole Foods is 4100 Easton Gateway Dr, Aldi is 5531 N Hamilton Rd (priced Nov 30, 51 items). Online prices can differ from in-store prices. Meijer items pork chops through rice are first-pass captures — meijer.com blocked the re-check. Kroger’s 8 meat & seafood prices are now priced at the E Broad anchor (3675 E Broad St, Whitehall) via Scavio, Nov 30. Polaris-area stores were spot-checked Nov 29 on 15 items each: Target Polaris 1485 Polaris Pkwy, Walmart Lewis Center 8659 Columbus Pike, Meijer Lewis Center 8870 Columbus Pike, Giant Eagle Westerville 650 N State St, Kroger Polaris 1177 Polaris Pkwy. Prices run basically the same chain-wide — the only real diffs: Meijer Lewis Center milk $2.39 vs $2.74, Walmart Lewis Center milk $2.54 vs $2.94, Kroger Polaris milk $2.39 vs $2.89, Walmart Lewis Center ground beef $4.73/lb (4 lb tray) vs $4.99.",
+    tableNoteEs: "Kroger (API oficial gratuita), Giant Eagle, Meijer, Walmart, Target, Costco, Sam's Club y Whole Foods tienen precio al 29 de nov. Kroger es la tienda ancla del área de Easton, 3675 E Broad St, Whitehall — el Kroger más cercano a Easton, confirmado por la API. Giant Eagle está en 2900 Stelzer Rd, Meijer en 5050 Hamilton Rd, Walmart #2098 en 3900 Morse Rd, Target en 4199 Morse Crossing, Costco en 3888 Stelzer Rd, Sam's Club en 3950 Morse Rd, Whole Foods en 4100 Easton Gateway Dr, Aldi en 5531 N Hamilton Rd (con precio desde el 30 de nov., 51 artículos). Los precios en línea pueden diferir de los precios en tienda. Los artículos de Meijer desde chuletas de puerco hasta arroz son capturas de primera pasada — meijer.com bloqueó la segunda revisión. Los 8 precios de carne y mariscos de Kroger ahora tienen precio en la tienda ancla de E Broad (3675 E Broad St, Whitehall) vía Scavio, el 30 de nov. Las tiendas del área de Polaris se revisaron el 29 de nov. en 15 artículos cada una: Target Polaris 1485 Polaris Pkwy, Walmart Lewis Center 8659 Columbus Pike, Meijer Lewis Center 8870 Columbus Pike, Giant Eagle Westerville 650 N State St, Kroger Polaris 1177 Polaris Pkwy. Los precios son básicamente iguales en toda la cadena — las únicas diferencias reales: leche en Meijer Lewis Center $2.39 vs $2.74, leche en Walmart Lewis Center $2.54 vs $2.94, leche en Kroger Polaris $2.39 vs $2.89, carne molida en Walmart Lewis Center $4.73/lb (bandeja de 4 lb) vs $4.99.",
   },
 
   stores: [
@@ -194,77 +199,99 @@ const GPW_COLUMBUS = {
       itemId: "benjerrys", storeId: "target", price: 4, was: 5.19,
       type: "shelf", dealType: "weekly",
       title: "Ben & Jerry's pint — 2 for $8 ($4.00 each)",
+      titleEs: "Pinta de Ben & Jerry's — 2 por $8 ($4.00 c/u)",
       terms: "Buy 2 for $8 at Target #1072. Single pint $5.19.",
+      termsEs: "Compra 2 por $8 en Target #1072. Una pinta sola cuesta $5.19.",
       qty: "Buy 2", expires: "2026-11-29T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "doritos", storeId: "target", price: 5, was: 6.69,
       type: "shelf", dealType: "weekly",
       title: "Doritos / Funyuns party size — 2 for $10 ($5.00 each)",
+      titleEs: "Doritos / Funyuns tamaño fiesta — 2 por $10 ($5.00 c/u)",
       terms: "Buy 2 for $10 on select chips, snacks & dips at Target #1072. Single bag $6.69.",
+      termsEs: "Compra 2 por $10 en papitas, botanas y dips selectos en Target #1072. Una bolsa sola cuesta $6.69.",
       qty: "Buy 2", expires: "2026-11-29T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "tostitos", storeId: "target", price: 4, was: 4.59,
       type: "shelf", dealType: "weekly",
       title: "Tostitos Hint of Lime, 11 oz — 2 for $8 ($4.00 each)",
+      titleEs: "Tostitos Hint of Lime, 11 oz — 2 por $8 ($4.00 c/u)",
       terms: "Buy 2 for $8 Tostitos and Lay's chips & dips at Target #1072. Single bag $4.59.",
+      termsEs: "Compra 2 por $8 en papitas y dips Tostitos y Lay's en Target #1072. Una bolsa sola cuesta $4.59.",
       qty: "Buy 2", expires: "2026-11-29T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "cheetos", storeId: "target", price: 4, was: 4.79,
       type: "shelf", dealType: "weekly",
       title: "Cheetos Crunchy Flamin' Hot, 8.5 oz — 2 for $8 ($4.00 each)",
+      titleEs: "Cheetos Crunchy Flamin' Hot, 8.5 oz — 2 por $8 ($4.00 c/u)",
       terms: "Buy 2 for $8 Cheetos snacks at Target #1072. Single bag $4.79.",
+      termsEs: "Compra 2 por $8 en botanas Cheetos en Target #1072. Una bolsa sola cuesta $4.79.",
       qty: "Buy 2", expires: "2026-11-29T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "frozenpizza", storeId: "target", price: 4.37, was: 4.99,
       type: "shelf", dealType: "weekly",
       title: "Red Baron frozen pizza — buy 1 get 1 25% off ($4.37 each)",
+      titleEs: "Pizza congelada Red Baron — compra 1 y la 2ª con 25% de descuento ($4.37 c/u)",
       terms: "Buy 1 get 1 25% off frozen pizza at Target #1072. Single pizza $4.99.",
+      termsEs: "Compra 1 y llévate la 2ª con 25% de descuento en pizza congelada en Target #1072. Una pizza sola cuesta $4.99.",
       qty: "Buy 2", expires: "2026-11-29T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "bricecream", storeId: "meijer", price: 2.99, was: 4.49,
       type: "clip", dealType: "weekly",
       title: "Baskin Robbins ice cream, 14 oz — $2.99 with mPerks clip",
+      titleEs: "Helado Baskin Robbins, 14 oz — $2.99 con cupón mPerks",
       terms: "Sale $0.50 off (orig. $4.49) + mPerks clip $1.00 off each, both through Dec 1.",
+      termsEs: "Oferta de $0.50 (antes $4.49) + cupón mPerks de $1.00 por cada uno, ambos hasta el 1 de dic.",
       qty: "No limit shown", expires: "2026-12-01T23:59:00-05:00", verified: "2026-11-29"
     },
     {
       itemId: "coke", storeId: "sams", price: 4, was: 4.45,
       type: "member", dealType: "monthly",
       title: "Coca-Cola, 6-pack bottles — $4.00 each (24-pack)",
+      titleEs: "Coca-Cola, botellas de 6-pack — $4.00 c/u (paquete de 24)",
       terms: "Instant Savings $1.80 off the 24-pack (was $17.78), ends Jan 3. 6-pack equiv $4.00.",
+      termsEs: "Instant Savings de $1.80 en el paquete de 24 (antes $17.78), termina el 3 de ene. Equivale a $4.00 por 6-pack.",
       qty: "No limit shown", expires: "2027-01-03T23:59:00-05:00", verified: "2026-11-29"
     },
     {
       itemId: "spaghetti", storeId: "sams", price: 1.17, was: 1.42,
       type: "member", dealType: "monthly",
       title: "Spaghetti, 1 lb box — $1.17 (Barilla 6-pack)",
+      titleEs: "Espagueti, caja de 1 lb — $1.17 (paquete de 6 de Barilla)",
       terms: "Instant Savings $1.50 off the Barilla 6 x 1 lb pack (was $8.52), ends Nov 29.",
+      termsEs: "Instant Savings de $1.50 en el paquete de 6 x 1 lb de Barilla (antes $8.52), termina el 29 de nov.",
       qty: "No limit shown", expires: "2026-11-29T23:59:00-05:00", verified: "2026-11-29"
     },
     {
       itemId: "flour", storeId: "sams", price: 2.38, was: 2.8,
       type: "member", dealType: "monthly",
       title: "Flour, 5 lb bag — $2.38 (Gold Medal 12 lb)",
+      titleEs: "Harina, bolsa de 5 lb — $2.38 (Gold Medal de 12 lb)",
       terms: "Instant Savings $1.00 off the Gold Medal 12 lb bag (was $6.72), ends Nov 29.",
+      termsEs: "Instant Savings de $1.00 en la bolsa de 12 lb de Gold Medal (antes $6.72), termina el 29 de nov.",
       qty: "No limit shown", expires: "2026-11-29T23:59:00-05:00", verified: "2026-11-29"
     },
     {
       itemId: "blackbeans", storeId: "costco", price: 1.31, was: 1.62,
       type: "member", dealType: "monthly",
       title: "Canned black beans, 15 oz — $1.31 (S&W 8-pack)",
+      titleEs: "Frijoles negros enlatados, 15 oz — $1.31 (paquete de 8 de S&W)",
       terms: "Instant Savings $2.50 off the 8 x 15 oz pack (was $12.99), ends Dec 6.",
+      termsEs: "Instant Savings de $2.50 en el paquete de 8 x 15 oz (antes $12.99), termina el 6 de dic.",
       qty: "No limit shown", expires: "2026-12-06T23:59:00-05:00", verified: "2026-11-29"
     },
     {
       itemId: "shrimp", storeId: "kroger", price: 7.99, was: 8.99,
       type: "shelf", dealType: "weekly",
       title: "Shrimp, raw P&D — $7.99/lb (was $8.99)",
+      titleEs: "Camarones crudos P&D — $7.99/lb (antes $8.99)",
       terms: "Kroger P&D raw shrimp 31/40 on sale $15.98/2 lb (was $17.98) at E Broad Whitehall, through Dec 8.",
+      termsEs: "Camarones crudos P&D 31/40 de Kroger en oferta a $15.98/2 lb (antes $17.98) en E Broad Whitehall, hasta el 8 de dic.",
       qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-11-30"
     }
   ]

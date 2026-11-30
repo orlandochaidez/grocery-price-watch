@@ -14,13 +14,18 @@ const GPW_YOUNGSTOWN = {
     city: "Youngstown, OH",
     kicker: "YOUNGSTOWN, OHIO",
     updated: "2026-11-29",
-    updatedLabel: "All 7 stores checked — 62 of 64 items verified Nov 29, 2026; ALDI skipped (site won't switch stores), Sparkle ad only",
+    updatedLabel: "All 7 stores checked — 63 of 64 items verified Nov 30, 2026; ALDI now priced (shelf prices), Sparkle ad only",
+    updatedLabelEs: "Las 7 tiendas revisadas — 63 de 64 artículos verificados el 30 de nov. de 2026; ALDI ya tiene precio (precios en tienda), solo el anuncio de Sparkle",
     // Giant Eagle ads run Thu–Wed, so the rollover is Wed 11:59pm ET.
     adRollover: "2026-12-02T23:59:00-05:00",
     adRolloverLabel: "⏰ DEAL CLOCK — GIANT EAGLE AD ENDS",
+    adRolloverLabelEs: "⏰ RELOJ DE OFERTAS — TERMINA EL ANUNCIO DE GIANT EAGLE",
     clockSub: "Giant Eagle's weekly ad turns over Wednesdays — new ad drops Thursday. Giant Eagle prices are live; the other 6 stores' checks are landing.",
+    clockSubEs: "El anuncio semanal de Giant Eagle cambia los miércoles — el nuevo anuncio sale el jueves. Los precios de Giant Eagle están en vivo; los datos de las otras 6 tiendas están llegando.",
     pricesSub: "Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 7 stores side by side; green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. <span class=\"tag tag-online\">ONLINE</span> means online-only — the shelf price may differ.",
-    tableNote: "Giant Eagle is 5220 Mahoning Ave, Austintown; Walmart #2063 is 6001 Mahoning Ave; Meijer is 5800 Mahoning Ave; Aldi is 5863 Mahoning Ave; Sparkle (Cornersburg) is 3623 S Meridian Rd, Youngstown — the Western Reserve Rd store closed March 2026; Sam's Club #6322 is 6361 South Ave, Boardman; Target is 417 Boardman Poland Rd. Giant Eagle prices are gianteagle.com pickup prices, verified Nov 29 — online prices can differ from in-store prices. The other 6 stores' checks are in progress. Sparkle has no online prices — its weekly ad (Nov 27–Dec 2) is the source for its 6 prices, all timed deals ending Dec 2. ALDI's site wouldn't switch to the Austintown store without sign-in, so ALDI has no Youngstown prices (same as Columbus). Meijer rotisserie was out of stock at 7:30 PM Nov 29. Target Boardman #1463 checked Nov 29 (pickup); its bananas are sold per each with no per-lb price, and its salad kit is a Power Kit, not the Chopped kit — both left unpriced there."
+    pricesSubEs: "La vista de anuncio muestra cada artículo como un anuncio semanal — foto, precio más barato en grande, toca cualquier tarjeta para comparar todas las tiendas. La vista de tabla tiene las 7 tiendas lado a lado; verde = precio verificado más barato de ese artículo. Los precios se comparan por precio unitario ($/lb, $/oz, $/huevo) con un solo tamaño fijo por artículo. <span class=\"tag tag-clip\">CUPÓN</span> significa que primero hay que recortar un cupón. <span class=\"tag tag-online\">EN LÍNEA</span> significa solo en línea — el precio en tienda puede ser diferente.",
+    tableNote: "Giant Eagle is 5220 Mahoning Ave, Austintown; Walmart #2063 is 6001 Mahoning Ave; Meijer is 5800 Mahoning Ave; Aldi is 5863 Mahoning Ave; Sparkle (Cornersburg) is 3623 S Meridian Rd, Youngstown — the Western Reserve Rd store closed March 2026; Sam's Club #6322 is 6361 South Ave, Boardman; Target is 417 Boardman Poland Rd. Giant Eagle prices are gianteagle.com pickup prices, verified Nov 29 — online prices can differ from in-store prices. The other 6 stores' checks are in progress. Sparkle has no online prices — its weekly ad (Nov 27–Dec 2) is the source for its 6 prices, all timed deals ending Dec 2. ALDI is now priced (52 items, Nov 30). Meijer rotisserie was out of stock at 7:30 PM Nov 29. Target Boardman #1463 checked Nov 29 (pickup); its bananas are sold per each with no per-lb price, and its salad kit is a Power Kit, not the Chopped kit — both left unpriced there.",
+    tableNoteEs: "Giant Eagle está en 5220 Mahoning Ave, Austintown; Walmart #2063 en 6001 Mahoning Ave; Meijer en 5800 Mahoning Ave; Aldi en 5863 Mahoning Ave; Sparkle (Cornersburg) en 3623 S Meridian Rd, Youngstown — la tienda de Western Reserve Rd cerró en marzo de 2026; Sam's Club #6322 en 6361 South Ave, Boardman; Target en 417 Boardman Poland Rd. Los precios de Giant Eagle son precios de recogida de gianteagle.com, verificados el 29 de nov. — los precios en línea pueden diferir de los precios en tienda. Las revisiones de las otras 6 tiendas están en curso. Sparkle no tiene precios en línea — su anuncio semanal (27 de nov.–2 de dic.) es la fuente de sus 6 precios, todas ofertas por tiempo limitado que terminan el 2 de dic. ALDI ya tiene precio (52 artículos, 30 de nov.). El pollo rostizado de Meijer estaba agotado a las 7:30 p. m. del 29 de nov. Target Boardman #1463 se revisó el 29 de nov. (recogida); sus plátanos se venden por pieza sin precio por libra, y su kit de ensalada es un Power Kit, no el Chopped Kit — ambos quedaron sin precio ahí.",
   },
 
   stores: [
@@ -181,42 +186,54 @@ const GPW_YOUNGSTOWN = {
       itemId: "eggs12", storeId: "sparkle", price: 0.99, was: null,
       type: "shelf", dealType: "weekly",
       title: "Eggs, 12 ct — 99¢ (limit 6)",
+      titleEs: "Huevos, 12 uds. — 99¢ (límite de 6)",
       terms: "Sparkle weekly ad, Nov 27–Dec 2. Hillandale Farms Large Eggs, 1 dozen. Limit 6.",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Huevos grandes Hillandale Farms, 1 docena. Límite de 6.",
       qty: "Limit 6", expires: "2026-12-02T23:59:00-05:00", verified: "2026-11-29"
     },
     {
       itemId: "bananas", storeId: "sparkle", price: 0.49, was: null,
       type: "shelf", dealType: "weekly",
       title: "Bananas — 49¢/lb",
+      titleEs: "Plátanos — 49¢/lb",
       terms: "Sparkle weekly ad, Nov 27–Dec 2. Fresh Bananas, per lb.",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Plátanos frescos, por libra.",
       qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-11-29"
     },
     {
       itemId: "thighs", storeId: "sparkle", price: 1.29, was: null,
       type: "shelf", dealType: "weekly",
       title: "Chicken drumsticks / thighs — $1.29/lb",
+      titleEs: "Piernitas / muslos de pollo — $1.29/lb",
       terms: "Sparkle weekly ad, Nov 27–Dec 2. Chicken Drumsticks Or Thighs, Family Pack, per lb.",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Piernitas o muslos de pollo, paquete familiar, por libra.",
       qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-11-29"
     },
     {
       itemId: "frozenpizza", storeId: "sparkle", price: 4.99, was: null,
       type: "shelf", dealType: "weekly",
       title: "DiGiorno pizza — $4.99",
+      titleEs: "Pizza DiGiorno — $4.99",
       terms: "Sparkle weekly ad, Nov 27–Dec 2. DiGiorno Pizza, assorted, 14.1-29.3 oz.",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Pizza DiGiorno, surtida, 14.1–29.3 oz.",
       qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-11-29"
     },
     {
       itemId: "buns", storeId: "sparkle", price: 1.99, was: null,
       type: "shelf", dealType: "weekly",
       title: "Hamburger buns, 8 ct — $1.99",
+      titleEs: "Panes para hamburguesa, 8 uds. — $1.99",
       terms: "Sparkle weekly ad, Nov 27–Dec 2. Hamburger Rolls or Hot Dog Buns, 8 ct.",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Panes para hamburguesa o hot dog, 8 uds.",
       qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-11-29"
     },
     {
       itemId: "slicedcheese", storeId: "sparkle", price: 3.79, was: null,
       type: "shelf", dealType: "weekly",
       title: "Sargento sliced cheese — $3.79",
+      titleEs: "Queso Sargento en rebanadas — $3.79",
       terms: "Sparkle weekly ad, Nov 27–Dec 2. Sargento Sliced Cheese, 6-8 oz.",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Queso Sargento en rebanadas, 6–8 oz.",
       qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-11-29"
     }
   ]

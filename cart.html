@@ -10,12 +10,13 @@
 <body>
 
 <header class="cart-page-head">
-  <a class="cart-back" href="index.html">&lsaquo; Back to prices</a>
-  <h1>🛒 Your Cart</h1>
+  <a class="cart-back" id="cart-back" href="index.html">&lsaquo; Back to prices</a>
+  <h1 id="cart-page-h1">🛒 Your Cart</h1>
   <div class="city-toggle">
     <button id="city-bakersfield" class="view-btn on">Bakersfield</button>
     <button id="city-columbus" class="view-btn">Columbus (Easton)</button>
     <button id="city-youngstown" class="view-btn">Youngstown</button>
+    <button class="view-btn" id="lang-toggle" type="button">Español</button>
   </div>
   <p class="updated" id="updated-label"></p>
 </header>
@@ -24,7 +25,7 @@
   <div id="cart-page-lines"></div>
   <div id="cart-page-totals"></div>
   <section id="saved-section" hidden>
-    <h2>Saved for later</h2>
+    <h2 id="saved-h">Saved for later</h2>
     <div id="saved-lines"></div>
   </section>
   <p class="cart-note" id="cart-page-note"></p>
@@ -32,15 +33,16 @@
 
 <div class="cart-sticky-bar" id="cart-sticky-bar" hidden>
   <div class="cart-sticky-inner">
-    <div class="cart-sticky-total"><span>Estimated total</span><strong id="cart-sticky-amount">$0.00</strong></div>
+    <div class="cart-sticky-total"><span id="cart-sticky-label">Estimated total</span><strong id="cart-sticky-amount">$0.00</strong></div>
     <button class="cart-checkout" id="cart-checkout" disabled>Checkout — coming soon</button>
-    <p class="cart-sticky-note">Checkout isn't live yet — this is the total so you know what you're walking into.</p>
+    <p class="cart-sticky-note" id="cart-sticky-note">Checkout isn't live yet — this is the total so you know what you're walking into.</p>
   </div>
 </div>
 
-<script src="data.js?v=13"></script>
-<script src="data-columbus.js?v=11"></script>
-<script src="data-youngstown.js?v=3"></script>
-<script src="cart.js?v=3"></script>
+<script src="data.js?v=15"></script>
+<script src="data-columbus.js?v=13"></script>
+<script src="data-youngstown.js?v=5"></script>
+<script src="i18n.js?v=1"></script>
+<script src="cart.js?v=4"></script>
 </body>
 </html>

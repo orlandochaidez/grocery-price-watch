@@ -13,14 +13,19 @@ const GPW_BAKERSFIELD = {
     city: "Bakersfield, CA",
     kicker: "BAKERSFIELD, CALIFORNIA",
     updated: "2026-11-29",
-    updatedLabel: "Prices last checked Nov 28–29, 2026 — all 64 items have a verified price; Foods Co added Nov 29 (9 meat & seafood prices)",
+    updatedLabel: "Prices last checked Nov 28–30, 2026 — all 64 items have a verified price; Foods Co added Nov 29 (9 meat & seafood prices), Aldi shelf prices added Nov 30",
+    updatedLabelEs: "Precios verificados por última vez del 28 al 30 de nov. de 2026 — los 64 artículos tienen precio verificado; Foods Co se añadió el 29 de nov. (9 precios de carne y mariscos), precios de Aldi en tienda añadidos el 30 de nov.",
     // Albertsons/Vons current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad).
     // Ads run Wed–Tue, so the rollover is Tue 11:59pm.
     adRollover: "2026-12-01T23:59:00-08:00",
     adRolloverLabel: "⏰ DEAL CLOCK — ALBERTSONS / VONS AD ENDS",
+    adRolloverLabelEs: "⏰ RELOJ DE OFERTAS — TERMINA EL ANUNCIO DE ALBERTSONS / VONS",
     clockSub: "Current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad). New ad drops Wednesday. Prices in your cart can go UP Tuesday at midnight — check out before then.",
+    clockSubEs: "Anuncio actual: 27 de nov. – 1 de dic. de 2026 (anuncio corto de Black Friday). El nuevo anuncio sale el miércoles. Los precios en tu carrito pueden SUBIR el martes a medianoche — paga antes de eso.",
     pricesSub: "Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 11 stores side by side; green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. <span class=\"tag tag-online\">ONLINE</span> means online-only — the shelf price may differ.",
-    tableNote: "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. Target is the NW store, 9100 Rosedale Hwy. Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'. WinCo has no shelf prices online and no weekly ad — it shows here only for its timed specials and digital coupons (food deals only). Foods Co is 1801 White Ln (Kroger's Food 4 Less banner); its prices are from the Kroger site with the Foods Co store set."
+    pricesSubEs: "La vista de anuncio muestra cada artículo como un anuncio semanal — foto, precio más barato en grande, toca cualquier tarjeta para comparar todas las tiendas. La vista de tabla tiene las 11 tiendas lado a lado; verde = precio verificado más barato de ese artículo. Los precios se comparan por precio unitario ($/lb, $/oz, $/huevo) con un solo tamaño fijo por artículo. <span class=\"tag tag-clip\">CUPÓN</span> significa que primero hay que recortar un cupón. <span class=\"tag tag-online\">EN LÍNEA</span> significa solo en línea — el precio en tienda puede ser diferente.",
+    tableNote: "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. Target is the NW store, 9100 Rosedale Hwy. Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'. WinCo has no shelf prices online and no weekly ad — it shows here only for its timed specials and digital coupons (food deals only). Foods Co is 1801 White Ln (Kroger's Food 4 Less banner); its prices are from the Kroger site with the Foods Co store set.",
+    tableNoteEs: "Los precios de Albertsons son de 1520 Brundage Ln; los artículos que Brundage no tenía se completaron con Rosedale Hwy #377 (29 de nov.) y están marcados. Target es la tienda del noroeste, 9100 Rosedale Hwy. Grocery Outlet dice que sus precios en línea no tienen recargo, pero los datos pueden ir atrasados respecto a la tienda. Los precios de Costco son de costco.com en línea y pueden diferir de la tienda — los básicos que Costco no vende en línea (huevos, leche en galón, carne molida, tocino, pan) aún no tienen precio de Costco. Los precios de FoodMaxx son de shop.foodmaxx.com, una tienda con tecnología de Instacart que dice 'Sin recargos'. WinCo no tiene precios en línea ni anuncio semanal — aparece aquí solo por sus especiales por tiempo limitado y cupones digitales (solo ofertas de comida). Foods Co está en 1801 White Ln (marca Food 4 Less de Kroger); sus precios son del sitio de Kroger con la tienda Foods Co seleccionada.",
   },
 
   stores: [
@@ -42,78 +47,78 @@ const GPW_BAKERSFIELD = {
   // unitLabel is what the unit price reads as ($/egg, $/oz, $/lb...).
   items: [
     // ---- His 13 staples (17 rows) ----
-    { id: "eggs12",    name: "Eggs, 12 ct", img: "https://i5.walmartimages.com/seo/Great-Value-Cage-Free-Large-White-Eggs-12-Count_22b4f531-750e-41ed-9057-079dc022c618.62b239344db5102e607637e1048a53b9.jpeg",            cat: "Staples", size: "12 ct",        unit: 12,   unitLabel: "egg",  staple: true },
-    { id: "eggs18",    name: "Eggs, 18 ct", img: "https://i5.walmartimages.com/seo/Great-Value-Cage-Free-Grade-AA-Extra-Large-White-Eggs-18-Count_7df77bdd-5c32-48bb-8200-3f5dcd984be1.089fd70290fe2f4362fc814f7078361a.jpeg",            cat: "Staples", size: "18 ct",        unit: 18,   unitLabel: "egg",  staple: true },
-    { id: "milkhalf",  name: "Milk, whole, half gal", img: "https://i5.walmartimages.com/seo/Great-Value-Milk-Whole-Vitamin-D-Half-Gallon-Plastic-Jug-64oz_52ec45c4-586d-42c0-a42c-93218631e277.ec8d19bdf634f97445cbf455eac874a8.jpeg",  cat: "Staples", size: "1/2 gal",      unit: 0.5,  unitLabel: "gal",  staple: true },
-    { id: "musclemilk", img: "https://i5.walmartimages.com/seo/Muscle-Milk-26g-High-Protein-Shake-Chocolate-Ultra-Filtered-Milk-11-fl-oz-4-pack_b6774722-8734-4273-8933-c3e84a637ec9.c4314c155db5b3f8cc809d96d9860d13.jpeg", name: "Muscle Milk, choc, 4-pack", aka: "protein shake", cat: "Staples", size: "4-pack",     unit: 1,    unitLabel: "pack", staple: true },
-    { id: "coke",      name: "Coca-Cola, 6-pack bottles", aka: "coke soda", img: "https://i5.walmartimages.com/seo/Coca-Cola-Classic-Soda-Pop-16-9-fl-oz-Bottles-6-Pack_00967164-5a41-45c3-a080-e41ca291c90d.49bad260c30c134dad611d4694c9354e.jpeg", cat: "Staples", size: "6 × 16.9 oz", unit: 6,  unitLabel: "bottle", staple: true },
-    { id: "broccoli",  name: "Broccoli florets, precut", img: "https://i5.walmartimages.com/seo/Marketside-Fresh-Broccoli-Florets-32-oz_eedb3828-e05e-495f-b4e3-df3b23914be8.bdf3ccde776c1463361eca4bba562b0f.jpeg", cat: "Staples", size: "12 oz",     unit: 12,   unitLabel: "oz",   staple: true },
-    { id: "benjerrys", name: "Ben & Jerry's, Half Baked pint", aka: "ice cream", img: "https://i5.walmartimages.com/seo/Ben-Jerry-s-Half-Baked-Chocolate-Vanilla-Ice-Cream-Kosher-Milk-Cage-Free-Eggs-1-Pint_8f1befa1-06d1-4793-afea-88f59d185cc4.138269fc826c34cba8291a8382229559.jpeg", cat: "Staples", size: "1 pint", unit: 1, unitLabel: "pint", staple: true },
-    { id: "uncrust4",  name: "Uncrustables, strawberry, 4-pack", aka: "pb&j sandwich", img: "https://i5.walmartimages.com/seo/Smucker-s-Uncrustables-Peanut-Butter-Strawberry-Jam-Sandwiches-4-Count-2-Oz-Each-Frozen_165a2117-fb4f-4409-b880-464f2a6b8a45.8138b3fd2f9f95330b5d719cc2065330.jpeg", cat: "Staples", size: "4-pack", unit: 1, unitLabel: "pack", staple: true },
-    { id: "uncrust8",  name: "Uncrustables, protein strawberry, 8-pack", aka: "pb&j sandwich", img: "https://i5.walmartimages.com/seo/Smucker-s-Uncrustables-Bright-Eyed-Berry-Morning-Protein-Snacks-Peanut-Butter-Strawberry-Jam-Sandwiches-Wheat-Bread-8-Count-2-8-oz-Frozen_77fe4b2b-fef7-4ac0-8f4f-054561f2f47e.ef05343b52281b3bf69b2b4bf9b51a7f.jpeg", cat: "Staples", size: "8-pack", unit: 1, unitLabel: "pack", staple: true },
-    { id: "oil",       name: "Cooking oil, vegetable, 48 oz", img: "https://i5.walmartimages.com/seo/Great-Value-Vegetable-Oil-48-fl-oz_442d7376-6c1e-437a-b7ff-9a6b7b25210f.08fc3c061a0b9ee2c379f122c98484c5.jpeg", cat: "Staples", size: "48 oz", unit: 48,  unitLabel: "oz",   staple: true },
-    { id: "bustelo",   name: "Cafe Bustelo brick", aka: "coffee", img: "https://i5.walmartimages.com/seo/Cafe-Bustelo-Espresso-Style-Dark-Roast-Ground-Coffee-Vacuum-Packed-10-oz-Brick_4c3fb1f7-6418-4a7f-a5d1-fe1f4f4731b0.eba0f86bcfee48952cc30ca52f971e30.jpeg",     cat: "Staples", size: "10 oz",        unit: 10,   unitLabel: "oz",   staple: true },
-    { id: "cheddar",   name: "Shredded cheddar, 8 oz", img: "https://i5.walmartimages.com/seo/Great-Value-Finely-Shredded-Sharp-Cheddar-Cheese-8-oz_3f490f17-2f67-4e06-9080-4d1c1aa9312e.783aa9b49dcdb9e518be4f97f7a4f158.jpeg", cat: "Staples", size: "8 oz",         unit: 8,    unitLabel: "oz",   staple: true },
-    { id: "tortflour", name: "Tortillas, flour", img: "https://i5.walmartimages.com/seo/Mission-Super-Soft-Flour-Tortillas-Soft-Taco-Size-10-Count_059d072a-c60d-493e-9a5c-9175c2849cba.783f703a9193e81b7efe8980cb332508.jpeg",       cat: "Staples", size: "per tortilla", unit: 1,   unitLabel: "tortilla", staple: true },
-    { id: "tortcorn",  name: "Tortillas, corn", img: "https://i5.walmartimages.com/seo/Mission-Super-Soft-White-Corn-Tortillas-30-Count_36fadb9c-982d-4bbf-b8e1-a5dbaa61a790.a69c2e88aa9e1bd4258e5de746d58948.jpeg",        cat: "Staples", size: "per tortilla", unit: 1,   unitLabel: "tortilla", staple: true },
-    { id: "doritos",   name: "Doritos, party size", aka: "chips", img: "https://i5.walmartimages.com/seo/Doritos-Nacho-Cheese-Tortilla-Snack-Chips-Party-Size-14-5-Ounce-Bag_e5f41929-fd15-43ec-bf70-fe0b4a554257.910461210dd12b19bad6d943cb5a8fac.jpeg",    cat: "Staples", size: "14.5 oz",      unit: 14.5, unitLabel: "oz",   staple: true },
-    { id: "funyuns",   name: "Funyuns, party size", img: "https://i5.walmartimages.com/seo/Funyuns-Onion-Flavored-Rings-Original-Snacks-Party-Size-8-25-oz-Bag_c74bacae-304f-4b7f-bcd7-3a4b7638d952.558ffdb346212f946f028db96af2c6a1.jpeg",    cat: "Staples", size: "8.25 oz",      unit: 8.25, unitLabel: "oz",   staple: true },
+    { id: "eggs12",    name: "Eggs, 12 ct", es: "Huevos, 12 uds.", akaEs: "huevos", img: "https://i5.walmartimages.com/seo/Great-Value-Cage-Free-Large-White-Eggs-12-Count_22b4f531-750e-41ed-9057-079dc022c618.62b239344db5102e607637e1048a53b9.jpeg",            cat: "Staples", size: "12 ct",        unit: 12,   unitLabel: "egg",  staple: true },
+    { id: "eggs18",    name: "Eggs, 18 ct", es: "Huevos, 18 uds.", akaEs: "huevos", img: "https://i5.walmartimages.com/seo/Great-Value-Cage-Free-Grade-AA-Extra-Large-White-Eggs-18-Count_7df77bdd-5c32-48bb-8200-3f5dcd984be1.089fd70290fe2f4362fc814f7078361a.jpeg",            cat: "Staples", size: "18 ct",        unit: 18,   unitLabel: "egg",  staple: true },
+    { id: "milkhalf",  name: "Milk, whole, half gal", es: "Leche entera, medio galón", akaEs: "leche", img: "https://i5.walmartimages.com/seo/Great-Value-Milk-Whole-Vitamin-D-Half-Gallon-Plastic-Jug-64oz_52ec45c4-586d-42c0-a42c-93218631e277.ec8d19bdf634f97445cbf455eac874a8.jpeg",  cat: "Staples", size: "1/2 gal",      unit: 0.5,  unitLabel: "gal",  staple: true },
+    { id: "musclemilk", img: "https://i5.walmartimages.com/seo/Muscle-Milk-26g-High-Protein-Shake-Chocolate-Ultra-Filtered-Milk-11-fl-oz-4-pack_b6774722-8734-4273-8933-c3e84a637ec9.c4314c155db5b3f8cc809d96d9860d13.jpeg", name: "Muscle Milk, choc, 4-pack", es: "Muscle Milk, choc, paquete de 4", aka: "protein shake", akaEs: "batido proteína", cat: "Staples", size: "4-pack",     unit: 1,    unitLabel: "pack", staple: true },
+    { id: "coke",      name: "Coca-Cola, 6-pack bottles", es: "Coca-Cola, paquete de 6 botellas", aka: "coke soda", akaEs: "coca cola refresco", img: "https://i5.walmartimages.com/seo/Coca-Cola-Classic-Soda-Pop-16-9-fl-oz-Bottles-6-Pack_00967164-5a41-45c3-a080-e41ca291c90d.49bad260c30c134dad611d4694c9354e.jpeg", cat: "Staples", size: "6 × 16.9 oz", unit: 6,  unitLabel: "bottle", staple: true },
+    { id: "broccoli",  name: "Broccoli florets, precut", es: "Brócoli en floretes, precortado", akaEs: "brócoli", img: "https://i5.walmartimages.com/seo/Marketside-Fresh-Broccoli-Florets-32-oz_eedb3828-e05e-495f-b4e3-df3b23914be8.bdf3ccde776c1463361eca4bba562b0f.jpeg", cat: "Staples", size: "12 oz",     unit: 12,   unitLabel: "oz",   staple: true },
+    { id: "benjerrys", name: "Ben & Jerry's, Half Baked pint", es: "Ben & Jerry's, Half Baked, pinta", aka: "ice cream", akaEs: "helado", img: "https://i5.walmartimages.com/seo/Ben-Jerry-s-Half-Baked-Chocolate-Vanilla-Ice-Cream-Kosher-Milk-Cage-Free-Eggs-1-Pint_8f1befa1-06d1-4793-afea-88f59d185cc4.138269fc826c34cba8291a8382229559.jpeg", cat: "Staples", size: "1 pint", unit: 1, unitLabel: "pint", staple: true },
+    { id: "uncrust4",  name: "Uncrustables, strawberry, 4-pack", es: "Uncrustables, fresa, paquete de 4", aka: "pb&j sandwich", akaEs: "sándwich pb&j", img: "https://i5.walmartimages.com/seo/Smucker-s-Uncrustables-Peanut-Butter-Strawberry-Jam-Sandwiches-4-Count-2-Oz-Each-Frozen_165a2117-fb4f-4409-b880-464f2a6b8a45.8138b3fd2f9f95330b5d719cc2065330.jpeg", cat: "Staples", size: "4-pack", unit: 1, unitLabel: "pack", staple: true },
+    { id: "uncrust8",  name: "Uncrustables, protein strawberry, 8-pack", es: "Uncrustables, fresa con proteína, paquete de 8", aka: "pb&j sandwich", akaEs: "sándwich pb&j", img: "https://i5.walmartimages.com/seo/Smucker-s-Uncrustables-Bright-Eyed-Berry-Morning-Protein-Snacks-Peanut-Butter-Strawberry-Jam-Sandwiches-Wheat-Bread-8-Count-2-8-oz-Frozen_77fe4b2b-fef7-4ac0-8f4f-054561f2f47e.ef05343b52281b3bf69b2b4bf9b51a7f.jpeg", cat: "Staples", size: "8-pack", unit: 1, unitLabel: "pack", staple: true },
+    { id: "oil",       name: "Cooking oil, vegetable, 48 oz", es: "Aceite vegetal para cocinar, 48 oz", akaEs: "aceite", img: "https://i5.walmartimages.com/seo/Great-Value-Vegetable-Oil-48-fl-oz_442d7376-6c1e-437a-b7ff-9a6b7b25210f.08fc3c061a0b9ee2c379f122c98484c5.jpeg", cat: "Staples", size: "48 oz", unit: 48,  unitLabel: "oz",   staple: true },
+    { id: "bustelo",   name: "Cafe Bustelo brick", es: "Café Bustelo, ladrillo", aka: "coffee", akaEs: "café", img: "https://i5.walmartimages.com/seo/Cafe-Bustelo-Espresso-Style-Dark-Roast-Ground-Coffee-Vacuum-Packed-10-oz-Brick_4c3fb1f7-6418-4a7f-a5d1-fe1f4f4731b0.eba0f86bcfee48952cc30ca52f971e30.jpeg",     cat: "Staples", size: "10 oz",        unit: 10,   unitLabel: "oz",   staple: true },
+    { id: "cheddar",   name: "Shredded cheddar, 8 oz", es: "Queso cheddar rallado, 8 oz", akaEs: "queso cheddar", img: "https://i5.walmartimages.com/seo/Great-Value-Finely-Shredded-Sharp-Cheddar-Cheese-8-oz_3f490f17-2f67-4e06-9080-4d1c1aa9312e.783aa9b49dcdb9e518be4f97f7a4f158.jpeg", cat: "Staples", size: "8 oz",         unit: 8,    unitLabel: "oz",   staple: true },
+    { id: "tortflour", name: "Tortillas, flour", es: "Tortillas de harina", akaEs: "tortillas harina", img: "https://i5.walmartimages.com/seo/Mission-Super-Soft-Flour-Tortillas-Soft-Taco-Size-10-Count_059d072a-c60d-493e-9a5c-9175c2849cba.783f703a9193e81b7efe8980cb332508.jpeg",       cat: "Staples", size: "per tortilla", unit: 1,   unitLabel: "tortilla", staple: true },
+    { id: "tortcorn",  name: "Tortillas, corn", es: "Tortillas de maíz", akaEs: "tortillas maíz", img: "https://i5.walmartimages.com/seo/Mission-Super-Soft-White-Corn-Tortillas-30-Count_36fadb9c-982d-4bbf-b8e1-a5dbaa61a790.a69c2e88aa9e1bd4258e5de746d58948.jpeg",        cat: "Staples", size: "per tortilla", unit: 1,   unitLabel: "tortilla", staple: true },
+    { id: "doritos",   name: "Doritos, party size", es: "Doritos, tamaño fiesta", aka: "chips", akaEs: "papitas chips", img: "https://i5.walmartimages.com/seo/Doritos-Nacho-Cheese-Tortilla-Snack-Chips-Party-Size-14-5-Ounce-Bag_e5f41929-fd15-43ec-bf70-fe0b4a554257.910461210dd12b19bad6d943cb5a8fac.jpeg",    cat: "Staples", size: "14.5 oz",      unit: 14.5, unitLabel: "oz",   staple: true },
+    { id: "funyuns",   name: "Funyuns, party size", es: "Funyuns, tamaño fiesta", akaEs: "papitas chips", img: "https://i5.walmartimages.com/seo/Funyuns-Onion-Flavored-Rings-Original-Snacks-Party-Size-8-25-oz-Bag_c74bacae-304f-4b7f-bcd7-3a4b7638d952.558ffdb346212f946f028db96af2c6a1.jpeg",    cat: "Staples", size: "8.25 oz",      unit: 8.25, unitLabel: "oz",   staple: true },
     // ---- Produce ----
-    { id: "bananas",   name: "Bananas", img: "https://i5.walmartimages.com/seo/Fresh-Banana-Each_5939a6fa-a0d6-431c-88c6-b4f21608e4be.f7cd0cc487761d74c69b7731493c1581.jpeg",                cat: "Produce", size: "per lb",  unit: 1, unitLabel: "lb" },
-    { id: "tomatoes",  name: "Tomatoes", img: "https://i5.walmartimages.com/seo/Fresh-Roma-Tomato-Each_ecef8a3e-ab96-445e-a16a-d639b40eb5fb.93fcc627f542f02488e5ee9d8e26f152.jpeg",               cat: "Produce", size: "per lb",  unit: 1, unitLabel: "lb" },
-    { id: "onions",    name: "Yellow onions", img: "https://i5.walmartimages.com/seo/Fresh-Whole-Yellow-Onion-Each_980c6780-7179-491e-978f-8101cdda6760.60f5a7e656c6aea9d94f732ca795dddf.jpeg",          cat: "Produce", size: "per lb",  unit: 1, unitLabel: "lb" },
-    { id: "potatoes",  name: "Russet potatoes", img: "https://i5.walmartimages.com/seo/Fresh-Whole-Russet-Potatoes-5lb-bag_39e383c7-abe5-42fa-9078-5d6d0bb5c0d4.8fc19a526bf85bd640d369c4c85a2bf2.jpeg",        cat: "Produce", size: "per lb",  unit: 1, unitLabel: "lb" },
-    { id: "lettuce",   name: "Iceberg lettuce", img: "https://i5.walmartimages.com/seo/Marketside-Fresh-Shredded-Iceberg-Lettuce-8-oz-Bag-Fresh_5868cfab-7943-4911-8972-b3fb8e2c31b0.6d4417e2a83151e26c64556d92c6db1f.jpeg",        cat: "Produce", size: "1 head",  unit: 1, unitLabel: "head" },
-    { id: "carrots",   name: "Baby carrots", img: "https://i5.walmartimages.com/seo/Fresh-Produce-Baby-Peeled-Carrots-1lb-Bag_617f9288-f283-4bd4-9fc3-a7b94d7921dd.42e63e092f287d858a59ae2dde00917a.jpeg",           cat: "Produce", size: "1 lb bag", unit: 1, unitLabel: "bag" },
-    { id: "avocados",  name: "Avocados", img: "https://i5.walmartimages.com/seo/Fresh-Hass-Avocados-Each_af510d27-f416-4691-99fa-0943d730f8d2.8607ec56ce71993860620dc4c8ca9cd6.jpeg",               cat: "Produce", size: "each",    unit: 1, unitLabel: "each" },
-    { id: "peppers",   name: "Bell peppers", img: "https://i5.walmartimages.com/seo/Fresh-Color-Bell-Peppers-3-Count_0b51d605-f0eb-49d1-a834-6b93746d180c_3.4063b270d6248fae43f21774f6fe1cfa.jpeg",           cat: "Produce", size: "each",    unit: 1, unitLabel: "each" },
+    { id: "bananas",   name: "Bananas", es: "Plátanos", akaEs: "plátano banana", img: "https://i5.walmartimages.com/seo/Fresh-Banana-Each_5939a6fa-a0d6-431c-88c6-b4f21608e4be.f7cd0cc487761d74c69b7731493c1581.jpeg",                cat: "Produce", size: "per lb",  unit: 1, unitLabel: "lb" },
+    { id: "tomatoes",  name: "Tomatoes", es: "Tomates", akaEs: "tomate jitomate", img: "https://i5.walmartimages.com/seo/Fresh-Roma-Tomato-Each_ecef8a3e-ab96-445e-a16a-d639b40eb5fb.93fcc627f542f02488e5ee9d8e26f152.jpeg",               cat: "Produce", size: "per lb",  unit: 1, unitLabel: "lb" },
+    { id: "onions",    name: "Yellow onions", es: "Cebollas amarillas", akaEs: "cebolla", img: "https://i5.walmartimages.com/seo/Fresh-Whole-Yellow-Onion-Each_980c6780-7179-491e-978f-8101cdda6760.60f5a7e656c6aea9d94f732ca795dddf.jpeg",          cat: "Produce", size: "per lb",  unit: 1, unitLabel: "lb" },
+    { id: "potatoes",  name: "Russet potatoes", es: "Papas russet", akaEs: "papa patata", img: "https://i5.walmartimages.com/seo/Fresh-Whole-Russet-Potatoes-5lb-bag_39e383c7-abe5-42fa-9078-5d6d0bb5c0d4.8fc19a526bf85bd640d369c4c85a2bf2.jpeg",        cat: "Produce", size: "per lb",  unit: 1, unitLabel: "lb" },
+    { id: "lettuce",   name: "Iceberg lettuce", es: "Lechuga iceberg", akaEs: "lechuga", img: "https://i5.walmartimages.com/seo/Marketside-Fresh-Shredded-Iceberg-Lettuce-8-oz-Bag-Fresh_5868cfab-7943-4911-8972-b3fb8e2c31b0.6d4417e2a83151e26c64556d92c6db1f.jpeg",        cat: "Produce", size: "1 head",  unit: 1, unitLabel: "head" },
+    { id: "carrots",   name: "Baby carrots", es: "Zanahorias baby", akaEs: "zanahoria", img: "https://i5.walmartimages.com/seo/Fresh-Produce-Baby-Peeled-Carrots-1lb-Bag_617f9288-f283-4bd4-9fc3-a7b94d7921dd.42e63e092f287d858a59ae2dde00917a.jpeg",           cat: "Produce", size: "1 lb bag", unit: 1, unitLabel: "bag" },
+    { id: "avocados",  name: "Avocados", es: "Aguacates", akaEs: "aguacate", img: "https://i5.walmartimages.com/seo/Fresh-Hass-Avocados-Each_af510d27-f416-4691-99fa-0943d730f8d2.8607ec56ce71993860620dc4c8ca9cd6.jpeg",               cat: "Produce", size: "each",    unit: 1, unitLabel: "each" },
+    { id: "peppers",   name: "Bell peppers", es: "Pimientos morrones", akaEs: "pimiento morrón", img: "https://i5.walmartimages.com/seo/Fresh-Color-Bell-Peppers-3-Count_0b51d605-f0eb-49d1-a834-6b93746d180c_3.4063b270d6248fae43f21774f6fe1cfa.jpeg",           cat: "Produce", size: "each",    unit: 1, unitLabel: "each" },
     // ---- Meat ----
-    { id: "chicken",   name: "Chicken breast", img: "https://i5.walmartimages.com/seo/Freshness-Guaranteed-Boneless-Skinless-Chicken-Breasts-2-75-7-0-lb-Tray_4693e429-b926-4913-984c-dd29d4bdd586.780145c264e407b17e86cd4a7106731f.jpeg", cat: "Meat", size: "per lb",       unit: 1,    unitLabel: "lb",   staple: true },
-    { id: "groundbeef", name: "Ground beef, 80/20", img: "https://i5.walmartimages.com/seo/All-Natural-80-Lean-20-Fat-Ground-Beef-Chuck-1-lb-Tray_ff09eee7-7fbf-49e4-8aae-1be2b923e7de.9b1924047389d6cf9017076d1bd1954d.jpeg",    cat: "Meat", size: "per lb",   unit: 1, unitLabel: "lb" },
-    { id: "thighs",    name: "Chicken thighs / drumsticks", img: "https://i5.walmartimages.com/seo/Freshness-Guaranteed-Boneless-Skinless-Chicken-Thighs-2-75-4-0-lb-Tray_8d322aa9-8df3-4777-8ee4-7eab035867dc.8f0b38d12ee415368873227f44d30c6a.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "porkchops", name: "Pork chops", img: "https://i5.walmartimages.com/seo/Pork-Loin-Chops-Boneless-Family-Pack-6-count-1-56-2-93-lb-Tray_96a572f3-a9ec-49c6-be70-cd513643827e.f06cc40e67df34a31a804592da1286e8.png",             cat: "Meat", size: "per lb",   unit: 1, unitLabel: "lb" },
-    { id: "steak",     name: "NY strip steak", aka: "ny strip", img: "https://i5.walmartimages.com/seo/New-York-Strip-Steak-Choice-Angus-Beef-2-per-Tray-1-25-1-90-lb_a0dcc810-0864-4b47-8cd7-bef86060f050.e40c9f7a839db6011932d240df617101.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "bacon",     name: "Bacon", img: "https://i5.walmartimages.com/seo/Great-Value-Sliced-Hickory-Smoked-Original-Bacon-16-oz_bec0a7e1-33b8-474c-b763-3be98ae6b465.c1006c76ccc807894ab50a45c2618299.jpeg",                  cat: "Meat", size: "16 oz pack", unit: 1, unitLabel: "pack" },
-    { id: "turkey",    name: "Ground turkey", img: "https://i5.walmartimages.com/seo/JENNIE-O-Fresh-Lean-Ground-Turkey-Fresh-Meat-93-Lean-7-Fat-All-Natural-16-oz-Plastic-Tray_98193c97-d3b7-4d3e-bdf2-fa63160602ef.e0d7910cd86c1478489360e8f3403f61.jpeg",          cat: "Meat", size: "per lb",   unit: 1, unitLabel: "lb" },
-    { id: "ribeye",    name: "Ribeye steak", aka: "ribeye steak", img: "https://i5.walmartimages.com/seo/Thin-Ribeye-Steak-Choice-Angus-Beef-2-Per-Tray-0-43-1-68-lb_aa5726dc-6f85-434d-a716-9775dd56890a.d80fd414589640972ea180f6d459d4a4.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "sirloin",   name: "Sirloin steak", aka: "sirloin steak", img: "https://i5.walmartimages.com/seo/Sirloin-Tender-Steak-Choice-Angus-Beef-3-4-per-Tray-Fresh-0-6-1-62-lb_035ae12e-3e41-4fd5-9ee3-d13ab054e07f.005db02400a3f05a1afb676d859dff29.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "chuckroast", name: "Chuck roast", aka: "chuck roast", img: "https://i5.walmartimages.com/seo/Chuck-Roast-Choice-Angus-Beef-Tray-Fresh-2-00-2-65-lb_c228e3a1-347e-4229-beb8-daa7d22ce8f1.bb7e51cd2465e586d41dee20e35843b2.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "wings",     name: "Chicken wings", aka: "chicken wings", img: "https://i5.walmartimages.com/seo/Tyson-All-Natural-Fresh-Chicken-Wings-Family-Pack-4-25-5-3-lb-Tray_929bc873-36b5-4696-82a1-968dda21d95d.cb6be3347da6a918dd17c50898f8f198.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "wholechicken", name: "Whole chicken", aka: "whole chicken", img: "https://i5.walmartimages.com/seo/Tyson-All-Natural-Fresh-Premium-Young-Whole-Chicken-5-0-6-5-lb_748d8fa7-a559-4880-b168-8a752e5ac769.a59168826a86878fbd3d5e8f91dbd8e3.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "rotisserie", name: "Rotisserie chicken", aka: "rotisserie chicken", img: "https://i5.walmartimages.com/seo/Freshness-Guaranteed-Traditional-Rotisserie-Chicken-36-oz-Chilled_e4015e0c-430f-489e-b8d5-faaa9809b845.d940db1d035197283a23c2c9de141a75.jpeg", cat: "Meat", size: "1 chicken", unit: 1, unitLabel: "each" },
+    { id: "chicken",   name: "Chicken breast", es: "Pechuga de pollo", akaEs: "pollo pechuga", img: "https://i5.walmartimages.com/seo/Freshness-Guaranteed-Boneless-Skinless-Chicken-Breasts-2-75-7-0-lb-Tray_4693e429-b926-4913-984c-dd29d4bdd586.780145c264e407b17e86cd4a7106731f.jpeg", cat: "Meat", size: "per lb",       unit: 1,    unitLabel: "lb",   staple: true },
+    { id: "groundbeef", name: "Ground beef, 80/20", es: "Carne molida de res, 80/20", akaEs: "carne molida", img: "https://i5.walmartimages.com/seo/All-Natural-80-Lean-20-Fat-Ground-Beef-Chuck-1-lb-Tray_ff09eee7-7fbf-49e4-8aae-1be2b923e7de.9b1924047389d6cf9017076d1bd1954d.jpeg",    cat: "Meat", size: "per lb",   unit: 1, unitLabel: "lb" },
+    { id: "thighs",    name: "Chicken thighs / drumsticks", es: "Muslos de pollo / piernitas", akaEs: "pollo muslos", img: "https://i5.walmartimages.com/seo/Freshness-Guaranteed-Boneless-Skinless-Chicken-Thighs-2-75-4-0-lb-Tray_8d322aa9-8df3-4777-8ee4-7eab035867dc.8f0b38d12ee415368873227f44d30c6a.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "porkchops", name: "Pork chops", es: "Chuletas de puerco", akaEs: "chuleta puerco cerdo", img: "https://i5.walmartimages.com/seo/Pork-Loin-Chops-Boneless-Family-Pack-6-count-1-56-2-93-lb-Tray_96a572f3-a9ec-49c6-be70-cd513643827e.f06cc40e67df34a31a804592da1286e8.png",             cat: "Meat", size: "per lb",   unit: 1, unitLabel: "lb" },
+    { id: "steak",     name: "NY strip steak", es: "Bistec NY strip", aka: "ny strip", akaEs: "bistec res", img: "https://i5.walmartimages.com/seo/New-York-Strip-Steak-Choice-Angus-Beef-2-per-Tray-1-25-1-90-lb_a0dcc810-0864-4b47-8cd7-bef86060f050.e40c9f7a839db6011932d240df617101.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "bacon",     name: "Bacon", es: "Tocino", akaEs: "tocino", img: "https://i5.walmartimages.com/seo/Great-Value-Sliced-Hickory-Smoked-Original-Bacon-16-oz_bec0a7e1-33b8-474c-b763-3be98ae6b465.c1006c76ccc807894ab50a45c2618299.jpeg",                  cat: "Meat", size: "16 oz pack", unit: 1, unitLabel: "pack" },
+    { id: "turkey",    name: "Ground turkey", es: "Carne molida de pavo", akaEs: "pavo molida", img: "https://i5.walmartimages.com/seo/JENNIE-O-Fresh-Lean-Ground-Turkey-Fresh-Meat-93-Lean-7-Fat-All-Natural-16-oz-Plastic-Tray_98193c97-d3b7-4d3e-bdf2-fa63160602ef.e0d7910cd86c1478489360e8f3403f61.jpeg",          cat: "Meat", size: "per lb",   unit: 1, unitLabel: "lb" },
+    { id: "ribeye",    name: "Ribeye steak", es: "Bistec ribeye", aka: "ribeye steak", akaEs: "ribeye bistec", img: "https://i5.walmartimages.com/seo/Thin-Ribeye-Steak-Choice-Angus-Beef-2-Per-Tray-0-43-1-68-lb_aa5726dc-6f85-434d-a716-9775dd56890a.d80fd414589640972ea180f6d459d4a4.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "sirloin",   name: "Sirloin steak", es: "Bistec sirloin", aka: "sirloin steak", akaEs: "sirloin bistec", img: "https://i5.walmartimages.com/seo/Sirloin-Tender-Steak-Choice-Angus-Beef-3-4-per-Tray-Fresh-0-6-1-62-lb_035ae12e-3e41-4fd5-9ee3-d13ab054e07f.005db02400a3f05a1afb676d859dff29.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "chuckroast", name: "Chuck roast", es: "Carne para asar (chuck roast)", aka: "chuck roast", akaEs: "roast res", img: "https://i5.walmartimages.com/seo/Chuck-Roast-Choice-Angus-Beef-Tray-Fresh-2-00-2-65-lb_c228e3a1-347e-4229-beb8-daa7d22ce8f1.bb7e51cd2465e586d41dee20e35843b2.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "wings",     name: "Chicken wings", es: "Alitas de pollo", aka: "chicken wings", akaEs: "alitas pollo", img: "https://i5.walmartimages.com/seo/Tyson-All-Natural-Fresh-Chicken-Wings-Family-Pack-4-25-5-3-lb-Tray_929bc873-36b5-4696-82a1-968dda21d95d.cb6be3347da6a918dd17c50898f8f198.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "wholechicken", name: "Whole chicken", es: "Pollo entero", aka: "whole chicken", akaEs: "pollo entero", img: "https://i5.walmartimages.com/seo/Tyson-All-Natural-Fresh-Premium-Young-Whole-Chicken-5-0-6-5-lb_748d8fa7-a559-4880-b168-8a752e5ac769.a59168826a86878fbd3d5e8f91dbd8e3.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "rotisserie", name: "Rotisserie chicken", es: "Pollo rostizado", aka: "rotisserie chicken", akaEs: "pollo rostizado", img: "https://i5.walmartimages.com/seo/Freshness-Guaranteed-Traditional-Rotisserie-Chicken-36-oz-Chilled_e4015e0c-430f-489e-b8d5-faaa9809b845.d940db1d035197283a23c2c9de141a75.jpeg", cat: "Meat", size: "1 chicken", unit: 1, unitLabel: "each" },
     // ---- Dairy ----
-    { id: "milkgal",   name: "Milk, whole, gallon", img: "https://i5.walmartimages.com/seo/Great-Value-Whole-Vitamin-D-Milk-Gallon-Plastic-Jug-128-Fl-Oz_6a7b09b4-f51d-4bea-a01c-85767f1b481a.86876244397d83ce6cdedb030abe6e4a.jpeg",    cat: "Dairy", size: "1 gal",    unit: 1, unitLabel: "gal" },
-    { id: "butter",    name: "Butter", img: "https://i5.walmartimages.com/seo/Great-Value-Sweet-Cream-Salted-Butter-4-Sticks-16-oz-Box-Refrigerated_68307cac-ab72-4da6-aef6-b9cfac319719.595c792b1838cf0751d7d1a462457b12.jpeg",                 cat: "Dairy", size: "1 lb (4 sticks)", unit: 1, unitLabel: "pack" },
-    { id: "slicedcheese", name: "Sliced cheese", img: "https://i5.walmartimages.com/seo/Sargento-Natural-American-Sliced-Natural-Cheese-12-Slices_8ef96e19-4101-4b6b-9d57-252a506af496.e3bb37c2b3ab4990bff629ded4ef4bf6.jpeg",       cat: "Dairy", size: "8 oz pack", unit: 8, unitLabel: "oz" },
+    { id: "milkgal",   name: "Milk, whole, gallon", es: "Leche entera, galón", akaEs: "leche", img: "https://i5.walmartimages.com/seo/Great-Value-Whole-Vitamin-D-Milk-Gallon-Plastic-Jug-128-Fl-Oz_6a7b09b4-f51d-4bea-a01c-85767f1b481a.86876244397d83ce6cdedb030abe6e4a.jpeg",    cat: "Dairy", size: "1 gal",    unit: 1, unitLabel: "gal" },
+    { id: "butter",    name: "Butter", es: "Mantequilla", akaEs: "mantequilla", img: "https://i5.walmartimages.com/seo/Great-Value-Sweet-Cream-Salted-Butter-4-Sticks-16-oz-Box-Refrigerated_68307cac-ab72-4da6-aef6-b9cfac319719.595c792b1838cf0751d7d1a462457b12.jpeg",                 cat: "Dairy", size: "1 lb (4 sticks)", unit: 1, unitLabel: "pack" },
+    { id: "slicedcheese", name: "Sliced cheese", es: "Queso en rebanadas", akaEs: "queso rebanadas", img: "https://i5.walmartimages.com/seo/Sargento-Natural-American-Sliced-Natural-Cheese-12-Slices_8ef96e19-4101-4b6b-9d57-252a506af496.e3bb37c2b3ab4990bff629ded4ef4bf6.jpeg",       cat: "Dairy", size: "8 oz pack", unit: 8, unitLabel: "oz" },
     // ---- Bread ----
-    { id: "whitebread", name: "White bread loaf", img: "https://i5.walmartimages.com/seo/Bimbo-Soft-White-Bread-20-oz_bdfb6670-6ff3-4adb-9c86-747e464fb555.31e60d7c13780c59619127ce3fafa8d1.jpeg",       cat: "Bread", size: "1 loaf",  unit: 1, unitLabel: "loaf" },
-    { id: "buns",      name: "Hamburger buns", img: "https://i5.walmartimages.com/seo/Wonder-Bread-Classic-Extra-Soft-White-Bread-Hamburger-Buns-15-oz-8-Ct-Shelf-Stable_9760e738-13b8-4717-becd-64d788fc59a7.b1af8055414b554cbf7b0735b9372882.jpeg",         cat: "Bread", size: "8 ct pack", unit: 1, unitLabel: "pack" },
+    { id: "whitebread", name: "White bread loaf", es: "Pan blanco (barra)", akaEs: "pan blanco", img: "https://i5.walmartimages.com/seo/Bimbo-Soft-White-Bread-20-oz_bdfb6670-6ff3-4adb-9c86-747e464fb555.31e60d7c13780c59619127ce3fafa8d1.jpeg",       cat: "Bread", size: "1 loaf",  unit: 1, unitLabel: "loaf" },
+    { id: "buns",      name: "Hamburger buns", es: "Panes para hamburguesa", akaEs: "pan hamburguesa", img: "https://i5.walmartimages.com/seo/Wonder-Bread-Classic-Extra-Soft-White-Bread-Hamburger-Buns-15-oz-8-Ct-Shelf-Stable_9760e738-13b8-4717-becd-64d788fc59a7.b1af8055414b554cbf7b0735b9372882.jpeg",         cat: "Bread", size: "8 ct pack", unit: 1, unitLabel: "pack" },
     // ---- Pantry ----
-    { id: "rice",      name: "White rice", img: "https://i5.walmartimages.com/seo/Great-Value-Long-Grain-Enriched-Rice-5-lbs_09965949-2682-4387-910f-000a191374eb.ce4065f73a1fd4dd22467bb8b016aad8.jpeg",             cat: "Pantry", size: "5 lb bag", unit: 5, unitLabel: "lb" },
-    { id: "spaghetti", name: "Spaghetti", img: "https://i5.walmartimages.com/seo/Great-Value-Spaghetti-16oz_9d73f340-4055-4b1d-89f4-64737450f334.491ce515e9904db0e49eeb751e856691.jpeg",              cat: "Pantry", size: "1 lb box", unit: 1, unitLabel: "box" },
-    { id: "blackbeans", name: "Canned black beans", img: "https://i5.walmartimages.com/seo/Great-Value-Black-Beans-15-oz-Can_eda74fce-1af9-45bc-8f56-05721b6abb52.111c67135274d7670ad44553d567d9d6.jpeg",    cat: "Pantry", size: "15 oz can", unit: 1, unitLabel: "can" },
-    { id: "tuna",      name: "Canned tuna", img: "https://i5.walmartimages.com/seo/StarKist-Chunk-Light-Tuna-in-Water-5-oz-Can_916b3e8e-4fa2-42d2-b668-5392c087bbc7.41647c1608d342d57e802b5d2b0dfea1.jpeg",            cat: "Pantry", size: "5 oz can", unit: 1, unitLabel: "can" },
-    { id: "peanutbutter", name: "Peanut butter", img: "https://i5.walmartimages.com/seo/Jif-Creamy-Peanut-Butter-16-Ounce-Jar_d789ab3e-f8b8-4391-869a-32e1a059667e.876f99dfc9f7c529d86bc6af3918ea85.jpeg",       cat: "Pantry", size: "16 oz jar", unit: 1, unitLabel: "jar" },
-    { id: "cheerios",  name: "Cereal, Cheerios", img: "https://i5.walmartimages.com/seo/Honey-Nut-Cheerios-Heart-Healthy-Cereal-Limited-Edition-Happy-Heart-Shapes-10-8-oz_8ad02f6d-635b-433f-9240-e5574c6e57a5.23c6667c73725253e3cc8b4cffb65735.jpeg",       cat: "Pantry", size: "10.8 oz box", unit: 10.8, unitLabel: "oz" },
-    { id: "sugar",     name: "Sugar", img: "https://i5.walmartimages.com/seo/Great-Value-Pure-Granulated-Sugar-4-lb_0697b95e-eb68-4da1-afce-499793e190ac.267330310c7c523c5f187e59f93d3cd4.jpeg",                  cat: "Pantry", size: "4 lb bag", unit: 4, unitLabel: "lb" },
-    { id: "flour",     name: "Flour", img: "https://i5.walmartimages.com/seo/Great-Value-All-Purpose-Enriched-Flour-5LB-Bag_923d0601-6244-48e0-88fd-1d8202b07415.22f35763ff12f4f0f3f47ae48963864c.jpeg",                  cat: "Pantry", size: "5 lb bag", unit: 5, unitLabel: "lb" },
+    { id: "rice",      name: "White rice", es: "Arroz blanco", akaEs: "arroz", img: "https://i5.walmartimages.com/seo/Great-Value-Long-Grain-Enriched-Rice-5-lbs_09965949-2682-4387-910f-000a191374eb.ce4065f73a1fd4dd22467bb8b016aad8.jpeg",             cat: "Pantry", size: "5 lb bag", unit: 5, unitLabel: "lb" },
+    { id: "spaghetti", name: "Spaghetti", es: "Espagueti", akaEs: "espagueti pasta", img: "https://i5.walmartimages.com/seo/Great-Value-Spaghetti-16oz_9d73f340-4055-4b1d-89f4-64737450f334.491ce515e9904db0e49eeb751e856691.jpeg",              cat: "Pantry", size: "1 lb box", unit: 1, unitLabel: "box" },
+    { id: "blackbeans", name: "Canned black beans", es: "Frijoles negros enlatados", akaEs: "frijoles", img: "https://i5.walmartimages.com/seo/Great-Value-Black-Beans-15-oz-Can_eda74fce-1af9-45bc-8f56-05721b6abb52.111c67135274d7670ad44553d567d9d6.jpeg",    cat: "Pantry", size: "15 oz can", unit: 1, unitLabel: "can" },
+    { id: "tuna",      name: "Canned tuna", es: "Atún enlatado", akaEs: "atún", img: "https://i5.walmartimages.com/seo/StarKist-Chunk-Light-Tuna-in-Water-5-oz-Can_916b3e8e-4fa2-42d2-b668-5392c087bbc7.41647c1608d342d57e802b5d2b0dfea1.jpeg",            cat: "Pantry", size: "5 oz can", unit: 1, unitLabel: "can" },
+    { id: "peanutbutter", name: "Peanut butter", es: "Mantequilla de maní", akaEs: "maní cacahuate crema", img: "https://i5.walmartimages.com/seo/Jif-Creamy-Peanut-Butter-16-Ounce-Jar_d789ab3e-f8b8-4391-869a-32e1a059667e.876f99dfc9f7c529d86bc6af3918ea85.jpeg",       cat: "Pantry", size: "16 oz jar", unit: 1, unitLabel: "jar" },
+    { id: "cheerios",  name: "Cereal, Cheerios", es: "Cereal, Cheerios", akaEs: "cereal", img: "https://i5.walmartimages.com/seo/Honey-Nut-Cheerios-Heart-Healthy-Cereal-Limited-Edition-Happy-Heart-Shapes-10-8-oz_8ad02f6d-635b-433f-9240-e5574c6e57a5.23c6667c73725253e3cc8b4cffb65735.jpeg",       cat: "Pantry", size: "10.8 oz box", unit: 10.8, unitLabel: "oz" },
+    { id: "sugar",     name: "Sugar", es: "Azúcar", akaEs: "azúcar", img: "https://i5.walmartimages.com/seo/Great-Value-Pure-Granulated-Sugar-4-lb_0697b95e-eb68-4da1-afce-499793e190ac.267330310c7c523c5f187e59f93d3cd4.jpeg",                  cat: "Pantry", size: "4 lb bag", unit: 4, unitLabel: "lb" },
+    { id: "flour",     name: "Flour", es: "Harina", akaEs: "harina", img: "https://i5.walmartimages.com/seo/Great-Value-All-Purpose-Enriched-Flour-5LB-Bag_923d0601-6244-48e0-88fd-1d8202b07415.22f35763ff12f4f0f3f47ae48963864c.jpeg",                  cat: "Pantry", size: "5 lb bag", unit: 5, unitLabel: "lb" },
     // ---- Frozen ----
-    { id: "frozenpizza", name: "Frozen pizza", img: "https://i5.walmartimages.com/seo/Red-Baron-Pepperoni-Brick-Oven-Frozen-Pizza-17-89-oz_1e06ab9c-c69c-444f-9670-cc81d5088778.f9ded93d05afed79f4b49c9432956fea.jpeg",          cat: "Frozen", size: "1 pizza", unit: 1, unitLabel: "pizza" },
+    { id: "frozenpizza", name: "Frozen pizza", es: "Pizza congelada", akaEs: "pizza", img: "https://i5.walmartimages.com/seo/Red-Baron-Pepperoni-Brick-Oven-Frozen-Pizza-17-89-oz_1e06ab9c-c69c-444f-9670-cc81d5088778.f9ded93d05afed79f4b49c9432956fea.jpeg",          cat: "Frozen", size: "1 pizza", unit: 1, unitLabel: "pizza" },
     // ---- Drinks ----
-    { id: "water24",   name: "Water, 24-pack", img: "https://i5.walmartimages.com/seo/Great-Value-Purified-Drinking-Water-16-9-fl-oz-24-Count_ccb7a298-8772-4ef2-bf1f-e50b467979ea.77cc0effbfcdfd781b754be92d2d098c.jpeg",         cat: "Drinks", size: "24 × 16.9 oz", unit: 24, unitLabel: "bottle" },
-    { id: "watergal",  name: "Water, gallon", img: "https://i5.walmartimages.com/seo/Great-Value-Purified-Drinking-Water-PET-1-Gallon-bottle_94c16124-37ca-482f-b65b-180a1dca27de.d6f52b2f4e4ff15b20365d59c51c528d.jpeg",          cat: "Drinks", size: "1 gal",   unit: 1, unitLabel: "gal" },
-    { id: "oj",        name: "Orange juice, half gal", aka: "oj", img: "https://i5.walmartimages.com/seo/Great-Value-100-Orange-Juice-from-Concentrate-No-Pulp-64-fl-oz_9977be56-f6c3-441a-bea5-20411022906d.08989268db9d0b308c42355822b3017e.jpeg", cat: "Drinks", size: "64 oz",   unit: 64, unitLabel: "oz" },
+    { id: "water24",   name: "Water, 24-pack", es: "Agua, paquete de 24", akaEs: "agua", img: "https://i5.walmartimages.com/seo/Great-Value-Purified-Drinking-Water-16-9-fl-oz-24-Count_ccb7a298-8772-4ef2-bf1f-e50b467979ea.77cc0effbfcdfd781b754be92d2d098c.jpeg",         cat: "Drinks", size: "24 × 16.9 oz", unit: 24, unitLabel: "bottle" },
+    { id: "watergal",  name: "Water, gallon", es: "Agua, galón", akaEs: "agua", img: "https://i5.walmartimages.com/seo/Great-Value-Purified-Drinking-Water-PET-1-Gallon-bottle_94c16124-37ca-482f-b65b-180a1dca27de.d6f52b2f4e4ff15b20365d59c51c528d.jpeg",          cat: "Drinks", size: "1 gal",   unit: 1, unitLabel: "gal" },
+    { id: "oj",        name: "Orange juice, half gal", es: "Jugo de naranja, medio galón", aka: "oj", akaEs: "jugo naranja", img: "https://i5.walmartimages.com/seo/Great-Value-100-Orange-Juice-from-Concentrate-No-Pulp-64-fl-oz_9977be56-f6c3-441a-bea5-20411022906d.08989268db9d0b308c42355822b3017e.jpeg", cat: "Drinks", size: "64 oz",   unit: 64, unitLabel: "oz" },
     // ---- Extra deals from the Nov 27–Dec 1 Albertsons ad + Orlando's Nov 29 order ----
-    { id: "porkshoulder", name: "Pork shoulder butt roast, bone-in", img: "https://i5.walmartimages.com/seo/Farmer-John-Pork-Shoulder-Butt-Roast-4-9-10lbs-Fresh-20-Grams-of-Protein-per-4-oz-Serving_04b94829-5cd4-48dd-b7d6-9fb168f7e2d9.4ac2c6d2d9729e5f15f246d2fa07f4ba.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "salmon",    name: "Fresh Atlantic salmon portion", img: "https://i5.walmartimages.com/seo/Marketside-Skinless-Atlantic-Salmon-Fillet-0-95-1-2-lb_770f71e9-d3c1-4070-bf3d-58f9d3d89475.b08f6dc4611d11f630541d4261421cd2.jpeg", cat: "Seafood", size: "5 oz", unit: 1, unitLabel: "each" },
-    { id: "shrimp",    name: "Shrimp, raw", aka: "shrimp", img: "https://images.albertsons-media.com/is/image/ABS/960568857-ECOM?$ng-ecom-pdp-desktop$&defaultImage=Not_Available", cat: "Seafood", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "tilapia",   name: "Tilapia fillets", aka: "tilapia", img: "https://i5.walmartimages.com/seo/Great-Value-Frozen-Tilapia-Skinless-Boneless-Fillets-2-lb-Bag_750c9994-5b6e-47d4-9d9a-9ae621552300.fd48420acaf6e3a884951321179d7016.jpeg", cat: "Seafood", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "saladkits", name: "Taylor Farms Chopped Salad Kit", img: "https://i5.walmartimages.com/seo/Taylor-Farms-Protein-Caesar-Kit-10-95z_70bb7b2c-94a6-42ed-b6d2-d3324cbc5942.aa8021696c12061a5c738599f6f55f5c.jpeg", cat: "Produce", size: "1 kit", unit: 1, unitLabel: "kit" },
-    { id: "sausage",   name: "Johnsonville Sausage 19 oz / Nathan's Beef Franks", img: "https://i5.walmartimages.com/seo/Johnsonville-Brats-Original-Pork-Bratwurst-Links-19-oz-5-Count-Triton-Tray_bb20fb32-2976-4295-845f-083c95405fba.7d14a8fb6e40af859184c4690b8ac5c7.jpeg", cat: "Meat", size: "19 oz", unit: 1, unitLabel: "pack" },
-    { id: "tostitos",  name: "Tostitos Hint of Lime, 11 oz", aka: "chips", img: "https://i5.walmartimages.com/seo/Tostitos-Tortilla-Chips-Hint-of-Lime-11-oz-Bag-Snack-Chips_b5028953-f272-4355-a2fc-17c0f0b49598.d8ebc1284892664b8e2b1641173055d8.jpeg", cat: "Snacks", size: "11 oz", unit: 1, unitLabel: "bag" },
-    { id: "cheetos",   name: "Cheetos Crunchy Flamin' Hot, 8.5 oz", aka: "chips", img: "https://i5.walmartimages.com/seo/Cheetos-Crunchy-XXTRA-Flamin-Hot-Cheese-Flavored-Snack-Chips-8-5-Ounce-Bag-Packaging-May-Vary_890fba34-44a0-4d52-899f-b8036234cf6e.af32cc935e22bc896d8a858a5a6a799e.jpeg", cat: "Snacks", size: "8.5 oz", unit: 8.5, unitLabel: "oz" },
-    { id: "ruffles",   name: "Ruffles Sea Salt, 6 oz", aka: "chips", img: "https://i5.walmartimages.com/seo/SIMPLY-RUFFLES-SEA-SALT-6OZ_a2a54c98-d59c-4e26-a54e-e2f1fbd5d51c.f950daf9916a0e07276b95e8a1e4e75a.jpeg", cat: "Snacks", size: "6 oz", unit: 6, unitLabel: "oz" },
-    { id: "bricecream", name: "Baskin Robbins ice cream, 14 oz", img: "https://i5.walmartimages.com/seo/Baskin-Robbins-Pralines-N-Cream-Ice-Cream-14-fl-oz-Cup_a199578f-2e5b-4080-8de8-5496f0bdff45.2a1b9a9b553cba0a42bd872d949809fe.jpeg", cat: "Frozen", size: "14 oz", unit: 1, unitLabel: "tub" }
+    { id: "porkshoulder", name: "Pork shoulder butt roast, bone-in", es: "Paleta de cerdo con hueso para asar", akaEs: "puerco cerdo paleta", img: "https://i5.walmartimages.com/seo/Farmer-John-Pork-Shoulder-Butt-Roast-4-9-10lbs-Fresh-20-Grams-of-Protein-per-4-oz-Serving_04b94829-5cd4-48dd-b7d6-9fb168f7e2d9.4ac2c6d2d9729e5f15f246d2fa07f4ba.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "salmon",    name: "Fresh Atlantic salmon portion", es: "Porción de salmón fresco del Atlántico", akaEs: "salmón", img: "https://i5.walmartimages.com/seo/Marketside-Skinless-Atlantic-Salmon-Fillet-0-95-1-2-lb_770f71e9-d3c1-4070-bf3d-58f9d3d89475.b08f6dc4611d11f630541d4261421cd2.jpeg", cat: "Seafood", size: "5 oz", unit: 1, unitLabel: "each" },
+    { id: "shrimp",    name: "Shrimp, raw", es: "Camarones, crudos", aka: "shrimp", akaEs: "camarón", img: "https://images.albertsons-media.com/is/image/ABS/960568857-ECOM?$ng-ecom-pdp-desktop$&defaultImage=Not_Available", cat: "Seafood", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "tilapia",   name: "Tilapia fillets", es: "Filetes de tilapia", aka: "tilapia", akaEs: "tilapia pescado", img: "https://i5.walmartimages.com/seo/Great-Value-Frozen-Tilapia-Skinless-Boneless-Fillets-2-lb-Bag_750c9994-5b6e-47d4-9d9a-9ae621552300.fd48420acaf6e3a884951321179d7016.jpeg", cat: "Seafood", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "saladkits", name: "Taylor Farms Chopped Salad Kit", es: "Kit de ensalada picada Taylor Farms", akaEs: "ensalada kit", img: "https://i5.walmartimages.com/seo/Taylor-Farms-Protein-Caesar-Kit-10-95z_70bb7b2c-94a6-42ed-b6d2-d3324cbc5942.aa8021696c12061a5c738599f6f55f5c.jpeg", cat: "Produce", size: "1 kit", unit: 1, unitLabel: "kit" },
+    { id: "sausage",   name: "Johnsonville Sausage 19 oz / Nathan's Beef Franks", es: "Salchicha Johnsonville 19 oz / Nathan's Beef Franks", akaEs: "salchicha", img: "https://i5.walmartimages.com/seo/Johnsonville-Brats-Original-Pork-Bratwurst-Links-19-oz-5-Count-Triton-Tray_bb20fb32-2976-4295-845f-083c95405fba.7d14a8fb6e40af859184c4690b8ac5c7.jpeg", cat: "Meat", size: "19 oz", unit: 1, unitLabel: "pack" },
+    { id: "tostitos",  name: "Tostitos Hint of Lime, 11 oz", es: "Tostitos Hint of Lime, 11 oz", aka: "chips", akaEs: "papitas chips", img: "https://i5.walmartimages.com/seo/Tostitos-Tortilla-Chips-Hint-of-Lime-11-oz-Bag-Snack-Chips_b5028953-f272-4355-a2fc-17c0f0b49598.d8ebc1284892664b8e2b1641173055d8.jpeg", cat: "Snacks", size: "11 oz", unit: 1, unitLabel: "bag" },
+    { id: "cheetos",   name: "Cheetos Crunchy Flamin' Hot, 8.5 oz", es: "Cheetos Crunchy Flamin' Hot, 8.5 oz", aka: "chips", akaEs: "papitas chips", img: "https://i5.walmartimages.com/seo/Cheetos-Crunchy-XXTRA-Flamin-Hot-Cheese-Flavored-Snack-Chips-8-5-Ounce-Bag-Packaging-May-Vary_890fba34-44a0-4d52-899f-b8036234cf6e.af32cc935e22bc896d8a858a5a6a799e.jpeg", cat: "Snacks", size: "8.5 oz", unit: 8.5, unitLabel: "oz" },
+    { id: "ruffles",   name: "Ruffles Sea Salt, 6 oz", es: "Ruffles Sea Salt, 6 oz", aka: "chips", akaEs: "papitas chips", img: "https://i5.walmartimages.com/seo/SIMPLY-RUFFLES-SEA-SALT-6OZ_a2a54c98-d59c-4e26-a54e-e2f1fbd5d51c.f950daf9916a0e07276b95e8a1e4e75a.jpeg", cat: "Snacks", size: "6 oz", unit: 6, unitLabel: "oz" },
+    { id: "bricecream", name: "Baskin Robbins ice cream, 14 oz", es: "Helado Baskin Robbins, 14 oz", akaEs: "helado", img: "https://i5.walmartimages.com/seo/Baskin-Robbins-Pralines-N-Cream-Ice-Cream-14-fl-oz-Cup_a199578f-2e5b-4080-8de8-5496f0bdff45.2a1b9a9b553cba0a42bd872d949809fe.jpeg", cat: "Frozen", size: "14 oz", unit: 1, unitLabel: "tub" }
   ],
 
   // prices[itemId][storeId] = { p: price, t: type, v: verified date, note?, size? }
@@ -709,21 +714,27 @@ const GPW_BAKERSFIELD = {
       itemId: "coke", storeId: "albertsons", price: 5.49, was: 7.99,
       type: "clip", dealType: "weekly",
       title: "Coke 6-pack bottles — $5.49 each when you buy 2",
+      titleEs: "Botellas de Coca-Cola, 6-pack — $5.49 c/u al comprar 2",
       terms: "Clip the Just For You coupon in the Albertsons app, then buy 2. Single 6-pack $7.99. Verified Nov 28 at Brundage — the Rosedale #377 store doesn't carry 6-pack bottles, so this may be Brundage-only.",
+      termsEs: "Recorta el cupón Just For You en la app de Albertsons y compra 2. Un 6-pack solo cuesta $7.99. Verificado el 28 de nov. en Brundage — la tienda Rosedale #377 no vende botellas de 6-pack, así que puede ser solo en Brundage.",
       qty: "Buy 2", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-28"
     },
     {
       itemId: "benjerrys", storeId: "target", price: 4.00, was: 5.19,
       type: "shelf", dealType: "weekly",
       title: "Ben & Jerry's pint — 2 for $8 ($4.00 each)",
+      titleEs: "Pinta de Ben & Jerry's — 2 por $8 ($4.00 c/u)",
       terms: "Buy 2 for $8 at Target. Single pint $5.19. Confirmed Nov 28 at #1384.",
+      termsEs: "Compra 2 por $8 en Target. Una pinta sola cuesta $5.19. Confirmado el 28 de nov. en #1384.",
       qty: "Buy 2", expires: "2026-11-29T23:59:00-08:00", verified: "2026-11-28"
     },
     {
       itemId: "doritos", storeId: "target", price: 5.00, was: 6.69,
       type: "shelf", dealType: "weekly",
       title: "Doritos / Funyuns party size — 2 for $10 ($5.00 each)",
+      titleEs: "Doritos / Funyuns tamaño fiesta — 2 por $10 ($5.00 c/u)",
       terms: "Buy 2 for $10 on select chips, snacks & dips at Target. Single bag $6.69. Confirmed Nov 28 at #1384.",
+      termsEs: "Compra 2 por $10 en papitas, botanas y dips selectos en Target. Una bolsa sola cuesta $6.69. Confirmado el 28 de nov. en #1384.",
       qty: "Buy 2", expires: "2026-11-29T23:59:00-08:00", verified: "2026-11-28"
     },
     // ---- Albertsons Nov 27–Dec 1 ad + clipped coupons (Orlando's screenshots, Nov 29) ----
@@ -731,84 +742,108 @@ const GPW_BAKERSFIELD = {
       itemId: "chicken", storeId: "albertsons", price: 1.39, was: 4.99,
       type: "clip", dealType: "monthly",
       title: "Chicken breast, service counter — $1.39/lb",
+      titleEs: "Pechuga de pollo, mostrador de servicio — $1.39/lb",
       terms: "Save All Month clipped deal, service counter only. From a Nov 29 order — paid $5.35 for a ~3.5 lb pack with this clip. DIES TOMORROW (Nov 30).",
+      termsEs: "Oferta recortada de Save All Month, solo en mostrador de servicio. De un pedido del 29 de nov. — pagué $5.35 por un paquete de ~3.5 lb con este cupón. SE ACABA MAÑANA (30 de nov.).",
       qty: "No limit shown", expires: "2026-11-30T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "eggs18", storeId: "albertsons", price: 1.99, was: 3.69,
       type: "clip", dealType: "weekly",
       title: "Lucerne Cage Free Eggs, 18-ct — $1.99 each",
+      titleEs: "Huevos Lucerne Cage Free, 18 uds. — $1.99 c/u",
       terms: "Clipped deal, Grade AA. Shelf price $3.69. Ends with the ad.",
+      termsEs: "Oferta recortada, Grado AA. Precio en tienda $3.69. Termina con el anuncio.",
       qty: "Limit 2", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "groundbeef", storeId: "albertsons", price: 4.99, was: 9.99,
       type: "clip", dealType: "weekly",
       title: "Ground beef 85% lean, 1 lb — $4.99",
+      titleEs: "Carne molida de res 85% magra, 1 lb — $4.99",
       terms: "Digital Only coupon, 16 oz packs. Paid $9.98 for 2 packs on Nov 29. Ends with the ad.",
+      termsEs: "Cupón solo digital, paquetes de 16 oz. Pagué $9.98 por 2 paquetes el 29 de nov. Termina con el anuncio.",
       qty: "Limit 4", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "porkshoulder", storeId: "albertsons", price: 1.99, was: null,
       type: "member", dealType: "weekly",
       title: "Pork shoulder butt roast, bone-in — $1.99/lb",
+      titleEs: "Paleta de puerco con hueso — $1.99/lb",
       terms: "RED HOT DEAL, member price, sold in the bag. Ends with the ad.",
+      termsEs: "OFERTA CALIENTE, precio para miembros, se vende en la bolsa. Termina con el anuncio.",
       qty: "No limit shown", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "avocados", storeId: "albertsons", price: 0.99, was: null,
       type: "member", dealType: "weekly",
       title: "Hass avocados, medium ripe — 99¢ each",
+      titleEs: "Aguacates Hass, medianos y maduros — 99¢ c/u",
       terms: "Member price. Ends with the ad.",
+      termsEs: "Precio para miembros. Termina con el anuncio.",
       qty: "No limit shown", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "salmon", storeId: "albertsons", price: 4.99, was: null,
       type: "member", dealType: "weekly",
       title: "Fresh Atlantic salmon portion, 5 oz — $4.99",
+      titleEs: "Porción de salmón fresco del Atlántico, 5 oz — $4.99",
       terms: "Member price, farm raised. Ends with the ad.",
+      termsEs: "Precio para miembros, criado en granja. Termina con el anuncio.",
       qty: "No limit shown", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "saladkits", storeId: "albertsons", price: 3.00, was: null,
       type: "member", dealType: "weekly",
       title: "Taylor Farms Chopped Salad Kits — 2 for $6 ($3.00 each)",
+      titleEs: "Kits de ensalada picada Taylor Farms — 2 por $6 ($3.00 c/u)",
       terms: "Mix or match, member price when you buy 2 or more. Ends with the ad.",
+      termsEs: "Combina como quieras, precio para miembros al comprar 2 o más. Termina con el anuncio.",
       qty: "Buy 2", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "sausage", storeId: "albertsons", price: 4.99, was: null,
       type: "member", dealType: "weekly",
       title: "Johnsonville Sausage 19 oz or Nathan's Beef Franks — $4.99",
+      titleEs: "Salchicha Johnsonville 19 oz o Nathan's Beef Franks — $4.99",
       terms: "Member price. Ends with the ad.",
+      termsEs: "Precio para miembros. Termina con el anuncio.",
       qty: "No limit shown", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "watergal", storeId: "albertsons", price: 0.89, was: 3.00,
       type: "clip", dealType: "monthly",
       title: "Water gallon, Signature SELECT refreshe — 89¢",
+      titleEs: "Agua en galón, Signature SELECT refreshe — 89¢",
       terms: "Save All Month clipped deal, unlimited, in-store + online. Paid $1.78 for 2 gallons on Nov 29. DIES TOMORROW (Nov 30) — same as the chicken clip.",
+      termsEs: "Oferta recortada de Save All Month, sin límite, en tienda y en línea. Pagué $1.78 por 2 galones el 29 de nov. SE ACABA MAÑANA (30 de nov.) — igual que el cupón del pollo.",
       qty: "Unlimited", expires: "2026-11-30T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "tostitos", storeId: "albertsons", price: 2.49, was: 5.49,
       type: "clip", dealType: "weekly",
       title: "Tostitos, Cheetos, Ruffles + more snacks — $2.49 each when you buy 3",
+      titleEs: "Tostitos, Cheetos, Ruffles y más botanas — $2.49 c/u al comprar 3",
       terms: "One clipped deal covers the whole snack wall: Tostitos chips + dip, Cheetos (Pretzels, Crunchy, Flamin' Hot Limon), Ruffles and more. $2.49 each when you buy 3 eligible snacks. Ends with the ad.",
+      termsEs: "Un solo cupón cubre toda la pared de botanas: papitas y dip Tostitos, Cheetos (Pretzels, Crunchy, Flamin' Hot Limon), Ruffles y más. $2.49 c/u al comprar 3 botanas participantes. Termina con el anuncio.",
       qty: "Buy 3 · Limit 2 offers/household", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "cheetos", storeId: "albertsons", price: 2.49, was: 5.49,
       type: "clip", dealType: "weekly",
       title: "Cheetos Crunchy Flamin' Hot, 8.5 oz — $2.49 when you buy 3",
+      titleEs: "Cheetos Crunchy Flamin' Hot, 8.5 oz — $2.49 al comprar 3",
       terms: "Same $2.49 buy-3 snack deal as Tostitos. Shelf $5.49. Ends with the ad.",
+      termsEs: "La misma oferta de $2.49 al comprar 3 botanas que la de Tostitos. Precio en tienda $5.49. Termina con el anuncio.",
       qty: "Buy 3 · Limit 2 offers/household", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "ruffles", storeId: "albertsons", price: 2.49, was: 3.99,
       type: "clip", dealType: "weekly",
       title: "Ruffles Sea Salt, 6 oz — $2.49 when you buy 3",
+      titleEs: "Ruffles Sea Salt, 6 oz — $2.49 al comprar 3",
       terms: "Same $2.49 buy-3 snack deal as Tostitos. Shelf $3.99. Ends with the ad.",
+      termsEs: "La misma oferta de $2.49 al comprar 3 botanas que la de Tostitos. Precio en tienda $3.99. Termina con el anuncio.",
       qty: "Buy 3 · Limit 2 offers/household", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     // ---- Grocery Outlet weekly ad Nov 25–Dec 1 (Nov 29 check, in-store only) ----
@@ -816,14 +851,18 @@ const GPW_BAKERSFIELD = {
       itemId: "butter", storeId: "groceryoutlet", price: 1.00, was: null,
       type: "shelf", dealType: "weekly",
       title: "Vital Farms butter, 8 oz — $1.00 each when you buy 2",
+      titleEs: "Mantequilla Vital Farms, 8 oz — $1.00 c/u al comprar 2",
       terms: "Weekly ad, in-store only. BOGO — $1.00 each when you buy 2. Ends Dec 1.",
+      termsEs: "Anuncio semanal, solo en tienda. BOGO — $1.00 c/u al comprar 2. Termina el 1 de dic.",
       qty: "Buy 2 (BOGO)", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "cheerios", storeId: "groceryoutlet", price: 1.99, was: null,
       type: "shelf", dealType: "weekly",
       title: "Pumpkin Spice Cheerios, family size — $1.99",
+      titleEs: "Cheerios Pumpkin Spice, tamaño familiar — $1.99",
       terms: "Weekly ad, in-store only. Family size 18.5–18.8 oz. Ends Dec 1.",
+      termsEs: "Anuncio semanal, solo en tienda. Tamaño familiar de 18.5–18.8 oz. Termina el 1 de dic.",
       qty: "No limit shown", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     }
 ,
@@ -831,112 +870,144 @@ const GPW_BAKERSFIELD = {
       itemId: "coke", storeId: "sams", price: 4, was: 4.45,
       type: "member", dealType: "monthly",
       title: "Coke 16.9 oz bottles, 24-pack — $15.98 ($4.00 per 6-pack)",
+      titleEs: "Botellas de Coca-Cola 16.9 oz, paquete de 24 — $15.98 ($4.00 por 6-pack)",
       terms: "Instant Savings, was $17.78 for the 24-pack. Ends Jan 3.",
+      termsEs: "Instant Savings, antes $17.78 por el paquete de 24. Termina el 3 de ene.",
       qty: "No limit shown", expires: "2027-01-03T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "whitebread", storeId: "sams", price: 2.49, was: 2.69,
       type: "member", dealType: "weekly",
       title: "Wonder Classic White, 2-pack — $4.98 ($2.49/loaf)",
+      titleEs: "Wonder Classic White, paquete de 2 — $4.98 ($2.49 por barra)",
       terms: "Instant Savings, was $5.38 for the 2-pack. Ends Nov 30.",
+      termsEs: "Instant Savings, antes $5.38 por el paquete de 2. Termina el 30 de nov.",
       qty: "No limit shown", expires: "2026-11-30T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "blackbeans", storeId: "sams", price: 0.87, was: 1.06,
       type: "member", dealType: "weekly",
       title: "Goya Black Beans, 8-pack — $6.98 ($0.87/can)",
+      titleEs: "Frijoles negros Goya, paquete de 8 — $6.98 ($0.87 por lata)",
       terms: "Instant Savings $1.50 off, was $8.48. Ends Dec 14.",
+      termsEs: "Instant Savings de $1.50, antes $8.48. Termina el 14 de dic.",
       qty: "No limit shown", expires: "2026-12-14T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "doritos", storeId: "smartfinal", price: 4.99, was: 6.49,
       type: "shelf", dealType: "weekly",
       title: "Doritos party size — $4.99 when you buy 2",
+      titleEs: "Doritos tamaño fiesta — $4.99 al comprar 2",
       terms: "Must buy 2, was $6.49. Ends Dec 2.",
+      termsEs: "Hay que comprar 2, antes $6.49. Termina el 2 de dic.",
       qty: "Buy 2", expires: "2026-12-02T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "funyuns", storeId: "smartfinal", price: 4.99, was: 6.49,
       type: "shelf", dealType: "weekly",
       title: "Funyuns party size — $4.99 when you buy 2",
+      titleEs: "Funyuns tamaño fiesta — $4.99 al comprar 2",
       terms: "Must buy 2, was $6.49. Ends Dec 1.",
+      termsEs: "Hay que comprar 2, antes $6.49. Termina el 1 de dic.",
       qty: "Buy 2", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "whitebread", storeId: "smartfinal", price: 2.79, was: 3.99,
       type: "shelf", dealType: "weekly",
       title: "Bimbo white bread, 20 oz — $2.79",
+      titleEs: "Pan blanco Bimbo, 20 oz — $2.79",
       terms: "Sale, was $3.99. Ends Dec 2.",
+      termsEs: "En oferta, antes $3.99. Termina el 2 de dic.",
       qty: "No limit shown", expires: "2026-12-02T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "oil", storeId: "smartfinal", price: 4.49, was: 4.99,
       type: "shelf", dealType: "weekly",
       title: "Canola oil, 48 oz — $4.49",
+      titleEs: "Aceite de canola, 48 oz — $4.49",
       terms: "Sale, was $4.99. Ends Dec 2.",
+      termsEs: "En oferta, antes $4.99. Termina el 2 de dic.",
       qty: "No limit shown", expires: "2026-12-02T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "spaghetti", storeId: "smartfinal", price: 1.49, was: 1.79,
       type: "shelf", dealType: "weekly",
       title: "Anthony's spaghetti, 16 oz — $1.49",
+      titleEs: "Espagueti Anthony's, 16 oz — $1.49",
       terms: "Sale, was $1.79. Ends Dec 2.",
+      termsEs: "En oferta, antes $1.79. Termina el 2 de dic.",
       qty: "No limit shown", expires: "2026-12-02T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "bacon", storeId: "smartfinal", price: 4.99, was: 6.99,
       type: "shelf", dealType: "weekly",
       title: "Bar S bacon, 12 oz — $4.99",
+      titleEs: "Tocino Bar S, 12 oz — $4.99",
       terms: "Sale, was $6.99. Ends Dec 2.",
+      termsEs: "En oferta, antes $6.99. Termina el 2 de dic.",
       qty: "No limit shown", expires: "2026-12-02T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "water24", storeId: "smartfinal", price: 5.99, was: 6.99,
       type: "shelf", dealType: "weekly",
       title: "Dasani water, 24-pack — $5.99 when you buy 2",
+      titleEs: "Agua Dasani, paquete de 24 — $5.99 al comprar 2",
       terms: "Must buy 2, was $6.99. Ends Dec 31.",
+      termsEs: "Hay que comprar 2, antes $6.99. Termina el 31 de dic.",
       qty: "Buy 2", expires: "2026-12-31T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "thighs", storeId: "foodmaxx", price: 1.59, was: 2.59,
       type: "online", dealType: "weekly",
       title: "Chicken thighs, Maxx Pack — $1.59/lb",
+      titleEs: "Muslos de pollo, Maxx Pack — $1.59/lb",
       terms: "Was $14.24 for the ~5.5 lb pack ($2.59/lb). Ends Dec 1.",
+      termsEs: "Antes $14.24 por el paquete de ~5.5 lb ($2.59/lb). Termina el 1 de dic.",
       qty: "No limit shown", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "ribeye", storeId: "foodmaxx", price: 10.99, was: 14.85,
       type: "online", dealType: "weekly",
       title: "Boneless rib eye, Maxx Pack — $10.99/lb",
+      titleEs: "Rib eye sin hueso, Maxx Pack — $10.99/lb",
       terms: "Was $30.30 for the ~2.04 lb pack ($14.85/lb). Ends Dec 1.",
+      termsEs: "Antes $30.30 por el paquete de ~2.04 lb ($14.85/lb). Termina el 1 de dic.",
       qty: "No limit shown", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "tuna", storeId: "foodmaxx", price: 0.99, was: 1.79,
       type: "online", dealType: "weekly",
       title: "Chicken of the Sea tuna, 5 oz — 99¢",
+      titleEs: "Atún Chicken of the Sea, 5 oz — 99¢",
       terms: "Was $1.79. Ends Dec 1.",
+      termsEs: "Antes $1.79. Termina el 1 de dic.",
       qty: "No limit shown", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "watergal", storeId: "foodmaxx", price: 1, was: 1.29,
       type: "online", dealType: "weekly",
       title: "Purified water, 1 gallon — $1.00",
+      titleEs: "Agua purificada, 1 galón — $1.00",
       terms: "Was $1.29. Ends Dec 1.",
+      termsEs: "Antes $1.29. Termina el 1 de dic.",
       qty: "No limit shown", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "eggs18", storeId: "vons", price: 1.99, was: 4.39,
       type: "clip", dealType: "weekly",
       title: "Lucerne Cage Free Eggs, 18-ct — $1.99",
+      titleEs: "Huevos Lucerne Cage Free, 18 uds. — $1.99",
       terms: "For U clip deal, limit 2. Shelf $4.39. Ends with the ad (Dec 1).",
+      termsEs: "Oferta con cupón For U, límite de 2. Precio en tienda $4.39. Termina con el anuncio (1 de dic.).",
       qty: "Limit 2", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-29"
     },
     {
       itemId: "bacon", storeId: "winco", price: 6.98, was: null,
       type: "shelf", dealType: "weekly",
       title: "Hempler's center cut bacon, 20 oz — $6.98",
+      titleEs: "Tocino Hempler's de corte central, 20 oz — $6.98",
       terms: "WinCo Breakfast Special, valid Nov 27 – Dec 8. WinCo has no weekly ad — this is from their online specials list.",
+      termsEs: "Especial de desayuno de WinCo, válido del 27 de nov. al 8 de dic. WinCo no tiene anuncio semanal — esto es de su lista de especiales en línea.",
       qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-11-29"
     }
   ]

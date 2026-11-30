@@ -1,0 +1,379 @@
+/* Grocery Price Watch — i18n (EN/ES).
+   Loaded AFTER the data files and BEFORE app.js / cart.js, so the helpers
+   below are available to both pages.
+   Spanish item names come from data.js (the single source): ITEM_ES is built
+   from GPW_BAKERSFIELD.items by id, so the same names work in every city
+   even though each city file carries its own copy of the items array.
+   Price notes (entry.note) stay English by design — product-specific text,
+   mostly brand names and specs. Stored data (size, cycle, unitLabel) is
+   never modified; translations happen at render time only. */
+
+var GPW_LANG = "en";
+try {
+  var savedLang = localStorage.getItem("gpw-lang");
+  if (savedLang === "es" || savedLang === "en") GPW_LANG = savedLang;
+  else if ((navigator.language || "").toLowerCase().indexOf("es") === 0) GPW_LANG = "es";
+} catch (e) {}
+
+var GPW_I18N = {
+  en: {
+    langToggle: "Español",
+    tagline: "Every price verified. No bots, no Instacart markups, no fake urgency — if a deal has a countdown, it has a real end date.",
+    cartBtn: "🛒 Cart",
+    cartBtnAria: "Open your cart",
+    closeAria: "Close",
+    modalAria: "Item prices",
+    drawerAria: "Your cart",
+    drawerTitle: "🛒 Your Cart",
+    hotDealsH: "🔥 Smokin' Hot Deals",
+    hotDealsSub: "The biggest real savings right now — cheapest verified price vs. the most expensive store on the same item. No coupons needed unless it says so.",
+    timedDealsH: "⏳ Timed Deals — They Die When The Clock Does",
+    timedDealsSub: "Every deal below has a real end date. When the timer hits zero, the deal is gone — no extensions, no \"while supplies last\" games.",
+    pricesH: "🛒 Every Item, Every Store",
+    searchPlaceholder: "Search items — try eggs, chicken, Coke…",
+    searchAria: "Search items",
+    searchClearAria: "Clear search",
+    viewAd: "📰 Ad view",
+    viewTable: "📋 Table view",
+    basketH: "🧺 Basket Builder — Where Should You Actually Shop?",
+    basketSub: "Tap the items on your list. We total them at every store, show you the cheapest single stop — and the cheapest split across two stores, if splitting saves real money.",
+    cyclesH: "📰 Weekly Ad Cycles",
+    cyclesSub: "When each store's ad turns over — so a price never surprises you at midnight again.",
+    uploadH: "📸 Found a Deal? Upload It.",
+    uploadSub: "Snap a photo of the shelf tag or your receipt and send it in. Every upload needs three things: the photo, the store location, and when you saw it.",
+    uploadP1: "Email it to <a href=\"mailto:museagent69@gmail.com?subject=Grocery%20Price%20Watch%20—%20deal%20upload\">museagent69@gmail.com</a> with the photo attached, or send it to us here in chat.",
+    uploadP2: "What to include: <strong>1)</strong> photo of the shelf tag or receipt &nbsp; <strong>2)</strong> store name + address &nbsp; <strong>3)</strong> date + time you saw it.",
+    uploadP3: "How it gets on the site: we approve it — or it goes up automatically once <strong>3 different people</strong> report the same deal within 48 hours. A deal expires unless somebody re-confirms it, so stale prices die on their own.",
+    footerP1: "<strong>Grocery Price Watch</strong> — Bakersfield first, then Columbus, then Youngstown, then everywhere.",
+    footerP2: "Prices are verified one store at a time, a few times a week. If a price is wrong, it's because a store changed it — tell us and we'll fix it. Never scraped by bots, never Instacart prices.",
+    footerP3: "Membership stores (Costco, Sam's Club) need a membership. Online prices can differ from in-store prices. Always check the shelf tag.",
+    searchCountOne: "{n} item matches “{q}”",
+    searchCountMany: "{n} items match “{q}”",
+    searchNoMatch: "No items match “{q}” — try another word.",
+    noMatchGeneric: "No items match your search — try another word.",
+    addAdd: "+ Add",
+    addToCart: "+ Add to cart",
+    addToCartCheapest: "+ Add to cart — cheapest at {store}",
+    qtyInCart: "{n} in cart",
+    qtyLess: "One less",
+    qtyMore: "One more",
+    countdownEnded: "Ended",
+    countdownPrefix: "ends in ",
+    clockLeft: "left",
+    noPricesYet: "No verified prices yet in this city — checks are in progress.",
+    savePct: "SAVE {n}%",
+    lastVerified: "Last verified {d}",
+    atStore: "at {store}",
+    tapHint: "Tap to compare all stores ›",
+    noTimedDeals: "No timed deals right now.",
+    dealMonthly: "Monthly deal",
+    dealDaily: "Daily deal",
+    dealWeekly: "Weekly deal",
+    verifiedOn: "Verified {d}",
+    verifiedShort: "verified {d}",
+    notPricedYet: "Not priced yet",
+    tableItem: "Item",
+    tableNoteAll: "All {n} items have verified prices — more stores get priced as checks come in. ",
+    tableNoteSome: "{n} of {m} items have verified prices so far — the rest get priced as checks come in. ",
+    basketEmpty: "Tap items on the left to build your basket.",
+    basketOne: "{n} item",
+    basketMany: "{n} items",
+    basketUnit: "1 unit of each item's standard size",
+    basketItemsWord: "items",
+    basketPartial: " — partial",
+    basketCheapestStop: " · cheapest one-stop",
+    basketNoSingle: "No single store carries everything on your list yet — the split below is the move.",
+    basketSplit: "Split it:",
+    basketSplitAcross: "across two stops",
+    basketSaves: "— saves {s} vs one store",
+    basketOneStopPrefix: "One stop wins this time — ",
+    basketAt: "at {total}",
+    modalStoreOne: "{n} store priced",
+    modalStoresMany: "{n} stores priced",
+    modalBestPer: "★ Best per {u}: ",
+    modalLowestTotal: "💰 Lowest total: ",
+    modalTotalWord: "total",
+    sortBestPer: "Best per {u}",
+    sortLowestTotal: "Lowest total",
+    modalCheapestPer: "★ Cheapest per {u}",
+    modalLowestTag: "💰 Lowest total",
+    memberOnly: " · member-only",
+    cartEmptySub: "Nothing in here yet — tap + Add on any item.",
+    cartSubOne: "{n} item · {city} · quantities are in standard sizes",
+    cartSubMany: "{n} items · {city} · quantities are in standard sizes",
+    cartMixTotal: "Cheapest mix total",
+    cartMixNote: "Mix = each item at the store you picked above (cheapest by default).",
+    cartNoSingle: "No single store carries everything in your cart yet.",
+    cartTotalsOnly: "Totals only for now — no checkout yet.",
+    cartViewFull: "View full cart →",
+    tagClip: "CLIP",
+    tagOnline: "ONLINE",
+    tagMember: "MEMBER",
+    backToPrices: "‹ Back to prices",
+    cartPageTitle: "Your Cart — {city} — Grocery Price Watch",
+    savedLater: "Saved for later",
+    estTotal: "Estimated total",
+    checkoutSoon: "Checkout — coming soon",
+    checkoutNote: "Checkout isn't live yet — this is the total so you know what you're walking into.",
+    cartEmptyTitle: "Your cart is empty.",
+    cartEmptyBody: "<a href=\"index.html\">&larr; Back to prices</a> and tap + Add on anything you want.",
+    removeBtn: "Remove",
+    saveLaterBtn: "Save for later",
+    moveToCartBtn: "Move to cart",
+    cartNote: "Prices are verified, one store at a time. Quantities are in standard sizes (1 lb, 12 ct, 6-pack, etc.).",
+    cartSplitAcross: "across {a} + {b}"
+  },
+  es: {
+    langToggle: "English",
+    tagline: "Todos los precios verificados. Sin bots, sin recargos de Instacart, sin urgencia falsa — si una oferta tiene cuenta regresiva, tiene una fecha real de vencimiento.",
+    cartBtn: "🛒 Carrito",
+    cartBtnAria: "Abrir tu carrito",
+    closeAria: "Cerrar",
+    modalAria: "Precios del artículo",
+    drawerAria: "Tu carrito",
+    drawerTitle: "🛒 Tu carrito",
+    hotDealsH: "🔥 Ofertas buenísimas",
+    hotDealsSub: "Los ahorros reales más grandes ahora mismo — el precio verificado más barato vs. la tienda más cara del mismo artículo. No necesitas cupones a menos que lo diga.",
+    timedDealsH: "⏳ Ofertas por tiempo limitado — Se acaban cuando se acaba el reloj",
+    timedDealsSub: "Cada oferta de abajo tiene una fecha real de vencimiento. Cuando el temporizador llega a cero, la oferta se acabó — sin extensiones, sin juegos de \"hasta agotar existencias\".",
+    pricesH: "🛒 Todos los artículos, todas las tiendas",
+    searchPlaceholder: "Buscar artículos — prueba huevos, pollo, Coca-Cola…",
+    searchAria: "Buscar artículos",
+    searchClearAria: "Borrar búsqueda",
+    viewAd: "📰 Vista de anuncio",
+    viewTable: "📋 Vista de tabla",
+    basketH: "🧺 Arma tu canasta — ¿Dónde te conviene comprar?",
+    basketSub: "Toca los artículos de tu lista. Los sumamos en cada tienda, te mostramos la parada única más barata — y la división más barata entre dos tiendas, si dividir te ahorra dinero de verdad.",
+    cyclesH: "📰 Ciclos de anuncios semanales",
+    cyclesSub: "Cuándo cambia el anuncio de cada tienda — para que ningún precio te sorprenda a medianoche.",
+    uploadH: "📸 ¿Encontraste una oferta? Súbela.",
+    uploadSub: "Tómale una foto a la etiqueta del estante o a tu recibo y envíala. Cada envío necesita tres cosas: la foto, la ubicación de la tienda y cuándo lo viste.",
+    uploadP1: "Envíalo por correo a <a href=\"mailto:museagent69@gmail.com?subject=Grocery%20Price%20Watch%20—%20deal%20upload\">museagent69@gmail.com</a> con la foto adjunta, o mándanoslo aquí en el chat.",
+    uploadP2: "Qué incluir: <strong>1)</strong> foto de la etiqueta del estante o del recibo &nbsp; <strong>2)</strong> nombre de la tienda + dirección &nbsp; <strong>3)</strong> fecha + hora en que lo viste.",
+    uploadP3: "Cómo llega al sitio: lo aprobamos nosotros — o se publica automáticamente cuando <strong>3 personas diferentes</strong> reportan la misma oferta dentro de 48 horas. Una oferta vence a menos que alguien la vuelva a confirmar, así los precios viejos mueren solos.",
+    footerP1: "<strong>Grocery Price Watch</strong> — primero Bakersfield, luego Columbus, luego Youngstown, luego todas partes.",
+    footerP2: "Los precios se verifican tienda por tienda, varias veces por semana. Si un precio está mal, es porque la tienda lo cambió — avísanos y lo corregimos. Nunca sacados por bots, nunca precios de Instacart.",
+    footerP3: "Las tiendas de membresía (Costco, Sam's Club) requieren membresía. Los precios en línea pueden diferir de los precios en tienda. Siempre revisa la etiqueta del estante.",
+    searchCountOne: "{n} artículo coincide con “{q}”",
+    searchCountMany: "{n} artículos coinciden con “{q}”",
+    searchNoMatch: "Ningún artículo coincide con “{q}” — prueba otra palabra.",
+    noMatchGeneric: "Ningún artículo coincide con tu búsqueda — prueba otra palabra.",
+    addAdd: "+ Añadir",
+    addToCart: "+ Añadir al carrito",
+    addToCartCheapest: "+ Añadir al carrito — más barato en {store}",
+    qtyInCart: "{n} en el carrito",
+    qtyLess: "Uno menos",
+    qtyMore: "Uno más",
+    countdownEnded: "Terminado",
+    countdownPrefix: "termina en ",
+    clockLeft: "restantes",
+    noPricesYet: "Aún no hay precios verificados en esta ciudad — las revisiones están en curso.",
+    savePct: "AHORRA {n}%",
+    lastVerified: "Verificado por última vez el {d}",
+    atStore: "en {store}",
+    tapHint: "Toca para comparar todas las tiendas ›",
+    noTimedDeals: "No hay ofertas por tiempo limitado ahora.",
+    dealMonthly: "Oferta mensual",
+    dealDaily: "Oferta diaria",
+    dealWeekly: "Oferta semanal",
+    verifiedOn: "Verificado el {d}",
+    verifiedShort: "verificado el {d}",
+    notPricedYet: "Aún sin precio",
+    tableItem: "Artículo",
+    tableNoteAll: "Los {n} artículos tienen precios verificados — más tiendas se verificarán a medida que lleguen los datos. ",
+    tableNoteSome: "{n} de {m} artículos tienen precios verificados hasta ahora — el resto se verificarán a medida que lleguen los datos. ",
+    basketEmpty: "Toca los artículos de la izquierda para armar tu canasta.",
+    basketOne: "{n} artículo",
+    basketMany: "{n} artículos",
+    basketUnit: "1 unidad del tamaño estándar de cada artículo",
+    basketItemsWord: "artículos",
+    basketPartial: " — parcial",
+    basketCheapestStop: " · la parada más barata",
+    basketNoSingle: "Ninguna tienda tiene todo lo de tu lista todavía — la división de abajo es la mejor opción.",
+    basketSplit: "Divídelo:",
+    basketSplitAcross: "en dos paradas",
+    basketSaves: "— ahorra {s} vs. una tienda",
+    basketOneStopPrefix: "Una sola parada gana esta vez — ",
+    basketAt: "en {total}",
+    modalStoreOne: "{n} tienda con precio",
+    modalStoresMany: "{n} tiendas con precio",
+    modalBestPer: "★ Mejor por {u}: ",
+    modalLowestTotal: "💰 Total más bajo: ",
+    modalTotalWord: "en total",
+    sortBestPer: "Mejor por {u}",
+    sortLowestTotal: "Total más bajo",
+    modalCheapestPer: "★ Más barato por {u}",
+    modalLowestTag: "💰 Total más bajo",
+    memberOnly: " · solo para miembros",
+    cartEmptySub: "Nada por aquí todavía — toca + Añadir en cualquier artículo.",
+    cartSubOne: "{n} artículo · {city} · las cantidades son en tamaños estándar",
+    cartSubMany: "{n} artículos · {city} · las cantidades son en tamaños estándar",
+    cartMixTotal: "Total mixto más barato",
+    cartMixNote: "Mixto = cada artículo en la tienda que elegiste arriba (la más barata por defecto).",
+    cartNoSingle: "Ninguna tienda tiene todo lo de tu carrito todavía.",
+    cartTotalsOnly: "Solo totales por ahora — aún no hay pago.",
+    cartViewFull: "Ver carrito completo →",
+    tagClip: "CUPÓN",
+    tagOnline: "EN LÍNEA",
+    tagMember: "MIEMBRO",
+    backToPrices: "‹ Volver a los precios",
+    cartPageTitle: "Tu carrito — {city} — Grocery Price Watch",
+    savedLater: "Guardado para después",
+    estTotal: "Total estimado",
+    checkoutSoon: "Pagar — próximamente",
+    checkoutNote: "El pago aún no está disponible — este es el total para que sepas con qué te vas a encontrar.",
+    cartEmptyTitle: "Tu carrito está vacío.",
+    cartEmptyBody: "<a href=\"index.html\">&larr; Volver a los precios</a> y toca + Añadir en lo que quieras.",
+    removeBtn: "Quitar",
+    saveLaterBtn: "Guardar para después",
+    moveToCartBtn: "Mover al carrito",
+    cartNote: "Los precios se verifican, una tienda a la vez. Las cantidades son en tamaños estándar (1 lb, 12 uds., paquete de 6, etc.).",
+    cartSplitAcross: "en {a} + {b}"
+  }
+};
+
+var CAT_ES = {
+  "Staples": "Básicos",
+  "Produce": "Frutas y verduras",
+  "Meat": "Carnes",
+  "Dairy": "Lácteos",
+  "Bread": "Pan",
+  "Pantry": "Despensa",
+  "Frozen": "Congelados",
+  "Drinks": "Bebidas",
+  "Seafood": "Mariscos",
+  "Snacks": "Botanas"
+};
+
+var UNIT_ES = {
+  "egg": "huevo",
+  "gal": "gal",
+  "pack": "paq.",
+  "bottle": "botella",
+  "oz": "oz",
+  "pint": "pinta",
+  "tortilla": "tortilla",
+  "lb": "lb",
+  "head": "cabeza",
+  "bag": "bolsa",
+  "each": "c/u",
+  "box": "caja",
+  "can": "lata",
+  "jar": "frasco",
+  "loaf": "pan",
+  "kit": "kit",
+  "pizza": "pizza",
+  "tub": "tina"
+};
+
+/* Render-time only: the stored size string is never changed (unitDivisor
+   parses it), so only these exact display forms translate. */
+var SIZE_ES = {
+  "per lb": "por lb",
+  "each": "c/u",
+  "1 chicken": "1 pollo",
+  "per tortilla": "por tortilla"
+};
+
+var CYCLE_ES = {
+  "Wed–Tue": "mié–mar",
+  "Thu–Wed": "jue–mié",
+  "Sun–Sat": "dom–sáb",
+  "Weekly ad": "Anuncio semanal",
+  "Monthly": "Mensual",
+  "Monthly coupon book": "Libro de cupones mensual",
+  "No weekly ad — rollbacks just end": "Sin anuncio semanal — las ofertas terminan",
+  "No weekly ad — Prime deals": "Sin anuncio semanal — ofertas Prime",
+  "No weekly ad — specials in store": "Sin anuncio semanal — especiales en tienda"
+};
+
+function t(key) {
+  var d = GPW_I18N[GPW_LANG] || GPW_I18N.en;
+  var s = d[key];
+  if (s == null) s = GPW_I18N.en[key];
+  return s == null ? key : s;
+}
+
+function tf(key, vars) {
+  var s = t(key);
+  if (vars) {
+    for (var k in vars) s = s.split("{" + k + "}").join(String(vars[k]));
+  }
+  return s;
+}
+
+/* Spanish item names, keyed by id, built from data.js (single source). */
+var ITEM_ES = {};
+try {
+  (GPW_BAKERSFIELD.items || []).forEach(function (it) {
+    if (it.es) ITEM_ES[it.id] = { name: it.es, akaEs: it.akaEs || "" };
+  });
+} catch (e) {}
+
+function itemName(item) {
+  if (GPW_LANG === "es" && item && ITEM_ES[item.id]) return ITEM_ES[item.id].name;
+  return item ? item.name : "";
+}
+
+function itemAkaEs(item) {
+  return (item && ITEM_ES[item.id]) ? ITEM_ES[item.id].akaEs : "";
+}
+
+function catName(cat) {
+  return GPW_LANG === "es" ? (CAT_ES[cat] || cat) : cat;
+}
+
+function unitLabelFor(u) {
+  return GPW_LANG === "es" ? (UNIT_ES[u] || u) : u;
+}
+
+function sizeText(s) {
+  return GPW_LANG === "es" ? (SIZE_ES[s] || s) : s;
+}
+
+function cycleText(c) {
+  return GPW_LANG === "es" ? (CYCLE_ES[c] || c) : c;
+}
+
+function metaText(meta, key) {
+  if (GPW_LANG === "es" && meta && meta[key + "Es"]) return meta[key + "Es"];
+  return meta ? meta[key] : "";
+}
+
+function dealTitle(d) {
+  return (GPW_LANG === "es" && d.titleEs) ? d.titleEs : d.title;
+}
+
+function dealTerms(d) {
+  return (GPW_LANG === "es" && d.termsEs) ? d.termsEs : d.terms;
+}
+
+function tagText(kind) {
+  if (GPW_LANG !== "es") return kind.toUpperCase();
+  if (kind === "clip") return "CUPÓN";
+  if (kind === "online") return "EN LÍNEA";
+  return "MIEMBRO";
+}
+
+function setLang(lang) {
+  GPW_LANG = (lang === "es") ? "es" : "en";
+  try { localStorage.setItem("gpw-lang", GPW_LANG); } catch (e) {}
+  if (typeof document !== "undefined" && document.documentElement) {
+    document.documentElement.lang = GPW_LANG;
+  }
+  if (typeof applyStaticStrings === "function") applyStaticStrings();
+  if (typeof switchCity === "function" && typeof CITY !== "undefined") switchCity(CITY);
+  else if (typeof renderPage === "function") renderPage();
+  try {
+    if (typeof renderItemDetail === "function" && typeof modalItemId !== "undefined" && modalItemId) {
+      var m = document.getElementById("item-modal");
+      if (m && !m.hidden) renderItemDetail();
+    }
+  } catch (e) {}
+}
+
+try {
+  if (typeof document !== "undefined" && document.documentElement) {
+    document.documentElement.lang = GPW_LANG;
+  }
+} catch (e) {}

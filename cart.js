@@ -153,8 +153,8 @@ function renderLines() {
   const el = document.getElementById("cart-page-lines");
   const ids = Object.keys(cart);
   if (!ids.length) {
-    el.innerHTML = `<div class="cart-empty"><p><strong>Your cart is empty.</strong></p>` +
-      `<p><a href="index.html">&larr; Back to prices</a> and tap + Add on anything you want.</p></div>`;
+    el.innerHTML = `<div class="cart-empty"><p><strong>${t("cartEmptyTitle")}</strong></p>` +
+      `<p>${t("cartEmptyBody")}</p></div>`;
     return;
   }
   el.innerHTML = ids.map(id => {
@@ -165,18 +165,18 @@ function renderLines() {
     return `<div class="cart-page-line">` +
       (item.img ? `<img class="cart-page-img" src="${item.img}" alt="${item.name}" loading="lazy">` : "") +
       `<div class="cart-page-info">` +
-      `<div class="cart-page-price">${money(e ? e.p : null)} <span class="cart-page-unit">${money(up)}/${item.unitLabel}</span></div>` +
-      `<div class="cart-page-name">${item.name}</div>` +
-      `<div class="cart-page-size">${item.size} · at ${storeById(line.storeId).name}</div>` +
+      `<div class="cart-page-price">${money(e ? e.p : null)} <span class="cart-page-unit">${money(up)}/${unitLabelFor(item.unitLabel)}</span></div>` +
+      `<div class="cart-page-name">${itemName(item)}</div>` +
+      `<div class="cart-page-size">${sizeText(item.size)} · ${tf("atStore", { store: storeById(line.storeId).name })}</div>` +
       `<select class="cart-store" data-cart-item="${id}">${storeOptions(id, line.storeId)}</select>` +
       `<div class="cart-page-actions">` +
-      `<button class="cart-link-btn" data-remove="${id}">Remove</button>` +
-      `<button class="cart-link-btn" data-save="${id}">Save for later</button>` +
+      `<button class="cart-link-btn" data-remove="${id}">${t("removeBtn")}</button>` +
+      `<button class="cart-link-btn" data-save="${id}">${t("saveLaterBtn")}</button>` +
       `</div></div>` +
       `<div class="cart-page-right">` +
-      `<div class="cart-qty"><button class="cart-qty-btn" data-cart-item="${id}" data-delta="-1" aria-label="One less">−</button>` +
+      `<div class="cart-qty"><button class="cart-qty-btn" data-cart-item="${id}" data-delta="-1" aria-label="${t("qtyLess")}">−</button>` +
       `<span class="cart-qty-num">${line.qty}</span>` +
-      `<button class="cart-qty-btn" data-cart-item="${id}" data-delta="1" aria-label="One more">+</button></div>` +
+      `<button class="cart-qty-btn" data-cart-item="${id}" data-delta="1" aria-label="${t("qtyMore")}">+</button></div>` +
       `<div class="cart-line-total">${money(e ? e.p * line.qty : null)}</div>` +
       `</div></div>`;
   }).join("");
@@ -228,12 +228,12 @@ function renderSaved() {
     return `<div class="cart-page-line">` +
       (item.img ? `<img class="cart-page-img" src="${item.img}" alt="${item.name}" loading="lazy">` : "") +
       `<div class="cart-page-info">` +
-      `<div class="cart-page-price">${money(e ? e.p : null)} <span class="cart-page-unit">${money(up)}/${item.unitLabel}</span></div>` +
-      `<div class="cart-page-name">${item.name}</div>` +
-      `<div class="cart-page-size">${item.size} · at ${storeById(saved[id].storeId).name}</div>` +
+      `<div class="cart-page-price">${money(e ? e.p : null)} <span class="cart-page-unit">${money(up)}/${unitLabelFor(item.unitLabel)}</span></div>` +
+      `<div class="cart-page-name">${itemName(item)}</div>` +
+      `<div class="cart-page-size">${sizeText(item.size)} · ${tf("atStore", { store: storeById(saved[id].storeId).name })}</div>` +
       `<div class="cart-page-actions">` +
-      `<button class="cart-link-btn" data-restore="${id}">Move to cart</button>` +
-      `<button class="cart-link-btn" data-unsave="${id}">Remove</button>` +
+      `<button class="cart-link-btn" data-restore="${id}">${t("moveToCartBtn")}</button>` +
+      `<button class="cart-link-btn" data-unsave="${id}">${t("removeBtn")}</button>` +
       `</div></div></div>`;
   }).join("");
   el.querySelectorAll("[data-restore]").forEach(btn => {
@@ -261,29 +261,29 @@ function renderTotals() {
   const ids = Object.keys(cart);
   if (!ids.length) {
     el.innerHTML = "";
-    noteEl.textContent = "Prices are verified, one store at a time. Quantities are in standard sizes (1 lb, 12 ct, 6-pack, etc.).";
+    noteEl.textContent = t("cartNote");
     return;
   }
-  const t = cartTotals();
-  let html = `<div class="cart-total-row"><span>Cheapest mix total</span><strong>${money(t.mix)}</strong></div>`;
-  html += `<p class="cart-note">Mix = each item at the store you picked above (cheapest by default).</p>`;
-  const sorted = t.storeTotals.filter(x => x.count > 0).sort((a, b) => (b.full - a.full) || (a.total - b.total));
+  const ct = cartTotals();
+  let html = `<div class="cart-total-row"><span>${t("cartMixTotal")}</span><strong>${money(ct.mix)}</strong></div>`;
+  html += `<p class="cart-note">${t("cartMixNote")}</p>`;
+  const sorted = ct.storeTotals.filter(x => x.count > 0).sort((a, b) => (b.full - a.full) || (a.total - b.total));
   for (const st of sorted) {
-    const isBest = t.bestSingle && st.store.id === t.bestSingle.store.id;
+    const isBest = ct.bestSingle && st.store.id === ct.bestSingle.store.id;
     html += `<div class="basket-line${isBest ? " best" : ""}"><span>${st.store.name} ` +
-      `<span class="count">${st.count}/${t.ids.length} items${st.full ? "" : " — partial"}</span></span>` +
-      `<span>${money(st.total)}${isBest ? " · cheapest one-stop" : ""}</span></div>`;
+      `<span class="count">${st.count}/${ct.ids.length} ${t("basketItemsWord")}${st.full ? "" : t("basketPartial")}</span></span>` +
+      `<span>${money(st.total)}${isBest ? t("basketCheapestStop") : ""}</span></div>`;
   }
-  if (!t.bestSingle) html += `<p class="cart-note">No single store carries everything in your cart yet.</p>`;
-  if (t.bestSplit && (!t.bestSingle || t.bestSplit.total < t.bestSingle.total - 0.50)) {
-    const save = t.bestSingle ? t.bestSingle.total - t.bestSplit.total : null;
-    html += `<div class="basket-split">🪓 <strong>Split it:</strong> ${money(t.bestSplit.total)} across ${t.bestSplit.a.name} + ${t.bestSplit.b.name}` +
-      (save != null ? ` — saves ${money(save)} vs one store` : "") + `</div>`;
-  } else if (t.bestSingle) {
-    html += `<p class="basket-total-line">One stop wins this time — <strong>${t.bestSingle.store.name} at ${money(t.bestSingle.total)}</strong>.</p>`;
+  if (!ct.bestSingle) html += `<p class="cart-note">${t("cartNoSingle")}</p>`;
+  if (ct.bestSplit && (!ct.bestSingle || ct.bestSplit.total < ct.bestSingle.total - 0.50)) {
+    const save = ct.bestSingle ? ct.bestSingle.total - ct.bestSplit.total : null;
+    html += `<div class="basket-split">🪓 <strong>${t("basketSplit")}</strong> ${money(ct.bestSplit.total)} ${tf("cartSplitAcross", { a: ct.bestSplit.a.name, b: ct.bestSplit.b.name })}` +
+      (save != null ? ` ${tf("basketSaves", { s: money(save) })}` : "") + `</div>`;
+  } else if (ct.bestSingle) {
+    html += `<p class="basket-total-line">${t("basketOneStopPrefix")}<strong>${ct.bestSingle.store.name} ${tf("basketAt", { total: money(ct.bestSingle.total) })}</strong>.</p>`;
   }
   el.innerHTML = html;
-  noteEl.textContent = "Prices are verified, one store at a time. Quantities are in standard sizes (1 lb, 12 ct, 6-pack, etc.).";
+  noteEl.textContent = t("cartNote");
 }
 
 function renderSticky() {
@@ -306,8 +306,9 @@ function switchCity(city) {
   CITY = city;
   GPW = CITIES[city];
   try { localStorage.setItem("gpw-city", city); } catch (e) {}
-  document.title = "Your Cart — " + GPW.meta.city + " — Grocery Price Watch";
-  document.getElementById("updated-label").textContent = GPW.meta.updatedLabel;
+  document.title = tf("cartPageTitle", { city: GPW.meta.city });
+  document.getElementById("updated-label").textContent = metaText(GPW.meta, "updatedLabel");
+  applyStaticStrings();
   document.getElementById("city-bakersfield").classList.toggle("on", city === "bakersfield");
   document.getElementById("city-columbus").classList.toggle("on", city === "columbus");
   document.getElementById("city-youngstown").classList.toggle("on", city === "youngstown");
@@ -316,10 +317,26 @@ function switchCity(city) {
   renderPage();
 }
 
+/* ---------- Language: static strings + toggle ---------- */
+function applyStaticStrings() {
+  if (typeof document === "undefined") return;
+  document.documentElement.lang = GPW_LANG;
+  const set = (id, value) => { const el = document.getElementById(id); if (el) el.textContent = value; };
+  set("lang-toggle", t("langToggle"));
+  set("cart-back", t("backToPrices"));
+  set("cart-page-h1", t("drawerTitle"));
+  set("saved-h", t("savedLater"));
+  set("cart-sticky-label", t("estTotal"));
+  set("cart-checkout", t("checkoutSoon"));
+  set("cart-sticky-note", t("checkoutNote"));
+}
+
 /* ---------- Boot ---------- */
 let savedCity = "bakersfield";
 try { savedCity = localStorage.getItem("gpw-city") || "bakersfield"; } catch (e) {}
 document.getElementById("city-bakersfield").addEventListener("click", () => switchCity("bakersfield"));
 document.getElementById("city-columbus").addEventListener("click", () => switchCity("columbus"));
 document.getElementById("city-youngstown").addEventListener("click", () => switchCity("youngstown"));
+const langBtn = document.getElementById("lang-toggle");
+if (langBtn) langBtn.addEventListener("click", () => setLang(GPW_LANG === "es" ? "en" : "es"));
 switchCity(savedCity);

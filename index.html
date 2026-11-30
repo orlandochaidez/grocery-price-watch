@@ -10,17 +10,18 @@
 <body>
 
 <!-- My Cart — fixed top-right, opens the cart drawer -->
-<button id="cart-btn" class="cart-btn" aria-label="Open your cart">🛒 Cart <span class="cart-count" id="cart-count" hidden>0</span></button>
+<button id="cart-btn" class="cart-btn" aria-label="Open your cart"><span id="cart-btn-label">🛒 Cart</span> <span class="cart-count" id="cart-count" hidden>0</span></button>
 
 <header class="masthead">
   <div class="masthead-inner">
     <p class="kicker" id="city-kicker">BAKERSFIELD, CALIFORNIA</p>
     <h1>Grocery Price Watch</h1>
-    <p class="tagline">Every price verified. No bots, no Instacart markups, no fake urgency — if a deal has a countdown, it has a real end date.</p>
+    <p class="tagline" id="tagline">Every price verified. No bots, no Instacart markups, no fake urgency — if a deal has a countdown, it has a real end date.</p>
     <div class="city-toggle">
       <button id="city-bakersfield" class="view-btn on">Bakersfield</button>
       <button id="city-columbus" class="view-btn">Columbus (Easton)</button>
       <button id="city-youngstown" class="view-btn">Youngstown</button>
+      <button class="view-btn" id="lang-toggle" type="button">Español</button>
     </div>
     <p class="updated" id="updated-label"></p>
   </div>
@@ -37,19 +38,19 @@
 <main>
 
   <section class="ad-page" id="hot-deals-section">
-    <h2>🔥 Smokin' Hot Deals</h2>
-    <p class="section-sub">The biggest real savings right now — cheapest verified price vs. the most expensive store on the same item. No coupons needed unless it says so.</p>
+    <h2 id="hot-deals-h">🔥 Smokin' Hot Deals</h2>
+    <p class="section-sub" id="hot-deals-sub">The biggest real savings right now — cheapest verified price vs. the most expensive store on the same item. No coupons needed unless it says so.</p>
     <div class="deal-grid" id="hot-deals"></div>
   </section>
 
   <section class="ad-page" id="timed-deals-section">
-    <h2>⏳ Timed Deals — They Die When The Clock Does</h2>
-    <p class="section-sub">Every deal below has a real end date. When the timer hits zero, the deal is gone — no extensions, no "while supplies last" games.</p>
+    <h2 id="timed-deals-h">⏳ Timed Deals — They Die When The Clock Does</h2>
+    <p class="section-sub" id="timed-deals-sub">Every deal below has a real end date. When the timer hits zero, the deal is gone — no extensions, no "while supplies last" games.</p>
     <div class="deal-grid" id="timed-deals"></div>
   </section>
 
   <section class="ad-page" id="prices-section">
-    <h2>🛒 Every Item, Every Store</h2>
+    <h2 id="prices-h">🛒 Every Item, Every Store</h2>
     <p class="section-sub" id="prices-sub">Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 10 stores side by side; green = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class="tag tag-clip">CLIP</span> means clip a coupon first. <span class="tag tag-online">ONLINE</span> means online-only — the shelf price may differ.</p>
     <div class="search-row">
       <input id="item-search" type="search" placeholder="Search items — try eggs, chicken, Coke…" aria-label="Search items" autocomplete="off">
@@ -71,8 +72,8 @@
   </section>
 
   <section class="ad-page" id="basket-section">
-    <h2>🧺 Basket Builder — Where Should You Actually Shop?</h2>
-    <p class="section-sub">Tap the items on your list. We total them at every store, show you the cheapest single stop — and the cheapest split across two stores, if splitting saves real money.</p>
+    <h2 id="basket-h">🧺 Basket Builder — Where Should You Actually Shop?</h2>
+    <p class="section-sub" id="basket-sub">Tap the items on your list. We total them at every store, show you the cheapest single stop — and the cheapest split across two stores, if splitting saves real money.</p>
     <div class="basket-layout">
       <div class="basket-items" id="basket-items"></div>
       <div class="basket-results" id="basket-results">
@@ -82,33 +83,34 @@
   </section>
 
   <section class="ad-page" id="ads-section">
-    <h2>📰 Weekly Ad Cycles</h2>
-    <p class="section-sub">When each store's ad turns over — so a price never surprises you at midnight again.</p>
+    <h2 id="cycles-h">📰 Weekly Ad Cycles</h2>
+    <p class="section-sub" id="cycles-sub">When each store's ad turns over — so a price never surprises you at midnight again.</p>
     <div class="ad-grid" id="ad-cycles"></div>
   </section>
 
   <section class="ad-page" id="upload-section">
-    <h2>📸 Found a Deal? Upload It.</h2>
-    <p class="section-sub">Snap a photo of the shelf tag or your receipt and send it in. Every upload needs three things: the photo, the store location, and when you saw it.</p>
+    <h2 id="upload-h">📸 Found a Deal? Upload It.</h2>
+    <p class="section-sub" id="upload-sub">Snap a photo of the shelf tag or your receipt and send it in. Every upload needs three things: the photo, the store location, and when you saw it.</p>
     <div class="upload-card">
-      <p><strong>Email it to <a href="mailto:museagent69@gmail.com?subject=Grocery%20Price%20Watch%20—%20deal%20upload">museagent69@gmail.com</a></strong> with the photo attached, or send it to us here in chat.</p>
-      <p>What to include: <strong>1)</strong> photo of the shelf tag or receipt &nbsp; <strong>2)</strong> store name + address &nbsp; <strong>3)</strong> date + time you saw it.</p>
-      <p class="upload-rules">How it gets on the site: we approve it — or it goes up automatically once <strong>3 different people</strong> report the same deal within 48 hours. A deal expires unless somebody re-confirms it, so stale prices die on their own.</p>
+      <p id="upload-p1"><strong>Email it to <a href="mailto:museagent69@gmail.com?subject=Grocery%20Price%20Watch%20—%20deal%20upload">museagent69@gmail.com</a></strong> with the photo attached, or send it to us here in chat.</p>
+      <p id="upload-p2">What to include: <strong>1)</strong> photo of the shelf tag or receipt &nbsp; <strong>2)</strong> store name + address &nbsp; <strong>3)</strong> date + time you saw it.</p>
+      <p class="upload-rules" id="upload-p3">How it gets on the site: we approve it — or it goes up automatically once <strong>3 different people</strong> report the same deal within 48 hours. A deal expires unless somebody re-confirms it, so stale prices die on their own.</p>
     </div>
   </section>
 
 </main>
 
 <footer>
-  <p><strong>Grocery Price Watch</strong> — Bakersfield first, then Columbus, then Youngstown, then everywhere.</p>
-  <p>Prices are verified one store at a time, a few times a week. If a price is wrong, it's because a store changed it — tell us and we'll fix it. Never scraped by bots, never Instacart prices.</p>
-  <p class="fineprint">Membership stores (Costco, Sam's Club) need a membership. Online prices can differ from in-store prices. Always check the shelf tag.</p>
+  <p id="footer-p1"><strong>Grocery Price Watch</strong> — Bakersfield first, then Columbus, then Youngstown, then everywhere.</p>
+  <p id="footer-p2">Prices are verified one store at a time, a few times a week. If a price is wrong, it's because a store changed it — tell us and we'll fix it. Never scraped by bots, never Instacart prices.</p>
+  <p class="fineprint" id="footer-p3">Membership stores (Costco, Sam's Club) need a membership. Online prices can differ from in-store prices. Always check the shelf tag.</p>
 </footer>
 
-<script src="data.js?v=14"></script>
-<script src="data-columbus.js?v=12"></script>
-<script src="data-youngstown.js?v=3"></script>
-<script src="app.js?v=16"></script>
+<script src="data.js?v=16"></script>
+<script src="data-columbus.js?v=14"></script>
+<script src="data-youngstown.js?v=5"></script>
+<script src="i18n.js?v=1"></script>
+<script src="app.js?v=17"></script>
 
 <!-- Item detail: tap any item to compare every store's price for it -->
 <div class="modal-backdrop" id="item-modal" hidden>
@@ -122,7 +124,7 @@
 <div class="cart-backdrop" id="cart-drawer" hidden>
   <div class="cart-panel" role="dialog" aria-modal="true" aria-label="Your cart">
     <button class="modal-close" id="cart-close" aria-label="Close">✕</button>
-    <h3 class="modal-title">🛒 Your Cart</h3>
+    <h3 class="modal-title" id="cart-drawer-title">🛒 Your Cart</h3>
     <p class="modal-sub" id="cart-sub"></p>
     <div id="cart-lines"></div>
     <div id="cart-totals"></div>

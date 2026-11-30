@@ -86,9 +86,13 @@ let searchQuery = "";
 function matchesSearch(item) {
   if (!searchQuery) return true;
   const q = searchQuery;
+  // Both languages always match, so "huevos" works in English mode too.
   return item.name.toLowerCase().includes(q)
+    || itemName(item).toLowerCase().includes(q)
     || item.cat.toLowerCase().includes(q)
-    || (item.aka || "").toLowerCase().includes(q);
+    || catName(item.cat).toLowerCase().includes(q)
+    || (item.aka || "").toLowerCase().includes(q)
+    || itemAkaEs(item).toLowerCase().includes(q);
 }
 function updateSearchCount() {
   const el = document.getElementById("search-count");
@@ -97,8 +101,8 @@ function updateSearchCount() {
   const n = GPW.items.filter(matchesSearch).length;
   el.hidden = false;
   el.textContent = n
-    ? n + (n === 1 ? " item matches " : " items match ") + "\u201C" + searchQuery + "\u201D"
-    : "No items match \u201C" + searchQuery + "\u201D — try another word.";
+    ? tf(n === 1 ? "searchCountOne" : "searchCountMany", { n: n, q: searchQuery })
+    : tf("searchNoMatch", { q: searchQuery });
 }
 
 /* ---------- Add-to-cart controls: + Add, or a qty stepper when the item
@@ -108,13 +112,13 @@ function addControlHTML(itemId, storeId, kind) {
   const storeAttr = storeId ? ` data-store="${storeId}"` : "";
   if (line) {
     return `<span class="add-stepper${kind === "row" ? " row-add" : ""}" data-add="${itemId}"${storeAttr}>` +
-      `<button class="qty-btn" data-qty="-1" aria-label="One less">\u2212</button>` +
-      `<span class="qty-num">${line.qty} in cart</span>` +
-      `<button class="qty-btn" data-qty="1" aria-label="One more">+</button></span>`;
+      `<button class="qty-btn" data-qty="-1" aria-label="${t("qtyLess")}">\u2212</button>` +
+      `<span class="qty-num">${tf("qtyInCart", { n: line.qty })}</span>` +
+      `<button class="qty-btn" data-qty="1" aria-label="${t("qtyMore")}">+</button></span>`;
   }
-  const label = kind === "row" ? "+ Add"
-    : kind === "modal" ? "+ Add to cart — cheapest at " + (storeId ? storeById(storeId).name : "")
-    : "+ Add to cart";
+  const label = kind === "row" ? t("addAdd")
+    : kind === "modal" ? tf("addToCartCheapest", { store: storeId ? storeById(storeId).name : "" })
+    : t("addToCart");
   return `<button class="add-btn${kind === "row" ? " row-add" : kind === "modal" ? " modal-add" : ""}" data-add="${itemId}"${storeAttr}>${label}</button>`;
 }
 function changeCartQty(itemId, delta) {
@@ -154,10 +158,11 @@ function switchCity(city) {
   try { localStorage.setItem("gpw-city", city); } catch (e) {}
   document.title = "Grocery Price Watch — " + GPW.meta.city;
   document.getElementById("city-kicker").textContent = GPW.meta.kicker;
-  document.getElementById("updated-label").textContent = GPW.meta.updatedLabel;
-  document.getElementById("clock-label").textContent = GPW.meta.adRolloverLabel;
-  document.getElementById("clock-sub").textContent = GPW.meta.clockSub;
-  document.getElementById("prices-sub").innerHTML = GPW.meta.pricesSub;
+  document.getElementById("updated-label").textContent = metaText(GPW.meta, "updatedLabel");
+  document.getElementById("clock-label").textContent = metaText(GPW.meta, "adRolloverLabel");
+  document.getElementById("clock-sub").textContent = metaText(GPW.meta, "clockSub");
+  document.getElementById("prices-sub").innerHTML = metaText(GPW.meta, "pricesSub");
+  applyStaticStrings();
   document.getElementById("city-bakersfield").classList.toggle("on", city === "bakersfield");
   document.getElementById("city-columbus").classList.toggle("on", city === "columbus");
   document.getElementById("city-youngstown").classList.toggle("on", city === "youngstown");
@@ -168,9 +173,59 @@ function switchCity(city) {
   renderCartDrawer();
 }
 
+/* ---------- Language: static strings + toggle ----------
+   Every id below exists in index.html; missing ids are skipped silently,
+   so this is safe to call before the DOM is fully built. */
+function applyStaticStrings() {
+  if (typeof document === "undefined") return;
+  document.documentElement.lang = GPW_LANG;
+  const set = (id, value) => { const el = document.getElementById(id); if (el) el.textContent = value; };
+  const setHTML = (id, value) => { const el = document.getElementById(id); if (el) el.innerHTML = value; };
+  set("lang-toggle", t("langToggle"));
+  set("cart-btn-label", t("cartBtn"));
+  const cartBtn = document.getElementById("cart-btn");
+  if (cartBtn) cartBtn.setAttribute("aria-label", t("cartBtnAria"));
+  set("tagline", t("tagline"));
+  set("hot-deals-h", t("hotDealsH"));
+  set("hot-deals-sub", t("hotDealsSub"));
+  set("timed-deals-h", t("timedDealsH"));
+  set("timed-deals-sub", t("timedDealsSub"));
+  set("prices-h", t("pricesH"));
+  set("view-ad", t("viewAd"));
+  set("view-table", t("viewTable"));
+  set("basket-h", t("basketH"));
+  set("basket-sub", t("basketSub"));
+  set("cycles-h", t("cyclesH"));
+  set("cycles-sub", t("cyclesSub"));
+  set("upload-h", t("uploadH"));
+  set("upload-sub", t("uploadSub"));
+  setHTML("upload-p1", t("uploadP1"));
+  setHTML("upload-p2", t("uploadP2"));
+  setHTML("upload-p3", t("uploadP3"));
+  setHTML("footer-p1", t("footerP1"));
+  set("footer-p2", t("footerP2"));
+  set("footer-p3", t("footerP3"));
+  set("cart-drawer-title", t("drawerTitle"));
+  const search = document.getElementById("item-search");
+  if (search) {
+    search.placeholder = t("searchPlaceholder");
+    search.setAttribute("aria-label", t("searchAria"));
+  }
+  const clearBtn = document.getElementById("search-clear");
+  if (clearBtn) clearBtn.setAttribute("aria-label", t("searchClearAria"));
+  const modal = document.getElementById("item-modal");
+  if (modal) modal.setAttribute("aria-label", t("modalAria"));
+  const drawer = document.getElementById("cart-drawer");
+  if (drawer) drawer.setAttribute("aria-label", t("drawerAria"));
+  const modalClose = document.getElementById("item-modal-close");
+  if (modalClose) modalClose.setAttribute("aria-label", t("closeAria"));
+  const cartClose = document.getElementById("cart-close");
+  if (cartClose) cartClose.setAttribute("aria-label", t("closeAria"));
+}
+
 function fmtDateShort(iso) {
   const d = new Date(iso + "T12:00:00-08:00");
-  return d.toLocaleDateString("en-US", { month: "short", day: "numeric" });
+  return d.toLocaleDateString(GPW_LANG === "es" ? "es-US" : "en-US", { month: "short", day: "numeric" });
 }
 
 /* ---------- Countdowns ---------- */
@@ -178,14 +233,14 @@ function countdownText(expiresIso) {
   const end = new Date(expiresIso).getTime();
   const now = Date.now();
   const ms = end - now;
-  if (ms <= 0) return { text: "Ended", expired: true };
+  if (ms <= 0) return { text: t("countdownEnded"), expired: true };
   const totalMin = Math.floor(ms / 60000);
   const d = Math.floor(totalMin / 1440);
   const h = Math.floor((totalMin % 1440) / 60);
   const m = totalMin % 60;
-  if (d > 0) return { text: "ends in " + d + "d " + h + "h " + m + "m", expired: false };
-  if (h > 0) return { text: "ends in " + h + "h " + m + "m", expired: false };
-  return { text: "ends in " + m + "m", expired: false };
+  if (d > 0) return { text: t("countdownPrefix") + d + "d " + h + "h " + m + "m", expired: false };
+  if (h > 0) return { text: t("countdownPrefix") + h + "h " + m + "m", expired: false };
+  return { text: t("countdownPrefix") + m + "m", expired: false };
 }
 
 function tickCountdowns() {
@@ -197,7 +252,8 @@ function tickCountdowns() {
   const clock = document.getElementById("clock-countdown");
   if (clock) {
     const c = countdownText(GPW.meta.adRollover);
-    clock.textContent = c.text.replace("ends in ", "") + " left";
+    if (c.expired) clock.textContent = c.text;
+    else clock.textContent = c.text.replace(t("countdownPrefix"), "") + " " + t("clockLeft");
   }
 }
 
@@ -222,20 +278,20 @@ function renderHotDeals() {
   const top = scored.slice(0, 6);
   const el = document.getElementById("hot-deals");
   if (!top.length) {
-    el.innerHTML = "<p class='section-sub'>No verified prices yet in this city — checks are in progress.</p>";
+    el.innerHTML = "<p class='section-sub'>" + t("noPricesYet") + "</p>";
     return;
   }
   el.innerHTML = top.map(d =>
     `<div class="deal-card hot" data-item="${d.item.id}">` +
-    (d.item.img ? `<img class="deal-img" src="${d.item.img}" alt="${d.item.name}" loading="lazy">` : "") +
+    (d.item.img ? `<img class="deal-img" src="${d.item.img}" alt="${itemName(d.item)}" loading="lazy">` : "") +
     `<div class="deal-store">${d.lo.store.name} · ${d.lo.store.address}</div>` +
-    `<div class="deal-item">${d.item.name}</div>` +
+    `<div class="deal-item">${itemName(d.item)}</div>` +
     `<div class="deal-price-row"><span class="deal-price">${money(d.lo.entry.p)}</span>` +
     `<span class="deal-was">${money(d.hi.entry.p)} at ${d.hi.store.name}</span>` +
-    `<span class="deal-save">SAVE ${d.savePct}%</span></div>` +
-    `<p class="deal-terms">${d.item.size} · ${money(d.lo.up)}/${d.item.unitLabel} vs ${money(d.hi.up)}/${d.item.unitLabel} at ${d.hi.store.name}. Last verified ${fmtDateShort(d.lo.entry.v)}.</p>` +
+    `<span class="deal-save">${tf("savePct", { n: d.savePct })}</span></div>` +
+    `<p class="deal-terms">${sizeText(d.item.size)} · ${money(d.lo.up)}/${unitLabelFor(d.item.unitLabel)} vs ${money(d.hi.up)}/${unitLabelFor(d.item.unitLabel)} ${tf("atStore", { store: d.hi.store.name })}. ${tf("lastVerified", { d: fmtDateShort(d.lo.entry.v) })}.</p>` +
     addControlHTML(d.item.id, d.lo.store.id, "grid") +
-    `<span class="tap-hint">Tap to compare all stores ›</span>` +
+    `<span class="tap-hint">${t("tapHint")}</span>` +
     `</div>`
   ).join("");
 }
@@ -243,23 +299,23 @@ function renderHotDeals() {
 /* ---------- Timed deals ---------- */
 function renderTimedDeals() {
   const el = document.getElementById("timed-deals");
-  if (!GPW.deals.length) { el.innerHTML = "<p class='section-sub'>No timed deals right now.</p>"; return; }
+  if (!GPW.deals.length) { el.innerHTML = "<p class='section-sub'>" + t("noTimedDeals") + "</p>"; return; }
   el.innerHTML = GPW.deals.map(d => {
     const item = itemById(d.itemId), store = storeById(d.storeId);
     const c = countdownText(d.expires);
-    const typeLabel = d.dealType === "monthly" ? "Monthly deal" : d.dealType === "daily" ? "Daily deal" : "Weekly deal";
+    const typeLabel = d.dealType === "monthly" ? t("dealMonthly") : d.dealType === "daily" ? t("dealDaily") : t("dealWeekly");
     return `<div class="deal-card" data-item="${d.itemId}">` +
-      (item.img ? `<img class="deal-img" src="${item.img}" alt="${item.name}" loading="lazy">` : "") +
+      (item.img ? `<img class="deal-img" src="${item.img}" alt="${itemName(item)}" loading="lazy">` : "") +
       `<div class="deal-store">${store.name} · ${store.address}</div>` +
-      `<div class="deal-item">${d.title}</div>` +
+      `<div class="deal-item">${dealTitle(d)}</div>` +
       `<div class="deal-price-row"><span class="deal-price">${money(d.price)}</span>` +
       (d.was != null ? `<span class="deal-was">${money(d.was)}</span>` : "") + `</div>` +
-      `<p class="deal-terms">${d.terms}</p>` +
+      `<p class="deal-terms">${dealTerms(d)}</p>` +
       `<span class="deal-qty">${d.qty} · ${typeLabel}</span>` +
       `<p class="deal-countdown${c.expired ? " expired" : ""}" data-countdown="${d.expires}">${c.text}</p>` +
-      `<p class="deal-terms">Verified ${fmtDateShort(d.verified)}</p>` +
+      `<p class="deal-terms">${tf("verifiedOn", { d: fmtDateShort(d.verified) })}</p>` +
       addControlHTML(d.itemId, d.storeId, "grid") +
-      `<span class="tap-hint">Tap to compare all stores ›</span>` +
+      `<span class="tap-hint">${t("tapHint")}</span>` +
       `</div>`;
   }).join("");
 }
@@ -276,7 +332,7 @@ function renderAdGrid() {
   }
   const shown = GPW.items.filter(matchesSearch);
   if (!shown.length) {
-    document.getElementById("ad-grid").innerHTML = "<p class='section-sub'>No items match your search — try another word.</p>";
+    document.getElementById("ad-grid").innerHTML = "<p class='section-sub'>" + t("noMatchGeneric") + "</p>";
     updateSearchCount();
     return;
   }
@@ -284,7 +340,7 @@ function renderAdGrid() {
   for (const cat of groups) {
     const catItems = byCat[cat].filter(matchesSearch);
     if (!catItems.length) continue;
-    html += `<h3 class="ad-cat">${cat}</h3><div class="item-grid">`;
+    html += `<h3 class="ad-cat">${catName(cat)}</h3><div class="item-grid">`;
     for (const item of catItems) {
       const best = cheapestStore(item);
       const deal = GPW.deals.find(d => d.itemId === item.id && new Date(d.expires).getTime() > Date.now());
@@ -299,30 +355,30 @@ function renderAdGrid() {
         const pct = Math.round((1 - Math.min(...ups) / Math.max(...ups)) * 100);
         if (pct >= 10) savePct = pct;
       }
-      const img = item.img ? `<img class="ad-img" src="${item.img}" alt="${item.name}" loading="lazy">` : "";
+      const img = item.img ? `<img class="ad-img" src="${item.img}" alt="${itemName(item)}" loading="lazy">` : "";
       if (!best) {
         html += `<div class="item-card" data-item="${item.id}">${img}` +
-          `<div class="ad-name">${item.name}</div><div class="ad-size">${item.size}</div>` +
-          `<div class="ad-unpriced">Not priced yet</div>` +
-          `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
+          `<div class="ad-name">${itemName(item)}</div><div class="ad-size">${sizeText(item.size)}</div>` +
+          `<div class="ad-unpriced">${t("notPricedYet")}</div>` +
+          `<span class="tap-hint">${t("tapHint")}</span></div>`;
         continue;
       }
-      const tag = best.entry.t === "clip" ? ' <span class="tag tag-clip">CLIP</span>'
-        : best.entry.t === "online" ? ' <span class="tag tag-online">ONLINE</span>'
-        : best.entry.t === "member" ? ' <span class="tag tag-member">MEMBER</span>' : "";
+      const tag = best.entry.t === "clip" ? ' <span class="tag tag-clip">' + t("tagClip") + '</span>'
+        : best.entry.t === "online" ? ' <span class="tag tag-online">' + t("tagOnline") + '</span>'
+        : best.entry.t === "member" ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "";
       const was = deal && deal.price === best.entry.p && deal.was != null
         ? `<span class="ad-was">${money(deal.was)}</span>` : "";
-      const dealLine = deal ? `<div class="ad-deal">🔥 ${deal.title} — ${countdownText(deal.expires).text}</div>` : "";
+      const dealLine = deal ? `<div class="ad-deal">🔥 ${dealTitle(deal)} — ${countdownText(deal.expires).text}</div>` : "";
       html += `<div class="item-card" data-item="${item.id}">${img}` +
-        (savePct != null ? `<span class="ad-save">SAVE ${savePct}%</span>` : "") +
-        `<div class="ad-name">${item.name}</div><div class="ad-size">${best.entry.size || item.size}</div>` +
+        (savePct != null ? `<span class="ad-save">${tf("savePct", { n: savePct })}</span>` : "") +
+        `<div class="ad-name">${itemName(item)}</div><div class="ad-size">${sizeText(best.entry.size || item.size)}</div>` +
         `<div class="ad-price-row"><span class="ad-price">${money(best.entry.p)}</span>${was}` +
-        `<span class="ad-unit">${money(best.up)}/${item.unitLabel}</span></div>` +
-        `<div class="ad-store">at ${best.store.name}${tag}</div>` +
+        `<span class="ad-unit">${money(best.up)}/${unitLabelFor(item.unitLabel)}</span></div>` +
+        `<div class="ad-store">${tf("atStore", { store: best.store.name })}${tag}</div>` +
         dealLine +
-        `<div class="ad-verified">verified ${fmtDateShort(best.entry.v)}</div>` +
+        `<div class="ad-verified">${tf("verifiedShort", { d: fmtDateShort(best.entry.v) })}</div>` +
         addControlHTML(item.id, null, "grid") +
-        `<span class="tap-hint">Tap to compare all stores ›</span></div>`;
+        `<span class="tap-hint">${t("tapHint")}</span></div>`;
     }
     html += "</div>";
   }
@@ -341,8 +397,8 @@ function setView(view) {
 /* ---------- Price table ---------- */
 function renderTable() {
   document.getElementById("price-head").innerHTML =
-    "<th>Item</th>" + pricedStores().map(s =>
-      `<th>${s.name}${s.member ? ' <span class="tag tag-member">MEMBER</span>' : ""}</th>`
+    "<th>" + t("tableItem") + "</th>" + pricedStores().map(s =>
+      `<th>${s.name}${s.member ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : ""}</th>`
     ).join("");
 
   let html = "";
@@ -352,7 +408,7 @@ function renderTable() {
     totalRows++;
     if (item.cat !== currentCat) {
       currentCat = item.cat;
-      html += `<tr class="cat-row"><td colspan="${pricedStores().length + 1}">${currentCat}</td></tr>`;
+      html += `<tr class="cat-row"><td colspan="${pricedStores().length + 1}">${catName(currentCat)}</td></tr>`;
     }
     const best = cheapestStore(item);
     if (best) pricedRows++;
@@ -361,28 +417,28 @@ function renderTable() {
       if (!e) return `<td class="notpriced">—</td>`;
       const up = unitPrice(item, e);
       const isBest = best && best.store.id === s.id;
-      const tag = e.t === "clip" ? ' <span class="tag tag-clip">CLIP</span>'
-        : e.t === "online" ? ' <span class="tag tag-online">ONLINE</span>'
-        : e.t === "member" ? ' <span class="tag tag-member">MEMBER</span>' : "";
-      const sizeNote = e.size ? `<span class="verified">${e.size}</span>` : "";
+      const tag = e.t === "clip" ? ' <span class="tag tag-clip">' + t("tagClip") + '</span>'
+        : e.t === "online" ? ' <span class="tag tag-online">' + t("tagOnline") + '</span>'
+        : e.t === "member" ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "";
+      const sizeNote = e.size ? `<span class="verified">${sizeText(e.size)}</span>` : "";
       const note = e.note ? `<span class="verified">${e.note}</span>` : "";
       return `<td${isBest ? ' class="best"' : ""}>${money(e.p)}${tag}` +
-        `<span class="unit-price">${money(up)}/${item.unitLabel}</span>` +
-        `<span class="verified">verified ${fmtDateShort(e.v)}</span>${sizeNote}${note}</td>`;
+        `<span class="unit-price">${money(up)}/${unitLabelFor(item.unitLabel)}</span>` +
+        `<span class="verified">${tf("verifiedShort", { d: fmtDateShort(e.v) })}</span>${sizeNote}${note}</td>`;
     }).join("");
-    html += `<tr><td class="item-cell" data-item="${item.id}">${item.name}<span class="item-size">${item.size}</span></td>${cells}</tr>`;
+    html += `<tr><td class="item-cell" data-item="${item.id}">${itemName(item)}<span class="item-size">${sizeText(item.size)}</span></td>${cells}</tr>`;
   }
   if (!totalRows) {
-    document.getElementById("price-body").innerHTML = `<tr><td colspan="${pricedStores().length + 1}">No items match your search — try another word.</td></tr>`;
+    document.getElementById("price-body").innerHTML = `<tr><td colspan="${pricedStores().length + 1}">${t("noMatchGeneric")}</td></tr>`;
     document.getElementById("table-note").textContent = "";
     return;
   }
   document.getElementById("price-body").innerHTML = html;
   document.getElementById("table-note").textContent =
     (pricedRows === totalRows
-      ? "All " + totalRows + " items have verified prices — more stores get priced as checks come in. "
-      : pricedRows + " of " + totalRows + " items have verified prices so far — the rest get priced as checks come in. ") +
-    GPW.meta.tableNote;
+      ? tf("tableNoteAll", { n: totalRows })
+      : tf("tableNoteSome", { n: pricedRows, m: totalRows })) +
+    metaText(GPW.meta, "tableNote");
 }
 
 /* ---------- Basket builder ---------- */
@@ -393,7 +449,7 @@ function renderBasketChips() {
   el.innerHTML = GPW.items.map(item => {
     const hasPrice = cheapestStore(item) != null;
     return `<button class="basket-chip${basket.has(item.id) ? " on" : ""}" ` +
-      `data-item="${item.id}" ${hasPrice ? "" : "disabled"}>${item.name}</button>`;
+      `data-item="${item.id}" ${hasPrice ? "" : "disabled"}>${itemName(item)}</button>`;
   }).join("");
   el.querySelectorAll(".basket-chip").forEach(btn => {
     btn.addEventListener("click", (e) => {
@@ -409,7 +465,7 @@ function renderBasketChips() {
 function renderBasketResults() {
   const el = document.getElementById("basket-results");
   if (basket.size === 0) {
-    el.innerHTML = '<p class="basket-empty">Tap items on the left to build your basket.</p>';
+    el.innerHTML = '<p class="basket-empty">' + t("basketEmpty") + '</p>';
     return;
   }
   const ids = [...basket];
@@ -442,29 +498,29 @@ function renderBasketResults() {
     }
   }
 
-  let html = "<p><strong>" + ids.length + " item" + (ids.length > 1 ? "s" : "") + "</strong> · 1 unit of each item's standard size</p>";
+  let html = "<p><strong>" + tf(ids.length === 1 ? "basketOne" : "basketMany", { n: ids.length }) + "</strong> · " + t("basketUnit") + "</p>";
   storeTotals.sort((x, y) => (y.full - x.full) || (x.total - y.total));
-  for (const t of storeTotals) {
-    if (t.count === 0) continue;
-    const cls = bestSingle && t.store.id === bestSingle.store.id ? " best" : "";
-    html += `<div class="basket-line${cls}"><span>${t.store.name} ` +
-      `<span class="count">${t.count}/${ids.length} items${t.full ? "" : " — partial"}</span></span>` +
-      `<span>${money(t.total)}${bestSingle && t.store.id === bestSingle.store.id ? " · cheapest one-stop" : ""}</span></div>`;
+  for (const tot of storeTotals) {
+    if (tot.count === 0) continue;
+    const cls = bestSingle && tot.store.id === bestSingle.store.id ? " best" : "";
+    html += `<div class="basket-line${cls}"><span>${tot.store.name} ` +
+      `<span class="count">${tot.count}/${ids.length} ${t("basketItemsWord")}${tot.full ? "" : t("basketPartial")}</span></span>` +
+      `<span>${money(tot.total)}${bestSingle && tot.store.id === bestSingle.store.id ? t("basketCheapestStop") : ""}</span></div>`;
   }
   if (!bestSingle) {
-    html += `<p class="basket-total-line">No single store carries everything on your list yet — the split below is the move.</p>`;
+    html += `<p class="basket-total-line">${t("basketNoSingle")}</p>`;
   }
   // Only pitch a split when it saves real money (>= 50c) — a 1-cent split is noise.
   if (bestSplit && (!bestSingle || bestSplit.total < bestSingle.total - 0.50)) {
     const save = bestSingle ? bestSingle.total - bestSplit.total : null;
     const parts = [bestSplit.a, bestSplit.b].map(s => {
-      const names = (bestSplit.assign[s.id] || []).map(id => itemById(id).name).join(", ");
+      const names = (bestSplit.assign[s.id] || []).map(id => itemName(itemById(id))).join(", ");
       return `<strong>${s.name}</strong>: ${names}`;
     }).join("<br>");
-    html += `<div class="basket-split">🪓 <strong>Split it:</strong> ${money(bestSplit.total)} across two stops` +
-      (save != null ? ` — saves ${money(save)} vs one store` : "") + `<br>${parts}</div>`;
+    html += `<div class="basket-split">🪓 <strong>${t("basketSplit")}</strong> ${money(bestSplit.total)} ${t("basketSplitAcross")}` +
+      (save != null ? ` ${tf("basketSaves", { s: money(save) })}` : "") + `<br>${parts}</div>`;
   } else if (bestSingle) {
-    html += `<p class="basket-total-line">One stop wins this time — <strong>${bestSingle.store.name} at ${money(bestSingle.total)}</strong>.</p>`;
+    html += `<p class="basket-total-line">${t("basketOneStopPrefix")}<strong>${bestSingle.store.name} ${tf("basketAt", { total: money(bestSingle.total) })}</strong>.</p>`;
   }
   el.innerHTML = html;
 }
@@ -472,8 +528,8 @@ function renderBasketResults() {
 /* ---------- Ad cycles ---------- */
 function renderAdCycles() {
   document.getElementById("ad-cycles").innerHTML = GPW.stores.map(s =>
-    `<div class="ad-card"><div class="store">${s.name}${s.member ? ' <span class="tag tag-member">MEMBER</span>' : ""}</div>` +
-    `<div class="cycle">${s.cycle}</div><div class="src">${s.address} · ${s.source}</div></div>`
+    `<div class="ad-card"><div class="store">${s.name}${s.member ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : ""}</div>` +
+    `<div class="cycle">${cycleText(s.cycle)}</div><div class="src">${s.address} · ${s.source}</div></div>`
   ).join("");
 }
 
@@ -505,38 +561,38 @@ function renderItemDetail() {
   rows.sort((a, b) => modalSort === "total" ? a.entry.p - b.entry.p : a.up - b.up);
   const bestUpRow = rows.find(r => r.up === bestUp);
   const bestTotalRow = rows.find(r => r.entry.p === bestTotal);
-  let html = `<h3 class="modal-title">${item.name}</h3>` +
-    (item.img ? `<img class="modal-img" src="${item.img}" alt="${item.name}">` : "") +
-    `<p class="modal-sub">${item.size} · ${rows.length} store${rows.length === 1 ? "" : "s"} priced</p>`;
+  let html = `<h3 class="modal-title">${itemName(item)}</h3>` +
+    (item.img ? `<img class="modal-img" src="${item.img}" alt="${itemName(item)}">` : "") +
+    `<p class="modal-sub">${sizeText(item.size)} · ${tf(rows.length === 1 ? "modalStoreOne" : "modalStoresMany", { n: rows.length })}</p>`;
   if (bestUpRow) {
     html += addControlHTML(item.id, bestUpRow.store.id, "modal");
   }
   if (bestUpRow) {
-    html += `<p class="modal-summary">★ Best per ${item.unitLabel}: <strong>${money(bestUpRow.up)}/${item.unitLabel} at ${bestUpRow.store.name}</strong> (${bestUpRow.entry.size || item.size}, ${money(bestUpRow.entry.p)} total)</p>`;
+    html += `<p class="modal-summary">${tf("modalBestPer", { u: unitLabelFor(item.unitLabel) })}<strong>${money(bestUpRow.up)}/${unitLabelFor(item.unitLabel)} ${tf("atStore", { store: bestUpRow.store.name })}</strong> (${sizeText(bestUpRow.entry.size || item.size)}, ${money(bestUpRow.entry.p)} ${t("modalTotalWord")})</p>`;
   }
   if (bestTotalRow && bestTotalRow !== bestUpRow) {
-    html += `<p class="modal-summary">💰 Lowest total: <strong>${money(bestTotalRow.entry.p)} at ${bestTotalRow.store.name}</strong> (${bestTotalRow.entry.size || item.size}, ${money(bestTotalRow.up)}/${item.unitLabel})</p>`;
+    html += `<p class="modal-summary">${t("modalLowestTotal")}<strong>${money(bestTotalRow.entry.p)} ${tf("atStore", { store: bestTotalRow.store.name })}</strong> (${sizeText(bestTotalRow.entry.size || item.size)}, ${money(bestTotalRow.up)}/${unitLabelFor(item.unitLabel)})</p>`;
   }
   html += `<div class="modal-sort">` +
-    `<button class="sort-btn${modalSort === "unit" ? " on" : ""}" data-sort="unit">Best per ${item.unitLabel}</button>` +
-    `<button class="sort-btn${modalSort === "total" ? " on" : ""}" data-sort="total">Lowest total</button></div>`;
+    `<button class="sort-btn${modalSort === "unit" ? " on" : ""}" data-sort="unit">${tf("sortBestPer", { u: unitLabelFor(item.unitLabel) })}</button>` +
+    `<button class="sort-btn${modalSort === "total" ? " on" : ""}" data-sort="total">${t("sortLowestTotal")}</button></div>`;
   for (const r of rows) {
     const isBestUp = r.up === bestUp;
     const isBestTotal = r.entry.p === bestTotal;
     const isFirst = (modalSort === "total" && isBestTotal) || (modalSort !== "total" && isBestUp);
-    const tag = r.entry.t === "clip" ? ' <span class="tag tag-clip">CLIP</span>'
-      : r.entry.t === "online" ? ' <span class="tag tag-online">ONLINE</span>'
-      : r.entry.t === "member" ? ' <span class="tag tag-member">MEMBER</span>' : "";
-    const sizeNote = r.entry.size ? `<span class="modal-note">${r.entry.size}</span>` : "";
+    const tag = r.entry.t === "clip" ? ' <span class="tag tag-clip">' + t("tagClip") + '</span>'
+      : r.entry.t === "online" ? ' <span class="tag tag-online">' + t("tagOnline") + '</span>'
+      : r.entry.t === "member" ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "";
+    const sizeNote = r.entry.size ? `<span class="modal-note">${sizeText(r.entry.size)}</span>` : "";
     const note = r.entry.note ? `<span class="modal-note">${r.entry.note}</span>` : "";
     html += `<div class="modal-row${isFirst ? " best" : ""}">` +
       `<div class="modal-store">${r.store.name}` +
-      (isBestUp ? ' <span class="modal-best-tag">★ Cheapest per ' + item.unitLabel + '</span>' : "") +
-      (isBestTotal ? ' <span class="modal-best-tag">💰 Lowest total</span>' : "") + `${tag}` +
-      `<span class="addr">${r.store.address}${r.store.member ? " · member-only" : ""}</span></div>` +
+      (isBestUp ? ' <span class="modal-best-tag">' + tf("modalCheapestPer", { u: unitLabelFor(item.unitLabel) }) + '</span>' : "") +
+      (isBestTotal ? ' <span class="modal-best-tag">' + t("modalLowestTag") + '</span>' : "") + `${tag}` +
+      `<span class="addr">${r.store.address}${r.store.member ? t("memberOnly") : ""}</span></div>` +
       `<div class="modal-price">${money(r.entry.p)}` +
-      `<span class="unit-price">${money(r.up)}/${item.unitLabel}</span>` +
-      `<span class="modal-note">verified ${fmtDateShort(r.entry.v)}</span>${sizeNote}${note}` +
+      `<span class="unit-price">${money(r.up)}/${unitLabelFor(item.unitLabel)}</span>` +
+      `<span class="modal-note">${tf("verifiedShort", { d: fmtDateShort(r.entry.v) })}</span>${sizeNote}${note}` +
       addControlHTML(item.id, r.store.id, "row") + `</div>` +
       `</div>`;
   }
@@ -544,7 +600,7 @@ function renderItemDetail() {
   for (const s of pricedStores()) {
     if (pricedIds.has(s.id)) continue;
     html += `<div class="modal-row unpriced">` +
-      `<div class="modal-store">${s.name}<span class="addr">${s.address}${s.member ? " · member-only" : ""}</span></div>` +
+      `<div class="modal-store">${s.name}<span class="addr">${s.address}${s.member ? t("memberOnly") : ""}</span></div>` +
       `<div class="modal-price">—</div></div>`;
   }
   document.getElementById("item-modal-body").innerHTML = html;
@@ -677,12 +733,12 @@ function renderCartDrawer() {
   if (!linesEl || !totalsEl || !subEl) return;
   const ids = Object.keys(cart);
   if (!ids.length) {
-    subEl.textContent = "Nothing in here yet — tap + Add on any item.";
+    subEl.textContent = t("cartEmptySub");
     linesEl.innerHTML = "";
     totalsEl.innerHTML = "";
     return;
   }
-  subEl.textContent = ids.length + " item" + (ids.length > 1 ? "s" : "") + " · " + GPW.meta.city + " · quantities are in standard sizes";
+  subEl.textContent = tf(ids.length === 1 ? "cartSubOne" : "cartSubMany", { n: ids.length, city: GPW.meta.city });
   linesEl.innerHTML = ids.map(id => {
     const item = itemById(id);
     const line = cart[id];
@@ -693,8 +749,8 @@ function renderCartDrawer() {
       return `<option value="${s.id}"${s.id === line.storeId ? " selected" : ""}>${s.name} — ${money(pe.p)}</option>`;
     }).join("");
     return `<div class="cart-line">` +
-      `<div class="cart-line-info"><div class="cart-line-name">${item.name}</div>` +
-      `<div class="cart-line-size">${item.size}</div>` +
+      `<div class="cart-line-info"><div class="cart-line-name">${itemName(item)}</div>` +
+      `<div class="cart-line-size">${sizeText(item.size)}</div>` +
       `<select class="cart-store" data-cart-item="${id}">${opts}</select></div>` +
       `<div class="cart-line-right">` +
       `<div class="cart-qty"><button class="cart-qty-btn" data-cart-item="${id}" data-delta="-1" aria-label="One less">−</button>` +
@@ -734,26 +790,26 @@ function renderCartDrawer() {
     });
   });
 
-  const t = cartTotals();
-  let html = `<div class="cart-total-row"><span>Cheapest mix total</span><strong>${money(t.mix)}</strong></div>`;
-  html += `<p class="cart-note">Mix = each item at the store you picked above (cheapest by default).</p>`;
-  const sorted = t.storeTotals.filter(x => x.count > 0).sort((a, b) => (b.full - a.full) || (a.total - b.total));
+  const ct = cartTotals();
+  let html = `<div class="cart-total-row"><span>${t("cartMixTotal")}</span><strong>${money(ct.mix)}</strong></div>`;
+  html += `<p class="cart-note">${t("cartMixNote")}</p>`;
+  const sorted = ct.storeTotals.filter(x => x.count > 0).sort((a, b) => (b.full - a.full) || (a.total - b.total));
   for (const st of sorted) {
-    const isBest = t.bestSingle && st.store.id === t.bestSingle.store.id;
+    const isBest = ct.bestSingle && st.store.id === ct.bestSingle.store.id;
     html += `<div class="basket-line${isBest ? " best" : ""}"><span>${st.store.name} ` +
-      `<span class="count">${st.count}/${t.ids.length} items${st.full ? "" : " — partial"}</span></span>` +
-      `<span>${money(st.total)}${isBest ? " · cheapest one-stop" : ""}</span></div>`;
+      `<span class="count">${st.count}/${ct.ids.length} ${t("basketItemsWord")}${st.full ? "" : t("basketPartial")}</span></span>` +
+      `<span>${money(st.total)}${isBest ? t("basketCheapestStop") : ""}</span></div>`;
   }
-  if (!t.bestSingle) html += `<p class="cart-note">No single store carries everything in your cart yet.</p>`;
-  if (t.bestSplit && (!t.bestSingle || t.bestSplit.total < t.bestSingle.total - 0.50)) {
-    const save = t.bestSingle ? t.bestSingle.total - t.bestSplit.total : null;
-    html += `<div class="basket-split">🪓 <strong>Split it:</strong> ${money(t.bestSplit.total)} across ${t.bestSplit.a.name} + ${t.bestSplit.b.name}` +
-      (save != null ? ` — saves ${money(save)} vs one store` : "") + `</div>`;
-  } else if (t.bestSingle) {
-    html += `<p class="basket-total-line">One stop wins this time — <strong>${t.bestSingle.store.name} at ${money(t.bestSingle.total)}</strong>.</p>`;
+  if (!ct.bestSingle) html += `<p class="cart-note">${t("cartNoSingle")}</p>`;
+  if (ct.bestSplit && (!ct.bestSingle || ct.bestSplit.total < ct.bestSingle.total - 0.50)) {
+    const save = ct.bestSingle ? ct.bestSingle.total - ct.bestSplit.total : null;
+    html += `<div class="basket-split">🪓 <strong>${t("basketSplit")}</strong> ${money(ct.bestSplit.total)} ${tf("cartSplitAcross", { a: ct.bestSplit.a.name, b: ct.bestSplit.b.name })}` +
+      (save != null ? ` ${tf("basketSaves", { s: money(save) })}` : "") + `</div>`;
+  } else if (ct.bestSingle) {
+    html += `<p class="basket-total-line">${t("basketOneStopPrefix")}<strong>${ct.bestSingle.store.name} ${tf("basketAt", { total: money(ct.bestSingle.total) })}</strong>.</p>`;
   }
-  html += `<p class="cart-note">Totals only for now — no checkout yet.</p>`;
-  html += `<p class="cart-note"><a href="cart.html">View full cart &rarr;</a></p>`;
+  html += `<p class="cart-note">${t("cartTotalsOnly")}</p>`;
+  html += `<p class="cart-note"><a href="cart.html">${t("cartViewFull")}</a></p>`;
   totalsEl.innerHTML = html;
 }
 
@@ -777,6 +833,8 @@ try { savedCity = localStorage.getItem("gpw-city") || "bakersfield"; } catch (e)
 document.getElementById("city-bakersfield").addEventListener("click", () => switchCity("bakersfield"));
 document.getElementById("city-columbus").addEventListener("click", () => switchCity("columbus"));
 document.getElementById("city-youngstown").addEventListener("click", () => switchCity("youngstown"));
+const langBtn = document.getElementById("lang-toggle");
+if (langBtn) langBtn.addEventListener("click", () => setLang(GPW_LANG === "es" ? "en" : "es"));
 const searchInput = document.getElementById("item-search");
 if (searchInput) {
   searchInput.addEventListener("input", () => {
