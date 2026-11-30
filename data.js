@@ -12,7 +12,7 @@ const GPW_BAKERSFIELD = {
     city: "Bakersfield, CA",
     kicker: "BAKERSFIELD, CALIFORNIA",
     updated: "2026-11-29",
-    updatedLabel: "Prices last checked Nov 28–29, 2026 — all 10 stores priced; 8 new meat & seafood cuts added Nov 29 (ribeye, sirloin, chuck roast, wings, whole chicken, rotisserie, shrimp, tilapia)",
+    updatedLabel: "Prices last checked Nov 28–29, 2026 — all 64 items have a verified price; meat & seafood filled in Nov 29 (Walmart, Target, ALDI)",
     // Albertsons/Vons current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad).
     // Ads run Wed–Tue, so the rollover is Tue 11:59pm.
     adRollover: "2026-12-01T23:59:00-08:00",
@@ -404,10 +404,14 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 9.99, t: "shelf", v: "2026-11-29", note: "thin cut 1 lb approx" }
     },
     steak: {
-      target:     { p: 18.49, t: "shelf", v: "2026-11-28", note: "thin-sliced NY strip; ribeye thin sliced $20.99/lb" },
+      walmart: { p: 14.87, t: "shelf", v: "2026-11-29", note: "Choice Angus 1 per pack 0.6–1.5 lb $13.38" },
+      aldi: { p: 13.99, t: "online", v: "2026-11-29", note: "USDA grass-fed boneless, ~1.56 lb pkg $21.82 est." },
+      target:     { p: 17.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Choice Angus NY Strip, priced per lb (thin-sliced $18.49/lb also listed)" },
       vons:        { p: 20.99, t: "shelf", v: "2026-11-29", note: "NY strip 1 lb approx" }
     },
     ribeye: {
+      aldi: { p: 13.99, t: "online", v: "2026-11-29", note: "USDA Choice, ~1.08 lb pkg $15.11 est." },
+      target: { p: 19.99, t: "shelf", v: "2026-11-29", note: "Good & Gather Choice Angus ribeye, priced per lb (thin sliced $20.99/lb also listed)" },
       walmart:    { p: 15.87, t: "shelf", v: "2026-11-28", note: "ribeye, 0.9–1.6 lb pack $17.46" },
       albertsons: { p: 18.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, ribeye 1.5 lb $28.49, was $34.49" },
       groceryoutlet: { p: 12.78, t: "online", v: "2026-11-29", note: "Crooked Willow ribeye 10 oz $7.99; NY strip 10 oz $6.99" },
@@ -415,11 +419,26 @@ const GPW_BAKERSFIELD = {
       smartfinal:  { p: 14.97, t: "shelf", v: "2026-11-29", note: "Angus boneless ribeye ~1.07 lb $16.02" },
       foodmaxx:    { p: 10.99, t: "online", v: "2026-11-29", note: "Maxx Pack ~2.04 lb $22.36 est, was $30.30, ends Dec 1" }
     },
-    sirloin: {},
-    chuckroast: {},
-    wings: {},
-    wholechicken: {},
-    rotisserie: {},
+    sirloin: {
+      walmart: { p: 12.94, t: "shelf", v: "2026-11-29", note: "Choice Angus top sirloin 1 per tray 0.65–1.8 lb $12.29" },
+      aldi: { p: 6.59, t: "online", v: "2026-11-29", note: "thin-sliced sirloin tip, ~2.0 lb pkg $13.18 est." },
+      target: { p: 12.99, t: "shelf", v: "2026-11-29", note: "Good & Gather top sirloin, was $14.99/lb, new lower price" }
+    },
+    chuckroast: {
+      walmart: { p: 7.97, t: "shelf", v: "2026-11-29", note: "Choice Angus 1.6–2.85 lb $17.93" },
+      aldi: { p: 5.79, t: "online", v: "2026-11-29", note: "USDA Choice seasoned, ~2.35 lb pkg $13.61 est." }
+    },
+    wings: {
+      walmart: { p: 2.97, t: "shelf", v: "2026-11-29", note: "Foster Farms value pack 4.25–4.75 lb $12.86, rollback" },
+      aldi: { p: 2.9, t: "online", v: "2026-11-29", note: "Kirkwood frozen 64 oz $11.59; fresh family pack $4.19/lb out of stock" },
+      target: { p: 4.49, t: "shelf", v: "2026-11-29", note: "Foster Farms party wings 1–2.5 lb, max $6.74" }
+    },
+    wholechicken: {
+      aldi: { p: 1.49, t: "online", v: "2026-11-29", note: "Sanderson Farms, ~5.0 lb pkg $7.45 est." }
+    },
+    rotisserie: {
+      walmart: { p: 5.97, t: "shelf", v: "2026-11-29", note: "hot, 2.25 lb" }
+    },
     bacon: {
       walmart:    { p: 4.54, t: "shelf", v: "2026-11-28", size: "16 oz", note: "12 oz $4.28" },
       albertsons: { p: 5.99, t: "shelf", v: "2026-11-29", size: "12 oz", note: "Farmer John, was $9.99 — Rosedale #377" },
@@ -631,8 +650,16 @@ const GPW_BAKERSFIELD = {
       albertsons: { p: 4.99, t: "member", v: "2026-11-29", note: "5 oz portion, farm raised" },
       walmart:    { p: 3.43, t: "shelf", v: "2026-11-29", size: "0.95–1.2 lb pack", note: "Marketside fillets $11.81 for ~1.1 lb — 5 oz portion ≈ $3.43 (Walmart connector, ZIP 93309)" }
     },
-    shrimp: {},
-    tilapia: {},
+    shrimp: {
+      walmart: { p: 9.01, t: "shelf", v: "2026-11-29", note: "Great Value small P&D 12 oz $6.76" },
+      aldi: { p: 8.39, t: "online", v: "2026-11-29", note: "Fremont medium EZ peel 12 oz $6.29" },
+      target: { p: 10.49, t: "shelf", v: "2026-11-29", note: "Good & Gather 31/40 16 oz $10.49" }
+    },
+    tilapia: {
+      walmart: { p: 6.28, t: "shelf", v: "2026-11-29", note: "Great Value frozen 1 lb bag" },
+      aldi: { p: 6.79, t: "online", v: "2026-11-29", note: "fresh fillets, ~0.75 lb each $5.09 est." },
+      target: { p: 6.66, t: "shelf", v: "2026-11-29", note: "Good & Gather frozen fillets 24 oz $9.99" }
+    },
     saladkits: {
       albertsons: { p: 3.00, t: "member", v: "2026-11-29", note: "2 for $6 when you buy 2 or more" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-29", note: "Taylor Farms kit $3.97 — Mediterranean Crunch 10.89 oz (Walmart connector, ZIP 93309)" }
