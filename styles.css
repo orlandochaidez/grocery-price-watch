@@ -107,6 +107,7 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 .tag {
   display: inline-block; font-size: 0.68rem; font-weight: 800; letter-spacing: 0.03em;
   border-radius: 4px; padding: 1px 5px; vertical-align: middle; margin-left: 4px;
+  white-space: nowrap;
 }
 .tag-clip { background: #dbeafe; color: var(--blue); }
 .tag-online { background: #ede9fe; color: #6d28d9; }
@@ -138,6 +139,9 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
   .city-toggle .view-btn { padding: 6px 9px; font-size: 0.78rem; }
   .masthead-top .view-btn, .cart-btn { padding: 6px 11px; font-size: 0.85rem; }
   .masthead-top .cart-back { padding: 6px 11px; font-size: 0.85rem; }
+  /* Modal on a phone: store column keeps a 120px floor, price column wraps. */
+  .modal-store { min-width: 120px; }
+  .modal { padding: 16px 14px 24px; }
 }
 @media (max-width: 380px) {
   #city-columbus { font-size: 0; }
@@ -243,7 +247,8 @@ td.item-cell[data-item]:hover { color: var(--masthead-dark); }
 }
 @media (min-width: 700px) {
   .modal-backdrop { align-items: center; padding: 20px; }
-  .modal { border-radius: 16px; }
+  /* Wider on desktop so store names + notes have room (was 560px). */
+  .modal { border-radius: 16px; max-width: 720px; }
 }
 .modal-close {
   position: absolute; top: 8px; right: 8px; border: 0; background: transparent;
@@ -252,18 +257,26 @@ td.item-cell[data-item]:hover { color: var(--masthead-dark); }
 .modal-title { margin: 0 28px 2px 0; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.01em; }
 .modal-sub { margin: 0 0 12px; color: var(--muted); font-size: 0.88rem; }
 .modal-row {
-  display: flex; justify-content: space-between; align-items: baseline; gap: 10px;
+  display: flex; justify-content: space-between; align-items: flex-start; gap: 10px;
   padding: 10px 2px; border-bottom: 1px solid var(--border);
 }
 .modal-row.best { background: var(--green-bg); border-radius: 8px; padding: 10px 8px; }
 .modal-row.best .modal-price { color: var(--green); }
 .modal-row.unpriced { opacity: 0.55; }
-.modal-store { font-weight: 700; min-width: 0; }
+/* Store column: real floor so it can never collapse to one letter per line.
+   (Was min-width: 0 while the price column refused to shrink — the store
+   name + CHEAPEST/LOWEST/MEMBER badges stacked letter-by-letter.) */
+.modal-store { font-weight: 700; flex: 1 1 auto; min-width: 140px; }
 .modal-store .addr { display: block; font-weight: 400; font-size: 0.78rem; color: var(--muted); }
-.modal-price { font-weight: 800; font-size: 1.1rem; white-space: nowrap; }
-.modal-price .unit-price { display: block; text-align: right; }
-.modal-note { display: block; font-size: 0.78rem; font-weight: 400; color: var(--muted); text-align: right; }
-.modal-best-tag { font-size: 0.7rem; font-weight: 800; color: var(--green); text-transform: uppercase; letter-spacing: 0.05em; }
+/* Price column: wraps normally now. The old white-space: nowrap made the
+   long note one unbreakable line, so flex gave the price column the whole
+   row and crushed the store column. Price lines stay right-aligned and
+   the unit price keeps itself together. */
+.modal-price { font-weight: 800; font-size: 1.1rem; flex: 0 1 auto; min-width: 0; text-align: right; }
+.modal-price .unit-price { display: block; text-align: right; white-space: nowrap; }
+.modal-note { display: block; font-size: 0.78rem; font-weight: 400; color: var(--muted); text-align: right; overflow-wrap: break-word; }
+/* Badges wrap as whole units, never letter-by-letter. */
+.modal-best-tag { font-size: 0.7rem; font-weight: 800; color: var(--green); text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }
 
 /* Modal sort: best per unit vs lowest total */
 .modal-summary { margin: 6px 0; font-size: 0.9rem; }
