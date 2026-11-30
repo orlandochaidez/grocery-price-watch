@@ -73,13 +73,13 @@ function lowestTotal(item) {
   return best;
 }
 
-/* ---------- Cities: Bakersfield + Columbus (Easton) ----------
+/* ---------- Cities: Bakersfield + Columbus (Easton) + Youngstown ----------
    One dataset per city, same 64 items. GPW is the ACTIVE dataset — every
    render function reads it, so switching cities is just re-point + re-render.
    The choice sticks in localStorage; Bakersfield is the default. */
 let GPW = GPW_BAKERSFIELD;
 let CITY = "bakersfield";
-const CITIES = { bakersfield: GPW_BAKERSFIELD, columbus: GPW_COLUMBUS };
+const CITIES = { bakersfield: GPW_BAKERSFIELD, columbus: GPW_COLUMBUS, youngstown: GPW_YOUNGSTOWN };
 
 /* ---------- Search: filter the catalog by item name ---------- */
 let searchQuery = "";
@@ -160,6 +160,7 @@ function switchCity(city) {
   document.getElementById("prices-sub").innerHTML = GPW.meta.pricesSub;
   document.getElementById("city-bakersfield").classList.toggle("on", city === "bakersfield");
   document.getElementById("city-columbus").classList.toggle("on", city === "columbus");
+  document.getElementById("city-youngstown").classList.toggle("on", city === "youngstown");
   tickCountdowns();
   renderAll();
   loadCart();
@@ -775,6 +776,7 @@ let savedCity = "bakersfield";
 try { savedCity = localStorage.getItem("gpw-city") || "bakersfield"; } catch (e) {}
 document.getElementById("city-bakersfield").addEventListener("click", () => switchCity("bakersfield"));
 document.getElementById("city-columbus").addEventListener("click", () => switchCity("columbus"));
+document.getElementById("city-youngstown").addEventListener("click", () => switchCity("youngstown"));
 const searchInput = document.getElementById("item-search");
 if (searchInput) {
   searchInput.addEventListener("input", () => {

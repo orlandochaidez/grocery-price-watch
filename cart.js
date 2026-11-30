@@ -56,7 +56,7 @@ function cheapestStore(item) {
 
 let GPW = GPW_BAKERSFIELD;
 let CITY = "bakersfield";
-const CITIES = { bakersfield: GPW_BAKERSFIELD, columbus: GPW_COLUMBUS };
+const CITIES = { bakersfield: GPW_BAKERSFIELD, columbus: GPW_COLUMBUS, youngstown: GPW_YOUNGSTOWN };
 
 let cart = {}; // itemId -> { qty, storeId }
 let saved = {}; // itemId -> { storeId } — saved for later
@@ -310,6 +310,7 @@ function switchCity(city) {
   document.getElementById("updated-label").textContent = GPW.meta.updatedLabel;
   document.getElementById("city-bakersfield").classList.toggle("on", city === "bakersfield");
   document.getElementById("city-columbus").classList.toggle("on", city === "columbus");
+  document.getElementById("city-youngstown").classList.toggle("on", city === "youngstown");
   loadCart();
   loadSaved();
   renderPage();
@@ -320,4 +321,5 @@ let savedCity = "bakersfield";
 try { savedCity = localStorage.getItem("gpw-city") || "bakersfield"; } catch (e) {}
 document.getElementById("city-bakersfield").addEventListener("click", () => switchCity("bakersfield"));
 document.getElementById("city-columbus").addEventListener("click", () => switchCity("columbus"));
+document.getElementById("city-youngstown").addEventListener("click", () => switchCity("youngstown"));
 switchCity(savedCity);
