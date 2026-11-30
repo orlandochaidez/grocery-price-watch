@@ -54,6 +54,19 @@ body {
 .clock-label { font-weight: 800; letter-spacing: 0.06em; color: var(--masthead-dark); }
 .clock-time { font-weight: 800; color: var(--masthead-dark); font-variant-numeric: tabular-nums; }
 
+/* Search bar — sticky at the top of the viewport so it's always in reach
+   on a phone (it used to sit below the two deal sections). Full-width
+   input, no hamburger needed: it's one row and it fits everywhere. */
+.search-bar {
+  position: sticky; top: 0; z-index: 40;
+  background: var(--bg); border-bottom: 1px solid var(--border);
+}
+.search-bar-inner { max-width: 860px; margin: 0 auto; padding: 10px 12px 8px; }
+.search-bar .search-row { margin: 0 0 4px; }
+/* Typing in the top bar jumps to the results — leave room for the sticky
+   bar so the section heading isn't hidden under it. */
+#prices-section { scroll-margin-top: 76px; }
+
 main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 
 .ad-page {

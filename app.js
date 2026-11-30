@@ -838,11 +838,18 @@ if (langBtn) langBtn.addEventListener("click", () => setLang(GPW_LANG === "es" ?
 const searchInput = document.getElementById("item-search");
 if (searchInput) {
   searchInput.addEventListener("input", () => {
+    const prevQuery = searchQuery;
     searchQuery = searchInput.value.trim().toLowerCase();
     const clearBtn = document.getElementById("search-clear");
     if (clearBtn) clearBtn.hidden = !searchInput.value;
     renderAdGrid();
     renderTable();
+    // First keystroke of a new search: jump to the matching items, since
+    // the bar sits at the top and the results live further down the page.
+    if (searchQuery && !prevQuery) {
+      const section = document.getElementById("prices-section");
+      if (section) section.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
   });
 }
 const searchClearBtn = document.getElementById("search-clear");
