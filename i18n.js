@@ -399,6 +399,7 @@ function qtyText(q) {
   out = out.replace(/Buy (\d+) \(BOGO\)/gi, "Compra $1 (BOGO)");
   out = out.replace(/Buy (\d+) · Limit (\d+) offers\/household/gi, "Compra $1 · Límite de $2 ofertas por hogar");
   out = out.replace(/Buy (\d+) Get (\d+) Free/gi, "Compra $1 y llévate $2 gratis");
+  out = out.replace(/Buy (\d+) for \$(\d+)/gi, "Compra $1 por $$$2");
   out = out.replace(/Buy (\d+)\+ Pick 4 items/gi, "Compra $1+ artículos Pick 4");
   out = out.replace(/Buy (\d+)/gi, "Compra $1");
   out = out.replace(/Limit (\d+)/gi, "Límite de $1");

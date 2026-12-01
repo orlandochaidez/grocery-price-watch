@@ -292,15 +292,27 @@ function renderHotDeals() {
 }
 
 /* ---------- Timed deals ---------- */
+/* A deal is live from its starts date (if any) until its expires date.
+   Deals with a future starts date are staged, not shown — e.g. the
+   Dec 2–8 Albertsons ad merged Dec 1 stays hidden until Dec 2. */
+function dealIsLive(d) {
+  const now = Date.now();
+  return (!d.starts || new Date(d.starts).getTime() <= now) && new Date(d.expires).getTime() > now;
+}
+
 function renderTimedDeals() {
   const el = document.getElementById("timed-deals");
-  if (!GPW.deals.length) { el.innerHTML = "<p class='section-sub'>" + t("noTimedDeals") + "</p>"; return; }
-  el.innerHTML = GPW.deals.map(d => {
+  const live = GPW.deals.filter(dealIsLive);
+  if (!live.length) { el.innerHTML = "<p class='section-sub'>" + t("noTimedDeals") + "</p>"; return; }
+  el.innerHTML = live.map(d => {
     const item = itemById(d.itemId), store = storeById(d.storeId);
     const c = countdownText(d.expires);
     const typeLabel = d.dealType === "monthly" ? t("dealMonthly") : d.dealType === "daily" ? t("dealDaily") : t("dealWeekly");
-    return `<div class="deal-card" data-item="${d.itemId}">` +
-      (item.img ? `<img class="deal-img" src="${item.img}" alt="${itemName(item)}" loading="lazy">` : "") +
+    // Deals for items NOT on the 64-item list (extra ad food) have no item
+    // row: no photo, no add-to-cart, no modal — just the deal card itself.
+    const known = !!item;
+    return `<div class="deal-card"${known ? ` data-item="${d.itemId}"` : ""}>` +
+      (known && item.img ? `<img class="deal-img" src="${item.img}" alt="${itemName(item)}" loading="lazy">` : "") +
       `<div class="deal-store">${store.name} · ${store.address}</div>` +
       `<div class="deal-item">${dealTitle(d)}</div>` +
       `<div class="deal-price-row"><span class="deal-price">${money(d.price)}</span>` +
@@ -309,8 +321,8 @@ function renderTimedDeals() {
       `<span class="deal-qty">${qtyText(d.qty)} · ${typeLabel}</span>` +
       `<p class="deal-countdown${c.expired ? " expired" : ""}" data-countdown="${d.expires}">${c.text}</p>` +
       `<p class="deal-terms">${tf("verifiedOn", { d: fmtDateShort(d.verified) })}</p>` +
-      addControlHTML(d.itemId, d.storeId, "grid") +
-      `<span class="tap-hint">${t("tapHint")}</span>` +
+      (known ? addControlHTML(d.itemId, d.storeId, "grid") : "") +
+      (known ? `<span class="tap-hint">${t("tapHint")}</span>` : "") +
       `</div>`;
   }).join("");
 }
@@ -338,7 +350,7 @@ function renderAdGrid() {
     html += `<h3 class="ad-cat">${catName(cat)}</h3><div class="item-grid">`;
     for (const item of catItems) {
       const best = cheapestStore(item);
-      const deal = GPW.deals.find(d => d.itemId === item.id && new Date(d.expires).getTime() > Date.now());
+      const deal = GPW.deals.find(d => d.itemId === item.id && dealIsLive(d));
       let savePct = null;
       const ups = [];
       for (const s of GPW.stores) {
