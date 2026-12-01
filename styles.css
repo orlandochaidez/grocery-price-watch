@@ -235,9 +235,6 @@ td.best .unit-price { color: var(--green); }
 .ad-card .src { color: var(--muted); font-size: 0.8rem; margin-top: 2px; }
 
 /* Upload */
-.upload-card { background: #fffdf8; border: 1px dashed var(--orange); border-radius: 10px; padding: 14px; }
-.upload-card a { color: var(--masthead-dark); font-weight: 700; }
-.upload-rules { color: var(--muted); font-size: 0.9rem; }
 
 footer { max-width: 860px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 0.85rem; text-align: center; }
 footer p { margin: 6px 0; }

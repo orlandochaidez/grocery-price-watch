@@ -197,11 +197,6 @@ function applyStaticStrings() {
   set("basket-sub", t("basketSub"));
   set("cycles-h", t("cyclesH"));
   set("cycles-sub", t("cyclesSub"));
-  set("upload-h", t("uploadH"));
-  set("upload-sub", t("uploadSub"));
-  setHTML("upload-p1", t("uploadP1"));
-  setHTML("upload-p2", t("uploadP2"));
-  setHTML("upload-p3", t("uploadP3"));
   setHTML("footer-p1", t("footerP1"));
   set("footer-p2", t("footerP2"));
   set("footer-p3", t("footerP3"));
