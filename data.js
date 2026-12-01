@@ -12,16 +12,16 @@ const GPW_BAKERSFIELD = {
   meta: {
     city: "Bakersfield, CA",
     kicker: "BAKERSFIELD, CALIFORNIA",
-    updated: "2026-11-29",
-    updatedLabel: "Prices last checked Nov 28–30, 2026 — all 64 items have a verified price; Foods Co added Nov 29 (9 meat & seafood prices), Aldi shelf prices added Nov 30",
-    updatedLabelEs: "Precios verificados por última vez del 28 al 30 de nov. de 2026 — los 64 artículos tienen precio verificado; Foods Co se añadió el 29 de nov. (9 precios de carne y mariscos), precios de Aldi en tienda añadidos el 30 de nov.",
-    // Albertsons/Vons current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad).
+    updated: "2026-12-01",
+    updatedLabel: "Prices last checked Nov 28–30, 2026 — all 64 items have a verified price; Foods Co added Nov 29 (9 meat & seafood prices), Aldi shelf prices added Nov 30; Albertsons/Vons Dec 2–8 ad merged Dec 1 (15 new deals)",
+    updatedLabelEs: "Precios verificados por última vez del 28 al 30 de nov. de 2026 — los 64 artículos tienen precio verificado; Foods Co se añadió el 29 de nov. (9 precios de carne y mariscos), precios de Aldi en tienda añadidos el 30 de nov.; anuncio de Albertsons/Vons del 2–8 de dic. añadido el 1 de dic. (15 ofertas nuevas)",
+    // Albertsons/Vons current ad: Dec 2 – Dec 8, 2026.
     // Ads run Wed–Tue, so the rollover is Tue 11:59pm.
-    adRollover: "2026-12-01T23:59:00-08:00",
+    adRollover: "2026-12-08T23:59:00-08:00",
     adRolloverLabel: "⏰ DEAL CLOCK — ALBERTSONS / VONS AD ENDS",
     adRolloverLabelEs: "⏰ RELOJ DE OFERTAS — TERMINA EL ANUNCIO DE ALBERTSONS / VONS",
-    clockSub: "Current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad). New ad drops Wednesday. Prices in your cart can go UP Tuesday at midnight — check out before then.",
-    clockSubEs: "Anuncio actual: 27 de nov. – 1 de dic. de 2026 (anuncio corto de Black Friday). El nuevo anuncio sale el miércoles. Los precios en tu carrito pueden SUBIR el martes a medianoche — paga antes de eso.",
+    clockSub: "Current ad: Dec 2 – Dec 8, 2026. Prices in your cart can go UP Tuesday at midnight — check out before then.",
+    clockSubEs: "Anuncio actual: 2 – 8 de dic. de 2026. Los precios en tu carrito pueden SUBIR el martes a medianoche — paga antes de eso.",
     pricesSub: "Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 11 stores side by side; blue = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. <span class=\"tag tag-online\">ONLINE</span> means online-only — the shelf price may differ.",
     pricesSubEs: "La vista de anuncio muestra cada artículo como un anuncio semanal — foto, precio más barato en grande, toca cualquier tarjeta para comparar todas las tiendas. La vista de tabla tiene las 11 tiendas lado a lado; azul = precio verificado más barato de ese artículo. Los precios se comparan por precio unitario ($/lb, $/oz, $/huevo) con un solo tamaño fijo por artículo. <span class=\"tag tag-clip\">CUPÓN</span> significa que primero hay que recortar un cupón. <span class=\"tag tag-online\">EN LÍNEA</span> significa solo en línea — el precio en tienda puede ser diferente.",
     tableNote: "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. Target is the NW store, 9100 Rosedale Hwy. Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'. WinCo has no shelf prices online and no weekly ad — it shows here only for its timed specials and digital coupons (food deals only). Foods Co is 1801 White Ln (Kroger's Food 4 Less banner); its prices are from the Kroger site with the Foods Co store set.",
@@ -162,7 +162,7 @@ const GPW_BAKERSFIELD = {
     },
     chicken: {
       walmart:    { p: 2.57, t: "shelf", v: "2026-11-28", note: "fresh tray, ~$12.85 avg pack; frozen 8 lb bag $2.50/lb Rollback" },
-      albertsons: { p: 4.99, t: "shelf", v: "2026-11-28", note: "value pack, ~$17.47 / 3.5 lb" },
+      albertsons: { p: 1.99, t: "member", v: "2026-12-01", note: "Fresh bulk boneless skinless, full-service meat counter, member price" },
       target:     { p: 2.59, t: "shelf", v: "2026-11-28", note: "value pack, max $12.95" },
       groceryoutlet: { p: 2.59, t: "online", v: "2026-11-29", note: "Foster Farms family pack ~3.52 lb, $9.12 est" },
       aldi:       { p: 2.69, t: "shelf", v: "2026-11-30", note: "Boneless Skinless Chicken Breasts Family Pack, $2.69/lb — Aldi (API.SH)" },
@@ -240,7 +240,7 @@ const GPW_BAKERSFIELD = {
     },
     cheddar: {
       walmart:    { p: 1.97, t: "shelf", v: "2026-11-28" },
-      albertsons: { p: 3.59, t: "shelf", v: "2026-11-28", note: "orig $3.99" },
+      albertsons: { p: 1.99, t: "member", v: "2026-12-01", note: "Lucerne shredded cheddar 8 oz, mix or match — buy 3; single $3.49" },
       target:     { p: 1.99, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.99, t: "online", v: "2026-11-29", note: "SimplyGO" },
       aldi:       { p: 1.65, t: "shelf", v: "2026-11-30", size: "bulk pack", note: "Happy Farms Shredded Mild Cheddar, 16 oz $3.29; 8 oz equiv $1.65 — Aldi (API.SH)" },
@@ -250,7 +250,7 @@ const GPW_BAKERSFIELD = {
     },
     tortflour: {
       walmart:    { p: 2.12, t: "shelf", v: "2026-11-28", size: "GV Small Fajita 20 ct", note: "lowest unit price at #2557" },
-      albertsons: { p: 1.99, t: "shelf", v: "2026-11-28", size: "La Comadre 8 ct" },
+      albertsons: { p: 1.99, t: "member", v: "2026-12-01", size: "Mission 10 ct", note: "Pick 4 price — buy 4+ participating items; single $2.99" },
       target:     { p: 2.99, t: "shelf", v: "2026-11-28", size: "Mission Taco 10 ct" },
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", size: "Calidad Burrito 10 ct" },
       aldi:       { p: 1.85, t: "shelf", v: "2026-11-30", size: "20 ct", note: "Pueblo Lindo Small Fajita Flour Tortillas, 20 ct — Aldi (API.SH); 10 ct $1.95" },
@@ -358,6 +358,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 1.99, t: "shelf", v: "2026-11-29", note: "clip: Earn 4X Points, expires Dec 15" }
     },
     avocados: {
+      albertsons: { p: 0.99, t: "member", v: "2026-12-01", note: "Member price" },
       walmart:    { p: 0.73, t: "shelf", v: "2026-11-28" },
       target:     { p: 1.19, t: "shelf", v: "2026-11-28", note: "West Pak Large Hass" },
       groceryoutlet: { p: 1.99, t: "online", v: "2026-11-29", note: "Hass each; Mission 4 ct $3.99" },
@@ -368,6 +369,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 0.99, t: "shelf", v: "2026-11-29", note: "sale, was $1.67" }
     },
     peppers: {
+      albertsons: { p: 0.99, t: "member", v: "2026-12-01", note: "Green bell peppers, member price" },
       walmart:    { p: 0.73, t: "shelf", v: "2026-11-28", note: "was $0.94" },
       target:     { p: 0.95, t: "shelf", v: "2026-11-28", note: "sold 2 ct, $1.89" },
       groceryoutlet: { p: 1.29, t: "online", v: "2026-11-29" },
@@ -380,7 +382,7 @@ const GPW_BAKERSFIELD = {
     },
     groundbeef: {
       walmart:    { p: 4.99, t: "shelf", v: "2026-11-28", note: "Rollback, 5 lb roll $24.93; 1 lb roll $6.43" },
-      albertsons: { p: 5.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377 sale, was $8.99 — beats Walmart's 1 lb roll, not the 5 lb roll" },
+      albertsons: { p: 3.99, t: "member", v: "2026-12-01", note: "RED HOT DEAL, member price, 3 lb pack $11.97" },
       target:     { p: 7.39, t: "shelf", v: "2026-11-28", note: "1 lb" },
       groceryoutlet: { p: 5.99, t: "online", v: "2026-11-29", note: "BIR 1 lb" },
       aldi:       { p: 4.69, t: "shelf", v: "2026-11-30", note: "80% Lean 20% Fat Ground Beef, $4.69/lb — Aldi (API.SH)" },
@@ -454,7 +456,7 @@ const GPW_BAKERSFIELD = {
     },
     bacon: {
       walmart:    { p: 4.54, t: "shelf", v: "2026-11-28", size: "16 oz", note: "12 oz $4.28" },
-      albertsons: { p: 5.99, t: "shelf", v: "2026-11-29", size: "12 oz", note: "Farmer John, was $9.99 — Rosedale #377" },
+      albertsons: { p: 3.99, t: "member", v: "2026-12-01", note: "Signature SELECT Thick Sliced Bacon 48 oz $11.97 ($3.99/lb)" },
       target:     { p: 4.99, t: "shelf", v: "2026-11-28", size: "16 oz" },
       groceryoutlet: { p: 4.99, t: "online", v: "2026-11-29", size: "12 oz", note: "Smithfield" },
       aldi:       { p: 4.15, t: "shelf", v: "2026-11-30", note: "Appleton Farms Thick Cut Bacon, 16 oz — Aldi (API.SH); Premium Sliced $4.49" },
@@ -464,6 +466,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 5.99, t: "shelf", v: "2026-11-29", size: "16 oz", note: "sale, was $7.99" }
     },
     turkey: {
+      albertsons: { p: 3.99, t: "clip", v: "2026-12-01", note: "Jennie-O 93% lean 16 oz, digital only, limit 2" },
       walmart:    { p: 1.98, t: "shelf", v: "2026-11-28", note: "FESTIVE frozen 1 lb roll" },
       target:     { p: 5.29, t: "shelf", v: "2026-11-28", note: "93/7, 1 lb" },
       groceryoutlet: { p: 3.99, t: "online", v: "2026-11-29", note: "Butterball 90/10, 16 oz" },
@@ -508,7 +511,7 @@ const GPW_BAKERSFIELD = {
     },
     whitebread: {
       walmart:    { p: 1.52, t: "shelf", v: "2026-11-28" },
-      albertsons: { p: 3.29, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 24 oz Country White, was $4.49" },
+      albertsons: { p: 2.00, t: "member", v: "2026-12-01", note: "Wonder Classic White 20-24 oz, buy 1 get 1 free; single up to $3.99" },
       target:     { p: 1.49, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.39, t: "online", v: "2026-11-29", note: "Old Home 20 oz" },
       aldi:       { p: 1.49, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Classic White Bread, 20 oz — Aldi (API.SH)" },
@@ -540,6 +543,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 24.45, t: "shelf", v: "2026-11-29", size: "8.8 oz pouch", note: "8.8 oz pouch $2.69" }
     },
     spaghetti: {
+      albertsons: { p: 1.29, t: "member", v: "2026-12-01", note: "Barilla 16 oz, mix or match — buy 2; single $2.49" },
       walmart:    { p: 1.36, t: "shelf", v: "2026-11-28" },
       target:     { p: 1.39, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.19, t: "online", v: "2026-11-29", note: "SimplyGO" },
@@ -574,6 +578,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 1.5, t: "shelf", v: "2026-11-29", note: "sale, was $2.49" }
     },
     peanutbutter: {
+      albertsons: { p: 2.49, t: "member", v: "2026-12-01", note: "Jif 16 oz, Pick 4 price — buy 4+ participating items; single $3.59" },
       walmart:    { p: 2.24, t: "shelf", v: "2026-11-28" },
       target:     { p: 2.29, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 2.99, t: "online", v: "2026-11-29", size: "Skippy 16.3 oz" },
@@ -618,6 +623,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 2.75, t: "shelf", v: "2026-11-29", size: "bulk bag", note: "10 lb $5.49, sale was $5.99" }
     },
     frozenpizza: {
+      albertsons: { p: 4.99, t: "member", v: "2026-12-01", note: "DiGiorno, Pick 4 price — buy 4+ participating items; single $7.99" },
       walmart:    { p: 4.46, t: "shelf", v: "2026-11-28", note: "Rollback, was $4.97; Red Baron 17.89 oz $4.82" },
       target:     { p: 4.99, t: "shelf", v: "2026-11-28", note: "Red Baron 20.61 oz; Circle Buy 1 get 1 25% off select" },
       groceryoutlet: { p: 2.99, t: "online", v: "2026-11-29", size: "8.5 oz", note: "small DiGiorno; SimplyGO Margherita 15.5 oz $4.99 also" },
@@ -640,7 +646,7 @@ const GPW_BAKERSFIELD = {
     },
     watergal: {
       walmart:    { p: 1.47, t: "shelf", v: "2026-11-28" },
-      albertsons: { p: 0.89, t: "clip", v: "2026-11-29", note: "Save All Month clip, was $3.00" },
+      albertsons: { p: 3.00, t: "shelf", v: "2026-12-01", note: "Save All Month clip ($0.89) ended Nov 30; shelf $3.00" },
       target:     { p: 1.49, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.29, t: "online", v: "2026-11-29" },
       aldi:       { p: 1.35, t: "shelf", v: "2026-11-30", note: "Puraqua Purified Gallon Water, 1 gal — Aldi (API.SH)" },
@@ -666,6 +672,7 @@ const GPW_BAKERSFIELD = {
       walmart:    { p: 3.43, t: "shelf", v: "2026-11-29", size: "0.95–1.2 lb pack", note: "Marketside fillets $11.81 for ~1.1 lb — 5 oz portion ≈ $3.43 (Walmart connector, ZIP 93309)" }
     },
     shrimp: {
+      albertsons: { p: 7.99, t: "member", v: "2026-12-01", note: "Colossal raw shrimp 16-20 ct, previously frozen" },
       foodsco: { p: 7.99, t: "shelf", v: "2026-11-29", note: "Kroger P&D 2 lb, sale $15.98 (was $17.98)" },
       walmart: { p: 9.01, t: "shelf", v: "2026-11-29", note: "Great Value small P&D 12 oz $6.76" },
       aldi:    { p: 9.49, t: "shelf", v: "2026-11-30", note: "Peeled, Deveined & Tail-Off Raw Shrimp, $9.49/lb — Aldi (API.SH); EZ Peel 12 oz $6.29 ($8.39/lb); Extra Jumbo Raw 32 oz $13.99 ($6.99/lb)" },
@@ -687,12 +694,12 @@ const GPW_BAKERSFIELD = {
       walmart:    { p: 6.92, t: "shelf", v: "2026-11-29", note: "Johnsonville Brats 19 oz $6.92 (Walmart connector, ZIP 93309)" }
     },
     tostitos: {
-      albertsons: { p: 2.49, t: "clip", v: "2026-11-29", note: "$2.49 ea when you buy 3, limit 2 offers/household — was $5.49" },
+      albertsons: { p: 2.75, t: "member", v: "2026-12-01", note: "Buy 2 get 2 free — 4 bags $10.98; single $5.49" },
       aldi:       { p: 5.94, t: "shelf", v: "2026-11-30", size: "17 oz", note: "Tostitos Hint of Lime Bite Size Rounds, 17 oz — Aldi (API.SH)" },
       walmart:    { p: 4.34, t: "shelf", v: "2026-11-29", note: "Hint of Lime 11 oz $4.34 (Walmart connector, ZIP 93309)" }
     },
     cheetos: {
-      albertsons: { p: 5.49, t: "shelf", v: "2026-11-29", note: "8.5 oz Crunchy Flamin' Hot; also Pretzels 10 oz $5.49 (OOS)" },
+      albertsons: { p: 2.75, t: "member", v: "2026-12-01", note: "Buy 2 get 2 free — 4 bags $10.98; single $5.49" },
       aldi:       { p: 5.94, t: "shelf", v: "2026-11-30", size: "15 oz", note: "Cheetos Flamin' Hot Crunchy, 15 oz — Aldi (API.SH); Flamin Hot Limon 8.5 oz $3.97" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-29", note: "Crunchy Flamin' Hot 8.5 oz $3.97 (Walmart connector, ZIP 93309)" }
     },
@@ -736,6 +743,142 @@ const GPW_BAKERSFIELD = {
       terms: "Buy 2 for $10 on select chips, snacks & dips at Target. Single bag $6.69. Confirmed Nov 28 at #1384.",
       termsEs: "Compra 2 por $10 en papitas, botanas y dips selectos en Target. Una bolsa sola cuesta $6.69. Confirmado el 28 de nov. en #1384.",
       qty: "Buy 2", expires: "2026-11-29T23:59:00-08:00", verified: "2026-11-28"
+    },
+    // ---- Albertsons Dec 2–8 ad (Orlando's screenshots, Dec 1) ----
+    {
+      itemId: "groundbeef", storeId: "albertsons", price: 3.99, was: 5.99,
+      type: "member", dealType: "weekly",
+      title: "Ground beef 80% lean — $3.99/lb (RED HOT DEAL)",
+      titleEs: "Carne molida de res 80% magra — $3.99/lb (OFERTA CALIENTE)",
+      terms: "RED HOT DEAL, member price. Fresh 80% lean ground beef, sold in a 3 lb pack for $11.97. Ends with the ad (Dec 8).",
+      termsEs: "OFERTA CALIENTE, precio para miembros. Carne molida fresca 80% magra, se vende en paquete de 3 lb por $11.97. Termina con el anuncio (8 de dic.).",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "chicken", storeId: "albertsons", price: 1.99, was: 4.99,
+      type: "member", dealType: "weekly",
+      title: "Chicken breast, service counter — $1.99/lb",
+      titleEs: "Pechuga de pollo, mostrador de servicio — $1.99/lb",
+      terms: "Member price, fresh bulk boneless skinless chicken breasts at the full-service meat counter. Ends with the ad (Dec 8).",
+      termsEs: "Precio para miembros, pechugas frescas sin hueso ni piel a granel en el mostrador de servicio. Termina con el anuncio (8 de dic.).",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "shrimp", storeId: "albertsons", price: 7.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Colossal raw shrimp, 16-20 ct — $7.99/lb",
+      titleEs: "Camarón crudo colosal, 16-20 uds. — $7.99/lb",
+      terms: "Member price, previously frozen. First shrimp price at Albertsons. Ends with the ad (Dec 8).",
+      termsEs: "Precio para miembros, previamente congelado. Primer precio de camarón en Albertsons. Termina con el anuncio (8 de dic.).",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "bacon", storeId: "albertsons", price: 3.99, was: 5.99,
+      type: "member", dealType: "weekly",
+      title: "Signature SELECT thick sliced bacon — $3.99/lb",
+      titleEs: "Tocino Signature SELECT de rebanada gruesa — $3.99/lb",
+      terms: "RED HOT DEAL, member price. Thick sliced bacon 48 oz or more, $11.97 for the 3 lb pack. Ends with the ad (Dec 8).",
+      termsEs: "OFERTA CALIENTE, precio para miembros. Tocino de rebanada gruesa de 48 oz o más, $11.97 por el paquete de 3 lb. Termina con el anuncio (8 de dic.).",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "avocados", storeId: "albertsons", price: 0.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Hass avocados, medium ripe — 99¢ each",
+      titleEs: "Aguacates Hass, medianos y maduros — 99¢ c/u",
+      terms: "Member price. Same 99¢ as last week's ad. Ends with the ad (Dec 8).",
+      termsEs: "Precio para miembros. Los mismos 99¢ del anuncio de la semana pasada. Termina con el anuncio (8 de dic.).",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "peppers", storeId: "albertsons", price: 0.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Green bell peppers — 99¢ each",
+      titleEs: "Pimientos verdes — 99¢ c/u",
+      terms: "Member price. Ends with the ad (Dec 8).",
+      termsEs: "Precio para miembros. Termina con el anuncio (8 de dic.).",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "peanutbutter", storeId: "albertsons", price: 2.49, was: 3.59,
+      type: "member", dealType: "weekly",
+      title: "Jif peanut butter, 16 oz — $2.49",
+      titleEs: "Mantequilla de maní Jif, 16 oz — $2.49",
+      terms: "Pick 4 price — buy 4 or more participating items in one trip. Single jar $3.59. Ends with the ad (Dec 8).",
+      termsEs: "Precio Pick 4 — compra 4 o más artículos participantes en una sola visita. Un frasco solo cuesta $3.59. Termina con el anuncio (8 de dic.).",
+      qty: "Buy 4+ Pick 4 items", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "frozenpizza", storeId: "albertsons", price: 4.99, was: 7.99,
+      type: "member", dealType: "weekly",
+      title: "DiGiorno pizza — $4.99",
+      titleEs: "Pizza DiGiorno — $4.99",
+      terms: "Pick 4 price — buy 4 or more participating items in one trip. Single pizza $7.99. Ends with the ad (Dec 8).",
+      termsEs: "Precio Pick 4 — compra 4 o más artículos participantes en una sola visita. Una pizza sola cuesta $7.99. Termina con el anuncio (8 de dic.).",
+      qty: "Buy 4+ Pick 4 items", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "tortflour", storeId: "albertsons", price: 1.99, was: 2.99,
+      type: "member", dealType: "weekly",
+      title: "Mission flour tortillas, 10 ct — $1.99",
+      titleEs: "Tortillas de harina Mission, 10 uds. — $1.99",
+      terms: "Pick 4 price — buy 4 or more participating items in one trip. Single pack $2.99. Ends with the ad (Dec 8).",
+      termsEs: "Precio Pick 4 — compra 4 o más artículos participantes en una sola visita. Un paquete solo cuesta $2.99. Termina con el anuncio (8 de dic.).",
+      qty: "Buy 4+ Pick 4 items", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "spaghetti", storeId: "albertsons", price: 1.29, was: 2.49,
+      type: "member", dealType: "weekly",
+      title: "Barilla pasta, 16 oz — $1.29",
+      titleEs: "Pasta Barilla, 16 oz — $1.29",
+      terms: "Mix or match — buy 2. Single box $2.49. Ends with the ad (Dec 8).",
+      termsEs: "Combina como quieras — compra 2. Una caja sola cuesta $2.49. Termina con el anuncio (8 de dic.).",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "cheddar", storeId: "albertsons", price: 1.99, was: 3.49,
+      type: "member", dealType: "weekly",
+      title: "Lucerne shredded cheddar, 8 oz — $1.99",
+      titleEs: "Queso cheddar rallado Lucerne, 8 oz — $1.99",
+      terms: "Mix or match — buy 3. Single bag $3.49. Ends with the ad (Dec 8).",
+      termsEs: "Combina como quieras — compra 3. Una bolsa sola cuesta $3.49. Termina con el anuncio (8 de dic.).",
+      qty: "Buy 3", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "turkey", storeId: "albertsons", price: 3.99, was: 5.99,
+      type: "clip", dealType: "weekly",
+      title: "Jennie-O 93% lean ground turkey, 16 oz — $3.99",
+      titleEs: "Pavo molido Jennie-O 93% magro, 16 oz — $3.99",
+      terms: "Digital Only coupon, limit 2. Ends with the ad (Dec 8).",
+      termsEs: "Cupón solo digital, límite de 2. Termina con el anuncio (8 de dic.).",
+      qty: "Limit 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "tostitos", storeId: "albertsons", price: 2.75, was: 5.49,
+      type: "member", dealType: "weekly",
+      title: "Tostitos Hint of Lime, 11 oz — $2.75 each (buy 2 get 2 free)",
+      titleEs: "Tostitos Hint of Lime, 11 oz — $2.75 c/u (compra 2 y llévate 2 gratis)",
+      terms: "Buy 2 get 2 free on Tostitos, Cheetos, Smartfood or Lay's Dip — 4 bags for $10.98. Single bag $5.49. Ends with the ad (Dec 8).",
+      termsEs: "Compra 2 y llévate 2 gratis en Tostitos, Cheetos, Smartfood o Lay's Dip — 4 bolsas por $10.98. Una bolsa sola cuesta $5.49. Termina con el anuncio (8 de dic.).",
+      qty: "Buy 2 Get 2 Free", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "cheetos", storeId: "albertsons", price: 2.75, was: 5.49,
+      type: "member", dealType: "weekly",
+      title: "Cheetos Crunchy Flamin' Hot, 8.5 oz — $2.75 each (buy 2 get 2 free)",
+      titleEs: "Cheetos Crunchy Flamin' Hot, 8.5 oz — $2.75 c/u (compra 2 y llévate 2 gratis)",
+      terms: "Same buy 2 get 2 free deal as Tostitos. Single bag $5.49. Ends with the ad (Dec 8).",
+      termsEs: "La misma oferta de compra 2 y llévate 2 gratis que la de Tostitos. Una bolsa sola cuesta $5.49. Termina con el anuncio (8 de dic.).",
+      qty: "Buy 2 Get 2 Free", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "whitebread", storeId: "albertsons", price: 2.00, was: 3.99,
+      type: "member", dealType: "weekly",
+      title: "Wonder Classic White bread — $2.00/loaf (buy 1 get 1 free)",
+      titleEs: "Pan blanco Wonder Classic — $2.00 por barra (compra 1 y llévate 1 gratis)",
+      terms: "Buy 1 get 1 free, member price. Single loaf up to $3.99, so two loaves for $3.99. Ends with the ad (Dec 8).",
+      termsEs: "Compra 1 y llévate 1 gratis, precio para miembros. Una barra sola cuesta hasta $3.99, así que dos barras por $3.99. Termina con el anuncio (8 de dic.).",
+      qty: "Buy 1 Get 1 Free", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
     },
     // ---- Albertsons Nov 27–Dec 1 ad + clipped coupons (Orlando's screenshots, Nov 29) ----
     {
