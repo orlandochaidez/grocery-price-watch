@@ -98,11 +98,184 @@ function updateSearchCount() {
   const el = document.getElementById("search-count");
   if (!el) return;
   if (!searchQuery) { el.hidden = true; return; }
-  const n = GPW.items.filter(matchesSearch).length;
+  const n = GPW.items.filter(matchesFilters).length;
   el.hidden = false;
   el.textContent = n
     ? tf(n === 1 ? "searchCountOne" : "searchCountMany", { n: n, q: searchQuery })
     : tf("searchNoMatch", { q: searchQuery });
+}
+
+/* ---------- Filters: store / category / sort, in a left drawer ----------
+   Persisted in localStorage; the store drops on city switch if the new
+   city doesn't carry it. Composes with matchesSearch everywhere it
+   matters, so search + filters narrow the same list together. */
+let filters = { store: null, category: null, sort: "savings" }; // sort: "savings" | "price" | "az"
+
+function loadFilters() {
+  try {
+    const raw = localStorage.getItem("gpw-filters");
+    if (raw) {
+      const p = JSON.parse(raw);
+      if (p && typeof p === "object") {
+        if (typeof p.store === "string" || p.store === null) filters.store = p.store;
+        if (typeof p.category === "string" || p.category === null) filters.category = p.category;
+        if (p.sort === "savings" || p.sort === "price" || p.sort === "az") filters.sort = p.sort;
+      }
+    }
+  } catch (e) {}
+  validateFilters();
+}
+
+function saveFilters() { try { localStorage.setItem("gpw-filters", JSON.stringify(filters)); } catch (e) {} }
+
+/* A saved store/category only survives if the ACTIVE city has it — called
+   at boot and on every city switch. */
+function validateFilters() {
+  const fs = filters.store && GPW.stores.find(s => s.id === filters.store);
+  if (filters.store && (!fs || fs.dealsOnly)) filters.store = null;
+  if (filters.category && !GPW.items.some(i => i.cat === filters.category)) filters.category = null;
+}
+
+function filtersActive() {
+  return !!(filters.store || filters.category || filters.sort !== "savings");
+}
+
+function matchesFilters(item) {
+  if (filters.category && item.cat !== filters.category) return false;
+  if (filters.store && !priceEntry(item.id, filters.store)) return false;
+  return matchesSearch(item);
+}
+
+/* The price a grid card shows: that store's price when a store filter is
+   on, otherwise the cheapest store (best per unit) as today. Same shape
+   as cheapestStore() so the card code reads it the same way. */
+function gridPrice(item) {
+  if (filters.store) {
+    const e = priceEntry(item.id, filters.store);
+    return e ? { store: storeById(filters.store), entry: e, up: unitPrice(item, e) } : null;
+  }
+  return cheapestStore(item);
+}
+
+/* ---------- Ranked list: the main page, best savings first ----------
+   Savings spread for one item: cheapest unit price vs most expensive —
+   the EXACT math the Hot Deals scorer uses (min/max unit price, pct =
+   round((1 - lo/hi) * 100)). Under 2 priced stores there is no spread,
+   so those rank after (0%); unpriced items rank last. Ties: dollars
+   saved per unit desc, then data order. */
+function spreadScore(item) {
+  const ups = [];
+  for (const s of GPW.stores) {
+    const e = priceEntry(item.id, s.id);
+    const up = unitPrice(item, e);
+    if (up != null) ups.push(up);
+  }
+  if (ups.length < 2) return { pct: 0, saved: 0 };
+  const lo = Math.min(...ups), hi = Math.max(...ups);
+  return { pct: Math.round((1 - lo / hi) * 100), saved: hi - lo };
+}
+
+function rankedItems() {
+  const list = GPW.items.filter(matchesFilters);
+  if (filters.sort === "price") {
+    list.sort((a, b) => {
+      const pa = gridPrice(a), pb = gridPrice(b);
+      const va = pa ? pa.entry.p : Infinity, vb = pb ? pb.entry.p : Infinity;
+      return (va - vb) || itemName(a).localeCompare(itemName(b));
+    });
+    return list;
+  }
+  if (filters.sort === "az") {
+    list.sort((a, b) => itemName(a).localeCompare(itemName(b)));
+    return list;
+  }
+  // "savings": the spread ranking — flat, no category groups.
+  const scored = list.map((item, i) => ({ item, ...spreadScore(item), i }));
+  scored.sort((a, b) => (b.pct - a.pct) || (b.saved - a.saved) || (a.i - b.i));
+  return scored.map(s => s.item);
+}
+
+/* The list is capped at 64 cards until you tap Show more. A search is
+   intentional — it shows every match, no cap, no button. */
+const LIST_CAP = 64;
+let listExpanded = false;
+
+function visibleItems() {
+  const list = rankedItems();
+  if (searchQuery) return list;
+  return listExpanded ? list : list.slice(0, LIST_CAP);
+}
+
+function showMoreState() {
+  const total = rankedItems().length;
+  if (searchQuery || total <= LIST_CAP) return null;
+  return { expanded: listExpanded, more: total - LIST_CAP, total };
+}
+
+function renderShowMore() {
+  const btn = document.getElementById("show-more");
+  if (!btn) return;
+  const st = showMoreState();
+  if (!st) { btn.hidden = true; return; }
+  btn.hidden = false;
+  btn.textContent = st.expanded ? t("showLess") : tf("showMore", { n: st.more });
+}
+
+function toggleShowMore() {
+  listExpanded = !listExpanded;
+  renderAdGrid();
+  renderTable();
+}
+
+function setFilter(key, value) {
+  filters[key] = value;
+  listExpanded = false;
+  saveFilters();
+  renderFilterDrawer();
+  renderAll();
+}
+
+function clearFilters() {
+  filters = { store: null, category: null, sort: "savings" };
+  listExpanded = false;
+  saveFilters();
+  renderFilterDrawer();
+  renderAll();
+}
+
+/* ---------- Page views: main / timed / basket, in the hamburger nav ----------
+   Same page, sections shown/hidden — no new page. Timed Deals and Basket
+   Builder live in the drawer nav; main is Hot Deals + the ranked
+   best-prices list. The search bar and Deal Clock stay visible in every
+   view, and the About section too. */
+let currentView = "main"; // "main" | "timed" | "basket"
+
+function loadPageView() {
+  try {
+    const v = localStorage.getItem("gpw-view");
+    if (v === "main" || v === "timed" || v === "basket") currentView = v;
+  } catch (e) {}
+}
+
+function applyPageView() {
+  const show = (id, on) => { const el = document.getElementById(id); if (el) el.hidden = !on; };
+  show("hot-deals-section", currentView === "main");
+  show("prices-section", currentView === "main");
+  show("timed-deals-section", currentView === "timed");
+  show("basket-section", currentView === "basket");
+  if (typeof document !== "undefined" && document.querySelectorAll) {
+    document.querySelectorAll("[data-nav]").forEach(btn => {
+      btn.classList.toggle("on", btn.getAttribute("data-nav") === currentView);
+    });
+  }
+}
+
+function setPageView(v) {
+  if (v !== "main" && v !== "timed" && v !== "basket") v = "main";
+  currentView = v;
+  try { localStorage.setItem("gpw-view", v); } catch (e) {}
+  applyPageView();
+  if (typeof window !== "undefined" && window.scrollTo) window.scrollTo(0, 0);
 }
 
 /* ---------- Add-to-cart controls: + Add, or a qty stepper when the item
@@ -146,9 +319,9 @@ function renderAll() {
   renderTimedDeals();
   renderAdGrid();
   renderTable();
-  renderAdCycles();
   renderBasketChips();
   renderBasketResults();
+  applyPageView();
 }
 
 function switchCity(city) {
@@ -162,7 +335,11 @@ function switchCity(city) {
   document.getElementById("clock-label").textContent = metaText(GPW.meta, "adRolloverLabel");
   document.getElementById("clock-sub").textContent = metaText(GPW.meta, "clockSub");
   document.getElementById("prices-sub").innerHTML = metaText(GPW.meta, "pricesSub");
+  validateFilters();
+  listExpanded = false;
+  saveFilters();
   applyStaticStrings();
+  renderFilterDrawer();
   document.getElementById("city-bakersfield").classList.toggle("on", city === "bakersfield");
   document.getElementById("city-columbus").classList.toggle("on", city === "columbus");
   document.getElementById("city-youngstown").classList.toggle("on", city === "youngstown");
@@ -185,6 +362,16 @@ function applyStaticStrings() {
   set("cart-btn-label", t("cartBtn"));
   const cartBtn = document.getElementById("cart-btn");
   if (cartBtn) cartBtn.setAttribute("aria-label", t("cartBtnAria"));
+  set("filter-btn-label", t("filterBtn"));
+  const filterBtn = document.getElementById("filter-btn");
+  if (filterBtn) filterBtn.setAttribute("aria-label", t("filterAria"));
+  set("filter-drawer-title", t("filterTitle"));
+  set("filter-sub", t("filterSub"));
+  set("filter-clear", t("filterClearAll"));
+  const filterDrawer = document.getElementById("filter-drawer");
+  if (filterDrawer) filterDrawer.setAttribute("aria-label", t("filterDrawerAria"));
+  const filterClose = document.getElementById("filter-close");
+  if (filterClose) filterClose.setAttribute("aria-label", t("closeAria"));
   set("tagline", t("tagline"));
   set("hot-deals-h", t("hotDealsH"));
   set("hot-deals-sub", t("hotDealsSub"));
@@ -195,8 +382,6 @@ function applyStaticStrings() {
   set("view-table", t("viewTable"));
   set("basket-h", t("basketH"));
   set("basket-sub", t("basketSub"));
-  set("cycles-h", t("cyclesH"));
-  set("cycles-sub", t("cyclesSub"));
   setHTML("footer-p1", t("footerP1"));
   set("footer-p2", t("footerP2"));
   set("footer-p3", t("footerP3"));
@@ -279,10 +464,13 @@ function renderHotDeals() {
     scored.push({ item, lo, hi, savePct });
   }
   scored.sort((a, b) => b.savePct - a.savePct);
-  const top = scored.slice(0, 6);
+  // Store filter: only the deals that store actually wins.
+  const filtered = filters.store ? scored.filter(d => d.lo.store.id === filters.store) : scored;
+  const top = filtered.slice(0, 6);
   const el = document.getElementById("hot-deals");
   if (!top.length) {
-    el.innerHTML = "<p class='section-sub'>" + t("noPricesYet") + "</p>";
+    el.innerHTML = "<p class='section-sub'>" +
+      (filters.store ? tf("noHotDealsStore", { store: storeById(filters.store).name }) : t("noPricesYet")) + "</p>";
     return;
   }
   el.innerHTML = top.map(d =>
@@ -311,7 +499,8 @@ function dealIsLive(d) {
 
 function renderTimedDeals() {
   const el = document.getElementById("timed-deals");
-  const live = GPW.deals.filter(dealIsLive);
+  let live = GPW.deals.filter(dealIsLive);
+  if (filters.store) live = live.filter(d => d.storeId === filters.store);
   if (!live.length) { el.innerHTML = "<p class='section-sub'>" + t("noTimedDeals") + "</p>"; return; }
   el.innerHTML = live.map(d => {
     const item = itemById(d.itemId), store = storeById(d.storeId);
@@ -336,69 +525,65 @@ function renderTimedDeals() {
   }).join("");
 }
 
-/* ---------- Ad view: weekly-ad grid, big photo + giant cheapest price ---------- */
-function renderAdGrid() {
-  // Group by category in first-appearance order — the 8 ad items sit at the
-  // end of the list, so a straight pass would repeat the Meat/Produce headings.
-  const groups = [];
-  const byCat = {};
-  for (const item of GPW.items) {
-    if (!byCat[item.cat]) { byCat[item.cat] = []; groups.push(item.cat); }
-    byCat[item.cat].push(item);
+/* ---------- Ad view: weekly-ad grid, big photo + giant cheapest price ----------
+   The main list is ONE ranked list, best savings first (spread % desc) —
+   flat, no category headings. With a store filter on, each card shows
+   THAT store's price (not the cheapest across stores) and the SAVE badge
+   goes away — a one-store spread isn't a saving. Sort "price" / "az"
+   reorder the same ranked list; "savings" is the spread ranking. */
+function adCardHTML(item) {
+  const shown = gridPrice(item);
+  const deal = GPW.deals.find(d => d.itemId === item.id && dealIsLive(d) && (!filters.store || d.storeId === filters.store));
+  let savePct = null;
+  if (!filters.store) {
+    const ups = [];
+    for (const s of GPW.stores) {
+      const e = priceEntry(item.id, s.id);
+      const up = unitPrice(item, e);
+      if (up != null) ups.push(up);
+    }
+    if (ups.length >= 2) {
+      const pct = Math.round((1 - Math.min(...ups) / Math.max(...ups)) * 100);
+      if (pct >= 10) savePct = pct;
+    }
   }
-  const shown = GPW.items.filter(matchesSearch);
+  const img = item.img ? `<img class="ad-img" src="${item.img}" alt="${itemName(item)}" loading="lazy">` : "";
+  if (!shown) {
+    return `<div class="item-card" data-item="${item.id}">${img}` +
+      `<div class="ad-name">${itemName(item)}</div><div class="ad-size">${sizeText(item.size)}</div>` +
+      `<div class="ad-unpriced">${t("notPricedYet")}</div>` +
+      `<span class="tap-hint">${t("tapHint")}</span></div>`;
+  }
+  const tag = shown.entry.t === "clip" ? ' <span class="tag tag-clip">' + t("tagClip") + '</span>'
+    : shown.entry.t === "online" ? ' <span class="tag tag-online">' + t("tagOnline") + '</span>'
+    : shown.entry.t === "member" ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "";
+  const was = deal && deal.price === shown.entry.p && deal.was != null
+    ? `<span class="ad-was">${money(deal.was)}</span>` : "";
+  const dealLine = deal ? `<div class="ad-deal">🔥 ${dealTitle(deal)} — ${countdownText(deal.expires).text}</div>` : "";
+  return `<div class="item-card" data-item="${item.id}">${img}` +
+    (savePct != null ? `<span class="ad-save">${tf("savePct", { n: savePct })}</span>` : "") +
+    `<div class="ad-name">${itemName(item)}</div><div class="ad-size">${sizeText(shown.entry.size || item.size)}</div>` +
+    `<div class="ad-price-row"><span class="ad-price">${money(shown.entry.p)}</span>${was}` +
+    `<span class="ad-unit">${money(shown.up)}/${unitLabelFor(item.unitLabel)}</span></div>` +
+    `<div class="ad-store">${tf("atStore", { store: shown.store.name })}${tag}</div>` +
+    dealLine +
+    `<div class="ad-verified${freshClass(shown.entry.v)}">${tf("verifiedShort", { d: fmtDateShort(shown.entry.v) })}</div>` +
+    addControlHTML(item.id, null, "grid") +
+    `<span class="tap-hint">${t("tapHint")}</span></div>`;
+}
+
+function renderAdGrid() {
+  const shown = visibleItems();
   if (!shown.length) {
-    document.getElementById("ad-grid").innerHTML = "<p class='section-sub'>" + t("noMatchGeneric") + "</p>";
+    document.getElementById("ad-grid").innerHTML = "<p class='section-sub'>" +
+      ((filters.store || filters.category) ? t("noItemsFiltered") : t("noMatchGeneric")) + "</p>";
+    renderShowMore();
     updateSearchCount();
     return;
   }
-  let html = "";
-  for (const cat of groups) {
-    const catItems = byCat[cat].filter(matchesSearch);
-    if (!catItems.length) continue;
-    html += `<h3 class="ad-cat">${catName(cat)}</h3><div class="item-grid">`;
-    for (const item of catItems) {
-      const best = cheapestStore(item);
-      const deal = GPW.deals.find(d => d.itemId === item.id && dealIsLive(d));
-      let savePct = null;
-      const ups = [];
-      for (const s of GPW.stores) {
-        const e = priceEntry(item.id, s.id);
-        const up = unitPrice(item, e);
-        if (up != null) ups.push(up);
-      }
-      if (ups.length >= 2) {
-        const pct = Math.round((1 - Math.min(...ups) / Math.max(...ups)) * 100);
-        if (pct >= 10) savePct = pct;
-      }
-      const img = item.img ? `<img class="ad-img" src="${item.img}" alt="${itemName(item)}" loading="lazy">` : "";
-      if (!best) {
-        html += `<div class="item-card" data-item="${item.id}">${img}` +
-          `<div class="ad-name">${itemName(item)}</div><div class="ad-size">${sizeText(item.size)}</div>` +
-          `<div class="ad-unpriced">${t("notPricedYet")}</div>` +
-          `<span class="tap-hint">${t("tapHint")}</span></div>`;
-        continue;
-      }
-      const tag = best.entry.t === "clip" ? ' <span class="tag tag-clip">' + t("tagClip") + '</span>'
-        : best.entry.t === "online" ? ' <span class="tag tag-online">' + t("tagOnline") + '</span>'
-        : best.entry.t === "member" ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "";
-      const was = deal && deal.price === best.entry.p && deal.was != null
-        ? `<span class="ad-was">${money(deal.was)}</span>` : "";
-      const dealLine = deal ? `<div class="ad-deal">🔥 ${dealTitle(deal)} — ${countdownText(deal.expires).text}</div>` : "";
-      html += `<div class="item-card" data-item="${item.id}">${img}` +
-        (savePct != null ? `<span class="ad-save">${tf("savePct", { n: savePct })}</span>` : "") +
-        `<div class="ad-name">${itemName(item)}</div><div class="ad-size">${sizeText(best.entry.size || item.size)}</div>` +
-        `<div class="ad-price-row"><span class="ad-price">${money(best.entry.p)}</span>${was}` +
-        `<span class="ad-unit">${money(best.up)}/${unitLabelFor(item.unitLabel)}</span></div>` +
-        `<div class="ad-store">${tf("atStore", { store: best.store.name })}${tag}</div>` +
-        dealLine +
-        `<div class="ad-verified${freshClass(best.entry.v)}">${tf("verifiedShort", { d: fmtDateShort(best.entry.v) })}</div>` +
-        addControlHTML(item.id, null, "grid") +
-        `<span class="tap-hint">${t("tapHint")}</span></div>`;
-    }
-    html += "</div>";
-  }
-  document.getElementById("ad-grid").innerHTML = html;
+  document.getElementById("ad-grid").innerHTML =
+    `<div class="item-grid">` + shown.map(adCardHTML).join("") + `</div>`;
+  renderShowMore();
   updateSearchCount();
 }
 
@@ -410,25 +595,26 @@ function setView(view) {
   document.getElementById("view-table").classList.toggle("on", !ad);
 }
 
-/* ---------- Price table ---------- */
+/* ---------- Price table ----------
+   Same ranked list as the grid, same 64 cap + Show more. Store filter:
+   the item column + ONLY that store's column, and only the items that
+   store prices. Category filter: only that category's rows. The note
+   counts use the FULL filtered list (not the capped one) so "All 151
+   items" stays true while you're looking at the first 64. */
 function renderTable() {
+  const stores = filters.store ? [storeById(filters.store)] : pricedStores();
   document.getElementById("price-head").innerHTML =
-    "<th>" + t("tableItem") + "</th>" + pricedStores().map(s =>
+    "<th>" + t("tableItem") + "</th>" + stores.map(s =>
       `<th>${s.name}${s.member ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : ""}</th>`
     ).join("");
 
+  const items = visibleItems();
+  const all = rankedItems();
+  const pricedAll = all.filter(i => cheapestStore(i)).length;
   let html = "";
-  let currentCat = null;
-  let pricedRows = 0, totalRows = 0;
-  for (const item of GPW.items.filter(matchesSearch)) {
-    totalRows++;
-    if (item.cat !== currentCat) {
-      currentCat = item.cat;
-      html += `<tr class="cat-row"><td colspan="${pricedStores().length + 1}">${catName(currentCat)}</td></tr>`;
-    }
+  for (const item of items) {
     const best = cheapestStore(item);
-    if (best) pricedRows++;
-    const cells = pricedStores().map(s => {
+    const cells = stores.map(s => {
       const e = priceEntry(item.id, s.id);
       if (!e) return `<td class="notpriced">—</td>`;
       const up = unitPrice(item, e);
@@ -444,17 +630,20 @@ function renderTable() {
     }).join("");
     html += `<tr><td class="item-cell" data-item="${item.id}">${itemName(item)}<span class="item-size">${sizeText(item.size)}</span></td>${cells}</tr>`;
   }
-  if (!totalRows) {
-    document.getElementById("price-body").innerHTML = `<tr><td colspan="${pricedStores().length + 1}">${t("noMatchGeneric")}</td></tr>`;
+  if (!items.length) {
+    document.getElementById("price-body").innerHTML = `<tr><td colspan="${stores.length + 1}">` +
+      ((filters.store || filters.category) ? t("noItemsFiltered") : t("noMatchGeneric")) + `</td></tr>`;
     document.getElementById("table-note").textContent = "";
+    renderShowMore();
     return;
   }
   document.getElementById("price-body").innerHTML = html;
   document.getElementById("table-note").textContent =
-    (pricedRows === totalRows
-      ? tf("tableNoteAll", { n: totalRows })
-      : tf("tableNoteSome", { n: pricedRows, m: totalRows })) +
+    (pricedAll === all.length
+      ? tf("tableNoteAll", { n: all.length })
+      : tf("tableNoteSome", { n: pricedAll, m: all.length })) +
     metaText(GPW.meta, "tableNote");
+  renderShowMore();
 }
 
 /* ---------- Basket builder ---------- */
@@ -539,14 +728,6 @@ function renderBasketResults() {
     html += `<p class="basket-total-line">${t("basketOneStopPrefix")}<strong>${bestSingle.store.name} ${tf("basketAt", { total: money(bestSingle.total) })}</strong>.</p>`;
   }
   el.innerHTML = html;
-}
-
-/* ---------- Ad cycles ---------- */
-function renderAdCycles() {
-  document.getElementById("ad-cycles").innerHTML = GPW.stores.map(s =>
-    `<div class="ad-card"><div class="store">${s.name}${s.member ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : ""}</div>` +
-    `<div class="cycle">${cycleText(s.cycle)}</div><div class="src">${s.address} · ${s.source}</div></div>`
-  ).join("");
 }
 
 /* ---------- Item detail modal: tap any item, compare every store ----------
@@ -647,10 +828,84 @@ document.addEventListener("click", (e) => {
   // the drawer's own listeners did not fire in the live browser across
   // three checks, so the document handler is the reliable close path.
   if (e.target.id === "cart-drawer" || e.target.closest("#cart-close")) closeCart();
+  if (e.target.id === "filter-drawer" || e.target.closest("#filter-close")) closeFilter();
 });
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape") { closeItemDetail(); closeCart(); }
+  if (e.key === "Escape") { closeItemDetail(); closeCart(); closeFilter(); }
 });
+
+
+/* ---------- Filter drawer: hamburger, left slide-in ----------
+   Same pattern as the cart drawer (backdrop + panel + X), mirrored to the
+   left. The body is rebuilt on every open / city switch / language change
+   because the store list is per-city and the labels are translated. */
+function renderFilterDrawer() {
+  const body = document.getElementById("filter-body");
+  if (!body) return;
+  const cats = [];
+  for (const item of GPW.items) if (!cats.includes(item.cat)) cats.push(item.cat);
+  // Nav first: the drawer is also how you reach Timed Deals + Basket,
+  // which no longer sit on the main page.
+  let html = `<div class="filter-group"><h4 class="filter-h">${t("navH")}</h4><div class="filter-pills">`;
+  const navs = [["main", "navMain"], ["timed", "navTimed"], ["basket", "navBasket"]];
+  for (const [v, k] of navs) {
+    html += `<button class="filter-pill${currentView === v ? " on" : ""}" data-nav="${v}">${t(k)}</button>`;
+  }
+  html += `</div></div>`;
+  html += `<div class="filter-group"><h4 class="filter-h">${t("filterStoresH")}</h4><div class="filter-pills">` +
+    `<button class="filter-pill${!filters.store ? " on" : ""}" data-fstore="">${t("filterAllStores")}</button>`;
+  for (const s of pricedStores()) {
+    html += `<button class="filter-pill${filters.store === s.id ? " on" : ""}" data-fstore="${s.id}">${s.name}` +
+      (s.member ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "") + `</button>`;
+  }
+  html += `</div></div>`;
+  html += `<div class="filter-group"><h4 class="filter-h">${t("filterCatsH")}</h4><div class="filter-pills">` +
+    `<button class="filter-pill${!filters.category ? " on" : ""}" data-fcat="">${t("filterAllCats")}</button>`;
+  for (const c of cats) {
+    html += `<button class="filter-pill${filters.category === c ? " on" : ""}" data-fcat="${c}">${catName(c)}</button>`;
+  }
+  html += `</div></div>`;
+  html += `<div class="filter-group"><h4 class="filter-h">${t("filterSortH")}</h4><div class="filter-pills">`;
+  const sorts = [["savings", "filterSortSavings"], ["price", "filterSortPrice"], ["az", "filterSortAZ"]];
+  for (const [v, k] of sorts) {
+    html += `<button class="filter-pill${filters.sort === v ? " on" : ""}" data-fsort="${v}">${t(k)}</button>`;
+  }
+  html += `</div></div>`;
+  body.innerHTML = html;
+  body.querySelectorAll("[data-nav]").forEach(btn => {
+    btn.addEventListener("click", () => { setPageView(btn.getAttribute("data-nav")); closeFilter(); });
+  });
+  body.querySelectorAll("[data-fstore]").forEach(btn => {
+    btn.addEventListener("click", () => setFilter("store", btn.getAttribute("data-fstore") || null));
+  });
+  body.querySelectorAll("[data-fcat]").forEach(btn => {
+    btn.addEventListener("click", () => setFilter("category", btn.getAttribute("data-fcat") || null));
+  });
+  body.querySelectorAll("[data-fsort]").forEach(btn => {
+    btn.addEventListener("click", () => setFilter("sort", btn.getAttribute("data-fsort")));
+  });
+  renderFilterDot();
+}
+
+/* The hamburger's active dot: on whenever any filter is non-default. */
+function renderFilterDot() {
+  const dot = document.getElementById("filter-dot");
+  if (dot) dot.hidden = !filtersActive();
+}
+
+function openFilter() {
+  renderFilterDrawer();
+  const d = document.getElementById("filter-drawer");
+  if (!d) return;
+  d.hidden = false;
+  document.body.style.overflow = "hidden";
+}
+
+function closeFilter() {
+  const d = document.getElementById("filter-drawer");
+  if (d) d.hidden = true;
+  document.body.style.overflow = "";
+}
 
 
 /* ---------- My Cart — add items as you browse, totals by store ----------
@@ -851,6 +1106,16 @@ document.getElementById("city-columbus").addEventListener("click", () => switchC
 document.getElementById("city-youngstown").addEventListener("click", () => switchCity("youngstown"));
 const langBtn = document.getElementById("lang-toggle");
 if (langBtn) langBtn.addEventListener("click", () => setLang(GPW_LANG === "es" ? "en" : "es"));
+/* Search applies here (not inline in the listener) so the view switch is
+   testable: typing while Timed/Basket is showing jumps back to main,
+   where the results live. A fresh query also collapses Show more. */
+function applySearch() {
+  listExpanded = false;
+  if (searchQuery && currentView !== "main") setPageView("main");
+  renderAdGrid();
+  renderTable();
+}
+
 const searchInput = document.getElementById("item-search");
 if (searchInput) {
   searchInput.addEventListener("input", () => {
@@ -858,8 +1123,7 @@ if (searchInput) {
     searchQuery = searchInput.value.trim().toLowerCase();
     const clearBtn = document.getElementById("search-clear");
     if (clearBtn) clearBtn.hidden = !searchInput.value;
-    renderAdGrid();
-    renderTable();
+    applySearch();
     // First keystroke of a new search: jump to the matching items, since
     // the bar sits at the top and the results live further down the page.
     if (searchQuery && !prevQuery) {
@@ -873,12 +1137,15 @@ if (searchClearBtn) searchClearBtn.addEventListener("click", () => {
   if (searchInput) searchInput.value = "";
   searchQuery = "";
   searchClearBtn.hidden = true;
+  listExpanded = false;
   renderAdGrid();
   renderTable();
   if (searchInput) searchInput.focus();
 });
 document.getElementById("view-ad").addEventListener("click", () => setView("ad"));
 document.getElementById("view-table").addEventListener("click", () => setView("table"));
+const showMoreBtn = document.getElementById("show-more");
+if (showMoreBtn) showMoreBtn.addEventListener("click", toggleShowMore);
 const cartBtn = document.getElementById("cart-btn");
 if (cartBtn) cartBtn.addEventListener("click", openCart);
 const cartClose = document.getElementById("cart-close");
@@ -889,9 +1156,21 @@ if (cartDrawer) cartDrawer.addEventListener("click", (e) => {
   // so the drawer closes even if the direct listener above never attached.
   if (e.target.id === "cart-drawer" || e.target.closest("#cart-close")) closeCart();
 });
+const filterBtn = document.getElementById("filter-btn");
+if (filterBtn) filterBtn.addEventListener("click", openFilter);
+const filterClose = document.getElementById("filter-close");
+if (filterClose) filterClose.addEventListener("click", closeFilter);
+const filterClear = document.getElementById("filter-clear");
+if (filterClear) filterClear.addEventListener("click", clearFilters);
+const filterDrawer = document.getElementById("filter-drawer");
+if (filterDrawer) filterDrawer.addEventListener("click", (e) => {
+  // Same tap-away pattern as the cart drawer (see above).
+  if (e.target.id === "filter-drawer" || e.target.closest("#filter-close")) closeFilter();
+});
+loadFilters();
+loadPageView();
 setView("ad");
 switchCity(savedCity);
 renderBasketResults();
-renderAdCycles();
 tickCountdowns();
 setInterval(tickCountdowns, 1000);

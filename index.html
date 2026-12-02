@@ -5,14 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Grocery Price Watch — Bakersfield</title>
 <meta name="description" content="Every grocery price in Bakersfield, verified. Cheapest store per item, timed deals with real countdowns, and a basket that tells you where to shop.">
-<link rel="stylesheet" href="styles.css?v=16">
+<link rel="stylesheet" href="styles.css?v=18">
 </head>
 <body>
 
 <header class="masthead">
   <div class="masthead-inner">
     <div class="masthead-top">
-      <button class="view-btn" id="lang-toggle" type="button">Español</button>
+      <div class="masthead-left">
+        <button class="view-btn" id="filter-btn" type="button" aria-label="Open filters">☰ <span id="filter-btn-label">Filters</span><span class="filter-dot" id="filter-dot" hidden></span></button>
+        <button class="view-btn" id="lang-toggle" type="button">Español</button>
+      </div>
       <button id="cart-btn" class="cart-btn" aria-label="Open your cart"><span id="cart-btn-label">🛒 Cart</span> <span class="cart-count" id="cart-count" hidden>0</span></button>
     </div>
     <p class="kicker" id="city-kicker">BAKERSFIELD, CALIFORNIA</p>
@@ -71,6 +74,7 @@
         <tbody id="price-body"></tbody>
       </table>
     </div>
+    <div class="show-more-wrap"><button class="view-btn" id="show-more" type="button" hidden></button></div>
     <p class="table-note" id="table-note"></p>
   </section>
 
@@ -83,12 +87,6 @@
         <p class="basket-empty">Tap items on the left to build your basket.</p>
       </div>
     </div>
-  </section>
-
-  <section class="ad-page" id="ads-section">
-    <h2 id="cycles-h">📰 Weekly Ad Cycles</h2>
-    <p class="section-sub" id="cycles-sub">When each store's ad turns over — so a price never surprises you at midnight again.</p>
-    <div class="ad-grid" id="ad-cycles"></div>
   </section>
 
   <section class="ad-page about-page" id="about-section">
@@ -106,10 +104,10 @@
 </footer>
 
 <script src="data.js?v=30"></script>
-<script src="data-columbus.js?v=21"></script>
+<script src="data-columbus.js?v=22"></script>
 <script src="data-youngstown.js?v=12"></script>
-<script src="i18n.js?v=4"></script>
-<script src="app.js?v=23"></script>
+<script src="i18n.js?v=7"></script>
+<script src="app.js?v=26"></script>
 
 <!-- Item detail: tap any item to compare every store's price for it -->
 <div class="modal-backdrop" id="item-modal" hidden>
@@ -127,6 +125,17 @@
     <p class="modal-sub" id="cart-sub"></p>
     <div id="cart-lines"></div>
     <div id="cart-totals"></div>
+  </div>
+</div>
+
+<!-- Filters: hamburger, left slide-in — store, category, sort -->
+<div class="filter-backdrop" id="filter-drawer" hidden>
+  <div class="filter-panel" role="dialog" aria-modal="true" aria-label="Filters">
+    <button class="modal-close" id="filter-close" aria-label="Close">✕</button>
+    <h3 class="modal-title" id="filter-drawer-title">Filters</h3>
+    <p class="modal-sub" id="filter-sub">Narrow the list by store or category, or change the order.</p>
+    <div id="filter-body"></div>
+    <button class="view-btn" id="filter-clear" type="button">Clear all</button>
   </div>
 </div>
 </body>
