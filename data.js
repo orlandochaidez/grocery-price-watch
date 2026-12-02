@@ -13,8 +13,8 @@ const GPW_BAKERSFIELD = {
     city: "Bakersfield, CA",
     kicker: "BAKERSFIELD, CALIFORNIA",
     updated: "2026-12-01",
-    updatedLabel: "Prices last checked Nov 28–30, 2026 — all 64 items have a verified price; Foods Co added Nov 29 (9 meat & seafood prices), Aldi shelf prices added Nov 30; Albertsons/Vons Dec 2–8 ad live Dec 1 (28 main deals + 52 extra food deals); Coke Just For You clip extended to Dec 8 ($5.49 buy 2) + refreshe water gallon Save All Month clip $0.99 thru Dec 31 (Albertsons app, Dec 1); Superior Grocers ad Dec 2–8 added Dec 2 (22 main deals + 145 extra food deals); Vallarta Supermarkets ad Dec 2–8 added Dec 2 (23 main deals + 171 extra food deals); 87 more items added Dec 2 (151 total — new items unpriced until Hank's monthly sweep lands)",
-    updatedLabelEs: "Precios verificados por última vez del 28 al 30 de nov. de 2026 — los 64 artículos tienen precio verificado; Foods Co se añadió el 29 de nov. (9 precios de carne y mariscos), precios de Aldi en tienda añadidos el 30 de nov.; anuncio de Albertsons/Vons del 2–8 de dic. en vivo desde el 1 de dic. (28 ofertas principales + 52 ofertas extra de comida); cupón Just For You de Coca-Cola extendido hasta el 8 de dic. ($5.49 al comprar 2) + galón de agua refreshe Save All Month a $0.99 hasta el 31 de dic. (app de Albertsons, 1 de dic.); anuncio de Superior Grocers del 2–8 de dic. añadido el 2 de dic. (22 ofertas principales + 145 ofertas extra de comida); anuncio de Vallarta Supermarkets del 2–8 de dic. añadido el 2 de dic. (23 ofertas principales + 171 ofertas extra de comida); 87 artículos más añadidos el 2 de dic. (151 en total — los artículos nuevos no tienen precio hasta el próximo chequeo mensual)",
+    updatedLabel: "Prices last checked Nov 28–30, 2026 — all 64 items have a verified price; Foods Co added Nov 29 (9 meat & seafood prices), Aldi shelf prices added Nov 30; Albertsons/Vons Dec 2–8 ad live Dec 1 (28 main deals + 52 extra food deals); Coke Just For You clip extended to Dec 8 ($5.49 buy 2) + refreshe water gallon Save All Month clip $0.99 thru Dec 31 (Albertsons app, Dec 1); Superior Grocers ad Dec 2–8 added Dec 2 (22 main deals + 145 extra food deals); Vallarta Supermarkets ad Dec 2–8 added Dec 2 (23 main deals + 171 extra food deals); 87 more items added Dec 2 (151 total — new items unpriced until Hank's monthly sweep lands); Foods Co full 64-item check Dec 2 (60 priced, Kroger API — broccoli, sirloin, Cheerios 10.8 oz, salmon not carried at the locked size)",
+    updatedLabelEs: "Precios verificados por última vez del 28 al 30 de nov. de 2026 — los 64 artículos tienen precio verificado; Foods Co se añadió el 29 de nov. (9 precios de carne y mariscos), precios de Aldi en tienda añadidos el 30 de nov.; anuncio de Albertsons/Vons del 2–8 de dic. en vivo desde el 1 de dic. (28 ofertas principales + 52 ofertas extra de comida); cupón Just For You de Coca-Cola extendido hasta el 8 de dic. ($5.49 al comprar 2) + galón de agua refreshe Save All Month a $0.99 hasta el 31 de dic. (app de Albertsons, 1 de dic.); anuncio de Superior Grocers del 2–8 de dic. añadido el 2 de dic. (22 ofertas principales + 145 ofertas extra de comida); anuncio de Vallarta Supermarkets del 2–8 de dic. añadido el 2 de dic. (23 ofertas principales + 171 ofertas extra de comida); 87 artículos más añadidos el 2 de dic. (151 en total — los artículos nuevos no tienen precio hasta el próximo chequeo mensual); revisión completa de Foods Co de 64 artículos el 2 de dic. (60 con precio, API de Kroger — brócoli, sirloin, Cheerios 10.8 oz y salmón no se venden en ese tamaño)",
     // Albertsons/Vons current ad: Dec 2 – Dec 8, 2026.
     // Ads run Wed–Tue, so the rollover is Tue 11:59pm.
     adRollover: "2026-12-08T23:59:00-08:00",
@@ -24,8 +24,8 @@ const GPW_BAKERSFIELD = {
     clockSubEs: "Anuncio actual: 2 – 8 de dic. de 2026. Los precios en tu carrito pueden SUBIR el martes a medianoche — paga antes de eso.",
     pricesSub: "Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 13 stores side by side; blue = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. <span class=\"tag tag-online\">ONLINE</span> means online-only — the shelf price may differ. Verified dates turn orange after 2 weeks and red after 4 weeks, so you can see how fresh a price is.",
     pricesSubEs: "La vista de anuncio muestra cada artículo como un anuncio semanal — foto, precio más barato en grande, toca cualquier tarjeta para comparar todas las tiendas. La vista de tabla tiene las 13 tiendas lado a lado; azul = precio verificado más barato de ese artículo. Los precios se comparan por precio unitario ($/lb, $/oz, $/huevo) con un solo tamaño fijo por artículo. <span class=\"tag tag-clip\">CUPÓN</span> significa que primero hay que recortar un cupón. <span class=\"tag tag-online\">EN LÍNEA</span> significa solo en línea — el precio en tienda puede ser diferente. Las fechas de verificación se vuelven naranjas después de 2 semanas y rojas después de 4 semanas, para que veas qué tan fresco es un precio.",
-    tableNote: "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. Target is the NW store, 9100 Rosedale Hwy. Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'. WinCo has no shelf prices online and no weekly ad — it shows here only for its timed specials and digital coupons (food deals only). Foods Co is 1801 White Ln (Kroger's Food 4 Less banner); its prices are from the Kroger site with the Foods Co store set. Superior Grocers is 1115 Union Ave (a second store is at 2100 White Ln) — its weekly ad (Dec 2–8) is the source for its prices, food deals only; digital-coupon prices need the coupon clipped in the Superior app. Vallarta Supermarkets is 2705 S H St (other Bakersfield stores: 1515 Panama Ln, 5951 Niles St, 2309 Niles St, 8200 Rosedale Hwy) — its weekly ad (Dec 2–8) is the source for its prices, food deals only.",
-    tableNoteEs: "Los precios de Albertsons son de 1520 Brundage Ln; los artículos que Brundage no tenía se completaron con Rosedale Hwy #377 (29 de nov.) y están marcados. Target es la tienda del noroeste, 9100 Rosedale Hwy. Grocery Outlet dice que sus precios en línea no tienen recargo, pero los datos pueden ir atrasados respecto a la tienda. Los precios de Costco son de costco.com en línea y pueden diferir de la tienda — los básicos que Costco no vende en línea (huevos, leche en galón, carne molida, tocino, pan) aún no tienen precio de Costco. Los precios de FoodMaxx son de shop.foodmaxx.com, una tienda con tecnología de Instacart que dice 'Sin recargos'. WinCo no tiene precios en línea ni anuncio semanal — aparece aquí solo por sus especiales por tiempo limitado y cupones digitales (solo ofertas de comida). Foods Co está en 1801 White Ln (marca Food 4 Less de Kroger); sus precios son del sitio de Kroger con la tienda Foods Co seleccionada. Superior Grocers está en 1115 Union Ave (otra tienda en 2100 White Ln) — su anuncio semanal (2–8 de dic.) es la fuente de sus precios, solo ofertas de comida; los precios con cupón digital requieren recortar el cupón en la app de Superior. Vallarta Supermarkets está en 2705 S H St (otras tiendas en Bakersfield: 1515 Panama Ln, 5951 Niles St, 2309 Niles St, 8200 Rosedale Hwy) — su anuncio semanal (2–8 de dic.) es la fuente de sus precios, solo ofertas de comida.",
+    tableNote: "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. Target is the NW store, 9100 Rosedale Hwy. Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'. WinCo has no shelf prices online and no weekly ad — it shows here only for its timed specials and digital coupons (food deals only). Foods Co is 1801 White Ln (Kroger's Food 4 Less banner); its prices are from the Kroger site with the Foods Co store set; full 64-item check Dec 2 (60 priced — broccoli, sirloin, Cheerios 10.8 oz, salmon not carried at the locked size). Superior Grocers is 1115 Union Ave (a second store is at 2100 White Ln) — its weekly ad (Dec 2–8) is the source for its prices, food deals only; digital-coupon prices need the coupon clipped in the Superior app. Vallarta Supermarkets is 2705 S H St (other Bakersfield stores: 1515 Panama Ln, 5951 Niles St, 2309 Niles St, 8200 Rosedale Hwy) — its weekly ad (Dec 2–8) is the source for its prices, food deals only.",
+    tableNoteEs: "Los precios de Albertsons son de 1520 Brundage Ln; los artículos que Brundage no tenía se completaron con Rosedale Hwy #377 (29 de nov.) y están marcados. Target es la tienda del noroeste, 9100 Rosedale Hwy. Grocery Outlet dice que sus precios en línea no tienen recargo, pero los datos pueden ir atrasados respecto a la tienda. Los precios de Costco son de costco.com en línea y pueden diferir de la tienda — los básicos que Costco no vende en línea (huevos, leche en galón, carne molida, tocino, pan) aún no tienen precio de Costco. Los precios de FoodMaxx son de shop.foodmaxx.com, una tienda con tecnología de Instacart que dice 'Sin recargos'. WinCo no tiene precios en línea ni anuncio semanal — aparece aquí solo por sus especiales por tiempo limitado y cupones digitales (solo ofertas de comida). Foods Co está en 1801 White Ln (marca Food 4 Less de Kroger); sus precios son del sitio de Kroger con la tienda Foods Co seleccionada; revisión completa de 64 artículos el 2 de dic. (60 con precio — brócoli, sirloin, Cheerios 10.8 oz y salmón no se venden en ese tamaño). Superior Grocers está en 1115 Union Ave (otra tienda en 2100 White Ln) — su anuncio semanal (2–8 de dic.) es la fuente de sus precios, solo ofertas de comida; los precios con cupón digital requieren recortar el cupón en la app de Superior. Vallarta Supermarkets está en 2705 S H St (otras tiendas en Bakersfield: 1515 Panama Ln, 5951 Niles St, 2309 Niles St, 8200 Rosedale Hwy) — su anuncio semanal (2–8 de dic.) es la fuente de sus precios, solo ofertas de comida.",
   },
 
   stores: [
@@ -214,6 +214,7 @@ const GPW_BAKERSFIELD = {
   // t: shelf | member | clip | online. size overrides the item's locked size (different pack at that store).
   prices: {
     eggs12: {
+      foodsco: { p: 1.99, t: "shelf", v: "2026-12-02", note: "Kroger Cage Free Grade AA Large White" },
       walmart:    { p: 1.67, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 2.49, t: "shelf", v: "2026-11-28" },
       target:     { p: 1.69, t: "shelf", v: "2026-11-28" },
@@ -225,6 +226,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 4.49, t: "shelf", v: "2026-12-02", note: "Eggland's Best Organic 1 dozen" },
     },
     eggs18: {
+      foodsco: { p: 2.89, t: "shelf", v: "2026-12-02", note: "Kroger Cage Free Grade AA Large White" },
       walmart:    { p: 2.47, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 3.69, t: "shelf", v: "2026-11-29", note: "Rosedale #377 + coupon screen; was not listed at Brundage Nov 28" },
       superior: { p: 6.99, t: "clip", v: "2026-12-02", note: "Vital Farms Pasture Raised 18 ct" },
@@ -235,6 +237,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 4.39, t: "shelf", v: "2026-11-29", note: "Low price everyday" }
     },
     milkhalf: {
+      foodsco: { p: 2.99, t: "shelf", v: "2026-12-02", note: "Kroger Vitamin D Whole Milk" },
       walmart:    { p: 2.22, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 2.99, t: "shelf", v: "2026-11-28", note: "$1 off w/ buy Oreo clip avail" },
       target:     { p: 2.59, t: "shelf", v: "2026-11-28" },
@@ -246,6 +249,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2.5, t: "shelf", v: "2026-12-02", note: "Crystal Creamery 1/2 gal (mix or match 2/$5)" },
     },
     musclemilk: {
+      foodsco: { p: 9, t: "shelf", v: "2026-12-02", note: "Muscle Milk Chocolate, 4-pack" },
       walmart:    { p: 6.98, t: "shelf", v: "2026-11-28", note: "Rollback, was $7.98" },
       albertsons: { p: 9.99, t: "shelf", v: "2026-11-28", note: "26g, orig $10.99 — Brundage; #377 doesn't carry the 4-pack" },
       target:     { p: 8.79, t: "online", v: "2026-11-28", note: "ships to store, not pickup at #1384" },
@@ -253,6 +257,7 @@ const GPW_BAKERSFIELD = {
       smartfinal:  { p: 9.99, t: "shelf", v: "2026-11-29", size: "4 ct", note: "4-ct $9.99; 12 ct $24.99" }
     },
     chicken: {
+      foodsco: { p: 3.99, t: "shelf", v: "2026-12-02", note: "Hand Trimmed Boneless Fresh Chicken Breast" },
       vons: { p: 1.99, t: "member", v: "2026-12-02", note: "Fresh bulk boneless skinless, full-service meat counter, member price" },
       walmart:    { p: 2.57, t: "shelf", v: "2026-11-28", note: "fresh tray, ~$12.85 avg pack; frozen 8 lb bag $2.50/lb Rollback" },
             albertsons: { p: 1.99, t: "member", v: "2026-12-02", note: "Fresh bulk boneless skinless, full-service meat counter, member price" },
@@ -266,6 +271,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2.99, t: "shelf", v: "2026-12-02", note: "Thin sliced fillet $3.49/lb" },
     },
     coke: {
+      foodsco: { p: 7.49, t: "shelf", v: "2026-12-02" },
       walmart:    { p: 4.37, t: "shelf", v: "2026-11-28", note: "was $5.52" },
       albertsons: { p: 5.49, t: "clip", v: "2026-12-01", note: "Just For You clip: $5.49 ea when you buy 2; single $7.99; Brundage only (Rosedale doesn't carry 6-pack bottles)" },
       target:     { p: 5.59, t: "shelf", v: "2026-11-28" },
@@ -287,6 +293,7 @@ const GPW_BAKERSFIELD = {
       // Target #1384: no fresh precut — frozen 12 oz $1.29 only. Not the item, so no price.
     },
     benjerrys: {
+      foodsco: { p: 5.99, t: "shelf", v: "2026-12-02", note: "Half Baked pint" },
       walmart:    { p: 5.12, t: "shelf", v: "2026-11-28", note: "all flavors same price" },
       albertsons: { p: 6.49, t: "shelf", v: "2026-11-28", note: "orig $6.99" },
       aldi:       { p: 4.99, t: "shelf", v: "2026-11-30", note: "Ben & Jerry's Half Baked Ice Cream, 16 oz — Aldi (API.SH)" },
@@ -296,6 +303,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 6.49, t: "shelf", v: "2026-11-29", note: "sale, was $6.99" }
     },
     uncrust4: {
+      foodsco: { p: 4.19, t: "shelf", v: "2026-12-02", note: "Smucker's PB & Strawberry, 4 ct" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 4.99, t: "shelf", v: "2026-11-28" },
       target:     { p: 3.99, t: "shelf", v: "2026-11-28", note: "Whole Wheat PB & Grape 4 ct — strawberry not listed at #1384" },
@@ -307,11 +315,13 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 4.99, t: "shelf", v: "2026-11-29" }
     },
     uncrust8: {
+      foodsco: { p: 9.99, t: "shelf", v: "2026-12-02", note: "Smucker's Bright-Eyed Berry Morning Protein, PB & Strawberry, 8 ct" },
       walmart:    { p: 9.94, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 11.99, t: "shelf", v: "2026-11-28" },
       target:     { p: 9.99, t: "shelf", v: "2026-11-28" }
     },
     oil: {
+      foodsco: { p: 3, t: "shelf", v: "2026-12-02", note: "Kroger 100% Pure Vegetable Oil, 48 oz" },
       walmart:    { p: 4.18, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 4.69, t: "shelf", v: "2026-11-28", note: "orig $5.49" },
       target:     { p: 4.49, t: "shelf", v: "2026-11-28" },
@@ -324,6 +334,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 4.69, t: "shelf", v: "2026-11-29", note: "Savings Lock sale, was $5.49" }
     },
     bustelo: {
+      foodsco: { p: 9.49, t: "shelf", v: "2026-12-02", note: "Café Bustelo Espresso, 10 oz brick" },
       walmart:    { p: 5.96, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 8.99, t: "shelf", v: "2026-11-28", note: "orig $10.99" },
       target:     { p: 6.39, t: "shelf", v: "2026-11-28" },
@@ -332,6 +343,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 10.99, t: "shelf", v: "2026-11-29" }
     },
     cheddar: {
+      foodsco: { p: 2.5, t: "shelf", v: "2026-12-02", note: "Kroger Mild Cheddar Shredded, 8 oz" },
       vons: { p: 1.99, t: "member", v: "2026-12-02", note: "Lucerne shredded cheddar 8 oz, mix or match — buy 3; single $3.49" },
       walmart:    { p: 1.97, t: "shelf", v: "2026-11-28" },
             albertsons: { p: 1.99, t: "member", v: "2026-12-02", note: "Lucerne shredded cheddar 8 oz, mix or match — buy 3; single $3.49" },
@@ -342,6 +354,7 @@ const GPW_BAKERSFIELD = {
       foodmaxx:    { p: 2.49, t: "online", v: "2026-11-29" },
     },
     tortflour: {
+      foodsco: { p: 1.99, t: "shelf", v: "2026-12-02", size: "Kroger Soft Taco 10 ct" },
       vons: { p: 1.99, t: "member", v: "2026-12-02", size: "Mission 10 ct", note: "Pick 4 price — buy 4+ participating items; single $2.99" },
       walmart:    { p: 2.12, t: "shelf", v: "2026-11-28", size: "GV Small Fajita 20 ct", note: "lowest unit price at #2557" },
             albertsons: { p: 1.99, t: "member", v: "2026-12-02", size: "Mission 10 ct", note: "Pick 4 price — buy 4+ participating items; single $2.99" },
@@ -356,6 +369,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 3.49, t: "shelf", v: "2026-12-02", size: "Guerrero Riquisimas 24 ct", note: "Guerrero Sonora 20 ct $3.49; El Comal 20 ct $3.50 (2/$7)" },
     },
     tortcorn: {
+      foodsco: { p: 1.99, t: "shelf", v: "2026-12-02", size: "Kroger White Corn 30 ct" },
       walmart:    { p: 1.56, t: "shelf", v: "2026-11-28", size: "Romero's whole grain 24 ct", note: "GV 30 ct $1.98 also listed" },
       albertsons: { p: 1.99, t: "shelf", v: "2026-11-28", size: "La Comadre white corn 24 ct" },
       target:     { p: 2.19, t: "shelf", v: "2026-11-28", size: "Guerrero white corn 18 ct" },
@@ -370,6 +384,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2.99, t: "shelf", v: "2026-12-02", size: "Guerrero 80 ct", note: "Guerrero Taqueria 60 ct $2.99; La Providencia 30 ct $2.50 (2/$5); El Comal 30 ct $3.50 (2/$7)" },
     },
     doritos: {
+      foodsco: { p: 6.49, t: "shelf", v: "2026-12-02", note: "Nacho Cheese Party Size 14.5 oz, sale (was $6.99) thru Dec 8" },
       walmart:    { p: 4.94, t: "shelf", v: "2026-11-28", note: "Rollback, was $5.94" },
       albertsons: { p: 5.99, t: "shelf", v: "2026-11-28", note: "orig $7.29" },
       target:     { p: 6.69, t: "shelf", v: "2026-11-28", note: "Buy 2 for $10" },
@@ -382,6 +397,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 5.99, t: "shelf", v: "2026-11-29", note: "sale, was $7.29" }
     },
     funyuns: {
+      foodsco: { p: 6.49, t: "shelf", v: "2026-12-02", note: "Party Size 8.25 oz, sale (was $6.99) thru Jan 5" },
       walmart:    { p: 5.94, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 4.99, t: "shelf", v: "2026-11-28", size: "5.25 oz" },
       target:     { p: 6.69, t: "shelf", v: "2026-11-28", note: "Buy 2 for $10" },
@@ -392,6 +408,7 @@ const GPW_BAKERSFIELD = {
       foodmaxx:    { p: 4.99, t: "online", v: "2026-11-29", note: "was $7.29, ends Dec 1" }
     },
     bananas: {
+      foodsco: { p: 0.69, t: "shelf", v: "2026-12-02" },
       walmart:    { p: 0.47, t: "shelf", v: "2026-11-28", note: "each ~$0.18, was $0.20" },
       target:     { p: 0.90, t: "shelf", v: "2026-11-28", note: "2 lb organic bag $1.79" },
       groceryoutlet: { p: 0.59, t: "online", v: "2026-11-29", note: "each ~$0.26, ~0.44 lb" },
@@ -402,6 +419,7 @@ const GPW_BAKERSFIELD = {
       foodmaxx:    { p: 0.55, t: "online", v: "2026-11-29", note: "each ~$0.22, was $0.27, ends Dec 1" }
     },
     tomatoes: {
+      foodsco: { p: 1.99, t: "shelf", v: "2026-12-02" },
       walmart:    { p: 1.27, t: "shelf", v: "2026-11-28", note: "Roma, each $0.29" },
       target:     { p: 2.99, t: "shelf", v: "2026-11-28", note: "organic Roma 1 lb" },
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", note: "Roma per lb" },
@@ -412,6 +430,7 @@ const GPW_BAKERSFIELD = {
       foodmaxx:    { p: 2.98, t: "online", v: "2026-11-29", note: "Roma $2.98/lb; large tomato $3.69/lb" }
     },
     onions: {
+      foodsco: { p: 1.29, t: "shelf", v: "2026-12-02", note: "Jumbo Yellow Onions" },
       walmart:    { p: 0.74, t: "shelf", v: "2026-11-28", note: "each $0.56, was $0.71; 3 lb bag $2.04" },
       albertsons: { p: 1.33, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 3 lb bag $3.99" },
       groceryoutlet: { p: 0.83, t: "online", v: "2026-11-29", note: "3 lb bag $2.49" },
@@ -424,6 +443,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 0.69, t: "shelf", v: "2026-12-02" },
     },
     potatoes: {
+      foodsco: { p: 0.99, t: "shelf", v: "2026-12-02" },
       walmart:    { p: 0.40, t: "shelf", v: "2026-11-28", note: "5 lb bag $2.00, was $3.84" },
       albertsons: { p: 0.60, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 5 lb bag $2.99, was $3.99" },
       target:     { p: 0.50, t: "shelf", v: "2026-11-28", note: "5 lb bag $2.49, was $3.29" },
@@ -438,6 +458,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 0.99, t: "shelf", v: "2026-12-02", note: "Red & white/gold potatoes" },
     },
     lettuce: {
+      foodsco: { p: 2.49, t: "shelf", v: "2026-12-02", note: "Wrapped Iceberg" },
       walmart:    { p: 2.57, t: "shelf", v: "2026-11-28" },
       target:     { p: 2.79, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.49, t: "online", v: "2026-11-29" },
@@ -448,6 +469,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 2.99, t: "shelf", v: "2026-11-29" }
     },
     carrots: {
+      foodsco: { p: 1.5, t: "shelf", v: "2026-12-02", note: "Kroger Cut and Peeled Baby Carrots, 16 oz" },
       walmart:    { p: 0.93, t: "shelf", v: "2026-11-28", note: "Rollback, was $1.32" },
       target:     { p: 0.99, t: "shelf", v: "2026-11-28", note: "was $1.39" },
       groceryoutlet: { p: 1.49, t: "online", v: "2026-11-29", note: "Dole 16 oz" },
@@ -459,6 +481,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 1.99, t: "shelf", v: "2026-11-29", note: "clip: Earn 4X Points, expires Dec 15" }
     },
     avocados: {
+      foodsco: { p: 1.25, t: "shelf", v: "2026-12-02", note: "Fresh Medium Ripe" },
       vons: { p: 0.99, t: "member", v: "2026-12-02", note: "Member price" },
       albertsons: { p: 0.99, t: "member", v: "2026-12-02", note: "Member price" },
       walmart:    { p: 0.73, t: "shelf", v: "2026-11-28" },
@@ -472,6 +495,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2.5, t: "shelf", v: "2026-12-02", note: "Dominican avocado" },
     },
     peppers: {
+      foodsco: { p: 0.99, t: "shelf", v: "2026-12-02", note: "Fresh Large Green Bell Pepper" },
       vons: { p: 0.99, t: "member", v: "2026-12-02", note: "Green bell peppers, member price" },
       albertsons: { p: 0.99, t: "member", v: "2026-12-02", note: "Green bell peppers, member price" },
       walmart:    { p: 0.73, t: "shelf", v: "2026-11-28", note: "was $0.94" },
@@ -484,6 +508,7 @@ const GPW_BAKERSFIELD = {
       foodmaxx:    { p: 0.99, t: "online", v: "2026-11-29" },
     },
     groundbeef: {
+      foodsco: { p: 6.6, t: "shelf", v: "2026-12-02", note: "3 lb roll $19.79 = $6.60/lb (limit 2); 1 lb roll $6.99/lb" },
       vons: { p: 3.99, t: "member", v: "2026-12-02", note: "RED HOT DEAL, member price, 3 lb pack $11.97" },
       walmart:    { p: 4.99, t: "shelf", v: "2026-11-28", note: "Rollback, 5 lb roll $24.93; 1 lb roll $6.43" },
             albertsons: { p: 3.99, t: "member", v: "2026-12-02", note: "RED HOT DEAL, member price, 3 lb pack $11.97" },
@@ -495,6 +520,7 @@ const GPW_BAKERSFIELD = {
       foodmaxx:    { p: 6.79, t: "online", v: "2026-11-29", note: "Maxx Pack ~3 lb $20.37 est" }
     },
     thighs: {
+      foodsco: { p: 1.49, t: "shelf", v: "2026-12-02", note: "Sanderson Farms Drumstick & Thigh Combo" },
       walmart:    { p: 1.19, t: "shelf", v: "2026-11-28", note: "drumsticks, 5 lb bag $5.94" },
       albertsons: { p: 2.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377, drumstick value pack 4.5 lb $12.56" },
       target:     { p: 2.29, t: "shelf", v: "2026-11-28", note: "Foster Farms drumsticks; G&G drumsticks $2.49/lb, thighs $2.79/lb" },
@@ -508,6 +534,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 1.29, t: "shelf", v: "2026-12-02" },
     },
     porkchops: {
+      foodsco: { p: 3.99, t: "shelf", v: "2026-12-02", note: "Bone In Center Cut, family pack" },
       walmart:    { p: 2.87, t: "shelf", v: "2026-11-28", note: "Rollback, tray avg $13.60" },
       albertsons: { p: 8.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, boneless top loin 1.5 lb $13.49" },
       target:     { p: 6.39, t: "shelf", v: "2026-11-28", note: "boneless center, ~1.03 lb max $6.58" },
@@ -520,14 +547,14 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 9.99, t: "shelf", v: "2026-11-29", note: "thin cut 1 lb approx" }
     },
     steak: {
-      foodsco: { p: 15.99, t: "shelf", v: "2026-11-29", note: "thin cut family pack, about 1.07 lb $17.11" },
+      foodsco: { p: 14.99, t: "shelf", v: "2026-12-02", note: "Choice Boneless Beef Strip Steak, family pack" },
       walmart: { p: 14.87, t: "shelf", v: "2026-11-29", note: "Choice Angus 1 per pack 0.6–1.5 lb $13.38" },
       aldi:    { p: 13.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Boneless New York Strip Steak, $13.99/lb — Aldi (API.SH)" },
       target:     { p: 17.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Choice Angus NY Strip, priced per lb (thin-sliced $18.49/lb also listed)" },
       vons:        { p: 20.99, t: "shelf", v: "2026-11-29", note: "NY strip 1 lb approx" }
     },
     ribeye: {
-      foodsco: { p: 15.99, t: "shelf", v: "2026-11-29", note: "Choice bone-in, about 2.6 lb $41.57" },
+      foodsco: { p: 15.99, t: "shelf", v: "2026-12-02", note: "Choice Bone-In Ribeye, limit 5 at sale price" },
       aldi:    { p: 13.99, t: "shelf", v: "2026-11-30", note: "USDA Choice Premium Beef Ribeye Steak, $13.99/lb — Aldi (API.SH); grass-fed ribeye $14.99/lb" },
       target: { p: 19.99, t: "shelf", v: "2026-11-29", note: "Good & Gather Choice Angus ribeye, priced per lb (thin sliced $20.99/lb also listed)" },
       walmart:    { p: 15.87, t: "shelf", v: "2026-11-28", note: "ribeye, 0.9–1.6 lb pack $17.46" },
@@ -543,28 +570,29 @@ const GPW_BAKERSFIELD = {
       target: { p: 12.99, t: "shelf", v: "2026-11-29", note: "Good & Gather top sirloin, was $14.99/lb, new lower price" }
     },
     chuckroast: {
-      foodsco: { p: 6.99, t: "shelf", v: "2026-11-29", note: "Beef Select boneless, about 2.74 lb, sale $19.15 (was $24.63)" },
+      foodsco: { p: 8.99, t: "shelf", v: "2026-12-02", note: "Beef Select Boneless Chuck Roast" },
       walmart: { p: 7.97, t: "shelf", v: "2026-11-29", note: "Choice Angus 1.6–2.85 lb $17.93" },
       superior: { p: 7.99, t: "shelf", v: "2026-12-02" },
       aldi:    { p: 6.89, t: "shelf", v: "2026-11-30", note: "USDA Premium Beef Chuck Roast, $6.89/lb — Aldi (API.SH); seasoned chuck roast $5.79/lb" },
       vallarta: { p: 6.99, t: "shelf", v: "2026-12-02" },
     },
     wings: {
-      foodsco: { p: 2, t: "shelf", v: "2026-11-29", note: "Championship frozen 40 oz, sale $5.00 (was $7.99)" },
+      foodsco: { p: 1.99, t: "shelf", v: "2026-12-02", note: "Sanderson Farms, sale (was $3.99/lb) thru Dec 8" },
       walmart: { p: 2.97, t: "shelf", v: "2026-11-29", note: "Foster Farms value pack 4.25–4.75 lb $12.86, rollback" },
       aldi:    { p: 2.9, t: "shelf", v: "2026-11-30", size: "64 oz", note: "Kirkwood Chicken Wings, frozen 64 oz $11.59 — Aldi (API.SH); fresh family pack $4.19/lb out of stock" },
       target: { p: 4.49, t: "shelf", v: "2026-11-29", note: "Foster Farms party wings 1–2.5 lb, max $6.74" },
       superior: { p: 2.8, t: "shelf", v: "2026-12-02", note: "Foster Farm Party Wings, 2.5 lb bag $6.99" },
     },
     wholechicken: {
-      foodsco: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Sanderson twin pack, about 11 lb $19.78 (single $1.89/lb)" },
+      foodsco: { p: 1.89, t: "shelf", v: "2026-12-02", note: "Sanderson Farms Fresh Whole Young Chicken" },
       aldi:    { p: 1.49, t: "shelf", v: "2026-11-30", note: "Sanderson Farms Whole Young Chicken, $1.49/lb — Aldi (API.SH)" }
     },
     rotisserie: {
-      foodsco: { p: 8.99, t: "shelf", v: "2026-11-29", note: "Private Selection hot, 32 oz" },
+      foodsco: { p: 8.99, t: "shelf", v: "2026-12-02", note: "Private Selection Classic Seasoned, hot, 11am–8pm" },
       walmart: { p: 5.97, t: "shelf", v: "2026-11-29", note: "hot, 2.25 lb" }
     },
     bacon: {
+      foodsco: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Kroger Hickory Smoked Bacon, 16 oz" },
       vons: { p: 3.99, t: "member", v: "2026-12-02", note: "Signature SELECT Thick Sliced Bacon 48 oz $11.97 ($3.99/lb)" },
       walmart:    { p: 4.54, t: "shelf", v: "2026-11-28", size: "16 oz", note: "12 oz $4.28" },
             albertsons: { p: 3.99, t: "member", v: "2026-12-02", note: "Signature SELECT Thick Sliced Bacon 48 oz $11.97 ($3.99/lb)" },
@@ -578,6 +606,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 6.65, t: "shelf", v: "2026-12-02", size: "16 oz pack", note: "Hoffy 12 oz $4.99" },
     },
     turkey: {
+      foodsco: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Kroger 85/15 Fresh Ground Turkey, 1 lb" },
       vons: { p: 3.99, t: "clip", v: "2026-12-02", note: "Jennie-O 93% lean 16 oz, digital only, limit 2" },
       albertsons: { p: 3.99, t: "clip", v: "2026-12-02", note: "Jennie-O 93% lean 16 oz, digital only, limit 2" },
       walmart:    { p: 1.98, t: "shelf", v: "2026-11-28", note: "FESTIVE frozen 1 lb roll" },
@@ -589,6 +618,7 @@ const GPW_BAKERSFIELD = {
       foodmaxx:    { p: 5.99, t: "online", v: "2026-11-29" },
     },
     milkgal: {
+      foodsco: { p: 3.99, t: "shelf", v: "2026-12-02", note: "Mountain Dairy whole gallon $3.99; Kroger gallon $4.69" },
       walmart:    { p: 3.68, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 5.49, t: "shelf", v: "2026-11-29", note: "Rosedale #377; $1 off w/ buy Oreo clip avail" },
       target:     { p: 4.19, t: "shelf", v: "2026-11-29", note: "Good & Gather Vitamin D whole milk" },
@@ -600,6 +630,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 5.49, t: "shelf", v: "2026-11-29", note: "$1 off w/ buy Oreo clip avail, unlimited, expires Dec 31" }
     },
     butter: {
+      foodsco: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Land O Lakes Unsalted Butter, 1 lb" },
       walmart:    { p: 2.96, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 4.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, Lucerne" },
       target:     { p: 3.19, t: "shelf", v: "2026-11-28" },
@@ -614,6 +645,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 5.99, t: "shelf", v: "2026-12-02", note: "Challenge 16 oz" },
     },
     slicedcheese: {
+      foodsco: { p: 3.5, t: "shelf", v: "2026-12-02", note: "Sargento Sharp Cheddar, 11 slices, 8 oz" },
       aldi:       { p: 1.59, t: "shelf", v: "2026-11-30", note: "Happy Farms Deli Sliced Sharp Cheddar, 8 oz — Aldi (API.SH); American singles 12 oz $1.85" },
       walmart:    { p: 2.48, t: "shelf", v: "2026-11-28", size: "16 oz / 24 slices" },
       target:     { p: 3.99, t: "shelf", v: "2026-11-28", size: "12 oz / 16 slices" },
@@ -625,6 +657,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2, t: "shelf", v: "2026-12-02", note: "Essential Everyday chunk or sliced 7–9 oz" },
     },
     whitebread: {
+      foodsco: { p: 1.99, t: "shelf", v: "2026-12-02", note: "Kroger White Bread, 20 oz" },
       vons: { p: 2.00, t: "member", v: "2026-12-02", note: "Wonder Classic White 20-24 oz, buy 1 get 1 free; single up to $3.99" },
       walmart:    { p: 1.52, t: "shelf", v: "2026-11-28" },
             albertsons: { p: 2.00, t: "member", v: "2026-12-02", note: "Wonder Classic White 20-24 oz, buy 1 get 1 free; single up to $3.99" },
@@ -638,6 +671,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2.99, t: "shelf", v: "2026-12-02" },
     },
     buns: {
+      foodsco: { p: 1.99, t: "shelf", v: "2026-12-02", note: "Kroger White Hamburger Buns, 8 ct" },
       walmart:    { p: 1.58, t: "shelf", v: "2026-11-28", size: "8 ct" },
       albertsons: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 14 oz" },
       target:     { p: 1.69, t: "shelf", v: "2026-11-28", size: "8 ct" },
@@ -651,6 +685,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2.49, t: "shelf", v: "2026-12-02" },
     },
     rice: {
+      foodsco: { p: 9.49, t: "shelf", v: "2026-12-02", note: "Ben's Original Long Grain White, 5 lb, sale (was $10.49) thru Dec 16" },
       walmart:    { p: 3.52, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 4.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
       target:     { p: 3.79, t: "shelf", v: "2026-11-28" },
@@ -664,6 +699,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2, t: "shelf", v: "2026-12-02", size: "5 lb bag", note: "Goya Jasmine 20 lb $7.99" },
     },
     spaghetti: {
+      foodsco: { p: 1, t: "shelf", v: "2026-12-02", note: "Kroger Spaghetti, 16 oz, sale (was $1.33) thru Jan 5" },
       vons: { p: 1.29, t: "member", v: "2026-12-02", note: "Barilla 16 oz, mix or match — buy 2; single $2.49" },
       albertsons: { p: 1.29, t: "member", v: "2026-12-02", note: "Barilla 16 oz, mix or match — buy 2; single $2.49" },
       walmart:    { p: 1.36, t: "shelf", v: "2026-11-28" },
@@ -677,6 +713,7 @@ const GPW_BAKERSFIELD = {
       foodmaxx:    { p: 2.29, t: "online", v: "2026-11-29", note: "Barilla 16 oz $2.29; La Moderna 7 oz $0.99" },
     },
     blackbeans: {
+      foodsco: { p: 1.25, t: "shelf", v: "2026-12-02", note: "Bush's Black Beans, 15 oz, sale (was $1.49) thru Feb 2" },
       walmart:    { p: 0.92, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
       target:     { p: 0.99, t: "shelf", v: "2026-11-28", size: "15.5 oz can" },
@@ -689,6 +726,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 1.79, t: "shelf", v: "2026-11-29" }
     },
     tuna: {
+      foodsco: { p: 1, t: "shelf", v: "2026-12-02", note: "Kroger Wild Caught Chunk Light Tuna in Water, 5 oz" },
       walmart:    { p: 0.96, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
       target:     { p: 1.19, t: "shelf", v: "2026-11-28" },
@@ -700,6 +738,7 @@ const GPW_BAKERSFIELD = {
       vons:        { p: 1.5, t: "shelf", v: "2026-11-29", note: "sale, was $2.49" }
     },
     peanutbutter: {
+      foodsco: { p: 2.59, t: "shelf", v: "2026-12-02", note: "Kroger Creamy Peanut Butter, 16 oz" },
       vons: { p: 2.49, t: "member", v: "2026-12-02", note: "Jif 16 oz, Pick 4 price — buy 4+ participating items; single $3.59" },
       albertsons: { p: 2.49, t: "member", v: "2026-12-02", note: "Jif 16 oz, Pick 4 price — buy 4+ participating items; single $3.59" },
       walmart:    { p: 2.24, t: "shelf", v: "2026-11-28" },
@@ -721,6 +760,7 @@ const GPW_BAKERSFIELD = {
       foodmaxx:    { p: 6.29, t: "online", v: "2026-11-29", size: "large box", note: "Large 12 oz $6.99; Honey Nut 10.8 oz $5.99" }
     },
     sugar: {
+      foodsco: { p: 3.49, t: "shelf", v: "2026-12-02", note: "Kroger Pure Cane Granulated Sugar, 4 lb, sale (was $3.79) thru Jan 5" },
       walmart:    { p: 2.97, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377, was $5.39; coupon avail" },
       target:     { p: 3.19, t: "shelf", v: "2026-11-28" },
@@ -735,6 +775,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2.99, t: "shelf", v: "2026-12-02" },
     },
     flour: {
+      foodsco: { p: 2, t: "shelf", v: "2026-12-02", note: "Kroger Bleached All Purpose Flour, 5 lb, sale (was $2.59) thru Dec 15" },
       walmart:    { p: 1.97, t: "shelf", v: "2026-11-28", note: "Rollback, was $2.38" },
       albertsons: { p: 3.29, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
       target:     { p: 2.39, t: "shelf", v: "2026-11-28" },
@@ -748,6 +789,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2.5, t: "shelf", v: "2026-12-02" },
     },
     frozenpizza: {
+      foodsco: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Red Baron Pepperoni Classic Crust, 20.61 oz" },
       vons: { p: 4.99, t: "member", v: "2026-12-02", note: "DiGiorno, Pick 4 price — buy 4+ participating items; single $7.99" },
       albertsons: { p: 4.99, t: "member", v: "2026-12-02", note: "DiGiorno, Pick 4 price — buy 4+ participating items; single $7.99" },
       walmart:    { p: 4.46, t: "shelf", v: "2026-11-28", note: "Rollback, was $4.97; Red Baron 17.89 oz $4.82" },
@@ -761,6 +803,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Chuck E Cheese 22.2–29.3 oz also $4.99" },
     },
     water24: {
+      foodsco: { p: 3.89, t: "shelf", v: "2026-12-02", note: "Kroger Purified Bottled Water, 24 × 16.9 oz" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-28" },
       target:     { p: 4.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.49, t: "online", v: "2026-11-29" },
@@ -773,6 +816,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 2.5, t: "shelf", v: "2026-12-02", size: "24 × 16.9 oz", note: "Niagara 32 pk $3.33 (3 for $9.99; single $4.99)" },
     },
     watergal: {
+      foodsco: { p: 1.49, t: "shelf", v: "2026-12-02", note: "Kroger Spring Gallon Water" },
       walmart:    { p: 1.47, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 0.99, t: "clip", v: "2026-12-01", note: "Save All Month clip $0.99/gal through December; shelf $1.50 drinking / $1.39 spring" },
       target:     { p: 1.49, t: "shelf", v: "2026-11-28" },
@@ -784,6 +828,7 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 0.87, t: "shelf", v: "2026-12-02", note: "additional $1.39" },
     },
     oj: {
+      foodsco: { p: 5.79, t: "shelf", v: "2026-12-02", note: "Kroger 100% Orange Juice, 64 oz" },
       walmart:    { p: 4.27, t: "shelf", v: "2026-11-28" },
       target:     { p: 4.19, t: "shelf", v: "2026-11-28", size: "52 fl oz", note: "no 64 oz listed at #1384; Tropicana 46 oz $4.19" },
       groceryoutlet: { p: 5.19, t: "online", v: "2026-11-29", note: "Crystal Creamery" },
@@ -793,6 +838,7 @@ const GPW_BAKERSFIELD = {
       foodmaxx:    { p: 3.69, t: "online", v: "2026-11-29", note: "Bayview Farms 64 oz $3.69; Sunnyside 16 oz $1.49" }
     },
     porkshoulder: {
+      foodsco: { p: 3.59, t: "shelf", v: "2026-12-02", note: "Pork Bone-In Boston Butt Shoulder Roast" },
       albertsons: { p: 1.99, t: "member", v: "2026-11-29", note: "RED HOT DEAL, bone-in, sold in the bag" }
     },
     salmon: {
@@ -803,14 +849,14 @@ const GPW_BAKERSFIELD = {
     shrimp: {
       vons: { p: 7.99, t: "member", v: "2026-12-02", note: "Colossal raw shrimp 16-20 ct, previously frozen" },
       albertsons: { p: 7.99, t: "member", v: "2026-12-02", note: "Colossal raw shrimp 16-20 ct, previously frozen" },
-      foodsco: { p: 7.99, t: "shelf", v: "2026-11-29", note: "Kroger P&D 2 lb, sale $15.98 (was $17.98)" },
+      foodsco: { p: 10, t: "shelf", v: "2026-12-02", note: "Farm Raised Large P&D Raw Shrimp, 16 oz" },
       walmart: { p: 9.01, t: "shelf", v: "2026-11-29", note: "Great Value small P&D 12 oz $6.76" },
       aldi:    { p: 9.49, t: "shelf", v: "2026-11-30", note: "Peeled, Deveined & Tail-Off Raw Shrimp, $9.49/lb — Aldi (API.SH); EZ Peel 12 oz $6.29 ($8.39/lb); Extra Jumbo Raw 32 oz $13.99 ($6.99/lb)" },
       target: { p: 10.49, t: "shelf", v: "2026-11-29", note: "Good & Gather 31/40 16 oz $10.49" },
       vallarta: { p: 5.99, t: "shelf", v: "2026-12-02", note: "Head on shrimp 36/40 also $5.99/lb; 2 lb bag $11.98" },
     },
     tilapia: {
-      foodsco: { p: 5, t: "shelf", v: "2026-11-29", note: "Kroger frozen 2 lb $10.00" },
+      foodsco: { p: 8, t: "shelf", v: "2026-12-02", note: "Kroger Fresh Farm Raised Tilapia Fillets, 16 oz" },
       walmart: { p: 6.28, t: "shelf", v: "2026-11-29", note: "Great Value frozen 1 lb bag" },
       aldi:    { p: 4.43, t: "shelf", v: "2026-11-30", size: "32 oz", note: "Fremont Fish Market Tilapia Fillets, 32 oz $8.85 — Aldi (API.SH); fresh fillets $6.79/lb" },
       target: { p: 6.66, t: "shelf", v: "2026-11-29", note: "Good & Gather frozen fillets 24 oz $9.99" },
@@ -818,16 +864,19 @@ const GPW_BAKERSFIELD = {
       vallarta: { p: 3.99, t: "shelf", v: "2026-12-02", note: "3 lb bag $11.97; fillet $4.49/lb" },
     },
     saladkits: {
+      foodsco: { p: 3.67, t: "shelf", v: "2026-12-02", note: "Taylor Farms Caesar Chopped Salad Kit, 11.15 oz, sale (was $4.39) thru Dec 15" },
       albertsons: { p: 3.00, t: "member", v: "2026-11-29", note: "2 for $6 when you buy 2 or more" },
       superior: { p: 2.99, t: "shelf", v: "2026-12-02", note: "Fresh Express 9.7–12.5 oz" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-29", note: "Taylor Farms kit $3.97 — Mediterranean Crunch 10.89 oz (Walmart connector, ZIP 93309)" }
     },
     sausage: {
+      foodsco: { p: 7.29, t: "shelf", v: "2026-12-02", note: "Johnsonville Mild Italian Sausage Links, 19 oz" },
       albertsons: { p: 4.99, t: "member", v: "2026-11-29", note: "Johnsonville 19 oz or Nathan's Beef Franks" },
       aldi:       { p: 5.45, t: "shelf", v: "2026-11-30", size: "12 oz", note: "Nathan's Bun-Length Beef Franks, 8 pack, 12 oz; Johnsonville 19 oz not carried — Aldi (API.SH)" },
       walmart:    { p: 6.92, t: "shelf", v: "2026-11-29", note: "Johnsonville Brats 19 oz $6.92 (Walmart connector, ZIP 93309)" }
     },
     tostitos: {
+      foodsco: { p: 5.49, t: "shelf", v: "2026-12-02", note: "Hint of Lime, 11 oz" },
       vons: { p: 2.75, t: "member", v: "2026-12-02", note: "Buy 2 get 2 free — 4 bags $10.98; single $5.49" },
       superior: { p: 2.99, t: "shelf", v: "2026-12-02" },
             albertsons: { p: 2.75, t: "member", v: "2026-12-02", note: "Buy 2 get 2 free — 4 bags $10.98; single $5.49" },
@@ -835,16 +884,19 @@ const GPW_BAKERSFIELD = {
       walmart:    { p: 4.34, t: "shelf", v: "2026-11-29", note: "Hint of Lime 11 oz $4.34 (Walmart connector, ZIP 93309)" }
     },
     cheetos: {
+      foodsco: { p: 5.49, t: "shelf", v: "2026-12-02", note: "Crunchy Flamin' Hot, 8.5 oz" },
       albertsons: { p: 5.49, t: "shelf", v: "2026-11-29", note: "8.5 oz Crunchy Flamin' Hot; also Pretzels 10 oz $5.49 (OOS)" },
       superior: { p: 2.99, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 5.94, t: "shelf", v: "2026-11-30", size: "15 oz", note: "Cheetos Flamin' Hot Crunchy, 15 oz — Aldi (API.SH); Flamin Hot Limon 8.5 oz $3.97" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-29", note: "Crunchy Flamin' Hot 8.5 oz $3.97 (Walmart connector, ZIP 93309)" }
     },
     ruffles: {
+      foodsco: { p: 3.99, t: "shelf", v: "2026-12-02", note: "Simply Ruffles Sea Salt, 6 oz" },
       albertsons: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Sea Salt 6 oz" },
       walmart:    { p: 3.64, t: "shelf", v: "2026-11-29", note: "Simply Ruffles Sea Salt 6 oz $3.64 (Walmart connector, ZIP 93309)" }
     },
     bricecream: {
+      foodsco: { p: 4.69, t: "shelf", v: "2026-12-02", note: "Baskin Robbins Mint Chocolate Chip, 14 oz" },
       albertsons: { p: 3.00, t: "clip", v: "2026-11-29", note: "with app coupons, was $5.49; Cotton Candy + World Class Chocolate" },
       walmart:    { p: 3.58, t: "shelf", v: "2026-11-29", note: "Pralines n Cream 14 oz $3.58 (Walmart connector, ZIP 93309)" }
     }
@@ -5186,6 +5238,87 @@ const GPW_BAKERSFIELD = {
       terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Quesadilla shredded cheese, 32 oz bag. Ends Dec 8.",
       termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso rallado para quesadilla, bolsa de 32 oz. Termina el 8 de dic.",
       qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "wings", storeId: "foodsco", price: 1.99, was: 3.99,
+      type: "shelf", dealType: "weekly",
+      title: "Chicken wings — $1.99/lb (was $3.99/lb)",
+      titleEs: "Alitas de pollo — $1.99/lb (antes $3.99/lb)",
+      terms: "Foods Co (Kroger) sale. Sanderson Farms chicken wings, per lb. Ends Dec 8.",
+      termsEs: "Oferta de Foods Co (Kroger). Alitas de pollo Sanderson Farms, por libra. Termina el 8 de dic..",
+      qty: "No limit shown", expires: "2026-12-08T20:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "doritos", storeId: "foodsco", price: 6.49, was: 6.99,
+      type: "shelf", dealType: "weekly",
+      title: "Doritos Nacho Cheese, party size — $6.49 (was $6.99)",
+      titleEs: "Doritos Nacho Cheese, tamaño fiesta — $6.49 (antes $6.99)",
+      terms: "Foods Co (Kroger) sale. Doritos Nacho Cheese, party size 14.5 oz. Ends Dec 8.",
+      termsEs: "Oferta de Foods Co (Kroger). Doritos Nacho Cheese, tamaño fiesta 14.5 oz. Termina el 8 de dic..",
+      qty: "No limit shown", expires: "2026-12-08T20:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "funyuns", storeId: "foodsco", price: 6.49, was: 6.99,
+      type: "shelf", dealType: "weekly",
+      title: "Funyuns, party size — $6.49 (was $6.99)",
+      titleEs: "Funyuns, tamaño fiesta — $6.49 (antes $6.99)",
+      terms: "Foods Co (Kroger) sale. Funyuns, party size 8.25 oz. Ends Jan 5.",
+      termsEs: "Oferta de Foods Co (Kroger). Funyuns, tamaño fiesta 8.25 oz. Termina el 5 de ene..",
+      qty: "No limit shown", expires: "2027-01-05T20:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "rice", storeId: "foodsco", price: 9.49, was: 10.49,
+      type: "shelf", dealType: "weekly",
+      title: "Ben's Original white rice, 5 lb — $9.49 (was $10.49)",
+      titleEs: "Arroz blanco Ben's Original, 5 lb — $9.49 (antes $10.49)",
+      terms: "Foods Co (Kroger) sale. Ben's Original long grain white rice, 5 lb bag. Ends Dec 16.",
+      termsEs: "Oferta de Foods Co (Kroger). Arroz blanco de grano largo Ben's Original, bolsa de 5 lb. Termina el 16 de dic..",
+      qty: "No limit shown", expires: "2026-12-16T20:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "spaghetti", storeId: "foodsco", price: 1, was: 1.33,
+      type: "shelf", dealType: "weekly",
+      title: "Kroger spaghetti, 1 lb — $1.00 (was $1.33)",
+      titleEs: "Espagueti Kroger, 1 lb — $1.00 (antes $1.33)",
+      terms: "Foods Co (Kroger) sale. Kroger spaghetti, 16 oz box. Ends Jan 5.",
+      termsEs: "Oferta de Foods Co (Kroger). Espagueti Kroger, caja de 16 oz. Termina el 5 de ene..",
+      qty: "No limit shown", expires: "2027-01-05T20:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "blackbeans", storeId: "foodsco", price: 1.25, was: 1.49,
+      type: "shelf", dealType: "weekly",
+      title: "Bush's black beans, 15 oz — $1.25 (was $1.49)",
+      titleEs: "Frijoles negros Bush's, 15 oz — $1.25 (antes $1.49)",
+      terms: "Foods Co (Kroger) sale. Bush's black beans, 15 oz can. Ends Feb 2.",
+      termsEs: "Oferta de Foods Co (Kroger). Frijoles negros Bush's, lata de 15 oz. Termina el 2 de feb..",
+      qty: "No limit shown", expires: "2027-02-02T20:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sugar", storeId: "foodsco", price: 3.49, was: 3.79,
+      type: "shelf", dealType: "weekly",
+      title: "Kroger sugar, 4 lb — $3.49 (was $3.79)",
+      titleEs: "Azúcar Kroger, 4 lb — $3.49 (antes $3.79)",
+      terms: "Foods Co (Kroger) sale. Kroger pure cane granulated sugar, 4 lb bag. Ends Jan 5.",
+      termsEs: "Oferta de Foods Co (Kroger). Azúcar granulada de caña Kroger, bolsa de 4 lb. Termina el 5 de ene..",
+      qty: "No limit shown", expires: "2027-01-05T20:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "flour", storeId: "foodsco", price: 2, was: 2.59,
+      type: "shelf", dealType: "weekly",
+      title: "Kroger flour, 5 lb — $2.00 (was $2.59)",
+      titleEs: "Harina Kroger, 5 lb — $2.00 (antes $2.59)",
+      terms: "Foods Co (Kroger) sale. Kroger bleached all purpose flour, 5 lb bag. Ends Dec 15.",
+      termsEs: "Oferta de Foods Co (Kroger). Harina todo uso Kroger, bolsa de 5 lb. Termina el 15 de dic..",
+      qty: "No limit shown", expires: "2026-12-15T20:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "saladkits", storeId: "foodsco", price: 3.67, was: 4.39,
+      type: "shelf", dealType: "weekly",
+      title: "Taylor Farms Caesar chopped salad kit — $3.67 (was $4.39)",
+      titleEs: "Kit de ensalada César Taylor Farms — $3.67 (antes $4.39)",
+      terms: "Foods Co (Kroger) sale. Taylor Farms Caesar chopped salad kit, 11.15 oz. Ends Dec 15.",
+      termsEs: "Oferta de Foods Co (Kroger). Kit de ensalada César Taylor Farms, 11.15 oz. Termina el 15 de dic..",
+      qty: "No limit shown", expires: "2026-12-15T20:59:00-08:00", verified: "2026-12-02"
     },
   ]
 };
