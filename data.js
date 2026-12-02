@@ -694,8 +694,6 @@ const GPW_BAKERSFIELD = {
       aldi:       { p: 3.99, t: "shelf", v: "2026-11-30", size: "5 lb", note: "Earthly Grains Enriched Parboiled Long Grain Rice, 5 lb $3.99 — Aldi (API.SH); 3 lb long grain $2.65" },
       costco:     { p: 3.20, t: "online", v: "2026-11-29", size: "bulk bag", note: "Supreme 25 lb $15.99; Homai Calrose 25 lb $17.99 — costco.com online" },
       sams:        { p: 2.3, t: "member", v: "2026-11-29", size: "bulk bag", note: "50 lb $22.98; Minute Instant 72 oz $5.84 sale ends Dec 15" },
-      foodmaxx:    { p: 7.45, t: "online", v: "2026-11-29", size: "16 oz", note: "16 oz $1.49" },
-      vons:        { p: 24.45, t: "shelf", v: "2026-11-29", size: "8.8 oz pouch", note: "8.8 oz pouch $2.69" },
       vallarta: { p: 2, t: "shelf", v: "2026-12-02", size: "5 lb bag", note: "Goya Jasmine 20 lb $7.99" },
     },
     spaghetti: {

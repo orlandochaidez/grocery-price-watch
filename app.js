@@ -473,8 +473,11 @@ function renderHotDeals() {
       (filters.store ? tf("noHotDealsStore", { store: storeById(filters.store).name }) : t("noPricesYet")) + "</p>";
     return;
   }
-  el.innerHTML = top.map(d =>
-    `<div class="deal-card hot" data-item="${d.item.id}">` +
+  el.innerHTML = top.map(d => {
+    const deal = GPW.deals.find(x => x.itemId === d.item.id && dealIsLive(x) && x.storeId === d.lo.store.id)
+      || GPW.deals.find(x => x.itemId === d.item.id && dealIsLive(x));
+    const srcLink = dealSrcLink(deal);
+    return `<div class="deal-card hot" data-item="${d.item.id}">` +
     (d.item.img ? `<img class="deal-img" src="${d.item.img}" alt="${itemName(d.item)}" loading="lazy">` : "") +
     `<div class="deal-store">${d.lo.store.name} · ${d.lo.store.address}</div>` +
     `<div class="deal-item">${itemName(d.item)}</div>` +
@@ -482,10 +485,11 @@ function renderHotDeals() {
     `<span class="deal-was">${money(d.hi.entry.p)} ${tf("atStore", { store: d.hi.store.name })}</span>` +
     `<span class="deal-save">${tf("savePct", { n: d.savePct })}</span></div>` +
     `<p class="deal-terms">${sizeText(d.item.size)} · ${money(d.lo.up)}/${unitLabelFor(d.item.unitLabel)} vs ${money(d.hi.up)}/${unitLabelFor(d.item.unitLabel)} ${tf("atStore", { store: d.hi.store.name })}. ${tf("lastVerified", { d: fmtDateShort(d.lo.entry.v) })}.</p>` +
+    (srcLink ? `<p class="deal-src-line">${srcLink}</p>` : "") +
     addControlHTML(d.item.id, d.lo.store.id, "grid") +
     `<span class="tap-hint">${t("tapHint")}</span>` +
-    `</div>`
-  ).join("");
+    `</div>`;
+  }).join("");
 }
 
 /* ---------- Timed deals ---------- */
@@ -497,6 +501,15 @@ function dealIsLive(d) {
   return (!d.starts || new Date(d.starts).getTime() <= now) && new Date(d.expires).getTime() > now;
 }
 
+/* Deal source link (plumbing only — no deal carries src yet; future merges
+   attach the ad/coupon URL and the link appears wherever the deal shows).
+   Returns the anchor, or "" when the deal has no src — nothing renders. */
+function dealSrcLink(d) {
+  if (!d || !d.src) return "";
+  const href = String(d.src).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
+  return `<a class="deal-src" href="${href}" target="_blank" rel="noopener">${t("seeAd")}</a>`;
+}
+
 function renderTimedDeals() {
   const el = document.getElementById("timed-deals");
   let live = GPW.deals.filter(dealIsLive);
@@ -505,6 +518,7 @@ function renderTimedDeals() {
   el.innerHTML = live.map(d => {
     const item = itemById(d.itemId), store = storeById(d.storeId);
     const c = countdownText(d.expires);
+    const srcLink = dealSrcLink(d);
     const typeLabel = d.dealType === "monthly" ? t("dealMonthly") : d.dealType === "daily" ? t("dealDaily") : t("dealWeekly");
     // Deals for items NOT on the 64-item list (extra ad food) have no item
     // row: no photo, no add-to-cart, no modal — just the deal card itself.
@@ -519,6 +533,7 @@ function renderTimedDeals() {
       `<span class="deal-qty">${qtyText(d.qty)} · ${typeLabel}</span>` +
       `<p class="deal-countdown${c.expired ? " expired" : ""}" data-countdown="${d.expires}">${c.text}</p>` +
       `<p class="deal-terms">${tf("verifiedOn", { d: fmtDateShort(d.verified) })}</p>` +
+      (srcLink ? `<p class="deal-src-line">${srcLink}</p>` : "") +
       (known ? addControlHTML(d.itemId, d.storeId, "grid") : "") +
       (known ? `<span class="tap-hint">${t("tapHint")}</span>` : "") +
       `</div>`;
@@ -559,7 +574,7 @@ function adCardHTML(item) {
     : shown.entry.t === "member" ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "";
   const was = deal && deal.price === shown.entry.p && deal.was != null
     ? `<span class="ad-was">${money(deal.was)}</span>` : "";
-  const dealLine = deal ? `<div class="ad-deal">🔥 ${dealTitle(deal)} — ${countdownText(deal.expires).text}</div>` : "";
+  const dealLine = deal ? `<div class="ad-deal">🔥 ${dealTitle(deal)} — ${countdownText(deal.expires).text}${deal.src ? ` · ${dealSrcLink(deal)}` : ""}</div>` : "";
   return `<div class="item-card" data-item="${item.id}">${img}` +
     (savePct != null ? `<span class="ad-save">${tf("savePct", { n: savePct })}</span>` : "") +
     `<div class="ad-name">${itemName(item)}</div><div class="ad-size">${sizeText(shown.entry.size || item.size)}</div>` +
@@ -770,6 +785,11 @@ function renderItemDetail() {
   if (bestTotalRow && bestTotalRow !== bestUpRow) {
     html += `<p class="modal-summary">${t("modalLowestTotal")}<strong>${money(bestTotalRow.entry.p)} ${tf("atStore", { store: bestTotalRow.store.name })}</strong> (${sizeText(bestTotalRow.entry.size || item.size)}, ${money(bestTotalRow.up)}/${unitLabelFor(item.unitLabel)})</p>`;
   }
+  const liveDeals = GPW.deals.filter(x => x.itemId === item.id && dealIsLive(x));
+  const modalDeal = (bestUpRow && liveDeals.find(x => x.storeId === bestUpRow.store.id && x.src))
+    || liveDeals.find(x => x.src);
+  const modalSrcLink = dealSrcLink(modalDeal);
+  if (modalSrcLink) html += `<p class="deal-src-line">${modalSrcLink}</p>`;
   html += `<div class="modal-sort">` +
     `<button class="sort-btn${modalSort === "unit" ? " on" : ""}" data-sort="unit">${tf("sortBestPer", { u: unitLabelFor(item.unitLabel) })}</button>` +
     `<button class="sort-btn${modalSort === "total" ? " on" : ""}" data-sort="total">${t("sortLowestTotal")}</button></div>`;
@@ -812,6 +832,9 @@ function closeItemDetail() {
 }
 
 document.addEventListener("click", (e) => {
+  // Source links are real external links — let them navigate, don't open
+  // the comparison modal from the card underneath (it has data-item).
+  if (e.target.closest("a.deal-src")) return;
   // Add-to-cart controls live inside [data-item] cards, so they are checked
   // FIRST — otherwise the tap would open the comparison modal instead.
   const addEl = e.target.closest("[data-add]");

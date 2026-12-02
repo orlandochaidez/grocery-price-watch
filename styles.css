@@ -257,6 +257,10 @@ footer p { margin: 6px 0; }
 .deal-card[data-item]:hover { border-color: var(--green); }
 td.item-cell[data-item]:hover { color: var(--masthead-dark); }
 .tap-hint { display: block; margin-top: 6px; font-size: 0.75rem; font-weight: 700; color: var(--muted); }
+/* Deal source link — small text link, never a button; only renders when
+   the deal carries a src URL (plumbing; no deals carry one yet). */
+.deal-src-line { margin: 6px 0 0; font-size: 0.8rem; }
+a.deal-src { color: var(--green); text-decoration: underline; }
 .modal-backdrop {
   position: fixed; inset: 0; background: rgba(28, 26, 23, 0.55);
   display: flex; align-items: flex-end; justify-content: center; z-index: 50;
