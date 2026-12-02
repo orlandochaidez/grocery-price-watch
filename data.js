@@ -13,8 +13,8 @@ const GPW_BAKERSFIELD = {
     city: "Bakersfield, CA",
     kicker: "BAKERSFIELD, CALIFORNIA",
     updated: "2026-12-01",
-    updatedLabel: "Prices last checked Nov 28–30, 2026 — all 64 items have a verified price; Foods Co added Nov 29 (9 meat & seafood prices), Aldi shelf prices added Nov 30; Albertsons/Vons Dec 2–8 ad live Dec 1 (28 main deals + 52 extra food deals)",
-    updatedLabelEs: "Precios verificados por última vez del 28 al 30 de nov. de 2026 — los 64 artículos tienen precio verificado; Foods Co se añadió el 29 de nov. (9 precios de carne y mariscos), precios de Aldi en tienda añadidos el 30 de nov.; anuncio de Albertsons/Vons del 2–8 de dic. en vivo desde el 1 de dic. (28 ofertas principales + 52 ofertas extra de comida)",
+    updatedLabel: "Prices last checked Nov 28–30, 2026 — all 64 items have a verified price; Foods Co added Nov 29 (9 meat & seafood prices), Aldi shelf prices added Nov 30; Albertsons/Vons Dec 2–8 ad live Dec 1 (28 main deals + 52 extra food deals); Coke Just For You clip extended to Dec 8 ($5.49 buy 2) + refreshe water gallon Save All Month clip $0.99 thru Dec 31 (Albertsons app, Dec 1)",
+    updatedLabelEs: "Precios verificados por última vez del 28 al 30 de nov. de 2026 — los 64 artículos tienen precio verificado; Foods Co se añadió el 29 de nov. (9 precios de carne y mariscos), precios de Aldi en tienda añadidos el 30 de nov.; anuncio de Albertsons/Vons del 2–8 de dic. en vivo desde el 1 de dic. (28 ofertas principales + 52 ofertas extra de comida); cupón Just For You de Coca-Cola extendido hasta el 8 de dic. ($5.49 al comprar 2) + galón de agua refreshe Save All Month a $0.99 hasta el 31 de dic. (app de Albertsons, 1 de dic.)",
     // Albertsons/Vons current ad: Dec 2 – Dec 8, 2026.
     // Ads run Wed–Tue, so the rollover is Tue 11:59pm.
     adRollover: "2026-12-08T23:59:00-08:00",
@@ -174,7 +174,7 @@ const GPW_BAKERSFIELD = {
     },
     coke: {
       walmart:    { p: 4.37, t: "shelf", v: "2026-11-28", note: "was $5.52" },
-      albertsons: { p: 7.99, t: "shelf", v: "2026-11-28" },
+      albertsons: { p: 5.49, t: "clip", v: "2026-12-01", note: "Just For You clip: $5.49 ea when you buy 2; single $7.99; Brundage only (Rosedale doesn't carry 6-pack bottles)" },
       target:     { p: 5.59, t: "shelf", v: "2026-11-28" },
       sams:        { p: 4, t: "member", v: "2026-11-29", size: "24 pk", note: "Instant Savings, was $17.78, ends Jan 03" },
       smartfinal:  { p: 6.99, t: "shelf", v: "2026-11-29" },
@@ -647,7 +647,7 @@ const GPW_BAKERSFIELD = {
     },
     watergal: {
       walmart:    { p: 1.47, t: "shelf", v: "2026-11-28" },
-      albertsons: { p: 3.00, t: "shelf", v: "2026-12-01", note: "Save All Month clip ($0.89) ended Nov 30; shelf $3.00" },
+      albertsons: { p: 0.99, t: "clip", v: "2026-12-01", note: "Save All Month clip $0.99/gal through December; shelf $1.50 drinking / $1.39 spring" },
       target:     { p: 1.49, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.29, t: "online", v: "2026-11-29" },
       aldi:       { p: 1.35, t: "shelf", v: "2026-11-30", note: "Puraqua Purified Gallon Water, 1 gal — Aldi (API.SH)" },
@@ -725,9 +725,9 @@ const GPW_BAKERSFIELD = {
       type: "clip", dealType: "weekly",
       title: "Coke 6-pack bottles — $5.49 each when you buy 2",
       titleEs: "Botellas de Coca-Cola, paquete de 6 — $5.49 c/u al comprar 2",
-      terms: "Clip the Just For You coupon in the Albertsons app, then buy 2. Single 6-pack $7.99. Verified Nov 28 at Brundage — the Rosedale #377 store doesn't carry 6-pack bottles, so this may be Brundage-only.",
-      termsEs: "Recorta el cupón Just For You en la app de Albertsons y compra 2. Un paquete de 6 solo cuesta $7.99. Verificado el 28 de nov. en Brundage — la tienda Rosedale #377 no vende botellas en paquete de 6, así que puede ser solo en Brundage.",
-      qty: "Buy 2", expires: "2026-12-01T23:59:00-08:00", verified: "2026-11-28"
+      terms: "Clip the Just For You coupon in the Albertsons app, then buy 2. Single 6-pack $7.99. Clip extended to Dec 8 (was Dec 1), re-verified Dec 1. Rosedale #377 doesn't carry 6-pack bottles, so this may be Brundage-only.",
+      termsEs: "Recorta el cupón Just For You en la app de Albertsons y compra 2. Un paquete de 6 solo cuesta $7.99. Cupón extendido hasta el 8 de dic. (antes 1 de dic.), verificado de nuevo el 1 de dic. La tienda Rosedale #377 no vende botellas en paquete de 6, así que puede ser solo en Brundage.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
     },
     {
       itemId: "benjerrys", storeId: "target", price: 4.00, was: 5.19,
@@ -1603,6 +1603,15 @@ const GPW_BAKERSFIELD = {
       terms: "Save All Month clipped deal, unlimited, in-store + online. Paid $1.78 for 2 gallons on Nov 29. DIES TOMORROW (Nov 30) — same as the chicken clip.",
       termsEs: "Oferta recortada de Save All Month, sin límite, en tienda y en línea. Pagué $1.78 por 2 galones el 29 de nov. SE ACABA MAÑANA (30 de nov.) — igual que el cupón del pollo.",
       qty: "Unlimited", expires: "2026-11-30T23:59:00-08:00", verified: "2026-11-29"
+    },
+    {
+      itemId: "watergal", storeId: "albertsons", price: 0.99, was: 1.50,
+      type: "clip", dealType: "monthly",
+      title: "Water gallon, Signature SELECT refreshe — 99¢ (Save All Month)",
+      titleEs: "Agua en galón, Signature SELECT refreshe — 99¢ (Save All Month)",
+      terms: "Save All Month clipped deal in the Albertsons app. Drinking, spring, or distilled water gallon, $0.99 each through December (shelf $1.50 drinking / $1.39 spring). Expires Dec 31.",
+      termsEs: "Oferta recortada de Save All Month en la app de Albertsons. Galón de agua refreshe (para beber, de manantial o destilada), $0.99 c/u durante diciembre (precio normal $1.50 para beber / $1.39 de manantial). Termina el 31 de dic.",
+      qty: "No limit shown", expires: "2026-12-31T23:59:00-08:00", verified: "2026-12-01"
     },
     {
       itemId: "tostitos", storeId: "albertsons", price: 2.49, was: 5.49,
