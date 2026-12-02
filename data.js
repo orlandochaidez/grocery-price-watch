@@ -282,7 +282,7 @@ const GPW_BAKERSFIELD = {
     },
     broccoli: {
       walmart:    { p: 2.58, t: "shelf", v: "2026-11-28" },
-      albertsons: { p: 2.99, t: "shelf", v: "2026-11-28", note: "sale ended, was $2.50" },
+      albertsons: { p: 2.50, t: "shelf", v: "2026-12-02", note: "24 oz family pack $4.99" },
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", note: "Taylor Farms" },
       aldi:       { p: 1.15, t: "shelf", v: "2026-11-30", note: "Season's Choice Frozen Steamed Broccoli Florets, 12 oz — Aldi (API.SH)" },
       costco:     { p: 1.74, t: "online", v: "2026-11-29", size: "4 × 1 lb", note: "Kirkland organic 4 lb $9.29 — costco.com online" },
@@ -323,7 +323,7 @@ const GPW_BAKERSFIELD = {
     oil: {
       foodsco: { p: 3, t: "shelf", v: "2026-12-02", note: "Kroger 100% Pure Vegetable Oil, 48 oz" },
       walmart:    { p: 4.18, t: "shelf", v: "2026-11-28" },
-      albertsons: { p: 4.69, t: "shelf", v: "2026-11-28", note: "orig $5.49" },
+      albertsons: { p: 5.49, t: "shelf", v: "2026-12-02", note: "Member $4.69" },
       target:     { p: 4.49, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 4.19, t: "online", v: "2026-11-29", note: "SimplyGO" },
       aldi:       { p: 2.99, t: "shelf", v: "2026-11-30", note: "Carlini Pure Vegetable Oil, 48 fl oz — Aldi (API.SH)" },
@@ -336,7 +336,7 @@ const GPW_BAKERSFIELD = {
     bustelo: {
       foodsco: { p: 9.49, t: "shelf", v: "2026-12-02", note: "Café Bustelo Espresso, 10 oz brick" },
       walmart:    { p: 5.96, t: "shelf", v: "2026-11-28" },
-      albertsons: { p: 8.99, t: "shelf", v: "2026-11-28", note: "orig $10.99" },
+      albertsons: { p: 10.99, t: "shelf", v: "2026-12-02", note: "Member $8.99" },
       target:     { p: 6.39, t: "shelf", v: "2026-11-28" },
       smartfinal:  { p: 7.79, t: "shelf", v: "2026-11-29", note: "sale, was $7.99, ends Dec 1" },
       foodmaxx:    { p: 7.79, t: "online", v: "2026-11-29", note: "was $8.99, ends Dec 1" },
@@ -386,7 +386,7 @@ const GPW_BAKERSFIELD = {
     doritos: {
       foodsco: { p: 6.49, t: "shelf", v: "2026-12-02", note: "Nacho Cheese Party Size 14.5 oz, sale (was $6.99) thru Dec 8" },
       walmart:    { p: 4.94, t: "shelf", v: "2026-11-28", note: "Rollback, was $5.94" },
-      albertsons: { p: 5.99, t: "shelf", v: "2026-11-28", note: "orig $7.29" },
+      albertsons: { p: 7.29, t: "shelf", v: "2026-12-02", note: "Member $5.99" },
       target:     { p: 6.69, t: "shelf", v: "2026-11-28", note: "Buy 2 for $10" },
       groceryoutlet: { p: 5.49, t: "online", v: "2026-11-29", note: "spend $30 save $6 online promo" },
       aldi:       { p: 3.97, t: "shelf", v: "2026-11-30", size: "9.25 oz", note: "Doritos Nacho Cheese, 9.25 oz — Aldi (API.SH)" },
@@ -410,6 +410,7 @@ const GPW_BAKERSFIELD = {
     bananas: {
       foodsco: { p: 0.69, t: "shelf", v: "2026-12-02" },
       walmart:    { p: 0.47, t: "shelf", v: "2026-11-28", note: "each ~$0.18, was $0.20" },
+      albertsons: { p: 0.69, t: "shelf", v: "2026-12-02" },
       target:     { p: 0.90, t: "shelf", v: "2026-11-28", note: "2 lb organic bag $1.79" },
       groceryoutlet: { p: 0.59, t: "online", v: "2026-11-29", note: "each ~$0.26, ~0.44 lb" },
       aldi:       { p: 0.46, t: "shelf", v: "2026-11-30", note: "Bananas, $0.46/lb — Aldi (API.SH); organic $0.73/lb" },
@@ -421,6 +422,7 @@ const GPW_BAKERSFIELD = {
     tomatoes: {
       foodsco: { p: 1.99, t: "shelf", v: "2026-12-02" },
       walmart:    { p: 1.27, t: "shelf", v: "2026-11-28", note: "Roma, each $0.29" },
+      albertsons: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Vine ripe" },
       target:     { p: 2.99, t: "shelf", v: "2026-11-28", note: "organic Roma 1 lb" },
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", note: "Roma per lb" },
       aldi:       { p: 1.93, t: "shelf", v: "2026-11-30", size: "24 oz", note: "Tomatoes On the Vine, 24 oz $2.89 ($1.93/lb) — Aldi (API.SH)" },
@@ -432,7 +434,7 @@ const GPW_BAKERSFIELD = {
     onions: {
       foodsco: { p: 1.29, t: "shelf", v: "2026-12-02", note: "Jumbo Yellow Onions" },
       walmart:    { p: 0.74, t: "shelf", v: "2026-11-28", note: "each $0.56, was $0.71; 3 lb bag $2.04" },
-      albertsons: { p: 1.33, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 3 lb bag $3.99" },
+      albertsons: { p: 0.99, t: "shelf", v: "2026-12-02", note: "Member ~$0.74 ea thru Dec 8" },
       groceryoutlet: { p: 0.83, t: "online", v: "2026-11-29", note: "3 lb bag $2.49" },
       superior: { p: 0.99, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 0.8, t: "shelf", v: "2026-11-30", note: "Fresh Yellow Onions, 3 lb bag $2.39 — Aldi (API.SH)" },
@@ -445,7 +447,7 @@ const GPW_BAKERSFIELD = {
     potatoes: {
       foodsco: { p: 0.99, t: "shelf", v: "2026-12-02" },
       walmart:    { p: 0.40, t: "shelf", v: "2026-11-28", note: "5 lb bag $2.00, was $3.84" },
-      albertsons: { p: 0.60, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 5 lb bag $2.99, was $3.99" },
+      albertsons: { p: 0.60, t: "member", v: "2026-12-02", note: "5 lb bag $2.99 Member thru Dec 15; shelf $3.99" },
       target:     { p: 0.50, t: "shelf", v: "2026-11-28", note: "5 lb bag $2.49, was $3.29" },
       groceryoutlet: { p: 0.35, t: "online", v: "2026-11-29", note: "10 lb bag $3.49; no 5 lb russet" },
       superior: { p: 0.99, t: "shelf", v: "2026-12-02", note: "White or red potatoes" },
@@ -460,6 +462,7 @@ const GPW_BAKERSFIELD = {
     lettuce: {
       foodsco: { p: 2.49, t: "shelf", v: "2026-12-02", note: "Wrapped Iceberg" },
       walmart:    { p: 2.57, t: "shelf", v: "2026-11-28" },
+      albertsons: { p: 2.99, t: "shelf", v: "2026-12-02" },
       target:     { p: 2.79, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.49, t: "online", v: "2026-11-29" },
       aldi:       { p: 2.19, t: "shelf", v: "2026-11-30", note: "Iceberg Lettuce, each — Aldi (API.SH)" },
@@ -471,6 +474,7 @@ const GPW_BAKERSFIELD = {
     carrots: {
       foodsco: { p: 1.5, t: "shelf", v: "2026-12-02", note: "Kroger Cut and Peeled Baby Carrots, 16 oz" },
       walmart:    { p: 0.93, t: "shelf", v: "2026-11-28", note: "Rollback, was $1.32" },
+      albertsons: { p: 0.99, t: "member", v: "2026-12-02", note: "Signature SELECT 1 lb; shelf $3.99" },
       target:     { p: 0.99, t: "shelf", v: "2026-11-28", note: "was $1.39" },
       groceryoutlet: { p: 1.49, t: "online", v: "2026-11-29", note: "Dole 16 oz" },
       aldi:       { p: 0.89, t: "shelf", v: "2026-11-30", note: "Baby Peeled Carrots, 16 oz — Aldi (API.SH)" },
@@ -648,6 +652,7 @@ const GPW_BAKERSFIELD = {
       foodsco: { p: 3.5, t: "shelf", v: "2026-12-02", note: "Sargento Sharp Cheddar, 11 slices, 8 oz" },
       aldi:       { p: 1.59, t: "shelf", v: "2026-11-30", note: "Happy Farms Deli Sliced Sharp Cheddar, 8 oz — Aldi (API.SH); American singles 12 oz $1.85" },
       walmart:    { p: 2.48, t: "shelf", v: "2026-11-28", size: "16 oz / 24 slices" },
+      albertsons: { p: 7.99, t: "shelf", v: "2026-12-02", size: "12 oz", note: "Kraft Deli Deluxe American, 12 oz / 16 slices" },
       target:     { p: 3.99, t: "shelf", v: "2026-11-28", size: "12 oz / 16 slices" },
       costco:     { p: 1.50, t: "online", v: "2026-11-29", size: "96 slices / 4 lb", note: "Kraft 4 lb $11.99 — costco.com online" },
       sams:        { p: 1.59, t: "member", v: "2026-11-29", size: "72 ct / 3 lb", note: "Kraft 3 lb $9.54" },
@@ -760,7 +765,7 @@ const GPW_BAKERSFIELD = {
     sugar: {
       foodsco: { p: 3.49, t: "shelf", v: "2026-12-02", note: "Kroger Pure Cane Granulated Sugar, 4 lb, sale (was $3.79) thru Jan 5" },
       walmart:    { p: 2.97, t: "shelf", v: "2026-11-28" },
-      albertsons: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377, was $5.39; coupon avail" },
+      albertsons: { p: 2.99, t: "member", v: "2026-12-02", note: "4 lb; Member $2.99 thru Dec 8; shelf $5.39" },
       target:     { p: 3.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.29, t: "online", v: "2026-11-29", note: "SimplyGO" },
       superior: { p: 3.49, t: "shelf", v: "2026-12-02" },
@@ -803,6 +808,7 @@ const GPW_BAKERSFIELD = {
     water24: {
       foodsco: { p: 3.89, t: "shelf", v: "2026-12-02", note: "Kroger Purified Bottled Water, 24 × 16.9 oz" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-28" },
+      albertsons: { p: 3.99, t: "shelf", v: "2026-12-02", note: "Signature SELECT Refreshe" },
       target:     { p: 4.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.49, t: "online", v: "2026-11-29" },
       superior: { p: 2.75, t: "shelf", v: "2026-12-02", size: "24 × 16.9 oz", note: "Niagara 32 pk $3.66 (3 for $10.99)" },
@@ -828,6 +834,7 @@ const GPW_BAKERSFIELD = {
     oj: {
       foodsco: { p: 5.79, t: "shelf", v: "2026-12-02", note: "Kroger 100% Orange Juice, 64 oz" },
       walmart:    { p: 4.27, t: "shelf", v: "2026-11-28" },
+      albertsons: { p: 4.29, t: "member", v: "2026-12-02", size: "52 oz", note: "Signature SELECT No Pulp 52 oz; shelf $5.29" },
       target:     { p: 4.19, t: "shelf", v: "2026-11-28", size: "52 fl oz", note: "no 64 oz listed at #1384; Tropicana 46 oz $4.19" },
       groceryoutlet: { p: 5.19, t: "online", v: "2026-11-29", note: "Crystal Creamery" },
       aldi:       { p: 3.75, t: "shelf", v: "2026-11-30", size: "52 oz", note: "Nature's Nectar Pulp Free Orange Juice, 52 fl oz $3.75 — Aldi (API.SH)" },
@@ -883,7 +890,8 @@ const GPW_BAKERSFIELD = {
     },
     cheetos: {
       foodsco: { p: 5.49, t: "shelf", v: "2026-12-02", note: "Crunchy Flamin' Hot, 8.5 oz" },
-      albertsons: { p: 5.49, t: "shelf", v: "2026-11-29", note: "8.5 oz Crunchy Flamin' Hot; also Pretzels 10 oz $5.49 (OOS)" },
+      albertsons: { p: 2.75, t: "member", v: "2026-12-02", note: "Buy 2 get 2 free — 4 bags $10.98; single $5.49" },
+      vons: { p: 2.75, t: "member", v: "2026-12-02", note: "Buy 2 get 2 free — 4 bags $10.98; single $5.49" },
       superior: { p: 2.99, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 5.94, t: "shelf", v: "2026-11-30", size: "15 oz", note: "Cheetos Flamin' Hot Crunchy, 15 oz — Aldi (API.SH); Flamin Hot Limon 8.5 oz $3.97" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-29", note: "Crunchy Flamin' Hot 8.5 oz $3.97 (Walmart connector, ZIP 93309)" }
@@ -895,7 +903,7 @@ const GPW_BAKERSFIELD = {
     },
     bricecream: {
       foodsco: { p: 4.69, t: "shelf", v: "2026-12-02", note: "Baskin Robbins Mint Chocolate Chip, 14 oz" },
-      albertsons: { p: 3.00, t: "clip", v: "2026-11-29", note: "with app coupons, was $5.49; Cotton Candy + World Class Chocolate" },
+      albertsons: { p: 6.99, t: "shelf", v: "2026-12-02", note: "Member $6.49" },
       walmart:    { p: 3.58, t: "shelf", v: "2026-11-29", note: "Pralines n Cream 14 oz $3.58 (Walmart connector, ZIP 93309)" }
     }
     // Everything else: not priced yet anywhere. Rows show as "not priced yet".
@@ -1050,6 +1058,15 @@ const GPW_BAKERSFIELD = {
       qty: "Buy 2 Get 2 Free", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
     },
     {
+      itemId: "cheetos", storeId: "albertsons", price: 2.75, was: 5.49,
+      type: "member", dealType: "weekly",
+      title: "Cheetos Crunchy Flamin' Hot, 8.5 oz — $2.75 each (buy 2 get 2 free)",
+      titleEs: "Cheetos Crunchy Flamin' Hot, 8.5 oz — $2.75 c/u (compra 2 y llévate 2 gratis)",
+      terms: "Same buy 2 get 2 free deal as Tostitos. Single bag $5.49. Limit 1 per household. Ends with the ad (Dec 8).",
+      termsEs: "La misma oferta de compra 2 y llévate 2 gratis que Tostitos. Una bolsa sola cuesta $5.49. Límite de 1 por hogar. Termina con el anuncio (8 de dic.).",
+      qty: "Buy 2 Get 2 Free", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
       itemId: "whitebread", storeId: "albertsons", price: 2.00, was: 3.99,
       type: "member", dealType: "weekly",
       title: "Wonder Classic White bread — $2.00/loaf (buy 1 get 1 free)",
@@ -1175,6 +1192,15 @@ const GPW_BAKERSFIELD = {
       terms: "Buy 2 get 2 free on Tostitos, Cheetos, Smartfood or Lay's Dip — 4 bags for $10.98. Single bag $5.49. Ends with the ad (Dec 8).",
       termsEs: "Compra 2 y llévate 2 gratis en Tostitos, Cheetos, Smartfood o Lay's Dip — 4 bolsas por $10.98. Una bolsa sola cuesta $5.49. Termina con el anuncio (8 de dic.).",
       qty: "Buy 2 Get 2 Free", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "cheetos", storeId: "vons", price: 2.75, was: 5.49,
+      type: "member", dealType: "weekly",
+      title: "Cheetos Crunchy Flamin' Hot, 8.5 oz — $2.75 each (buy 2 get 2 free)",
+      titleEs: "Cheetos Crunchy Flamin' Hot, 8.5 oz — $2.75 c/u (compra 2 y llévate 2 gratis)",
+      terms: "Same buy 2 get 2 free deal as Tostitos. Single bag $5.49. Limit 1 per household. Ends with the ad (Dec 8).",
+      termsEs: "La misma oferta de compra 2 y llévate 2 gratis que Tostitos. Una bolsa sola cuesta $5.49. Límite de 1 por hogar. Termina con el anuncio (8 de dic.).",
+      qty: "Buy 2 Get 2 Free", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
     },
     {
       itemId: "whitebread", storeId: "vons", price: 2.00, was: 3.99,
@@ -5317,6 +5343,158 @@ const GPW_BAKERSFIELD = {
       terms: "Foods Co (Kroger) sale. Taylor Farms Caesar chopped salad kit, 11.15 oz. Ends Dec 15.",
       termsEs: "Oferta de Foods Co (Kroger). Kit de ensalada César Taylor Farms, 11.15 oz. Termina el 15 de dic..",
       qty: "No limit shown", expires: "2026-12-15T20:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "carrots", storeId: "albertsons", price: 0.99, was: 3.99,
+      type: "member", dealType: "weekly",
+      title: "Baby carrots, 1 lb — 99¢ (Member Price)",
+      titleEs: "Zanahorias baby, 1 lb — 99¢ (Precio para miembros)",
+      terms: "Member price. Signature SELECT baby carrots, 1 lb $0.99; shelf $3.99. Ends Dec 8.",
+      termsEs: "Precio para miembros. Zanahorias baby Signature SELECT, 1 lb $0.99; precio regular $3.99. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "oj", storeId: "albertsons", price: 4.29, was: 5.29,
+      type: "member", dealType: "weekly",
+      title: "Orange juice, 52 oz — $4.29 (Member Price)",
+      titleEs: "Jugo de naranja, 52 oz — $4.29 (Precio para miembros)",
+      terms: "Member price. Signature SELECT No Pulp orange juice, 52 oz $4.29; shelf $5.29. Ends Dec 8.",
+      termsEs: "Precio para miembros. Jugo de naranja Signature SELECT sin pulpa, 52 oz $4.29; precio regular $5.29. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "potatoes", storeId: "albertsons", price: 0.60, was: 0.80,
+      type: "member", dealType: "weekly",
+      title: "Russet potatoes, 5 lb bag — $2.99 Member Price",
+      titleEs: "Papas russet, bolsa de 5 lb — $2.99 precio para miembros",
+      terms: "Member price. 5 lb bag $2.99 ($0.60/lb); shelf $3.99. Ends Dec 15.",
+      termsEs: "Precio para miembros. Bolsa de 5 lb $2.99 ($0.60/lb); precio regular $3.99. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sugar", storeId: "albertsons", price: 2.99, was: 5.39,
+      type: "member", dealType: "weekly",
+      title: "Sugar, 4 lb — $2.99 (Member Price)",
+      titleEs: "Azúcar, 4 lb — $2.99 (Precio para miembros)",
+      terms: "Member price. Signature SELECT granulated sugar, 4 lb $2.99; shelf $5.39. Ends Dec 8.",
+      termsEs: "Precio para miembros. Azúcar granulada Signature SELECT, 4 lb $2.99; precio regular $5.39. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "blueberries5fri", storeId: "albertsons", price: 5.00, was: null,
+      type: "member", dealType: "daily",
+      title: "$5 Friday: Blueberries, 18 oz — $5.00",
+      titleEs: "Viernes de $5: Arándanos, 18 oz — $5.00",
+      terms: "Member Price. $5 Friday deal — Friday Dec 4 only.",
+      termsEs: "Precio para miembros. Oferta de Viernes de $5 — solo el viernes 4 de dic.",
+      qty: "No limit shown",
+      starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-04T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sushi5fri", storeId: "albertsons", price: 5.00, was: null,
+      type: "member", dealType: "daily",
+      title: "$5 Friday: Fresh sushi — $5.00",
+      titleEs: "Viernes de $5: Sushi fresco — $5.00",
+      terms: "Member Price. $5 Friday deal — Friday Dec 4 only.",
+      termsEs: "Precio para miembros. Oferta de Viernes de $5 — solo el viernes 4 de dic.",
+      qty: "No limit shown",
+      starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-04T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "brownies5fri", storeId: "albertsons", price: 5.00, was: null,
+      type: "member", dealType: "daily",
+      title: "$5 Friday: Gourmet brownies 4 ct or jumbo cookies 6 ct — $5.00",
+      titleEs: "Viernes de $5: Brownies gourmet 4 pzas. o galletas jumbo 6 pzas. — $5.00",
+      terms: "Member Price. Gourmet brownies 4 ct or jumbo cookies 6 ct. $5 Friday deal — Friday Dec 4 only.",
+      termsEs: "Precio para miembros. Brownies gourmet 4 pzas. o galletas jumbo 6 pzas. Oferta de Viernes de $5 — solo el viernes 4 de dic.",
+      qty: "No limit shown",
+      starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-04T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "grapes5fri", storeId: "albertsons", price: 1.67, was: null,
+      type: "member", dealType: "daily",
+      title: "$5 Friday: Green or red seedless grapes, 3 lb — $5.00 ($1.67/lb)",
+      titleEs: "Viernes de $5: Uvas sin semilla verdes o rojas, 3 lb — $5.00 ($1.67/lb)",
+      terms: "Member Price. 3 lb for $5.00. $5 Friday deal — Friday Dec 4 only.",
+      termsEs: "Precio para miembros. 3 lb por $5.00. Oferta de Viernes de $5 — solo el viernes 4 de dic.",
+      qty: "Buy 3 for $5",
+      starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-04T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "kingsford5fri", storeId: "albertsons", price: 5.00, was: null,
+      type: "member", dealType: "daily",
+      title: "$5 Friday: Kingsford BBQ entrées, Tyson breaded chicken or Cooked Perfect meatballs — $5.00",
+      titleEs: "Viernes de $5: Entradas BBQ Kingsford, pollo empanizado Tyson o albóndigas Cooked Perfect — $5.00",
+      terms: "Member Price. Kingsford BBQ entrées 16 oz, Tyson breaded chicken 22–30 oz or Cooked Perfect meatballs 18–28 oz. $5 Friday deal — Friday Dec 4 only.",
+      termsEs: "Precio para miembros. Entradas BBQ Kingsford 16 oz, pollo empanizado Tyson 22–30 oz o albóndigas Cooked Perfect 18–28 oz. Oferta de Viernes de $5 — solo el viernes 4 de dic.",
+      qty: "No limit shown",
+      starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-04T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pfcookies5fri", storeId: "albertsons", price: 2.50, was: 5.49,
+      type: "member", dealType: "daily",
+      title: "$5 Friday: Pepperidge Farm cookies, Miss Vickie's, Ruffles or Rold Gold — 2 for $5 ($2.50 ea)",
+      titleEs: "Viernes de $5: Galletas Pepperidge Farm, Miss Vickie's, Ruffles o Rold Gold — 2 por $5 ($2.50 c/u)",
+      terms: "Member Price when you buy 2. Single Member Price up to $5.49. $5 Friday deal — Friday Dec 4 only.",
+      termsEs: "Precio para miembros al comprar 2. Precio para miembros por unidad hasta $5.49. Oferta de Viernes de $5 — solo el viernes 4 de dic.",
+      qty: "Buy 2 for $5",
+      starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-04T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pepsi5fri", storeId: "albertsons", price: 5.00, was: 9.99,
+      type: "member", dealType: "daily",
+      title: "$5 Friday: Pepsi 10-pack, InnovAsian, Hershey's Cake Bites or Nestlé Novelties — $5.00 ea (buy 2)",
+      titleEs: "Viernes de $5: Pepsi paquete de 10, InnovAsian, Hershey's Cake Bites o Novedades Nestlé — $5.00 c/u (compra 2)",
+      terms: "Member Price when you buy 2. Single Member Price up to $9.99. Pepsi, 7 Up or Dr Pepper 10-pack 7.5 oz cans +CRV, InnovAsian Cuisine 16–18 oz, Hershey's Cake Bites 7.2 oz or Nestlé Novelties 7–20 ct. $5 Friday deal — Friday Dec 4 only.",
+      termsEs: "Precio para miembros al comprar 2. Precio para miembros por unidad hasta $9.99. Pepsi, 7 Up o Dr Pepper paquete de 10 latas de 7.5 oz +CRV, InnovAsian Cuisine 16–18 oz, Hershey's Cake Bites 7.2 oz o Novedades Nestlé 7–20 pzas. Oferta de Viernes de $5 — solo el viernes 4 de dic.",
+      qty: "Buy 2",
+      starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-04T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "rana5fri", storeId: "albertsons", price: 5.00, was: null,
+      type: "member", dealType: "daily",
+      title: "$5 Friday: Rana family-size filled pasta or sauce — $5.00",
+      titleEs: "Viernes de $5: Pasta rellena o salsa Rana tamaño familiar — $5.00",
+      terms: "Member Price. Rana family-size filled pasta or sauce, 12.5–20 oz. $5 Friday deal — Friday Dec 4 only.",
+      termsEs: "Precio para miembros. Pasta rellena o salsa Rana tamaño familiar, 12.5–20 oz. Oferta de Viernes de $5 — solo el viernes 4 de dic.",
+      qty: "No limit shown",
+      starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-04T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cosmiccrisp", storeId: "albertsons", price: 2.39, was: null,
+      type: "member", dealType: "monthly",
+      title: "Cosmic Crisp apples — $2.39/lb (Savings Lock)",
+      titleEs: "Manzanas Cosmic Crisp — $2.39/lb (Savings Lock)",
+      terms: "Member Price. Savings Lock price through Jan 5, 2027.",
+      termsEs: "Precio para miembros. Precio Savings Lock hasta el 5 de ene. de 2027.",
+      qty: "No limit shown", expires: "2027-01-05T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "huntstomatoes", storeId: "albertsons", price: 2.99, was: null,
+      type: "member", dealType: "monthly",
+      title: "Hunt's Tomatoes, 28 oz — $2.99 (Savings Lock)",
+      titleEs: "Tomates Hunt's, 28 oz — $2.99 (Savings Lock)",
+      terms: "Member Price. Savings Lock price through Jan 5, 2027.",
+      termsEs: "Precio para miembros. Precio Savings Lock hasta el 5 de ene. de 2027.",
+      qty: "No limit shown", expires: "2027-01-05T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sigcoffee", storeId: "albertsons", price: 4.99, was: null,
+      type: "member", dealType: "monthly",
+      title: "Signature SELECT Coffee, 12 ct pods — $4.99 (Savings Lock)",
+      titleEs: "Café Signature SELECT, 12 cápsulas — $4.99 (Savings Lock)",
+      terms: "Member Price. Savings Lock price through Jan 5, 2027.",
+      termsEs: "Precio para miembros. Precio Savings Lock hasta el 5 de ene. de 2027.",
+      qty: "No limit shown", expires: "2027-01-05T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sigbread", storeId: "albertsons", price: 3.29, was: null,
+      type: "member", dealType: "monthly",
+      title: "Signature SELECT Variety Bread, 24 oz — $3.29 (Savings Lock)",
+      titleEs: "Pan variado Signature SELECT, 24 oz — $3.29 (Savings Lock)",
+      terms: "Member Price. Savings Lock price through Jan 5, 2027.",
+      termsEs: "Precio para miembros. Precio Savings Lock hasta el 5 de ene. de 2027.",
+      qty: "No limit shown", expires: "2027-01-05T23:59:00-08:00", verified: "2026-12-02"
     },
   ]
 };
