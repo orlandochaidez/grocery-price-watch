@@ -13,8 +13,8 @@ const GPW_BAKERSFIELD = {
     city: "Bakersfield, CA",
     kicker: "BAKERSFIELD, CALIFORNIA",
     updated: "2026-12-01",
-    updatedLabel: "Prices last checked Nov 28–30, 2026 — all 64 items have a verified price; Foods Co added Nov 29 (9 meat & seafood prices), Aldi shelf prices added Nov 30; Albertsons/Vons Dec 2–8 ad live Dec 1 (28 main deals + 52 extra food deals); Coke Just For You clip extended to Dec 8 ($5.49 buy 2) + refreshe water gallon Save All Month clip $0.99 thru Dec 31 (Albertsons app, Dec 1)",
-    updatedLabelEs: "Precios verificados por última vez del 28 al 30 de nov. de 2026 — los 64 artículos tienen precio verificado; Foods Co se añadió el 29 de nov. (9 precios de carne y mariscos), precios de Aldi en tienda añadidos el 30 de nov.; anuncio de Albertsons/Vons del 2–8 de dic. en vivo desde el 1 de dic. (28 ofertas principales + 52 ofertas extra de comida); cupón Just For You de Coca-Cola extendido hasta el 8 de dic. ($5.49 al comprar 2) + galón de agua refreshe Save All Month a $0.99 hasta el 31 de dic. (app de Albertsons, 1 de dic.)",
+    updatedLabel: "Prices last checked Nov 28–30, 2026 — all 64 items have a verified price; Foods Co added Nov 29 (9 meat & seafood prices), Aldi shelf prices added Nov 30; Albertsons/Vons Dec 2–8 ad live Dec 1 (28 main deals + 52 extra food deals); Coke Just For You clip extended to Dec 8 ($5.49 buy 2) + refreshe water gallon Save All Month clip $0.99 thru Dec 31 (Albertsons app, Dec 1); Superior Grocers ad Dec 2–8 added Dec 2 (22 main deals + 145 extra food deals); Vallarta Supermarkets ad Dec 2–8 added Dec 2 (23 main deals + 171 extra food deals)",
+    updatedLabelEs: "Precios verificados por última vez del 28 al 30 de nov. de 2026 — los 64 artículos tienen precio verificado; Foods Co se añadió el 29 de nov. (9 precios de carne y mariscos), precios de Aldi en tienda añadidos el 30 de nov.; anuncio de Albertsons/Vons del 2–8 de dic. en vivo desde el 1 de dic. (28 ofertas principales + 52 ofertas extra de comida); cupón Just For You de Coca-Cola extendido hasta el 8 de dic. ($5.49 al comprar 2) + galón de agua refreshe Save All Month a $0.99 hasta el 31 de dic. (app de Albertsons, 1 de dic.); anuncio de Superior Grocers del 2–8 de dic. añadido el 2 de dic. (22 ofertas principales + 145 ofertas extra de comida); anuncio de Vallarta Supermarkets del 2–8 de dic. añadido el 2 de dic. (23 ofertas principales + 171 ofertas extra de comida)",
     // Albertsons/Vons current ad: Dec 2 – Dec 8, 2026.
     // Ads run Wed–Tue, so the rollover is Tue 11:59pm.
     adRollover: "2026-12-08T23:59:00-08:00",
@@ -22,10 +22,10 @@ const GPW_BAKERSFIELD = {
     adRolloverLabelEs: "⏰ RELOJ DE OFERTAS — TERMINA EL ANUNCIO DE ALBERTSONS / VONS",
     clockSub: "Current ad: Dec 2 – Dec 8, 2026. Prices in your cart can go UP Tuesday at midnight — check out before then.",
     clockSubEs: "Anuncio actual: 2 – 8 de dic. de 2026. Los precios en tu carrito pueden SUBIR el martes a medianoche — paga antes de eso.",
-    pricesSub: "Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 11 stores side by side; blue = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. <span class=\"tag tag-online\">ONLINE</span> means online-only — the shelf price may differ.",
-    pricesSubEs: "La vista de anuncio muestra cada artículo como un anuncio semanal — foto, precio más barato en grande, toca cualquier tarjeta para comparar todas las tiendas. La vista de tabla tiene las 11 tiendas lado a lado; azul = precio verificado más barato de ese artículo. Los precios se comparan por precio unitario ($/lb, $/oz, $/huevo) con un solo tamaño fijo por artículo. <span class=\"tag tag-clip\">CUPÓN</span> significa que primero hay que recortar un cupón. <span class=\"tag tag-online\">EN LÍNEA</span> significa solo en línea — el precio en tienda puede ser diferente.",
-    tableNote: "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. Target is the NW store, 9100 Rosedale Hwy. Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'. WinCo has no shelf prices online and no weekly ad — it shows here only for its timed specials and digital coupons (food deals only). Foods Co is 1801 White Ln (Kroger's Food 4 Less banner); its prices are from the Kroger site with the Foods Co store set.",
-    tableNoteEs: "Los precios de Albertsons son de 1520 Brundage Ln; los artículos que Brundage no tenía se completaron con Rosedale Hwy #377 (29 de nov.) y están marcados. Target es la tienda del noroeste, 9100 Rosedale Hwy. Grocery Outlet dice que sus precios en línea no tienen recargo, pero los datos pueden ir atrasados respecto a la tienda. Los precios de Costco son de costco.com en línea y pueden diferir de la tienda — los básicos que Costco no vende en línea (huevos, leche en galón, carne molida, tocino, pan) aún no tienen precio de Costco. Los precios de FoodMaxx son de shop.foodmaxx.com, una tienda con tecnología de Instacart que dice 'Sin recargos'. WinCo no tiene precios en línea ni anuncio semanal — aparece aquí solo por sus especiales por tiempo limitado y cupones digitales (solo ofertas de comida). Foods Co está en 1801 White Ln (marca Food 4 Less de Kroger); sus precios son del sitio de Kroger con la tienda Foods Co seleccionada.",
+    pricesSub: "Ad view shows every item like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 13 stores side by side; blue = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. <span class=\"tag tag-online\">ONLINE</span> means online-only — the shelf price may differ.",
+    pricesSubEs: "La vista de anuncio muestra cada artículo como un anuncio semanal — foto, precio más barato en grande, toca cualquier tarjeta para comparar todas las tiendas. La vista de tabla tiene las 13 tiendas lado a lado; azul = precio verificado más barato de ese artículo. Los precios se comparan por precio unitario ($/lb, $/oz, $/huevo) con un solo tamaño fijo por artículo. <span class=\"tag tag-clip\">CUPÓN</span> significa que primero hay que recortar un cupón. <span class=\"tag tag-online\">EN LÍNEA</span> significa solo en línea — el precio en tienda puede ser diferente.",
+    tableNote: "Albertsons prices are from 1520 Brundage Ln; items Brundage didn't price are filled from Rosedale Hwy #377 (Nov 29) and marked. Target is the NW store, 9100 Rosedale Hwy. Grocery Outlet says its online prices have no markup, but feeds can lag the shelf. Costco prices are costco.com online and can differ from the warehouse shelf — the staples Costco doesn't sell online (eggs, gallon milk, ground beef, bacon, bread) have no Costco price yet. FoodMaxx prices are from shop.foodmaxx.com, an Instacart-powered storefront that says 'No markups'. WinCo has no shelf prices online and no weekly ad — it shows here only for its timed specials and digital coupons (food deals only). Foods Co is 1801 White Ln (Kroger's Food 4 Less banner); its prices are from the Kroger site with the Foods Co store set. Superior Grocers is 1115 Union Ave (a second store is at 2100 White Ln) — its weekly ad (Dec 2–8) is the source for its prices, food deals only; digital-coupon prices need the coupon clipped in the Superior app. Vallarta Supermarkets is 2705 S H St (other Bakersfield stores: 1515 Panama Ln, 5951 Niles St, 2309 Niles St, 8200 Rosedale Hwy) — its weekly ad (Dec 2–8) is the source for its prices, food deals only.",
+    tableNoteEs: "Los precios de Albertsons son de 1520 Brundage Ln; los artículos que Brundage no tenía se completaron con Rosedale Hwy #377 (29 de nov.) y están marcados. Target es la tienda del noroeste, 9100 Rosedale Hwy. Grocery Outlet dice que sus precios en línea no tienen recargo, pero los datos pueden ir atrasados respecto a la tienda. Los precios de Costco son de costco.com en línea y pueden diferir de la tienda — los básicos que Costco no vende en línea (huevos, leche en galón, carne molida, tocino, pan) aún no tienen precio de Costco. Los precios de FoodMaxx son de shop.foodmaxx.com, una tienda con tecnología de Instacart que dice 'Sin recargos'. WinCo no tiene precios en línea ni anuncio semanal — aparece aquí solo por sus especiales por tiempo limitado y cupones digitales (solo ofertas de comida). Foods Co está en 1801 White Ln (marca Food 4 Less de Kroger); sus precios son del sitio de Kroger con la tienda Foods Co seleccionada. Superior Grocers está en 1115 Union Ave (otra tienda en 2100 White Ln) — su anuncio semanal (2–8 de dic.) es la fuente de sus precios, solo ofertas de comida; los precios con cupón digital requieren recortar el cupón en la app de Superior. Vallarta Supermarkets está en 2705 S H St (otras tiendas en Bakersfield: 1515 Panama Ln, 5951 Niles St, 2309 Niles St, 8200 Rosedale Hwy) — su anuncio semanal (2–8 de dic.) es la fuente de sus precios, solo ofertas de comida.",
   },
 
   stores: [
@@ -40,7 +40,9 @@ const GPW_BAKERSFIELD = {
     { id: "foodmaxx",    name: "FoodMaxx",       address: "4400 Ming Ave",      source: "shop.foodmaxx.com",        cycle: "Wed–Tue",                  member: false },
     { id: "smartfinal",  name: "Smart & Final",  address: "2749 Calloway Dr",   source: "smartandfinal.com",        cycle: "Wed–Tue",                  member: false },
     { id: "foodsco",    name: "Foods Co",       address: "1801 White Ln",      source: "kroger.com (Foods Co)",     cycle: "Wed–Tue",                  member: false },
-    { id: "winco",       name: "WinCo",          address: "6801 Panama Ln",     source: "wincofoods.com",           cycle: "No weekly ad — specials in store", member: false, dealsOnly: true }
+    { id: "winco",       name: "WinCo",          address: "6801 Panama Ln",     source: "wincofoods.com",           cycle: "No weekly ad — specials in store", member: false, dealsOnly: true },
+    { id: "superior", name: "Superior Grocers", address: "1115 Union Ave, Bakersfield", source: "superiorgrocers.com", cycle: "Wed–Tue", member: false },
+    { id: "vallarta", name: "Vallarta Supermarkets", address: "2705 S H St, Bakersfield", source: "vallartasupermarkets.com", cycle: "Wed\u2013Tue", member: false }
   ],
 
   // size = the ONE locked standard size per item. unit = what the unit price divides by.
@@ -132,11 +134,13 @@ const GPW_BAKERSFIELD = {
       aldi:       { p: 1.66, t: "shelf", v: "2026-11-30", note: "Goldhen Large Grade A Eggs, 12 ct — Aldi (API.SH)" },
       smartfinal:  { p: 1.99, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 1.99, t: "online", v: "2026-11-29", note: "40% off promo in weekly ad, ends Dec 1 — may be lower at checkout" },
-      vons:        { p: 2.49, t: "shelf", v: "2026-11-29" }
+      vons:        { p: 2.49, t: "shelf", v: "2026-11-29" },
+      vallarta: { p: 4.49, t: "shelf", v: "2026-12-02", note: "Eggland's Best Organic 1 dozen" },
     },
     eggs18: {
       walmart:    { p: 2.47, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 3.69, t: "shelf", v: "2026-11-29", note: "Rosedale #377 + coupon screen; was not listed at Brundage Nov 28" },
+      superior: { p: 6.99, t: "clip", v: "2026-12-02", note: "Vital Farms Pasture Raised 18 ct" },
       target:     { p: 2.49, t: "shelf", v: "2026-11-28" },
       sams:        { p: 4.82, t: "member", v: "2026-11-29", size: "24 ct", note: "Member's Mark cage free 2 dozen $4.82 — 18ct only pasture-raised organic $6.62" },
       smartfinal:  { p: 2.89, t: "shelf", v: "2026-11-29" },
@@ -151,7 +155,8 @@ const GPW_BAKERSFIELD = {
       aldi:       { p: 2.08, t: "shelf", v: "2026-11-30", note: "Friendly Farms Vitamin D Whole Milk, 0.5 gal — Aldi (API.SH)" },
       smartfinal:  { p: 2.99, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 2.69, t: "online", v: "2026-11-29" },
-      vons:        { p: 2.99, t: "shelf", v: "2026-11-29", note: "$1 off w/ buy Oreo clip avail" }
+      vons:        { p: 2.99, t: "shelf", v: "2026-11-29", note: "$1 off w/ buy Oreo clip avail" },
+      vallarta: { p: 2.5, t: "shelf", v: "2026-12-02", note: "Crystal Creamery 1/2 gal (mix or match 2/$5)" },
     },
     musclemilk: {
       walmart:    { p: 6.98, t: "shelf", v: "2026-11-28", note: "Rollback, was $7.98" },
@@ -171,6 +176,7 @@ const GPW_BAKERSFIELD = {
       sams:        { p: 2.88, t: "member", v: "2026-11-29", note: "fresh, ~6.9 lb $19.84; frozen 10 lb $24.97 ($2.50/lb)" },
       smartfinal:  { p: 2.99, t: "shelf", v: "2026-11-29", note: "value pack ~3.89 lb $11.63, sale was $13.58" },
       foodmaxx:    { p: 2.99, t: "online", v: "2026-11-29", note: "Maxx Pack ~4.52 lb $13.51 est" },
+      vallarta: { p: 2.99, t: "shelf", v: "2026-12-02", note: "Thin sliced fillet $3.49/lb" },
     },
     coke: {
       walmart:    { p: 4.37, t: "shelf", v: "2026-11-28", note: "was $5.52" },
@@ -254,23 +260,27 @@ const GPW_BAKERSFIELD = {
             albertsons: { p: 1.99, t: "member", v: "2026-12-02", size: "Mission 10 ct", note: "Pick 4 price — buy 4+ participating items; single $2.99" },
       target:     { p: 2.99, t: "shelf", v: "2026-11-28", size: "Mission Taco 10 ct" },
       groceryoutlet: { p: 2.49, t: "online", v: "2026-11-29", size: "Calidad Burrito 10 ct" },
+      superior: { p: 2.49, t: "clip", v: "2026-12-02", size: "Guerrero Riquisimas 24 ct", note: "El Comal 14 ct $2.99; Superior 8–10 ct $1.59" },
       aldi:       { p: 1.85, t: "shelf", v: "2026-11-30", size: "20 ct", note: "Pueblo Lindo Small Fajita Flour Tortillas, 20 ct — Aldi (API.SH); 10 ct $1.95" },
       costco:     { p: 5.99, t: "online", v: "2026-11-29", size: "Guerrero 40 ct", note: "costco.com online" },
       sams:        { p: 5.68, t: "member", v: "2026-11-29", size: "40 ct" },
       smartfinal:  { p: 4.99, t: "shelf", v: "2026-11-29", size: "Guerrero 24 ct", note: "sale was $6.39, ends Dec 2" },
       foodmaxx:    { p: 1.69, t: "online", v: "2026-11-29", size: "8 ct" },
+      vallarta: { p: 3.49, t: "shelf", v: "2026-12-02", size: "Guerrero Riquisimas 24 ct", note: "Guerrero Sonora 20 ct $3.49; El Comal 20 ct $3.50 (2/$7)" },
     },
     tortcorn: {
       walmart:    { p: 1.56, t: "shelf", v: "2026-11-28", size: "Romero's whole grain 24 ct", note: "GV 30 ct $1.98 also listed" },
       albertsons: { p: 1.99, t: "shelf", v: "2026-11-28", size: "La Comadre white corn 24 ct" },
       target:     { p: 2.19, t: "shelf", v: "2026-11-28", size: "Guerrero white corn 18 ct" },
       groceryoutlet: { p: 1.79, t: "online", v: "2026-11-29", size: "Guerrero 18 ct" },
+      superior: { p: 2.99, t: "shelf", v: "2026-12-02", size: "Guerrero 80 ct" },
       aldi:       { p: 1.95, t: "shelf", v: "2026-11-30", size: "30 ct", note: "Pueblo Lindo White Corn Tortillas, 30 ct — Aldi (API.SH)" },
       costco:     { p: 5.99, t: "online", v: "2026-11-29", size: "Guerrero 100 ct", note: "costco.com online" },
       sams:        { p: 4.98, t: "member", v: "2026-11-29", size: "110 ct" },
       smartfinal:  { p: 2.79, t: "shelf", v: "2026-11-29", size: "Guerrero King Size 30 ct", note: "sale was $2.99, ends Dec 2" },
       foodmaxx:    { p: 1.49, t: "online", v: "2026-11-29", size: "24 ct" },
-      vons:        { p: 2.99, t: "shelf", v: "2026-11-29", size: "30 ct" }
+      vons:        { p: 2.99, t: "shelf", v: "2026-11-29", size: "30 ct" },
+      vallarta: { p: 2.99, t: "shelf", v: "2026-12-02", size: "Guerrero 80 ct", note: "Guerrero Taqueria 60 ct $2.99; La Providencia 30 ct $2.50 (2/$5); El Comal 30 ct $3.50 (2/$7)" },
     },
     doritos: {
       walmart:    { p: 4.94, t: "shelf", v: "2026-11-28", note: "Rollback, was $5.94" },
@@ -318,23 +328,27 @@ const GPW_BAKERSFIELD = {
       walmart:    { p: 0.74, t: "shelf", v: "2026-11-28", note: "each $0.56, was $0.71; 3 lb bag $2.04" },
       albertsons: { p: 1.33, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 3 lb bag $3.99" },
       groceryoutlet: { p: 0.83, t: "online", v: "2026-11-29", note: "3 lb bag $2.49" },
+      superior: { p: 0.99, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 0.8, t: "shelf", v: "2026-11-30", note: "Fresh Yellow Onions, 3 lb bag $2.39 — Aldi (API.SH)" },
       sams:        { p: 0.68, t: "member", v: "2026-11-29", note: "10 lb $6.82" },
       smartfinal:  { p: 1.49, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 1.19, t: "online", v: "2026-11-29", note: "3 lb bag $2.99" },
-      vons:        { p: 0.74, t: "shelf", v: "2026-11-29", note: "sale, was $0.97" }
+      vons:        { p: 0.74, t: "shelf", v: "2026-11-29", note: "sale, was $0.97" },
+      vallarta: { p: 0.69, t: "shelf", v: "2026-12-02" },
     },
     potatoes: {
       walmart:    { p: 0.40, t: "shelf", v: "2026-11-28", note: "5 lb bag $2.00, was $3.84" },
       albertsons: { p: 0.60, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 5 lb bag $2.99, was $3.99" },
       target:     { p: 0.50, t: "shelf", v: "2026-11-28", note: "5 lb bag $2.49, was $3.29" },
       groceryoutlet: { p: 0.35, t: "online", v: "2026-11-29", note: "10 lb bag $3.49; no 5 lb russet" },
+      superior: { p: 0.99, t: "shelf", v: "2026-12-02", note: "White or red potatoes" },
       aldi:       { p: 0.36, t: "shelf", v: "2026-11-30", note: "Russet Potatoes, 10 lb bag $3.59 — Aldi (API.SH)" },
       costco:     { p: 0.50, t: "online", v: "2026-11-29", note: "10 lb $4.99 — costco.com online" },
       sams:        { p: 0.5, t: "member", v: "2026-11-29", note: "10 lb $4.98" },
       smartfinal:  { p: 0.6, t: "shelf", v: "2026-11-29", note: "5 lb $2.99; 10 lb $3.99" },
       foodmaxx:    { p: 0.37, t: "online", v: "2026-11-29", size: "bulk bag", note: "russet 10 lb $3.69, was $4.69; Idaho 5 lb $3.79" },
-      vons:        { p: 0.6, t: "shelf", v: "2026-11-29", note: "5 lb $2.99, sale was $3.99" }
+      vons:        { p: 0.6, t: "shelf", v: "2026-11-29", note: "5 lb $2.99, sale was $3.99" },
+      vallarta: { p: 0.99, t: "shelf", v: "2026-12-02", note: "Red & white/gold potatoes" },
     },
     lettuce: {
       walmart:    { p: 2.57, t: "shelf", v: "2026-11-28" },
@@ -363,10 +377,12 @@ const GPW_BAKERSFIELD = {
       walmart:    { p: 0.73, t: "shelf", v: "2026-11-28" },
       target:     { p: 1.19, t: "shelf", v: "2026-11-28", note: "West Pak Large Hass" },
       groceryoutlet: { p: 1.99, t: "online", v: "2026-11-29", note: "Hass each; Mission 4 ct $3.99" },
+      superior: { p: 2, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 0.65, t: "shelf", v: "2026-11-30", note: "Large Avocados, each — Aldi (API.SH)" },
       sams:        { p: 1.29, t: "member", v: "2026-11-29", note: "5 ct $6.46" },
       smartfinal:  { p: 0.5, t: "shelf", v: "2026-11-29", note: "was $0.59" },
       foodmaxx:    { p: 0.88, t: "online", v: "2026-11-29", note: "was $0.99, ends Dec 1" },
+      vallarta: { p: 2.5, t: "shelf", v: "2026-12-02", note: "Dominican avocado" },
     },
     peppers: {
       vons: { p: 0.99, t: "member", v: "2026-12-02", note: "Green bell peppers, member price" },
@@ -396,17 +412,20 @@ const GPW_BAKERSFIELD = {
       albertsons: { p: 2.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377, drumstick value pack 4.5 lb $12.56" },
       target:     { p: 2.29, t: "shelf", v: "2026-11-28", note: "Foster Farms drumsticks; G&G drumsticks $2.49/lb, thighs $2.79/lb" },
       groceryoutlet: { p: 1.89, t: "online", v: "2026-11-29", note: "Foster Farms jumbo thighs ~4.69 lb, $8.86 est" },
+      superior: { p: 2.99, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 1.49, t: "shelf", v: "2026-11-30", note: "Family Pack Bone-In Skin-On Chicken Thighs, $1.49/lb — Aldi (API.SH)" },
       sams:        { p: 0.98, t: "member", v: "2026-11-29", note: "drumsticks, ~5.8 lb $5.72 pack" },
       smartfinal:  { p: 1.79, t: "shelf", v: "2026-11-29", note: "drumsticks ~4 lb $7.16" },
       foodmaxx:    { p: 1.59, t: "online", v: "2026-11-29", note: "Maxx Pack ~5.5 lb $8.74 est, was $14.24, ends Dec 1" },
-      vons:        { p: 2.29, t: "shelf", v: "2026-11-29", note: "drumsticks service case 2 lb $4.58 approx" }
+      vons:        { p: 2.29, t: "shelf", v: "2026-11-29", note: "drumsticks service case 2 lb $4.58 approx" },
+      vallarta: { p: 1.29, t: "shelf", v: "2026-12-02" },
     },
     porkchops: {
       walmart:    { p: 2.87, t: "shelf", v: "2026-11-28", note: "Rollback, tray avg $13.60" },
       albertsons: { p: 8.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, boneless top loin 1.5 lb $13.49" },
       target:     { p: 6.39, t: "shelf", v: "2026-11-28", note: "boneless center, ~1.03 lb max $6.58" },
       groceryoutlet: { p: 5.99, t: "online", v: "2026-11-29", note: "boneless loin ~0.89 lb, $5.33 est" },
+      superior: { p: 2.99, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 2.99, t: "shelf", v: "2026-11-30", note: "Center Cut Pork Chops, $2.99/lb — Aldi (API.SH); assorted $3.89/lb; boneless center cut $5.59/lb" },
       sams:        { p: 2.98, t: "member", v: "2026-11-29", note: "~5.5 lb $16.39" },
       smartfinal:  { p: 2.99, t: "shelf", v: "2026-11-29", note: "~3.12 lb $9.33" },
@@ -439,13 +458,16 @@ const GPW_BAKERSFIELD = {
     chuckroast: {
       foodsco: { p: 6.99, t: "shelf", v: "2026-11-29", note: "Beef Select boneless, about 2.74 lb, sale $19.15 (was $24.63)" },
       walmart: { p: 7.97, t: "shelf", v: "2026-11-29", note: "Choice Angus 1.6–2.85 lb $17.93" },
-      aldi:    { p: 6.89, t: "shelf", v: "2026-11-30", note: "USDA Premium Beef Chuck Roast, $6.89/lb — Aldi (API.SH); seasoned chuck roast $5.79/lb" }
+      superior: { p: 7.99, t: "shelf", v: "2026-12-02" },
+      aldi:    { p: 6.89, t: "shelf", v: "2026-11-30", note: "USDA Premium Beef Chuck Roast, $6.89/lb — Aldi (API.SH); seasoned chuck roast $5.79/lb" },
+      vallarta: { p: 6.99, t: "shelf", v: "2026-12-02" },
     },
     wings: {
       foodsco: { p: 2, t: "shelf", v: "2026-11-29", note: "Championship frozen 40 oz, sale $5.00 (was $7.99)" },
       walmart: { p: 2.97, t: "shelf", v: "2026-11-29", note: "Foster Farms value pack 4.25–4.75 lb $12.86, rollback" },
       aldi:    { p: 2.9, t: "shelf", v: "2026-11-30", size: "64 oz", note: "Kirkwood Chicken Wings, frozen 64 oz $11.59 — Aldi (API.SH); fresh family pack $4.19/lb out of stock" },
-      target: { p: 4.49, t: "shelf", v: "2026-11-29", note: "Foster Farms party wings 1–2.5 lb, max $6.74" }
+      target: { p: 4.49, t: "shelf", v: "2026-11-29", note: "Foster Farms party wings 1–2.5 lb, max $6.74" },
+      superior: { p: 2.8, t: "shelf", v: "2026-12-02", note: "Foster Farm Party Wings, 2.5 lb bag $6.99" },
     },
     wholechicken: {
       foodsco: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Sanderson twin pack, about 11 lb $19.78 (single $1.89/lb)" },
@@ -461,10 +483,12 @@ const GPW_BAKERSFIELD = {
             albertsons: { p: 3.99, t: "member", v: "2026-12-02", note: "Signature SELECT Thick Sliced Bacon 48 oz $11.97 ($3.99/lb)" },
       target:     { p: 4.99, t: "shelf", v: "2026-11-28", size: "16 oz" },
       groceryoutlet: { p: 4.99, t: "online", v: "2026-11-29", size: "12 oz", note: "Smithfield" },
+      superior: { p: 5.32, t: "shelf", v: "2026-12-02", size: "16 oz pack", note: "Farmer John 12 oz $3.99 (buy 3+) — $5.32 per 16 oz" },
       aldi:       { p: 4.15, t: "shelf", v: "2026-11-30", note: "Appleton Farms Thick Cut Bacon, 16 oz — Aldi (API.SH); Premium Sliced $4.49" },
       sams:        { p: 3.49, t: "member", v: "2026-11-29", size: "3 lb", note: "3 lb $10.47" },
       smartfinal:  { p: 4.99, t: "shelf", v: "2026-11-29", size: "12 oz", note: "Bar S, sale was $6.99, ends Dec 2" },
       foodmaxx:    { p: 4.99, t: "online", v: "2026-11-29", size: "12 oz", note: "Farmer John, was $6.99, ends Dec 1" },
+      vallarta: { p: 6.65, t: "shelf", v: "2026-12-02", size: "16 oz pack", note: "Hoffy 12 oz $4.99" },
     },
     turkey: {
       vons: { p: 3.99, t: "clip", v: "2026-12-02", note: "Jennie-O 93% lean 16 oz, digital only, limit 2" },
@@ -493,12 +517,14 @@ const GPW_BAKERSFIELD = {
       albertsons: { p: 4.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, Lucerne" },
       target:     { p: 3.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 2.99, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      superior: { p: 7.98, t: "shelf", v: "2026-12-02", size: "1 lb (4 sticks)", note: "Danish Creamery 8 oz $3.99" },
       aldi:       { p: 1.99, t: "shelf", v: "2026-11-30", note: "Countryside Creamery Salted Butter Quarters, 16 oz — was $2.89 — Aldi (API.SH)" },
       costco:     { p: 5.50, t: "online", v: "2026-11-29", size: "4 × 8 oz", note: "Kirkland grass-fed, 2 lb $10.99 — costco.com online" },
       sams:        { p: 2.24, t: "member", v: "2026-11-29", size: "4 lb", note: "16 sticks, 4 lb $8.94" },
       smartfinal:  { p: 3.99, t: "shelf", v: "2026-11-29", note: "unsalted European style" },
       foodmaxx:    { p: 3.49, t: "online", v: "2026-11-29" },
-      vons:        { p: 6.49, t: "shelf", v: "2026-11-29", note: "clip avail, unlimited, expires Dec 15" }
+      vons:        { p: 6.49, t: "shelf", v: "2026-11-29", note: "clip avail, unlimited, expires Dec 15" },
+      vallarta: { p: 5.99, t: "shelf", v: "2026-12-02", note: "Challenge 16 oz" },
     },
     slicedcheese: {
       aldi:       { p: 1.59, t: "shelf", v: "2026-11-30", note: "Happy Farms Deli Sliced Sharp Cheddar, 8 oz — Aldi (API.SH); American singles 12 oz $1.85" },
@@ -508,7 +534,8 @@ const GPW_BAKERSFIELD = {
       sams:        { p: 1.59, t: "member", v: "2026-11-29", size: "72 ct / 3 lb", note: "Kraft 3 lb $9.54" },
       smartfinal:  { p: 2.86, t: "shelf", v: "2026-11-29", size: "slices", note: "Kraft Singles 12 oz $4.29" },
       foodmaxx:    { p: 3.33, t: "online", v: "2026-11-29", size: "16 ct", note: "Kraft 16 ct (12 oz) $4.99" },
-      vons:        { p: 3.75, t: "shelf", v: "2026-11-29", size: "24 ct", note: "Kraft 24 ct $7.49" }
+      vons:        { p: 3.75, t: "shelf", v: "2026-11-29", size: "24 ct", note: "Kraft 24 ct $7.49" },
+      vallarta: { p: 2, t: "shelf", v: "2026-12-02", note: "Essential Everyday chunk or sliced 7–9 oz" },
     },
     whitebread: {
       vons: { p: 2.00, t: "member", v: "2026-12-02", note: "Wonder Classic White 20-24 oz, buy 1 get 1 free; single up to $3.99" },
@@ -516,32 +543,38 @@ const GPW_BAKERSFIELD = {
             albertsons: { p: 2.00, t: "member", v: "2026-12-02", note: "Wonder Classic White 20-24 oz, buy 1 get 1 free; single up to $3.99" },
       target:     { p: 1.49, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.39, t: "online", v: "2026-11-29", note: "Old Home 20 oz" },
+      superior: { p: 2.49, t: "clip", v: "2026-12-02", note: "Bimbo 21.52–24 oz $2.99 (buy 2+)" },
       aldi:       { p: 1.49, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Classic White Bread, 20 oz — Aldi (API.SH)" },
       sams:        { p: 2.49, t: "member", v: "2026-11-29", size: "2 × 20 oz", note: "Instant Savings, was $5.38, ends Nov 30" },
       smartfinal:  { p: 2.79, t: "shelf", v: "2026-11-29", note: "Bimbo 20 oz, sale was $3.99, ends Dec 2" },
       foodmaxx:    { p: 1.99, t: "online", v: "2026-11-29", size: "16 oz" },
+      vallarta: { p: 2.99, t: "shelf", v: "2026-12-02" },
     },
     buns: {
       walmart:    { p: 1.58, t: "shelf", v: "2026-11-28", size: "8 ct" },
       albertsons: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Rosedale #377, 14 oz" },
       target:     { p: 1.69, t: "shelf", v: "2026-11-28", size: "8 ct" },
       groceryoutlet: { p: 1.59, t: "online", v: "2026-11-29", note: "Old Home 8 ct, 11 oz" },
+      superior: { p: 2.5, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 2.99, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Artisanal Hamburger Buns, 8 count, 18 oz — Aldi (API.SH)" },
       sams:        { p: 1.92, t: "member", v: "2026-11-29", size: "16 ct", note: "16 ct $3.84" },
       smartfinal:  { p: 2, t: "shelf", v: "2026-11-29", note: "24-ct $4.49 must buy 2" },
       foodmaxx:    { p: 1.49, t: "online", v: "2026-11-29" },
-      vons:        { p: 1.99, t: "shelf", v: "2026-11-29" }
+      vons:        { p: 1.99, t: "shelf", v: "2026-11-29" },
+      vallarta: { p: 2.49, t: "shelf", v: "2026-12-02" },
     },
     rice: {
       walmart:    { p: 3.52, t: "shelf", v: "2026-11-28" },
       albertsons: { p: 4.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377" },
       target:     { p: 3.79, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.69, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      superior: { p: 2.5, t: "shelf", v: "2026-12-02", size: "5 lb bag", note: "Long grain rice, 2 lb $1.00" },
       aldi:       { p: 3.99, t: "shelf", v: "2026-11-30", size: "5 lb", note: "Earthly Grains Enriched Parboiled Long Grain Rice, 5 lb $3.99 — Aldi (API.SH); 3 lb long grain $2.65" },
       costco:     { p: 3.20, t: "online", v: "2026-11-29", size: "bulk bag", note: "Supreme 25 lb $15.99; Homai Calrose 25 lb $17.99 — costco.com online" },
       sams:        { p: 2.3, t: "member", v: "2026-11-29", size: "bulk bag", note: "50 lb $22.98; Minute Instant 72 oz $5.84 sale ends Dec 15" },
       foodmaxx:    { p: 7.45, t: "online", v: "2026-11-29", size: "16 oz", note: "16 oz $1.49" },
-      vons:        { p: 24.45, t: "shelf", v: "2026-11-29", size: "8.8 oz pouch", note: "8.8 oz pouch $2.69" }
+      vons:        { p: 24.45, t: "shelf", v: "2026-11-29", size: "8.8 oz pouch", note: "8.8 oz pouch $2.69" },
+      vallarta: { p: 2, t: "shelf", v: "2026-12-02", size: "5 lb bag", note: "Goya Jasmine 20 lb $7.99" },
     },
     spaghetti: {
       vons: { p: 1.29, t: "member", v: "2026-12-02", note: "Barilla 16 oz, mix or match — buy 2; single $2.49" },
@@ -549,6 +582,7 @@ const GPW_BAKERSFIELD = {
       walmart:    { p: 1.36, t: "shelf", v: "2026-11-28" },
       target:     { p: 1.39, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 1.19, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      superior: { p: 1.25, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 0.95, t: "shelf", v: "2026-11-30", size: "32 oz", note: "Reggano Spaghetti, 32 oz $1.89 — Aldi (API.SH)" },
       costco:     { p: 1.59, t: "online", v: "2026-11-29", size: "8 × 17.6 oz", note: "Garofalo organic, 8.8 lb $13.99 — costco.com online" },
       sams:        { p: 0.91, t: "member", v: "2026-11-29", size: "6 × 1 lb", note: "6-pack $5.48" },
@@ -604,12 +638,14 @@ const GPW_BAKERSFIELD = {
       albertsons: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Rosedale #377, was $5.39; coupon avail" },
       target:     { p: 3.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.29, t: "online", v: "2026-11-29", note: "SimplyGO" },
+      superior: { p: 3.49, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 2.79, t: "shelf", v: "2026-11-30", note: "Baker's Corner Granulated Sugar, 4 lb — Aldi (API.SH)" },
       costco:     { p: 5.60, t: "online", v: "2026-11-29", size: "organic bulk", note: "Kirkland organic 10 lb $13.99 — no plain white listed — costco.com online" },
       sams:        { p: 2.99, t: "member", v: "2026-11-29", size: "bulk bag", note: "C&H 10 lb $7.48" },
       smartfinal:  { p: 3.89, t: "shelf", v: "2026-11-29", note: "sale, was $4.59" },
       foodmaxx:    { p: 3.49, t: "online", v: "2026-11-29", note: "was $3.89, ends Dec 1" },
-      vons:        { p: 3.79, t: "shelf", v: "2026-11-29", note: "Savings Lock, was $5.39" }
+      vons:        { p: 3.79, t: "shelf", v: "2026-11-29", note: "Savings Lock, was $5.39" },
+      vallarta: { p: 2.99, t: "shelf", v: "2026-12-02" },
     },
     flour: {
       walmart:    { p: 1.97, t: "shelf", v: "2026-11-28", note: "Rollback, was $2.38" },
@@ -621,7 +657,8 @@ const GPW_BAKERSFIELD = {
       sams:        { p: 2.08, t: "member", v: "2026-11-29", size: "bulk bag", note: "25 lb $10.38" },
       smartfinal:  { p: 2.69, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 2.99, t: "online", v: "2026-11-29", note: "was $4.18, ends Dec 1" },
-      vons:        { p: 2.75, t: "shelf", v: "2026-11-29", size: "bulk bag", note: "10 lb $5.49, sale was $5.99" }
+      vons:        { p: 2.75, t: "shelf", v: "2026-11-29", size: "bulk bag", note: "10 lb $5.49, sale was $5.99" },
+      vallarta: { p: 2.5, t: "shelf", v: "2026-12-02" },
     },
     frozenpizza: {
       vons: { p: 4.99, t: "member", v: "2026-12-02", note: "DiGiorno, Pick 4 price — buy 4+ participating items; single $7.99" },
@@ -634,16 +671,19 @@ const GPW_BAKERSFIELD = {
       sams:        { p: 4.59, t: "member", v: "2026-11-29", size: "3 pk", note: "3-pack $13.76" },
       smartfinal:  { p: 5.79, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 3.49, t: "online", v: "2026-11-29", note: "Tony's 18.56 oz, was $3.99, ends Dec 1" },
+      vallarta: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Chuck E Cheese 22.2–29.3 oz also $4.99" },
     },
     water24: {
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-28" },
       target:     { p: 4.19, t: "shelf", v: "2026-11-28" },
       groceryoutlet: { p: 3.49, t: "online", v: "2026-11-29" },
+      superior: { p: 2.75, t: "shelf", v: "2026-12-02", size: "24 × 16.9 oz", note: "Niagara 32 pk $3.66 (3 for $10.99)" },
       aldi:       { p: 3.15, t: "shelf", v: "2026-11-30", note: "Puraqua Natural Spring Water, 24 pack — Aldi (API.SH); purified 24 pack $3.19" },
       sams:        { p: 2.57, t: "member", v: "2026-11-29", size: "40 pk", note: "40-pack $4.28" },
       smartfinal:  { p: 5.99, t: "shelf", v: "2026-11-29", note: "Dasani, must buy 2, was $6.99, ends Dec 31" },
       foodmaxx:    { p: 3.78, t: "online", v: "2026-11-29", note: "was $4.49, ends Dec 1" },
-      vons:        { p: 3.99, t: "shelf", v: "2026-11-29" }
+      vons:        { p: 3.99, t: "shelf", v: "2026-11-29" },
+      vallarta: { p: 2.5, t: "shelf", v: "2026-12-02", size: "24 × 16.9 oz", note: "Niagara 32 pk $3.33 (3 for $9.99; single $4.99)" },
     },
     watergal: {
       walmart:    { p: 1.47, t: "shelf", v: "2026-11-28" },
@@ -653,7 +693,8 @@ const GPW_BAKERSFIELD = {
       aldi:       { p: 1.35, t: "shelf", v: "2026-11-30", note: "Puraqua Purified Gallon Water, 1 gal — Aldi (API.SH)" },
       sams:        { p: 0.98, t: "member", v: "2026-11-29", size: "6 × 1 gal", note: "6-pack $5.88" },
       smartfinal:  { p: 1.99, t: "shelf", v: "2026-11-29", note: "Arrowhead" },
-      foodmaxx:    { p: 1, t: "online", v: "2026-11-29", note: "was $1.29, ends Dec 1" }
+      foodmaxx:    { p: 1, t: "online", v: "2026-11-29", note: "was $1.29, ends Dec 1" },
+      vallarta: { p: 0.87, t: "shelf", v: "2026-12-02", note: "additional $1.39" },
     },
     oj: {
       walmart:    { p: 4.27, t: "shelf", v: "2026-11-28" },
@@ -678,16 +719,20 @@ const GPW_BAKERSFIELD = {
       foodsco: { p: 7.99, t: "shelf", v: "2026-11-29", note: "Kroger P&D 2 lb, sale $15.98 (was $17.98)" },
       walmart: { p: 9.01, t: "shelf", v: "2026-11-29", note: "Great Value small P&D 12 oz $6.76" },
       aldi:    { p: 9.49, t: "shelf", v: "2026-11-30", note: "Peeled, Deveined & Tail-Off Raw Shrimp, $9.49/lb — Aldi (API.SH); EZ Peel 12 oz $6.29 ($8.39/lb); Extra Jumbo Raw 32 oz $13.99 ($6.99/lb)" },
-      target: { p: 10.49, t: "shelf", v: "2026-11-29", note: "Good & Gather 31/40 16 oz $10.49" }
+      target: { p: 10.49, t: "shelf", v: "2026-11-29", note: "Good & Gather 31/40 16 oz $10.49" },
+      vallarta: { p: 5.99, t: "shelf", v: "2026-12-02", note: "Head on shrimp 36/40 also $5.99/lb; 2 lb bag $11.98" },
     },
     tilapia: {
       foodsco: { p: 5, t: "shelf", v: "2026-11-29", note: "Kroger frozen 2 lb $10.00" },
       walmart: { p: 6.28, t: "shelf", v: "2026-11-29", note: "Great Value frozen 1 lb bag" },
       aldi:    { p: 4.43, t: "shelf", v: "2026-11-30", size: "32 oz", note: "Fremont Fish Market Tilapia Fillets, 32 oz $8.85 — Aldi (API.SH); fresh fillets $6.79/lb" },
-      target: { p: 6.66, t: "shelf", v: "2026-11-29", note: "Good & Gather frozen fillets 24 oz $9.99" }
+      target: { p: 6.66, t: "shelf", v: "2026-11-29", note: "Good & Gather frozen fillets 24 oz $9.99" },
+      superior: { p: 2.69, t: "shelf", v: "2026-12-02" },
+      vallarta: { p: 3.99, t: "shelf", v: "2026-12-02", note: "3 lb bag $11.97; fillet $4.49/lb" },
     },
     saladkits: {
       albertsons: { p: 3.00, t: "member", v: "2026-11-29", note: "2 for $6 when you buy 2 or more" },
+      superior: { p: 2.99, t: "shelf", v: "2026-12-02", note: "Fresh Express 9.7–12.5 oz" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-29", note: "Taylor Farms kit $3.97 — Mediterranean Crunch 10.89 oz (Walmart connector, ZIP 93309)" }
     },
     sausage: {
@@ -697,12 +742,14 @@ const GPW_BAKERSFIELD = {
     },
     tostitos: {
       vons: { p: 2.75, t: "member", v: "2026-12-02", note: "Buy 2 get 2 free — 4 bags $10.98; single $5.49" },
+      superior: { p: 2.99, t: "shelf", v: "2026-12-02" },
             albertsons: { p: 2.75, t: "member", v: "2026-12-02", note: "Buy 2 get 2 free — 4 bags $10.98; single $5.49" },
       aldi:       { p: 5.94, t: "shelf", v: "2026-11-30", size: "17 oz", note: "Tostitos Hint of Lime Bite Size Rounds, 17 oz — Aldi (API.SH)" },
       walmart:    { p: 4.34, t: "shelf", v: "2026-11-29", note: "Hint of Lime 11 oz $4.34 (Walmart connector, ZIP 93309)" }
     },
     cheetos: {
       albertsons: { p: 5.49, t: "shelf", v: "2026-11-29", note: "8.5 oz Crunchy Flamin' Hot; also Pretzels 10 oz $5.49 (OOS)" },
+      superior: { p: 2.99, t: "shelf", v: "2026-12-02" },
       aldi:       { p: 5.94, t: "shelf", v: "2026-11-30", size: "15 oz", note: "Cheetos Flamin' Hot Crunchy, 15 oz — Aldi (API.SH); Flamin Hot Limon 8.5 oz $3.97" },
       walmart:    { p: 3.97, t: "shelf", v: "2026-11-29", note: "Crunchy Flamin' Hot 8.5 oz $3.97 (Walmart connector, ZIP 93309)" }
     },
@@ -1803,7 +1850,3256 @@ const GPW_BAKERSFIELD = {
       terms: "WinCo Breakfast Special, valid Nov 27 – Dec 8. WinCo has no weekly ad — this is from their online specials list.",
       termsEs: "Especial de desayuno de WinCo, válido del 27 de nov. al 8 de dic. WinCo no tiene anuncio semanal — esto es de su lista de especiales en línea.",
       qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-11-29"
-    }
+    },
+    {
+      itemId: "eggs18", storeId: "superior", price: 6.99, was: 7.99,
+      type: "clip", dealType: "weekly",
+      title: "Vital Farms Pasture Raised Large Eggs, 18 ct — $6.99",
+      titleEs: "Huevos grandes Vital Farms Pasture Raised, 18 pzas — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Vital Farms pasture raised large eggs, 18 ct. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Huevos grandes Vital Farms Pasture Raised, 18 pzas. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "bacon", storeId: "superior", price: 5.32, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bacon, 16 oz pack — $5.32 (Farmer John 12 oz $3.99)",
+      titleEs: "Tocino, paquete de 16 oz — $5.32 (Farmer John 12 oz $3.99)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Farmer John sliced bacon, selected varieties, 12 oz $3.99 — $5.32 per 16 oz pack. Buy 3+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Tocino rebanado Farmer John, variedades selectas, 12 oz $3.99 — $5.32 por paquete de 16 oz. Compra 3+. Termina el 8 de dic.",
+      qty: "Buy 3+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "butter", storeId: "superior", price: 7.98, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Butter, 1 lb — $7.98 (Danish Creamery 8 oz $3.99)",
+      titleEs: "Mantequilla, 1 lb — $7.98 (Danish Creamery 8 oz $3.99)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Danish Creamery butter, 8 oz $3.99 — $7.98 per 1 lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Mantequilla Danish Creamery, 8 oz $3.99 — $7.98 por 1 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "whitebread", storeId: "superior", price: 2.49, was: 2.99,
+      type: "clip", dealType: "weekly",
+      title: "Nature's Own Bread, 20 oz — $2.49",
+      titleEs: "Pan Nature's Own, 20 oz — $2.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Nature's Own bread, selected varieties, 20 oz. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Pan Nature's Own, variedades selectas, 20 oz. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "buns", storeId: "superior", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hamburger Buns, 8 ct — $2.50 each (2/$5)",
+      titleEs: "Panes para hamburguesa, 8 pzas — $2.50 c/u (2/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Bimbo hot dog or hamburger buns, 8 ct. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Panes Bimbo para hot dog o hamburguesa, 8 pzas. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "rice", storeId: "superior", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "White Rice, 5 lb bag — $2.50 (2 lb $1.00)",
+      titleEs: "Arroz blanco, bolsa de 5 lb — $2.50 (2 lb $1.00)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Long grain rice, 2 lb $1.00 — $2.50 per 5 lb bag. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Arroz de grano largo, 2 lb $1.00 — $2.50 por bolsa de 5 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "spaghetti", storeId: "superior", price: 1.25, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Barilla Pasta, 12–16 oz — $1.25 each (4/$5)",
+      titleEs: "Pasta Barilla, 12–16 oz — $1.25 c/u (4/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Barilla pasta, selected varieties, 12–16 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Pasta Barilla, variedades selectas, 12–16 oz. Termina el 8 de dic.",
+      qty: "Buy 4 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sugar", storeId: "superior", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Zulka Pure Cane Sugar, 4 lb — $3.49",
+      titleEs: "Azúcar Zulka, 4 lb — $3.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Zulka pure cane sugar, 4 lbs. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Azúcar pura de caña Zulka, 4 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "water24", storeId: "superior", price: 2.75, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Water, 24-pack — $2.75 (Niagara 32 pk $3.66)",
+      titleEs: "Agua, paquete de 24 — $2.75 (Niagara 32 pzas $3.66)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Niagara purified drinking water, 32 pk / 16.9 oz, 3 for $10.99 — $2.75 per 24-pack. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Agua purificada Niagara, 32 pzas / 16.9 oz, 3 por $10.99 — $2.75 por paquete de 24. Termina el 8 de dic.",
+      qty: "Buy 3 for $10.99", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tostitos", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tostitos Chips, 8–12 oz — $2.99",
+      titleEs: "Tostitos, 8–12 oz — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Cheetos, Fritos or Tostitos chips, selected varieties, 8–12 oz. Buy 3+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Cheetos, Fritos o Tostitos, variedades selectas, 8–12 oz. Compra 3+. Termina el 8 de dic.",
+      qty: "Buy 3+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cheetos", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cheetos Chips, 8–12 oz — $2.99",
+      titleEs: "Cheetos, 8–12 oz — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Cheetos, Fritos or Tostitos chips, selected varieties, 8–12 oz. Buy 3+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Cheetos, Fritos o Tostitos, variedades selectas, 8–12 oz. Compra 3+. Termina el 8 de dic.",
+      qty: "Buy 3+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tilapia", storeId: "superior", price: 2.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Whole Clean Tilapia — $2.69/lb",
+      titleEs: "Tilapia entera limpia — $2.69/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Whole clean tilapia, frozen/defrosted, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Tilapia entera limpia, congelada/descongelada, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chuckroast", storeId: "superior", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Boneless Beef Chuck Steak or Roast — $7.99/lb",
+      titleEs: "Bistec o asado de res sin hueso — $7.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Boneless beef chuck steak or roast, family pack / service counter, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Bistec o asado de res sin hueso, paquete familiar, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "wings", storeId: "superior", price: 2.8, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chicken Wings — $2.80/lb (2.5 lb bag $6.99)",
+      titleEs: "Alitas de pollo — $2.80/lb (bolsa de 2.5 lb $6.99)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Foster Farm party wings, 2.5 lb bag $6.99 — $2.80 per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Alitas Foster Farm, bolsa de 2.5 lb $6.99 — $2.80 por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "avocados", storeId: "superior", price: 2, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Large Avocado — $2.00 each (2/$4)",
+      titleEs: "Aguacate grande — $2.00 c/u (2/$4)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Large avocado. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Aguacate grande. Termina el 8 de dic.",
+      qty: "Buy 2 for $4", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "onions", storeId: "superior", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "White Onions — $0.99/lb",
+      titleEs: "Cebollas blancas — $0.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. White onions, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Cebollas blancas, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "saladkits", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Express Salad Kit — $2.99",
+      titleEs: "Kit de ensalada Fresh Express — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Fresh Express salad kit, 9.7–12.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Kit de ensalada Fresh Express, 9.7–12.5 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tortflour", storeId: "superior", price: 2.49, was: 3.99,
+      type: "clip", dealType: "weekly",
+      title: "Guerrero Riquisimas Flour Tortillas, 24 ct — $2.49",
+      titleEs: "Tortillas de harina Guerrero Riquisimas, 24 pzas — $2.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Guerrero Riquisimas flour tortillas, 24 ct. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Tortillas de harina Guerrero Riquisimas, 24 pzas. Cupón digital. Termina el 8 de dic.",
+      qty: "Buy 2 · Limit 2 offers/household", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tortcorn", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Guerrero Corn Tortillas, 80 ct — $2.99",
+      titleEs: "Tortillas de maíz Guerrero, 80 pzas — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Guerrero corn tortillas, 80 ct. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Tortillas de maíz Guerrero, 80 pzas. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "porkchops", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pork Loin Assorted Chops — $2.99/lb",
+      titleEs: "Chuletas de lomo de puerco — $2.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Pork loin assorted chops, tray pack, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Chuletas de lomo de puerco, bandeja, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "thighs", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chicken Thigh Fillet — $2.99/lb",
+      titleEs: "Filete de muslo de pollo — $2.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Chicken thigh fillet, family pack / service counter, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Filete de muslo de pollo, paquete familiar, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "potatoes", storeId: "superior", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "White or Red Potatoes — $0.99/lb",
+      titleEs: "Papas blancas o rojas — $0.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. White or red potatoes, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Papas blancas o rojas, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "minirosca", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Superior Mini Rosca — $4.99",
+      titleEs: "Mini rosca Superior — $4.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Superior mini rosca. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Mini rosca Superior. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "naveloranges", storeId: "superior", price: 0.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Navel Oranges — $0.69/lb",
+      titleEs: "Naranjas navel — $0.69/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Navel oranges, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Naranjas navel, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "beeftacomeat", storeId: "superior", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Beef Taco Meat, Family Pack — $5.99/lb",
+      titleEs: "Carne para tacos, paquete familiar — $5.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Beef taco meat, family pack or service counter, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Carne para tacos, paquete familiar, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pintobeansbulk", storeId: "superior", price: 0.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pinto Beans, Bulk — $0.69/lb (50 lb bag $34.50)",
+      titleEs: "Frijoles pintos a granel — $0.69/lb (bolsa de 50 lb $34.50)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Pinto beans, bulk, per lb. 50 lb bag $34.50, limit 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Frijoles pintos a granel, por libra. Bolsa de 50 lb $34.50, límite de 2. Termina el 8 de dic.",
+      qty: "Limit 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "jarritos15", storeId: "superior", price: 1.25, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Jarritos Soft Drinks, 1.5 L — $1.25 each (4/$5)",
+      titleEs: "Jarritos, 1.5 L — $1.25 c/u (4/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Jarritos soft drinks, selected varieties, 1.5 L. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Refrescos Jarritos, variedades selectas, 1.5 L. Termina el 8 de dic.",
+      qty: "Buy 4 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "countrycrock", storeId: "superior", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Shedd's Country Crock Spread, 45 oz — $5.99",
+      titleEs: "Country Crock, 45 oz — $5.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Shedd's Country Crock spread, 45 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Crema Country Crock, 45 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fritoschips", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fritos Chips, 8–12 oz — $2.99",
+      titleEs: "Fritos, 8–12 oz — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Cheetos, Fritos or Tostitos chips, selected varieties, 8–12 oz. Buy 3+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Cheetos, Fritos o Tostitos, variedades selectas, 8–12 oz. Compra 3+. Termina el 8 de dic.",
+      qty: "Buy 3+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "mazolaoil", storeId: "superior", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mazola Cooking Oil, 96 oz — $9.99 (BOGO)",
+      titleEs: "Aceite Mazola, 96 oz — $9.99 (BOGO)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Mazola cooking oil, 96 oz. Buy one get one free — Guerrero Fresquiricas flour tortillas 10 ct pictured as the free item. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Aceite Mazola, 96 oz. Compra uno y llévate uno gratis — tortillas Guerrero Fresquiricas de 10 pzas en la foto. Termina el 8 de dic.",
+      qty: "Buy 1 Get 1 Free", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "abuelita", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Nestle Abuelita Mexican Hot Chocolate, 19 oz — $3.99",
+      titleEs: "Chocolate Abuelita, 19 oz — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Nestle Abuelita Mexican hot chocolate, 19 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Chocolate mexicano Abuelita, 19 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "dryers", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dreyer's Ice Cream, 1.5 Qt — $3.99",
+      titleEs: "Helado Dreyer's, 1.5 Qt — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Dreyer's 1.5 Qt, Haagen-Dazs 14 oz, or ice cream bars 3 ct, selected varieties. Buy 3+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Helado Dreyer's 1.5 Qt, Haagen-Dazs 14 oz o barras 3 pzas, variedades selectas. Compra 3+. Termina el 8 de dic.",
+      qty: "Buy 3+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "flapmeat", storeId: "superior", price: 12.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Beef Flap Meat, Family Pack — $12.99/lb",
+      titleEs: "Carne para asar, paquete familiar — $12.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Beef flap meat, family pack or service counter, per lb. Saturday & Sunday only, Dec 5–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Carne para asar, paquete familiar, por libra. Solo sábado y domingo, 5–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-05T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "largecucumbers", storeId: "superior", price: 0.33, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Large Cucumbers — $0.33 each (3/$1)",
+      titleEs: "Pepinos grandes — $0.33 c/u (3/$1)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Large cucumbers. Saturday & Sunday only, Dec 5–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Pepinos grandes. Solo sábado y domingo, 5–6 de dic. Termina el 6 de dic.",
+      qty: "Buy 3 for $1", starts: "2026-12-05T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chucktender", storeId: "superior", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Beef Chuck Tender Steak, Family Pack — $5.99/lb",
+      titleEs: "Bistec de res, paquete familiar — $5.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Beef chuck tender steak, family pack or service counter, per lb. Saturday & Sunday only, Dec 5–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Bistec de res, paquete familiar, por libra. Solo sábado y domingo, 5–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-05T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "beeftripe", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Beef Tripe or Feet, Family Pack — $2.99/lb",
+      titleEs: "Panza o patas de res — $2.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Beef tripe or feet, family pack or service counter, per lb. Saturday & Sunday only, Dec 5–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Panza o patas de res, paquete familiar, por libra. Solo sábado y domingo, 5–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-05T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "machoplantains", storeId: "superior", price: 0.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Macho Plantains — $0.79/lb",
+      titleEs: "Plátanos machos — $0.79/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Macho plantains, per lb. Saturday & Sunday only, Dec 5–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Plátanos machos, por libra. Solo sábado y domingo, 5–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-05T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "mexicanpapaya", storeId: "superior", price: 0.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mexican Papaya — $0.79/lb",
+      titleEs: "Papaya mexicana — $0.79/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Mexican papaya, per lb. Saturday & Sunday only, Dec 5–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Papaya mexicana, por libra. Solo sábado y domingo, 5–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-05T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sunnyd", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sunny D Citrus Punch, 1 Gallon — $2.99",
+      titleEs: "Sunny D, 1 galón — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Sunny D citrus punch, 1 gallon. Saturday & Sunday only, Dec 5–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Sunny D, 1 galón. Solo sábado y domingo, 5–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-05T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lachona", storeId: "superior", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Chona Shredded Cheese, 32 oz — $7.99",
+      titleEs: "Queso rallado La Chona, 32 oz — $7.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. La Chona shredded cheese, 32 oz. Saturday & Sunday only, Dec 5–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Queso rallado La Chona, 32 oz. Solo sábado y domingo, 5–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-05T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "carnationmilk", storeId: "superior", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Nestle Carnation Evaporated Milk, 12 oz — $1.50 each (4/$6)",
+      titleEs: "Leche evaporada Carnation, 12 oz — $1.50 c/u (4/$6)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Nestle Carnation evaporated milk, 12 oz. Saturday & Sunday only, Dec 5–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Leche evaporada Carnation, 12 oz. Solo sábado y domingo, 5–6 de dic. Termina el 6 de dic.",
+      qty: "Buy 4 for $6", starts: "2026-12-05T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "maseca22", storeId: "superior", price: 21.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Maseca Corn Masa Mix, 22 lbs — $21.99",
+      titleEs: "Maseca, 22 lb — $21.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Maseca corn masa mix, 22 lbs. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Masa de maíz Maseca, 22 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "goldenstarrice", storeId: "superior", price: 21.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Golden Star Jasmine Rice, 20 lbs — $21.99",
+      titleEs: "Arroz jazmín Golden Star, 20 lb — $21.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Golden Star jasmine rice, 20 lbs. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Arroz jazmín Golden Star, 20 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hormelchili", storeId: "superior", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hormel Chili with Beans or No Beans, 15 oz — $2.50 each (2/$5)",
+      titleEs: "Chili Hormel, 15 oz — $2.50 c/u (2/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Hormel chili with beans or no beans, 15 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Chili Hormel con o sin frijoles, 15 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "prego", storeId: "superior", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Prego Pasta Sauce, 14.5–24 oz — $2.50 each (2/$5)",
+      titleEs: "Salsa Prego, 14.5–24 oz — $2.50 c/u (2/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Prego pasta sauce, selected varieties, 14.5–24 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Salsa para pasta Prego, variedades selectas, 14.5–24 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "caprisun", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Capri Sun Variety Pack, 30 pk / 6 oz — $6.99",
+      titleEs: "Capri Sun, 30 pzas — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Capri Sun variety pack or fruit punch drink, selected varieties, 30 pk / 6 oz. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Capri Sun, variedades selectas, 30 pzas / 6 oz. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "maruchan6pk", storeId: "superior", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Maruchan Instant Lunch, 6 pk / 2.25 oz — $1.99",
+      titleEs: "Maruchan, 6 pzas — $1.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Maruchan Instant Lunch, selected varieties, 6 pk / 2.25 oz. Buy 3+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Maruchan, variedades selectas, 6 pzas / 2.25 oz. Compra 3+. Termina el 8 de dic.",
+      qty: "Buy 3+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "kerns", storeId: "superior", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kern's Nectars Fridge Pack, 12 pk / 11.5 oz — $5.99",
+      titleEs: "Néctares Kern's, 12 pzas — $5.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Kern's nectars fridge pack, selected varieties, 12 pk / 11.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Néctares Kern's, variedades selectas, 12 pzas / 11.5 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "quakeroats", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Quaker Quick or Old Fashioned Oats, 42 oz — $4.99",
+      titleEs: "Avena Quaker, 42 oz — $4.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Quaker quick or old fashioned oats, 42 oz. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Avena Quaker, 42 oz. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "delarosa", storeId: "superior", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "De La Rosa Giant Marshmallow, 12 oz — $3.49",
+      titleEs: "Malvavisco De La Rosa, 12 oz — $3.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. De La Rosa giant marshmallow, 12 oz, or mini marshmallow, 14.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Malvavisco De La Rosa, 12 oz, o mini, 14.5 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "calidadchips", storeId: "superior", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Calidad Tortilla Chips, 10.5–11 oz — $1.67 each (3/$5)",
+      titleEs: "Totopos Calidad, 10.5–11 oz — $1.67 c/u (3/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Calidad tortilla chips, selected varieties, 10.5–11 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Totopos Calidad, variedades selectas, 10.5–11 oz. Termina el 8 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "riquitas", storeId: "superior", price: 6.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Riquitas Plantain Strips, 12–12.3 oz — $6.79",
+      titleEs: "Platanitos Riquitas, 12–12.3 oz — $6.79",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Riquitas plantain strips, selected varieties, 12–12.3 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Platanitos Riquitas, variedades selectas, 12–12.3 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "natura", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Natura's Champurrado Drink Mix, 12 oz — $2.99",
+      titleEs: "Champurrado Natura's, 12 oz — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Natura's champurrado drink mix, 12 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Mezcla para champurrado Natura's, 12 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sellorojo", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sello Rojo Cafe Espresso, 10 oz — $4.99",
+      titleEs: "Café Sello Rojo, 10 oz — $4.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Sello Rojo cafe espresso, 10 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Café espresso Sello Rojo, 10 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sriracha", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Huy Fong Sriracha Hot Chili Sauce, 17 oz — $3.99",
+      titleEs: "Salsa Sriracha, 17 oz — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Huy Fong sriracha hot chili sauce, 17 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Salsa picante Sriracha Huy Fong, 17 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "goyabeans", storeId: "superior", price: 2.59, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Goya Beans, 29 oz — $2.59",
+      titleEs: "Frijoles Goya, 29 oz — $2.59",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Goya beans, selected varieties, 29 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Frijoles Goya, variedades selectas, 29 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "perla", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Perla Salvadorian Sour Cream, 12 oz — $3.99",
+      titleEs: "Crema Perla, 12 oz — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Perla Salvadorian sour cream, 12 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Crema salvadoreña Perla, 12 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "juanj", storeId: "superior", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Juan J's Flan or Rice Pudding, 8.5 oz — $1.50 each (2/$3)",
+      titleEs: "Flan Juan J's, 8.5 oz — $1.50 c/u (2/$3)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Juan J's flan or rice pudding, 8.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Flan o arroz con leche Juan J's, 8.5 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "goyauca", storeId: "superior", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Goya Yuca Cassava, 5 lbs — $9.99",
+      titleEs: "Yuca Goya, 5 lb — $9.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Goya yuca cassava, 5 lbs. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Yuca Goya, 5 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chobanicreamer", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chobani Creamers, 24 oz — $3.99",
+      titleEs: "Crema Chobani, 24 oz — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Chobani creamers, 24 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Crema para café Chobani, 24 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "goldpeak", storeId: "superior", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Gold Peak Sweet Tea, 52 oz — $2.50 each (2/$5)",
+      titleEs: "Té Gold Peak, 52 oz — $2.50 c/u (2/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Gold Peak sweet tea, selected varieties, 52 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Té dulce Gold Peak, variedades selectas, 52 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "minutemaid52", storeId: "superior", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Minute Maid Zero Sugar, 52 oz — $2.50 each (2/$5)",
+      titleEs: "Minute Maid Zero, 52 oz — $2.50 c/u (2/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Minute Maid zero sugar, selected varieties, 52 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Minute Maid Zero, variedades selectas, 52 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chobaniyogurt", storeId: "superior", price: 4.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chobani Greek Yogurt, 4 pk / 5.3 oz — $4.49",
+      titleEs: "Yogur Chobani, 4 pzas — $4.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Chobani Greek yogurt, 4 pk / 5.3 oz, or Flips, 4 pk / 4.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Yogur griego Chobani, 4 pzas / 5.3 oz, o Flips, 4 pzas / 4.5 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lactaid96", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lactaid Milk, 96 oz — $6.99",
+      titleEs: "Leche Lactaid, 96 oz — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Lactaid milk, selected varieties, 96 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Leche Lactaid, variedades selectas, 96 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "yoplaitsmoothies", storeId: "superior", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Yoplait Yogurt Smoothies, 12 pk / 7 oz — $5.99",
+      titleEs: "Yoplait Smoothies, 12 pzas — $5.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Yoplait yogurt smoothies, selected varieties, 12 pk / 7 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Smoothies Yoplait, variedades selectas, 12 pzas / 7 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "barmlinks", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bar-M Louisiana Hot Links, 32 oz — $4.99",
+      titleEs: "Salchichas Bar-M, 32 oz — $4.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Bar-M Louisiana hot links, selected varieties, 32 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Salchichas Bar-M, variedades selectas, 32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "greengiant", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Green Giant Corn on Cob, 12 ears — $3.99",
+      titleEs: "Elotes Green Giant, 12 pzas — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Green Giant corn on cob, 12 ears. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Elotes Green Giant, 12 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "jerseymaid", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Jersey Maid Ice Cream, 4 Qt — $6.99",
+      titleEs: "Helado Jersey Maid, 4 Qt — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Jersey Maid ice cream, selected varieties, 4 Qt. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Helado Jersey Maid, variedades selectas, 4 Qt. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "mymochi", storeId: "superior", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "My Mochi Ice Cream, 6 ct — $5.99",
+      titleEs: "Helado My Mochi, 6 pzas — $5.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. My Mochi ice cream, selected varieties, 6 ct. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Helado My Mochi, variedades selectas, 6 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "eeveg64", storeId: "superior", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Vegetables, 64 oz — $5.99",
+      titleEs: "Vegetales Essential Everyday, 64 oz — $5.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Essential Everyday vegetables, selected varieties, 64 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Vegetales Essential Everyday, variedades selectas, 64 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tinas", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tina's Burritos, 14 pk / 4 oz — $6.99",
+      titleEs: "Burritos Tina's, 14 pzas — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Tina's burritos, selected varieties, 14 pk / 4 oz. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Burritos Tina's, variedades selectas, 14 pzas / 4 oz. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "ramonas", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ramonas Burritos, 10 oz — $2.99",
+      titleEs: "Burritos Ramonas, 10 oz — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Ramonas burritos, selected varieties, 10 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Burritos Ramonas, variedades selectas, 10 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "dinobuddies", storeId: "superior", price: 12.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Yummy Dino Buddies Jumbo Box, 56 oz — $12.99",
+      titleEs: "Dino Buddies, 56 oz — $12.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Yummy Dino Buddies jumbo box, 56 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Dino Buddies, caja jumbo, 56 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sevenup2l", storeId: "superior", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "7UP Soft Drinks, 2 Liters — $1.67 each (3/$5)",
+      titleEs: "Refrescos 7UP, 2 litros — $1.67 c/u (3/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. 7UP soft drinks, selected varieties, 2 liters. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Refrescos 7UP, variedades selectas, 2 litros. Termina el 8 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "snapple64", storeId: "superior", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Snapple Tea, 64 oz — $1.67 each (3/$5)",
+      titleEs: "Té Snapple, 64 oz — $1.67 c/u (3/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Snapple tea, selected varieties, 64 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Té Snapple, variedades selectas, 64 oz. Termina el 8 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cokeminis", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Coca-Cola Classic Mini Cans, 10 pk / 7.5 oz — $6.99",
+      titleEs: "Coca-Cola mini latas, 10 pzas — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Coca-Cola classic mini cans, selected varieties, 10 pk / 7.5 oz. Buy 3+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Coca-Cola mini latas, variedades selectas, 10 pzas / 7.5 oz. Compra 3+. Termina el 8 de dic.",
+      qty: "Buy 3+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pepsi24", storeId: "superior", price: 10.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pepsi Cola Soft Drinks, 24 pk / 12 oz — $10.99",
+      titleEs: "Pepsi, 24 pzas — $10.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Pepsi cola soft drinks, selected varieties, 24 pk / 12 oz. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Refrescos Pepsi, variedades selectas, 24 pzas / 12 oz. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "jarritos12", storeId: "superior", price: 12.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Jarritos Soft Drinks, 12 pk / 12.5 oz — $12.99",
+      titleEs: "Jarritos, 12 pzas — $12.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Jarritos soft drinks, selected varieties, 12 pk / 12.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Refrescos Jarritos, variedades selectas, 12 pzas / 12.5 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "beefclod", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Beef Clod Steak or Roast, Family Pack — $6.99/lb",
+      titleEs: "Bistec o asado de res, paquete familiar — $6.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Beef clod steak or roast, family pack / service counter, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Bistec o asado de res, paquete familiar, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "beeftendons", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Beef Tendons or Book Tripe — $4.99/lb",
+      titleEs: "Tendones o libro de res — $4.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Beef tendons or book tripe, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Tendones o libro de res, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "beefstew", storeId: "superior", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Beef Stew Meat, Family Pack — $5.99/lb",
+      titleEs: "Carne para guisar, paquete familiar — $5.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Beef stew meat, family pack / service counter, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Carne para guisar, paquete familiar, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "porkpicnic", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pork Picnic Cut-Up — $2.99/lb",
+      titleEs: "Puerco picnic en trozos — $2.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Pork picnic cut-up, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Puerco picnic en trozos, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "porkfeet", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pork Feet or Neck Bones, Family Pack — $2.99/lb",
+      titleEs: "Patas o espinazo de puerco — $2.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Pork feet or neck bones, family pack / service counter, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Patas o espinazo de puerco, paquete familiar, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "catfish", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Whole Catfish — $3.99/lb",
+      titleEs: "Bagre entero — $3.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Whole catfish, frozen/defrosted, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Bagre entero, congelado/descongelado, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "squid", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cooked Sliced Squid–Octopus Style — $6.99/lb",
+      titleEs: "Calamar cocido estilo pulpo — $6.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Cooked sliced squid–octopus style, frozen/defrosted, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Calamar cocido estilo pulpo, congelado/descongelado, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "bluecrab", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Blue Crab — $3.99/lb",
+      titleEs: "Jaiba azul — $3.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Blue crab, frozen/defrosted, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Jaiba azul, congelada/descongelada, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "losaltos14", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Los Altos Queso Fresco or Panela, 14 oz — $4.99",
+      titleEs: "Queso fresco Los Altos, 14 oz — $4.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Los Altos queso fresco or panela, 14 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Queso fresco o panela Los Altos, 14 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cotijamolido", storeId: "superior", price: 5.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Queso Cotija Molido — $5.79/lb",
+      titleEs: "Cotija molido — $5.79/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Queso cotija molido, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Cotija molido, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "quesillo", storeId: "superior", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Quesillo Oaxaqueño Artesanal — $7.99/lb",
+      titleEs: "Quesillo oaxaqueño — $7.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Quesillo oaxaqueño artesanal, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Quesillo oaxaqueño artesanal, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fudturkeyham", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "FUD Turkey Ham — $4.99/lb",
+      titleEs: "Jamón de pavo FUD — $4.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. FUD turkey ham, regular or low sodium, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Jamón de pavo FUD, regular o bajo en sodio, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fudselecto", storeId: "superior", price: 5.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "FUD Selecto Ham, Sliced to Order — $5.79/lb",
+      titleEs: "Jamón FUD Selecto — $5.79/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. FUD selecto ham, sliced to order, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Jamón FUD Selecto, rebanado al momento, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cookedham", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kruse, FUD or Smithfield Cooked Ham — $2.99/lb",
+      titleEs: "Jamón cocido — $2.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Kruse, FUD or Smithfield cooked ham, sliced to order, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Jamón cocido Kruse, FUD o Smithfield, rebanado al momento, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "elmonterey", storeId: "superior", price: 5.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "El Monterey Burritos, 30–32 oz — $5.69",
+      titleEs: "Burritos El Monterey, 30–32 oz — $5.69",
+      terms: "Superior Grocers weekly ad, Dec 2–8. El Monterey burritos, selected varieties, 30–32 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Burritos El Monterey, variedades selectas, 30–32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "groundbeef85", storeId: "superior", price: 7.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Superior Ranch Ground Beef 85%, 1 lb — $7.69",
+      titleEs: "Carne molida 85%, 1 lb — $7.69",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Superior Ranch ground beef 85%, 1 lb. (85% — not the 80/20 on the price list.) Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Carne molida Superior Ranch 85%, 1 lb. (85%, no la 80/20 de la lista.) Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fosternuggets", storeId: "superior", price: 12.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Foster Farm Chicken Nuggets, 64 oz — $12.99",
+      titleEs: "Nuggets Foster Farm, 64 oz — $12.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Foster Farm chicken nuggets, 64 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Nuggets de pollo Foster Farm, 64 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "simplot", storeId: "superior", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Simplot Hashbrowns, 20 ct — $5.99",
+      titleEs: "Hashbrowns Simplot, 20 pzas — $5.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Simplot hashbrowns, 20 ct. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Hashbrowns Simplot, 20 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "auntbessie", storeId: "superior", price: 11.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Aunt Bessie Maws, 3 lb — $11.99",
+      titleEs: "Aunt Bessie Maws, 3 lb — $11.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Aunt Bessie maws, 3 lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Aunt Bessie Maws, 3 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "friedchicken", storeId: "superior", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fried Chicken, leg or thigh — $1.50 each (2/$3)",
+      titleEs: "Pollo frito, pierna o muslo — $1.50 c/u (2/$3)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Fried chicken, leg or thigh. Monday only, Dec 7. Ends Dec 7.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Pollo frito, pierna o muslo. Solo lunes, 7 de dic. Termina el 7 de dic.",
+      qty: "Buy 2 for $3", starts: "2026-12-07T00:00:00-08:00", expires: "2026-12-07T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "wholetilapia5", storeId: "superior", price: 5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Whole Tilapia — $5.00 each",
+      titleEs: "Tilapia entera — $5.00 c/u",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Whole tilapia, hot foods. Tuesday only, Dec 8. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Tilapia entera, comida caliente. Solo martes, 8 de dic. Termina el 8 de dic.",
+      qty: "No limit shown", starts: "2026-12-08T00:00:00-08:00", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hotwings", storeId: "superior", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Wings or Tenders, hot foods — $7.99/lb",
+      titleEs: "Alitas o tenders — $7.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Wings or tenders, hot foods, per lb. Wednesday only, Dec 2. Ends Dec 2.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Alitas o tenders, comida caliente, por libra. Solo miércoles, 2 de dic. Termina el 2 de dic.",
+      qty: "No limit shown", starts: "2026-12-02T00:00:00-08:00", expires: "2026-12-02T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hotburritos", storeId: "superior", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Burritos, hot foods — $7.99 each",
+      titleEs: "Burritos — $7.99 c/u",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Burritos, hot foods. Thursday only, Dec 3. Ends Dec 3.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Burritos, comida caliente. Solo jueves, 3 de dic. Termina el 3 de dic.",
+      qty: "No limit shown", starts: "2026-12-03T00:00:00-08:00", expires: "2026-12-03T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hotchicken", storeId: "superior", price: 8.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chicken, Whole or Split, hot foods — $8.99 each",
+      titleEs: "Pollo entero o partido — $8.99 c/u",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Chicken, whole or split, hot foods. Friday only, Dec 4. Ends Dec 4.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Pollo entero o partido, comida caliente. Solo viernes, 4 de dic. Termina el 4 de dic.",
+      qty: "No limit shown", starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-04T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hotcarnitas", storeId: "superior", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pork or Turkey Carnitas — $9.99/lb",
+      titleEs: "Carnitas de puerco o pavo — $9.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Pork or turkey carnitas, per lb. Saturday & Sunday only, Dec 5–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Carnitas de puerco o pavo, por libra. Solo sábado y domingo, 5–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-05T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tamales", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tamales, assorted flavors — $2.99 each (6 ct $16.99; 12 ct $32.99)",
+      titleEs: "Tamales — $2.99 c/u (6 pzas $16.99; 12 pzas $32.99)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Tamales, assorted flavors. 1 ct $2.99, 6 ct $16.99, 12 ct $32.99. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Tamales, varios sabores. 1 pza $2.99, 6 pzas $16.99, 12 pzas $32.99. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "champurrado", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Champurrado or Atole — $3.99",
+      titleEs: "Champurrado o atole — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Champurrado or atole. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Champurrado o atole. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hotplantains", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bananas Plantains — $4.99/lb",
+      titleEs: "Plátanos — $4.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Bananas plantains, hot foods, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Plátanos, comida caliente, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pupusas", storeId: "superior", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pupusas — $2.50 each (2/$5)",
+      titleEs: "Pupusas — $2.50 c/u (2/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Pupusas. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Pupusas. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "caldoderes", storeId: "superior", price: 10.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Caldo de Res, 32 oz — $10.99",
+      titleEs: "Caldo de res, 32 oz — $10.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Caldo de res, 32 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Caldo de res, 32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chicharronbot", storeId: "superior", price: 10.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chicharron de Botanero — $10.99/lb",
+      titleEs: "Chicharrón botanero — $10.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Chicharron de botanero, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Chicharrón botanero, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "familychicken", storeId: "superior", price: 19.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "One Chicken Family Pack — $19.99",
+      titleEs: "Paquete familiar de pollo — $19.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. One chicken family pack: 1 chicken, 1 lb rice, 1 lb beans, 2 L Coke, 16 oz salsa, 40 tortillas. Serves 6. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Paquete familiar de pollo: 1 pollo, 1 lb arroz, 1 lb frijoles, 2 L Coca-Cola, 16 oz salsa, 40 tortillas. Para 6. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "familycarnitas", storeId: "superior", price: 19.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "1 lb Carnitas Family Pack — $19.99",
+      titleEs: "Paquete familiar de carnitas — $19.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. 1 lb carnitas family pack: 1 lb carnitas, 1 lb rice, 1 lb beans, 2 L Coke, 16 oz salsa, 40 tortillas. Serves 6. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Paquete familiar de carnitas: 1 lb carnitas, 1 lb arroz, 1 lb frijoles, 2 L Coca-Cola, 16 oz salsa, 40 tortillas. Para 6. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "elmichoacano", storeId: "superior", price: 29.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "El Michoacano Family Pack — $29.99",
+      titleEs: "Paquete El Michoacano — $29.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. El Michoacano family pack: 3 lbs pork carnitas, 1 lb rice, 1 lb beans, 6 pk Mini Coke, 16 oz salsa, 40 tortillas. Serves 6. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Paquete El Michoacano: 3 lb carnitas, 1 lb arroz, 1 lb frijoles, 6 pzas Mini Coca-Cola, 16 oz salsa, 40 tortillas. Para 6. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cokecola24digital", storeId: "superior", price: 10.99, was: 15.99,
+      type: "clip", dealType: "weekly",
+      title: "Coca-Cola Soft Drinks, 24 pk / 12 oz — $10.99",
+      titleEs: "Coca-Cola, 24 pzas — $10.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Coca-Cola soft drinks, selected varieties, 24 pk / 12 oz. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Refrescos Coca-Cola, variedades selectas, 24 pzas / 12 oz. Cupón digital. Termina el 8 de dic.",
+      qty: "Buy 2 · Limit 2 offers/household", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hostess", storeId: "superior", price: 2.49, was: 2.99,
+      type: "clip", dealType: "weekly",
+      title: "Hostess Multipacks, 8 ct — $2.49",
+      titleEs: "Hostess multipack, 8 pzas — $2.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Hostess multipacks, selected varieties, 8 ct. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Multipack Hostess, variedades selectas, 8 pzas. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hominy", storeId: "superior", price: 2.99, was: 3.99,
+      type: "clip", dealType: "weekly",
+      title: "El Mexicano White Hominy, 108 oz — $2.99",
+      titleEs: "Maíz pozolero El Mexicano, 108 oz — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. El Mexicano white hominy, 108 oz. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Maíz pozolero El Mexicano, 108 oz. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "eggs24digital", storeId: "superior", price: 3.99, was: 5.99,
+      type: "clip", dealType: "weekly",
+      title: "Superior Extra Large Eggs, 24 ct — $3.99",
+      titleEs: "Huevos Superior, 24 pzas — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Superior extra large eggs, 24 ct. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Huevos Superior extra grandes, 24 pzas. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "frootloops", storeId: "superior", price: 3.99, was: 6.99,
+      type: "clip", dealType: "weekly",
+      title: "Kellogg's Giant Froot Loops or Frosted Flakes, 25–28.5 oz — $3.99",
+      titleEs: "Froot Loops o Frosted Flakes, 25–28.5 oz — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Kellogg's giant Froot Loops or Frosted Flakes, 25–28.5 oz. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Froot Loops o Frosted Flakes gigantes, 25–28.5 oz. Cupón digital. Termina el 8 de dic.",
+      qty: "Buy 2 · Limit 2 offers/household", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "juanitas", storeId: "superior", price: 3.99, was: 4.99,
+      type: "clip", dealType: "weekly",
+      title: "Juanita's Hot & Spicy Menudito or Pozole, 25 oz — $3.99",
+      titleEs: "Menudito o pozole Juanita's, 25 oz — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Juanita's hot & spicy menudito or pozole, selected varieties, 25 oz. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Menudito o pozole Juanita's, variedades selectas, 25 oz. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "coke8pk", storeId: "superior", price: 4.99, was: 9.99,
+      type: "clip", dealType: "weekly",
+      title: "Coca-Cola Soft Drinks, 8 pk / 7.5 oz — $4.99",
+      titleEs: "Coca-Cola, 8 pzas — $4.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Coca-Cola soft drinks, 8 pk / 7.5 oz. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Refrescos Coca-Cola, 8 pzas / 7.5 oz. Cupón digital. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "donfrancisco", storeId: "superior", price: 4.99, was: 5.99,
+      type: "clip", dealType: "weekly",
+      title: "Don Francisco Single Serve Pods, 12 ct — $4.99",
+      titleEs: "Cápsulas Don Francisco, 12 pzas — $4.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Don Francisco single serve pods, selected varieties, 12 ct. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Cápsulas Don Francisco, variedades selectas, 12 pzas. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "landofrost", storeId: "superior", price: 6.99, was: 7.99,
+      type: "clip", dealType: "weekly",
+      title: "Land O Frost Sub Sandwich Kits, 20 oz — $6.99",
+      titleEs: "Kits Land O Frost, 20 oz — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Land O Frost sub sandwich kits, 20 oz. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Kits para sándwich Land O Frost, 20 oz. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lafiesta", storeId: "superior", price: 7.99, was: 9.99,
+      type: "clip", dealType: "weekly",
+      title: "La Fiesta Enconchada Corn Husk, 16 oz — $7.99",
+      titleEs: "Hoja de maíz La Fiesta, 16 oz — $7.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. La Fiesta enconchada corn husk, 16 oz. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Hoja de maíz La Fiesta, 16 oz. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cacique", storeId: "superior", price: 7.99, was: 9.99,
+      type: "clip", dealType: "weekly",
+      title: "Cacique Ranchero Queso Fresco, Kilo — $7.99",
+      titleEs: "Queso fresco Cacique, 1 kg — $7.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Cacique Ranchero queso fresco, kilo. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Queso fresco Ranchero Cacique, 1 kg. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "ricekrispy", storeId: "superior", price: 9.99, was: 11.99,
+      type: "clip", dealType: "weekly",
+      title: "Kellogg's Rice Krispy Treats, 40 ct — $9.99",
+      titleEs: "Rice Krispy Treats, 40 pzas — $9.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Kellogg's Rice Krispy Treats, 40 ct, or Mini Squares, 52 ct. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Rice Krispy Treats, 40 pzas, o Mini Squares, 52 pzas. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pompeian", storeId: "superior", price: 18.99, was: 21.99,
+      type: "clip", dealType: "weekly",
+      title: "Pompeian Extra Virgin Olive Oil — $18.99",
+      titleEs: "Aceite de oliva Pompeian — $18.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Pompeian extra virgin olive oil, smooth or robust. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Aceite de oliva extra virgen Pompeian. Cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "josephfarms4lb", storeId: "superior", price: 12.99, was: 14.99,
+      type: "clip", dealType: "weekly",
+      title: "Joseph Farms Block or Shredded Cheese, 4 lb — $12.99",
+      titleEs: "Queso Joseph Farms, 4 lb — $12.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Joseph Farms block or shredded cheese, 4 lb. Digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Queso Joseph Farms en bloque o rallado, 4 lb. Cupón digital. Termina el 8 de dic.",
+      qty: "Limit 6", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "gamesa", storeId: "superior", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Gamesa Cookies, 14.3–20.3 oz — $3.49",
+      titleEs: "Galletas Gamesa, 14.3–20.3 oz — $3.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Gamesa cookies, selected varieties, 14.3–20.3 oz. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Galletas Gamesa, variedades selectas, 14.3–20.3 oz. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "dolorestuna", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dolores Yellowfin Tuna, 10 oz — $2.99",
+      titleEs: "Atún Dolores, 10 oz — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Dolores yellowfin tuna, in water or oil, 10 oz. Buy 3+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Atún aleta amarilla Dolores, en agua o aceite, 10 oz. Compra 3+. Termina el 8 de dic.",
+      qty: "Buy 3+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "luckyjasmine", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Super Lucky Elephant Jasmine Rice, 5 lbs — $4.99",
+      titleEs: "Arroz jazmín Super Lucky Elephant, 5 lb — $4.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Super Lucky Elephant jasmine rice, 5 lbs. Buy 3+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Arroz jazmín Super Lucky Elephant, 5 lb. Compra 3+. Termina el 8 de dic.",
+      qty: "Buy 3+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lacostenabeans", storeId: "superior", price: 1.25, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Costeña Beans, 19.75–20.5 oz — $1.25 each (4/$5)",
+      titleEs: "Frijoles La Costeña, 19.75–20.5 oz — $1.25 c/u (4/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. La Costeña beans, selected varieties, 19.75–20.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Frijoles La Costeña, variedades selectas, 19.75–20.5 oz. Termina el 8 de dic.",
+      qty: "Buy 4 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "viloe", storeId: "superior", price: 0.89, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Viloe Aloe Drinks Bottle, 16.9 oz — $0.89",
+      titleEs: "Viloe Aloe, 16.9 oz — $0.89",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Viloe aloe drinks bottle, selected varieties, 16.9 oz. Buy 5+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Bebida de aloe Viloe, variedades selectas, 16.9 oz. Compra 5+. Termina el 8 de dic.",
+      qty: "Buy 5+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "postcereal", storeId: "superior", price: 4.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Post Honey Bunches of Oats or Pebbles Cereal, 18–19.5 oz — $4.49",
+      titleEs: "Cereal Post, 18–19.5 oz — $4.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Post Honey Bunches of Oats or Pebbles cereal, selected varieties, 18–19.5 oz. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Cereal Post, variedades selectas, 18–19.5 oz. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "clamato", storeId: "superior", price: 4.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Clamato Tomato Cocktail, 64 oz — $4.49",
+      titleEs: "Clamato, 64 oz — $4.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Clamato tomato cocktail, selected varieties, 64 oz. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Clamato, variedades selectas, 64 oz. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "coffeemate", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Coffeemate Coffee Creamer, 64 oz — $6.99",
+      titleEs: "Crema Coffeemate, 64 oz — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Coffeemate coffee creamer, selected varieties, 64 oz. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Crema para café Coffeemate, variedades selectas, 64 oz. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "philly", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Philly Cream Cheese Brick, 2 pk / 8 oz — $4.99",
+      titleEs: "Queso crema Philly, 2 pzas — $4.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Philly cream cheese brick, 2 pk / 8 oz. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Queso crema Philly, 2 pzas / 8 oz. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "apples", storeId: "superior", price: 1.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fuji, Granny Smith or Gala Apples — $1.29/lb",
+      titleEs: "Manzanas Fuji, Granny Smith o Gala — $1.29/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Fuji, Granny Smith or Gala apples, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Manzanas Fuji, Granny Smith o Gala, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pineapple", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Jumbo Pineapple — $3.99",
+      titleEs: "Piña jumbo — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Jumbo pineapple, each. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Piña jumbo, cada una. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "redgrapes", storeId: "superior", price: 2.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Red Grapes — $2.49/lb",
+      titleEs: "Uvas rojas — $2.49/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Red grapes, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Uvas rojas, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "persimmons", storeId: "superior", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Persimmons — $1.99/lb",
+      titleEs: "Caquis — $1.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Persimmons, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Caquis, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sugarcane", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Peeled Sugar Cane, 16 oz — $2.99",
+      titleEs: "Caña de azúcar, 16 oz — $2.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Peeled sugar cane, 16 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Caña de azúcar pelada, 16 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pomegranate", storeId: "superior", price: 1.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pomegranate — $1.69",
+      titleEs: "Granada — $1.69",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Pomegranate, each. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Granada, cada una. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tejocotes", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tejocotes or Guava Clamshell, 16 oz — $3.99",
+      titleEs: "Tejocotes o guayaba, 16 oz — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Tejocotes or guava clamshell, 16 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Tejocotes o guayaba, 16 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "persiancukes", storeId: "superior", price: 1.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Persians Cucumbers — $1.49/lb",
+      titleEs: "Pepinos persas — $1.49/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Persians cucumbers, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Pepinos persas, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "carrots5lb", storeId: "superior", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Carrots, 5 lb bag — $3.49",
+      titleEs: "Zanahorias, bolsa de 5 lb — $3.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Carrots, 5 lb bag. (Whole carrots — not the baby carrots on the price list.) Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Zanahorias, bolsa de 5 lb. (Zanahorias enteras, no las baby de la lista.) Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "yucca", storeId: "superior", price: 1.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Yucca Roots or Jicama de Agua — $1.29/lb",
+      titleEs: "Yuca o jícama — $1.29/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Yucca roots or jicama de agua, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Raíces de yuca o jícama, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "redsedabeans", storeId: "superior", price: 1.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Red Seda Beans — $1.79/lb",
+      titleEs: "Frijoles seda rojos — $1.79/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Red seda beans, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Frijoles seda rojos, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fruitcocktail", storeId: "superior", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Cut Fruit Cocktails — $3.49/lb",
+      titleEs: "Cóctel de frutas — $3.49/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Fresh cut fruit cocktails, selected varieties, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Cóctel de frutas frescas, variedades selectas, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tostadaraspada", storeId: "superior", price: 5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Superior Tostada Raspada La Grandota — $5.00",
+      titleEs: "Tostada raspada Superior — $5.00",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Superior tostada raspada La Grandota. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Tostada raspada Superior La Grandota. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "superiorchips", storeId: "superior", price: 3, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Assorted Superior Chips, 14 oz — $3.00 each (2/$6)",
+      titleEs: "Totopos Superior, 14 oz — $3.00 c/u (2/$6)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Assorted Superior chips, 14 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Totopos Superior, 14 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "miniconchas", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mini Conchas, 12 ct — $6.99",
+      titleEs: "Mini conchas, 12 pzas — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Mini conchas, 12 ct, or assorted mini pan dulce, 16 ct. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Mini conchas, 12 pzas, o pan dulce mini, 16 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "bundtcakes", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Assorted Bundt Cakes — $6.99",
+      titleEs: "Pasteles bundt — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Assorted bundt cakes. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Pasteles bundt variados. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "quesadilla", storeId: "superior", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Quesadilla Salvadoreña — $5.99",
+      titleEs: "Quesadilla salvadoreña — $5.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Quesadilla salvadoreña. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Quesadilla salvadoreña. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "semas", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Semas de Granillo, 6 ct — $3.99",
+      titleEs: "Semas de granillo, 6 pzas — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Semas de granillo, 6 ct. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Semas de granillo, 6 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "mosaico", storeId: "superior", price: 11.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mosaico Gelatin — $11.99",
+      titleEs: "Gelatina mosaico — $11.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Mosaico gelatin. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Gelatina mosaico. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cocoflan", storeId: "superior", price: 14.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cocoflan With Fruit On Top, 8 inch — $14.99",
+      titleEs: "Cocoflan con fruta, 8 pulg — $14.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Cocoflan with fruit on top, 8 inch. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Cocoflan con fruta, 8 pulgadas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "snowberry", storeId: "superior", price: 24.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Snowberry Cake, 8 inch — $24.99",
+      titleEs: "Pastel Snowberry, 8 pulg — $24.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Snowberry cake, 8 inch. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Pastel Snowberry, 8 pulgadas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "bananaleaves", storeId: "superior", price: 1.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mexican Banana Leaves — $1.49/lb",
+      titleEs: "Hojas de plátano — $1.49/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Mexican banana leaves, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Hojas de plátano, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "masa", storeId: "superior", price: 2.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Superior Masa Preparada Para Tamales — $2.29/lb",
+      titleEs: "Masa para tamales Superior — $2.29/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Superior masa preparada para tamales, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Masa preparada Superior para tamales, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "dolepineapple", storeId: "superior", price: 2.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dole Pineapple, 20 oz — $2.49",
+      titleEs: "Piña Dole, 20 oz — $2.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Dole pineapple, selected varieties, 20 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Piña Dole, variedades selectas, 20 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lamorena", storeId: "superior", price: 2.59, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Morena Sliced Jalapeños, 29.2 oz — $2.59",
+      titleEs: "Jalapeños La Morena, 29.2 oz — $2.59",
+      terms: "Superior Grocers weekly ad, Dec 2–8. La Morena sliced jalapeños, 29.2 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Jalapeños rebanados La Morena, 29.2 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "manteca", storeId: "superior", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Manteca Morena — $2.99/lb",
+      titleEs: "Manteca morena — $2.99/lb",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Manteca morena, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Manteca morena, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "maseca4lb", storeId: "superior", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Maseca Tradicional, Tamal or Nixtamasa, 4 lb — $3.49",
+      titleEs: "Maseca, 4 lb — $3.49",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Maseca tradicional, tamal or nixtamasa, 4 lb. Buy 2+. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Maseca tradicional, tamal o nixtamasa, 4 lb. Compra 2+. Termina el 8 de dic.",
+      qty: "Buy 2+", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "goyaolives", storeId: "superior", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Goya Olives, 20 oz — $3.99",
+      titleEs: "Aceitunas Goya, 20 oz — $3.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Goya olives, 20 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Aceitunas Goya, 20 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lafiestachiles", storeId: "superior", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Fiesta Chiles, 8 oz — $4.99",
+      titleEs: "Chiles La Fiesta, 8 oz — $4.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. La Fiesta chiles (California, de Arbol, New Mexico or Japones), 8 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Chiles La Fiesta, 8 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "laspalmas", storeId: "superior", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Las Palmas Red Chili or Enchilada Sauce, 28 oz — $2.50 each (2/$5)",
+      titleEs: "Salsa Las Palmas, 28 oz — $2.50 c/u (2/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Las Palmas red chili or enchilada sauce, 28 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Salsa Las Palmas, 28 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cornhusk", storeId: "superior", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Corn Husk, 16 oz — $6.99",
+      titleEs: "Hoja de maíz, 16 oz — $6.99",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Corn husk, 16 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Hoja de maíz, 16 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "losaltos", storeId: "superior", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Los Altos Queso Fresco, 10 oz — $2.50 each (2/$5)",
+      titleEs: "Queso fresco Los Altos, 10 oz — $2.50 c/u (2/$5)",
+      terms: "Superior Grocers weekly ad, Dec 2–8. Los Altos queso fresco, 10 oz, or cremas, 15 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Superior Grocers, 2–8 de dic. Queso fresco Los Altos, 10 oz, o cremas, 15 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "eggs12", storeId: "vallarta", price: 4.49, was: 5.99,
+      type: "shelf", dealType: "weekly",
+      title: "Eggland's Best Organic Eggs, 1 dozen — $4.49",
+      titleEs: "Huevos orgánicos Eggland's Best, 1 docena — $4.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Eggland's Best organic eggs, 1 dozen. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Huevos orgánicos Eggland's Best, 1 docena. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "milkhalf", storeId: "vallarta", price: 2.5, was: 2.99,
+      type: "shelf", dealType: "weekly",
+      title: "Crystal Creamery Milk, 1/2 gallon — $2.50 each (2/$5)",
+      titleEs: "Leche Crystal Creamery, 1/2 galón — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Crystal Creamery milk, 1/2 gallon. Mix or match 2 for $5. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Leche Crystal Creamery, 1/2 galón. Combina 2 por $5. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tortflour", storeId: "vallarta", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Guerrero Riquisimas Flour Tortillas, 24 ct — $3.49",
+      titleEs: "Tortillas de harina Guerrero Riquisimas, 24 pzas — $3.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Guerrero Riquisimas flour tortillas, 24 ct. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tortillas de harina Guerrero Riquisimas, 24 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tortcorn", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Guerrero Corn Tortillas, 80 ct — $2.99",
+      titleEs: "Tortillas de maíz Guerrero, 80 pzas — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Guerrero corn tortillas, 80 ct. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tortillas de maíz Guerrero, 80 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "onions", storeId: "vallarta", price: 0.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Brown Onions — $0.69/lb",
+      titleEs: "Cebollas morenas — $0.69/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Brown onions, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Cebollas morenas, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "potatoes", storeId: "vallarta", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Red & White/Gold Potatoes — $0.99/lb",
+      titleEs: "Papas rojas, blancas o doradas — $0.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Red & white/gold potatoes, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Papas rojas, blancas o doradas, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "avocados", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dominican Avocado — $2.50 each (2/$5)",
+      titleEs: "Aguacate dominicano — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Dominican avocado. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Aguacate dominicano. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chicken", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Boneless Chicken Breast — $2.99/lb",
+      titleEs: "Pechuga de pollo sin hueso — $2.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Boneless chicken breast, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Pechuga de pollo sin hueso, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "thighs", storeId: "vallarta", price: 1.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chicken Drumsticks — $1.29/lb",
+      titleEs: "Piernas de pollo — $1.29/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Chicken drumsticks, marinated and non-marinated, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Piernas de pollo, marinadas y sin marinar, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "bacon", storeId: "vallarta", price: 6.65, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bacon, 16 oz pack — $6.65 (Hoffy 12 oz $4.99)",
+      titleEs: "Tocino, paquete de 16 oz — $6.65 (Hoffy 12 oz $4.99)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Hoffy bacon, selected varieties, 12 oz $4.99 — $6.65 per 16 oz pack. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tocino Hoffy, variedades selectas, 12 oz $4.99 — $6.65 por paquete de 16 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chuckroast", storeId: "vallarta", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Bone-in Beef Chuck Steak or Roast — $6.99/lb",
+      titleEs: "Bistec o asado de res con hueso — $6.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh bone-in beef chuck steak or roast, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Bistec o asado de res con hueso, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "butter", storeId: "vallarta", price: 5.99, was: 6.99,
+      type: "shelf", dealType: "weekly",
+      title: "Challenge Butter, 16 oz — $5.99",
+      titleEs: "Mantequilla Challenge, 16 oz — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Challenge salted or unsalted butter, 16 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Mantequilla Challenge con o sin sal, 16 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "slicedcheese", storeId: "vallarta", price: 2, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Cheese, Sliced, 7–9 oz — $2.00 each (3/$6)",
+      titleEs: "Queso Essential Everyday, rebanado, 7–9 oz — $2.00 c/u (3/$6)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Essential Everyday cheese, chunk or sliced, 7–9 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso Essential Everyday, en trozo o rebanado, 7–9 oz. Termina el 8 de dic.",
+      qty: "Buy 3 for $6", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "whitebread", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bimbo Sandwich Bread, 20–24 oz — $2.99",
+      titleEs: "Pan Bimbo, 20–24 oz — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Bimbo sandwich bread, white, wheat, double fiber or Cero Cero, 20–24 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Pan Bimbo, blanco, integral, doble fibra o Cero Cero, 20–24 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "buns", storeId: "vallarta", price: 2.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bimbo Hot Dog or Hamburger Buns, 8 ct — $2.49",
+      titleEs: "Panes Bimbo, 8 pzas — $2.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Bimbo hot dog or hamburger buns, 8 ct. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Panes Bimbo para hot dog o hamburguesa, 8 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "rice", storeId: "vallarta", price: 2, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "White Rice, 5 lb bag — $2.00 (Goya Jasmine 20 lb $7.99)",
+      titleEs: "Arroz blanco, bolsa de 5 lb — $2.00 (Goya jazmín 20 lb $7.99)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Goya jasmine rice, 20 lb $7.99 — $2.00 per 5 lb bag. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Arroz jazmín Goya, 20 lb $7.99 — $2.00 por bolsa de 5 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sugar", storeId: "vallarta", price: 2.99, was: 3.99,
+      type: "shelf", dealType: "weekly",
+      title: "C&H Pure Cane Granulated Sugar, 4 lb — $2.99",
+      titleEs: "Azúcar C&H, 4 lb — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. C&H pure cane granulated sugar, 4 lb. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Azúcar granulada C&H, 4 lb. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "flour", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday All Purpose Flour, 5 lb — $2.50 each (2/$5)",
+      titleEs: "Harina Essential Everyday, 5 lb — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Essential Everyday all purpose flour, 5 lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Harina Essential Everyday, 5 lb. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "frozenpizza", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Red Baron Pizza — $4.99",
+      titleEs: "Pizza Red Baron — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Red Baron pizza, classic or brick oven, 17.82–23.45 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Pizza Red Baron, clásica o de horno, 17.82–23.45 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "water24", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Water, 24-pack — $2.50 (Niagara 32 pk $3.33)",
+      titleEs: "Agua, paquete de 24 — $2.50 (Niagara 32 pzas $3.33)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Niagara drinking water, 32 pack, .5 liter, 3 for $9.99 — $2.50 per 24-pack. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Agua Niagara, 32 pzas, .5 litro, 3 por $9.99 — $2.50 por paquete de 24. Termina el 8 de dic.",
+      qty: "Buy 3 for $9.99", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "watergal", storeId: "vallarta", price: 0.87, was: 1.39,
+      type: "shelf", dealType: "weekly",
+      title: "Crystal Geyser Spring Water, Gallon — $0.87",
+      titleEs: "Agua Crystal Geyser, 1 galón — $0.87",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Crystal Geyser natural alpine spring water, gallon. Limit 12; additional purchase $1.39. Friday–Sunday only, Dec 4–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Agua Crystal Geyser, 1 galón. Límite de 12; compra adicional $1.39. Solo viernes a domingo, 4–6 de dic. Termina el 6 de dic.",
+      qty: "Limit 12", starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "shrimp", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Large Headless Shrimp, 26/30 ct — $5.99/lb",
+      titleEs: "Camarón grande sin cabeza, 26/30 — $5.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Large headless shrimp, 26/30 count, previously frozen, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Camarón grande sin cabeza, 26/30, previamente congelado, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tilapia", storeId: "vallarta", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tilapia Fillet — $3.99/lb (3 lb bag $11.97)",
+      titleEs: "Filete de tilapia — $3.99/lb (bolsa de 3 lb $11.97)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Tilapia fillet, previously frozen, per lb. 3 lb bag $11.97. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Filete de tilapia, previamente congelado, por libra. Bolsa de 3 lb $11.97. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "papaya", storeId: "vallarta", price: 0.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Whole Mexican Papaya — $0.79/lb",
+      titleEs: "Papaya mexicana — $0.79/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Whole Mexican papaya, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Papaya mexicana entera, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "carneasada", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Diced and Marinated Beef Carne Asada Taco Meat — $4.99/lb",
+      titleEs: "Carne asada para tacos — $4.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh diced and marinated beef carne asada taco meat, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Carne asada para tacos, en cubos y marinada, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "porkstew", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Pork Stew Meat — $2.99/lb",
+      titleEs: "Carne de puerco para guisar — $2.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh pork stew meat, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Carne de puerco para guisar, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "bulkbeans", storeId: "vallarta", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Black or Peruano Beans (BULK) — $0.99/lb",
+      titleEs: "Frijoles negros o peruanos a granel — $0.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Black or Peruano beans, bulk, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Frijoles negros o peruanos a granel, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chickenthin", storeId: "vallarta", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Boneless Skinless Chicken Breast Thin Sliced Fillet — $3.49/lb",
+      titleEs: "Pechuga de pollo en filete delgado — $3.49/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh boneless skinless chicken breast thin sliced fillet, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Filete delgado de pechuga de pollo sin hueso, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "mandarins", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Peelz Mandarin, 3 lb bag — $2.99",
+      titleEs: "Mandarinas Peelz, 3 lb — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Peelz mandarin, 3 lb bag. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Mandarinas Peelz, bolsa de 3 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "guacamole", storeId: "vallarta", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Guacamole — $9.99/lb",
+      titleEs: "Guacamole fresco — $9.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh guacamole, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Guacamole fresco, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "vallartachips", storeId: "vallarta", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Vallarta Tortilla Chips — $3.99/lb",
+      titleEs: "Totopos Vallarta — $3.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Vallarta tortilla chips, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Totopos Vallarta, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "josephfarms1lb", storeId: "vallarta", price: 3.49, was: 4.99,
+      type: "shelf", dealType: "weekly",
+      title: "Joseph Farms Cheese, 1 lb — $3.49",
+      titleEs: "Queso Joseph Farms, 1 lb — $3.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Joseph Farms cheese, block/shredded/balls, selected varieties, 1 lb. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso Joseph Farms, bloque/rallado/bolas, variedades selectas, 1 lb. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fudselecto", storeId: "vallarta", price: 3.49, was: 4.99,
+      type: "shelf", dealType: "weekly",
+      title: "Fud Selecto Ham or Turkey Breast, 10–12 oz — $3.49",
+      titleEs: "Jamón o pechuga Fud Selecto, 10–12 oz — $3.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fud Selecto ham or turkey breast, 10–12 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jamón o pechuga de pavo Fud Selecto, 10–12 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "simplylemonade", storeId: "vallarta", price: 3.49, was: 4.99,
+      type: "shelf", dealType: "weekly",
+      title: "Simply Lemonade, 76 oz — $3.49",
+      titleEs: "Limonada Simply, 76 oz — $3.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Simply Lemonade, selected varieties, 76 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Limonada Simply, variedades selectas, 76 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "kraftshredded", storeId: "vallarta", price: 2.5, was: 2.99,
+      type: "shelf", dealType: "weekly",
+      title: "Kraft Shredded Cheese, 7–8 oz — $2.50 each (2/$5)",
+      titleEs: "Queso rallado Kraft, 7–8 oz — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Kraft shredded cheese, selected varieties, 7–8 oz. Mix or match 2 for $5. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso rallado Kraft, variedades selectas, 7–8 oz. Combina 2 por $5. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "losaltosvall", storeId: "vallarta", price: 2.5, was: 2.99,
+      type: "shelf", dealType: "weekly",
+      title: "Los Altos Queso Fresco and Cremas, 10–15 oz — $2.50 each (2/$5)",
+      titleEs: "Queso fresco Los Altos, 10–15 oz — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Los Altos queso fresco and assorted cremas, 10–15 oz. Mix or match 2 for $5. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso fresco Los Altos y cremas, 10–15 oz. Combina 2 por $5. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "danimals", storeId: "vallarta", price: 4.99, was: 6.49,
+      type: "shelf", dealType: "weekly",
+      title: "Danimals Drink, 12 pack, 3.1 oz — $4.99",
+      titleEs: "Danimals, 12 pzas — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Danimals drink, selected varieties, 12 pack, 3.1 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Danimals, variedades selectas, 12 pzas, 3.1 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fairlife52", storeId: "vallarta", price: 4.99, was: 6.49,
+      type: "shelf", dealType: "weekly",
+      title: "Fairlife Milk, 52 oz — $4.99",
+      titleEs: "Leche Fairlife, 52 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fairlife milk, selected varieties, 52 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Leche Fairlife, variedades selectas, 52 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "horizon64", storeId: "vallarta", price: 4.99, was: 6.49,
+      type: "shelf", dealType: "weekly",
+      title: "Horizon Up Organic Milk, 64 oz — $4.99",
+      titleEs: "Leche orgánica Horizon, 64 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Horizon Up organic milk, 64 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Leche orgánica Horizon, 64 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "jarritos", storeId: "vallarta", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Jarritos, Sidral or Sangria, 11.16–12.5 oz — $0.99",
+      titleEs: "Jarritos, Sidral o Sangria — $0.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Jarritos, Sidral or Sangria, 11.16–12.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jarritos, Sidral o Sangria, 11.16–12.5 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "parrot", storeId: "vallarta", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Parrot Coconut Water, 16.6 oz — $0.99",
+      titleEs: "Agua de coco Parrot, 16.6 oz — $0.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Parrot coconut water, 16.6 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Agua de coco Parrot, 16.6 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "bauducco", storeId: "vallarta", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bauducco Wafer, 5 oz — $0.99",
+      titleEs: "Wafer Bauducco, 5 oz — $0.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Bauducco wafer, 5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Wafer Bauducco, 5 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sodas2l", storeId: "vallarta", price: 1.67, was: 2.49,
+      type: "shelf", dealType: "weekly",
+      title: "Soda, 2 Liter — $1.67 each (3/$5)",
+      titleEs: "Refrescos, 2 litros — $1.67 c/u (3/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Squirt, Pepsi, Manzanita Sol, Mtn Dew, Diet Pepsi, Canada Dry, 7up, Sunkist or Cactus Cooler, 2 liter. Buy 3. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Squirt, Pepsi, Manzanita Sol, Mtn Dew, Diet Pepsi, Canada Dry, 7up, Sunkist o Cactus Cooler, 2 litros. Compra 3. Termina el 8 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sabritas", storeId: "vallarta", price: 1.99, was: 2.99,
+      type: "shelf", dealType: "weekly",
+      title: "Frito Lay Sabritas, 6.5–9.25 oz — $1.99",
+      titleEs: "Sabritas, 6.5–9.25 oz — $1.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Frito Lay Sabritas, selected varieties, 6.5–9.25 oz. Buy 3. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Sabritas, variedades selectas, 6.5–9.25 oz. Compra 3. Termina el 8 de dic.",
+      qty: "Buy 3", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sirlointip", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Choice Fresh Beef Sirloin Tip Steak — $4.99/lb",
+      titleEs: "Bistec de res sirloin tip — $4.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Choice fresh beef sirloin tip steak, per lb. Friday–Sunday only, Dec 4–6. (Sirloin tip — not the top sirloin on the price list.) Ends Dec 6.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Bistec de res sirloin tip, por libra. Solo viernes a domingo, 4–6 de dic. (Sirloin tip, no el sirloin de la lista.) Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chickentacos", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chicken Diced for Tacos, Al Pastor, Fajitas — $2.99/lb",
+      titleEs: "Pollo para tacos o fajitas — $2.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Chicken diced for tacos, chicken al pastor, fajitas, per lb. Friday–Sunday only, Dec 4–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Pollo para tacos, al pastor o fajitas, por libra. Solo viernes a domingo, 4–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fudham", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fud Cocido Pork Ham or Bar-S Pork Ham — $2.99/lb",
+      titleEs: "Jamón de puerco Fud o Bar-S — $2.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fud cocido pork ham or Bar-S pork ham, per lb. Friday–Sunday only, Dec 4–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jamón de puerco Fud o Bar-S, por libra. Solo viernes a domingo, 4–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cabbage3day", storeId: "vallarta", price: 0.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Green Cabbage — $0.50/lb (2 lbs $1.00)",
+      titleEs: "Repollo verde — $0.50/lb (2 lb $1.00)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh green cabbage, per lb. Friday–Sunday only, Dec 4–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Repollo verde, por libra. Solo viernes a domingo, 4–6 de dic. Termina el 6 de dic.",
+      qty: "Buy 2 for $1", starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "squash3day", storeId: "vallarta", price: 0.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Italian & Mexican Squash — $0.79/lb",
+      titleEs: "Calabaza italiana y mexicana — $0.79/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Italian & Mexican squash, per lb. Friday–Sunday only, Dec 4–6. Ends Dec 6.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Calabaza italiana y mexicana, por libra. Solo viernes a domingo, 4–6 de dic. Termina el 6 de dic.",
+      qty: "No limit shown", starts: "2026-12-04T00:00:00-08:00", expires: "2026-12-06T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "ponche", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ponche Navideño, 24 oz — $5.99",
+      titleEs: "Ponche navideño, 24 oz — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Ponche navideño, 24 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Ponche navideño, 24 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "caldovall", storeId: "vallarta", price: 12.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Caldo de Res, Pollo, or Albóndiga, MEDIUM — $12.99",
+      titleEs: "Caldo de res, pollo o albóndiga — $12.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Caldo de res, pollo, or albóndiga, medium. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Caldo de res, pollo o albóndiga, mediano. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "huaraches", storeId: "vallarta", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Vallarta Homestyle Huaraches, 10 ct — $3.99",
+      titleEs: "Huaraches Vallarta, 10 pzas — $3.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Vallarta homestyle huaraches, 10 ct. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Huaraches Vallarta, 10 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sopes", storeId: "vallarta", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Vallarta Sopes, 10 ct — $3.99",
+      titleEs: "Sopes Vallarta, 10 pzas — $3.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Vallarta sopes, 10 ct. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Sopes Vallarta, 10 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "bananatart", storeId: "vallarta", price: 20.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Large Chocolate Banana Tart, 32 oz — $20.99",
+      titleEs: "Tarta de chocolate y plátano, 32 oz — $20.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Large chocolate banana tart, 32 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tarta grande de chocolate y plátano, 32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fiestadippers", storeId: "vallarta", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fiesta Dippers, 5 oz — $3.99",
+      titleEs: "Fiesta Dippers, 5 oz — $3.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fiesta dippers, 5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Fiesta Dippers, 5 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chorizo", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Vallarta Original Recipe Pork Mexican Chorizo — $5.99/lb",
+      titleEs: "Chorizo Vallarta — $5.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Vallarta original recipe pork Mexican chorizo or Sinaloa style, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Chorizo Vallarta, receta original o estilo Sinaloa, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fudturkeyham", storeId: "vallarta", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fud Turkey Ham — $6.99/lb",
+      titleEs: "Jamón de pavo Fud — $6.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fud turkey ham, regular or low sodium, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jamón de pavo Fud, regular o bajo en sodio, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chicharron", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ground Chicharrón — $5.99/lb",
+      titleEs: "Chicharrón molido — $5.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Ground chicharrón, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Chicharrón molido, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "smokedporkchops", storeId: "vallarta", price: 4.59, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Smoked Pork Chops — $4.59/lb",
+      titleEs: "Chuletas de puerco ahumadas — $4.59/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Smoked pork chops, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Chuletas de puerco ahumadas, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fudstringcheese", storeId: "vallarta", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fud Mexican String Cheese — $6.99/lb",
+      titleEs: "Queso Oaxaca Fud — $6.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fud Mexican string cheese, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso Oaxaca Fud, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "goyacoconut", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Goya Coconut Milk, 13.5 oz — $2.50 each (2/$5)",
+      titleEs: "Leche de coco Goya, 13.5 oz — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Goya coconut milk, 13.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Leche de coco Goya, 13.5 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "goyatapas", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Goya Tapas/Empanada Dough, 11.6 oz — $2.50 each (2/$5)",
+      titleEs: "Masa Goya, 11.6 oz — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Goya tapas/empanada dough, 11.6 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Masa para tapas o empanadas Goya, 11.6 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "goyaarepas", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Goya Arepas Blancas or Amarillas, 13.9 oz — $2.99",
+      titleEs: "Arepas Goya, 13.9 oz — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Goya arepas blancas or amarillas, 13.9 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Arepas Goya blancas o amarillas, 13.9 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hojamashan", storeId: "vallarta", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Nuestra Hoja de Mashan, 16 oz — $3.49",
+      titleEs: "Hoja de mashan, 16 oz — $3.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Nuestra hoja de mashan, 16 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Hoja de mashan La Nuestra, 16 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "especias", storeId: "vallarta", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Amazonas Especias Para Pavo O Tamal, 6 oz — $3.99",
+      titleEs: "Especias Amazonas, 6 oz — $3.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Amazonas especias para pavo o tamal, 6 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Especias Amazonas para pavo o tamal, 6 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "papeltamales", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Nuestra Papel Para Tamales, 75 count — $5.99",
+      titleEs: "Papel para tamales, 75 pzas — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Nuestra papel para tamales, 75 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Papel para tamales La Nuestra, 75 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tamalitos", storeId: "vallarta", price: 5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Goya Tamalitos de Elote, 30 oz — $5.00",
+      titleEs: "Tamalitos de elote Goya, 30 oz — $5.00",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Goya tamalitos de elote, 30 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tamalitos de elote Goya, 30 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "jocote", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Nuestra Jocote Rojo, 14 oz — $2.99",
+      titleEs: "Jocote rojo, 14 oz — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Nuestra jocote rojo, 14 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jocote rojo La Nuestra, 14 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "guayaba", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Nuestra Whole Guayaba, 14 oz — $2.50 each (2/$5)",
+      titleEs: "Guayaba entera, 14 oz — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Nuestra whole guayaba, 14 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Guayaba entera La Nuestra, 14 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hilotamales", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Nuestra Hilo Para Tamales, 1 count — $2.50 each (2/$5)",
+      titleEs: "Hilo para tamales — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Nuestra hilo para tamales, 1 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Hilo para tamales La Nuestra. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "missionchich", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mission Chicharones, 4 oz — $2.50 each (2/$5)",
+      titleEs: "Chicharrones Mission, 4 oz — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Mission chicharones, plain or picante, 4 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Chicharrones Mission, naturales o picantes, 4 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "guerrerotaqueria", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Guerrero Taqueria Corn Tortillas, 60 ct — $2.99",
+      titleEs: "Tortillas Guerrero Taqueria, 60 pzas — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Guerrero taqueria corn tortillas, yellow or white, 60 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tortillas Guerrero Taqueria, amarillas o blancas, 60 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "missionsalsa", storeId: "vallarta", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mission Salsa, 16 oz — $3.49",
+      titleEs: "Salsa Mission, 16 oz — $3.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Mission salsa, selected varieties, 16 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Salsa Mission, variedades selectas, 16 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "calidad18", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Calidad Tortilla Chips, 18 oz — $2.99",
+      titleEs: "Totopos Calidad, 18 oz — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Calidad tortilla chips, selected varieties, 18 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Totopos Calidad, variedades selectas, 18 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "guerrerosonora", storeId: "vallarta", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Guerrero Sonora Style Soft Taco Flour Tortillas, 20 ct — $3.49",
+      titleEs: "Tortillas Guerrero Sonora, 20 pzas — $3.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Guerrero Sonora style soft taco flour tortillas, 20 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tortillas de harina Guerrero estilo Sonora, 20 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "calidad11", storeId: "vallarta", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Calidad Tortilla Chips, 10.5–11 oz — $1.99",
+      titleEs: "Totopos Calidad, 10.5–11 oz — $1.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Calidad tortilla chips, selected varieties, 10.5–11 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Totopos Calidad, variedades selectas, 10.5–11 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "providencia30", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Providencia Corn Tortillas, 30 ct — $2.50 each (2/$5)",
+      titleEs: "Tortillas La Providencia, 30 pzas — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Providencia white or yellow corn tortillas, 30 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tortillas de maíz La Providencia, blancas o amarillas, 30 pzas. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "providentiatost", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Providencia Tostadas, 14 oz — $2.50 each (2/$5)",
+      titleEs: "Tostadas La Providencia, 14 oz — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Providencia tostadas, 14 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tostadas La Providencia, 14 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "providentiatot", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Providencia Totopos, 16 oz — $2.50 each (2/$5)",
+      titleEs: "Totopos La Providencia, 16 oz — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Providencia totopos, 16 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Totopos La Providencia, 16 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "guerrerotost22", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Guerrero Tostadas, 22 ct — $2.50 each (2/$5)",
+      titleEs: "Tostadas Guerrero, 22 pzas — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Guerrero tostadas, 22 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tostadas Guerrero, 22 pzas. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "guerrerotost30", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Guerrero Tostadas, 30 ct — $2.50 each (2/$5)",
+      titleEs: "Tostadas Guerrero, 30 pzas — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Guerrero tostadas, 30 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tostadas Guerrero, 30 pzas. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tajintost", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tajin Tostadas, 25 ct — $2.50 each (2/$5)",
+      titleEs: "Tostadas Tajin, 25 pzas — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Tajin tostadas, 25 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tostadas Tajin, 25 pzas. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "hic", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hi-C Juice Drinks, 8 pack, 6 oz — $2.50 each (2/$5)",
+      titleEs: "Hi-C, 8 pzas — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Hi-C juice drinks, 8 pack, 6 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jugos Hi-C, 8 pzas, 6 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "jiffy", storeId: "vallarta", price: 0.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Jiffy Corn Muffin Mix, 8.5 oz — $0.79",
+      titleEs: "Mezcla Jiffy, 8.5 oz — $0.79",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Jiffy corn muffin mix, 8.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Mezcla para muffins de maíz Jiffy, 8.5 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "elpato", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "El Pato Vinegar, 128 oz — $2.99",
+      titleEs: "Vinagre El Pato, 128 oz — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. El Pato vinegar, 128 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Vinagre El Pato, 128 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "juanitasnacho", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Juanita's Nacho Cheese, 15 oz — $2.99",
+      titleEs: "Queso nacho Juanita's, 15 oz — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Juanita's nacho cheese, selected varieties, 15 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso nacho Juanita's, variedades selectas, 15 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "specialk", storeId: "vallarta", price: 2.49, was: 3.49,
+      type: "shelf", dealType: "weekly",
+      title: "Kellogg's Special K Cereal, 9.6–12.6 oz — $2.49",
+      titleEs: "Cereal Special K, 9.6–12.6 oz — $2.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Kellogg's Special K cereal, 9.6–12.6 oz. Buy 4. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Cereal Special K, 9.6–12.6 oz. Compra 4. Termina el 8 de dic.",
+      qty: "Buy 4", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "mahatma", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mahatma Jasmine Rice, 5 lb — $5.99",
+      titleEs: "Arroz jazmín Mahatma, 5 lb — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Mahatma jasmine rice, 5 lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Arroz jazmín Mahatma, 5 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "villamaria", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Villa Maria Avocado or Grapeseed Oil Blend, 2 Liter — $5.99",
+      titleEs: "Aceite Villa Maria, 2 L — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Villa Maria avocado or grapeseed oil blend, 2 liter. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Aceite Villa Maria de aguacate o uva, 2 L. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "carbone", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Carbone Pasta or Alfredo Sauce, 15–24 oz — $5.99",
+      titleEs: "Salsa Carbone, 15–24 oz — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Carbone pasta or Alfredo sauce, selected varieties, 15–24 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Salsa Carbone, variedades selectas, 15–24 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "valvita", storeId: "vallarta", price: 0.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Val Vita Tomato Sauce, 8 oz — $0.50 each (2/$1)",
+      titleEs: "Salsa de tomate Val Vita, 8 oz — $0.50 c/u (2/$1)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Val Vita tomato sauce, selected varieties, 8 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Salsa de tomate Val Vita, variedades selectas, 8 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $1", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fleischmann", storeId: "vallarta", price: 1.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fleischmann's Rapid Rise or Dry Yeast, 3 pack — $1.79",
+      titleEs: "Levadura Fleischmann's, 3 pzas — $1.79",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fleischmann's rapid rise or dry yeast, 3 pack. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Levadura Fleischmann's, 3 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lacostena19", storeId: "vallarta", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Costeña Whole Pinto or Black Beans, 19.75 oz — $1.67 each (3/$5)",
+      titleEs: "Frijoles La Costeña, 19.75 oz — $1.67 c/u (3/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Costeña whole pinto or black beans, 19.75 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Frijoles La Costeña, 19.75 oz. Termina el 8 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lacostenarefried", storeId: "vallarta", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Costeña Refried Beans, 20.5 oz — $1.67 each (3/$5)",
+      titleEs: "Frijoles refritos La Costeña, 20.5 oz — $1.67 c/u (3/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Costeña refried beans, pinto or black, 20.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Frijoles refritos La Costeña, 20.5 oz. Termina el 8 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "dennison", storeId: "vallarta", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dennison Chili, 15 oz — $1.99",
+      titleEs: "Chili Dennison, 15 oz — $1.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Dennison chili, selected varieties, 15 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Chili Dennison, variedades selectas, 15 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "bimboninos", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bimbo Niños Multipack, 8.76–11.64 oz — $2.99",
+      titleEs: "Pan dulce Bimbo, 8.76–11.64 oz — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Bimbo Niños, donas azucaradas, mantecadas or rebanadas multipack, 8.76–11.64 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Pan dulce Bimbo, 8.76–11.64 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sanmarcos", storeId: "vallarta", price: 2.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "San Marcos Sliced Jalapeños, 26 oz — $2.49",
+      titleEs: "Jalapeños San Marcos, 26 oz — $2.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. San Marcos sliced jalapeños, 26 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jalapeños rebanados San Marcos, 26 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fritolaymulti", storeId: "vallarta", price: 15.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Frito-Lay Multipacks, 28 count — $15.99",
+      titleEs: "Multipack Frito-Lay, 28 pzas — $15.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Frito-Lay multipacks, selected varieties, 28 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Multipack Frito-Lay, variedades selectas, 28 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "powerade", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Powerade or Powerade Zero, 8 pack, 12 oz — $4.99",
+      titleEs: "Powerade, 8 pzas — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Powerade or Powerade Zero, 8 pack, 12 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Powerade, 8 pzas, 12 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "ricearoni", storeId: "vallarta", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Rice-A-Roni, 5.6–7.2 oz — $1.50 each (2/$3)",
+      titleEs: "Rice-A-Roni, 5.6–7.2 oz — $1.50 c/u (2/$3)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Rice-A-Roni, selected varieties, 5.6–7.2 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Rice-A-Roni, variedades selectas, 5.6–7.2 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cheetosmac", storeId: "vallarta", price: 1.25, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cheetos Mac & Cheese, 5.6–5.9 oz — $1.25 each (4/$5)",
+      titleEs: "Mac & Cheese Cheetos, 5.6–5.9 oz — $1.25 c/u (4/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Cheetos mac & cheese, selected varieties, 5.6–5.9 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Mac & Cheese Cheetos, variedades selectas, 5.6–5.9 oz. Termina el 8 de dic.",
+      qty: "Buy 4 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "mazola40", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mazola Cooking Oil, 40 oz — $4.99",
+      titleEs: "Aceite Mazola, 40 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Mazola cooking oil, 40 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Aceite Mazola, 40 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tapatio", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tapatio Hot Sauce, 32 oz — $4.99",
+      titleEs: "Salsa Tapatio, 32 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Tapatio hot sauce, 32 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Salsa picante Tapatio, 32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "teasdale", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Teasdale Maiz Morado, 108 oz — $4.99",
+      titleEs: "Maíz morado Teasdale, 108 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Teasdale maiz morado, 108 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Maíz morado Teasdale, 108 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lacostenajal", storeId: "vallarta", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Costeña Whole Jalapeño, 26 oz — $1.50 each (2/$3)",
+      titleEs: "Jalapeño La Costeña, 26 oz — $1.50 c/u (2/$3)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Costeña whole jalapeño, 26 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jalapeño entero La Costeña, 26 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lacostenachip", storeId: "vallarta", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Costeña Chipotle Pepper, 7 oz — $1.50 each (2/$3)",
+      titleEs: "Chile chipotle La Costeña, 7 oz — $1.50 c/u (2/$3)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Costeña chipotle pepper, 7 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Chile chipotle La Costeña, 7 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lechera", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Lechera Condensed Milk, 14 oz — $2.99",
+      titleEs: "Leche condensada La Lechera, 14 oz — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. La Lechera condensed milk, 14 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Leche condensada La Lechera, 14 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "smartwater", storeId: "vallarta", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Smartwater Drinking Water, 1 Liter — $1.67 each (3/$5)",
+      titleEs: "Smartwater, 1 litro — $1.67 c/u (3/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Smartwater drinking water, 1 liter. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Agua Smartwater, 1 litro. Termina el 8 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "vitaminwater", storeId: "vallarta", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Vitamin Water, 20 oz — $1.67 each (3/$5)",
+      titleEs: "Vitamin Water, 20 oz — $1.67 c/u (3/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Vitamin Water, 20 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Vitamin Water, 20 oz. Termina el 8 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "maruchan", storeId: "vallarta", price: 0.4, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Maruchan Instant Lunch, 2.25 oz — $0.40 each (5/$2)",
+      titleEs: "Maruchan, 2.25 oz — $0.40 c/u (5/$2)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Maruchan Instant Lunch, selected varieties, 2.25 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Maruchan, variedades selectas, 2.25 oz. Termina el 8 de dic.",
+      qty: "Buy 5 for $2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "binggrae", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Binggrae Flavored Milk, 6 pack, 6.76 oz — $5.99",
+      titleEs: "Leche Binggrae, 6 pzas — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Binggrae flavored milk, selected varieties, 6 pack, 6.76 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Leche saborizada Binggrae, variedades selectas, 6 pzas, 6.76 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "candybars", storeId: "vallarta", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Candy Bars, Single — $1.50 each (2/$3)",
+      titleEs: "Chocolates, 1 pza — $1.50 c/u (2/$3)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Candy bars (M&M's, Snickers, Milky Way, Twix, 3 Musketeers or Skittles), single. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Chocolates (M&M's, Snickers, Milky Way, Twix, 3 Musketeers o Skittles), 1 pza. Termina el 8 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cafebundt", storeId: "vallarta", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cafe Valley Mini Bundt Cake, 3 oz — $1.50 each (2/$3)",
+      titleEs: "Mini bundt Cafe Valley, 3 oz — $1.50 c/u (2/$3)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Cafe Valley mini bundt cake, selected varieties, 3 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Mini bundt Cafe Valley, variedades selectas, 3 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "abuelitavall", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Abuelita Chocolate Tablet, 19 oz — $5.99",
+      titleEs: "Chocolate Abuelita, 19 oz — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Abuelita chocolate tablet, 19 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tableta de chocolate Abuelita, 19 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "elcomalcorn", storeId: "vallarta", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "El Comal King Size Corn Tortilla, 30 ct — $3.50 each (2/$7)",
+      titleEs: "Tortillas El Comal, 30 pzas — $3.50 c/u (2/$7)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. El Comal king size corn tortilla, 30 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tortillas de maíz El Comal, 30 pzas. Termina el 8 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "elcomalflour", storeId: "vallarta", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "El Comal Flour Tortilla, 20 ct — $3.50 each (2/$7)",
+      titleEs: "Tortillas de harina El Comal, 20 pzas — $3.50 c/u (2/$7)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. El Comal flour tortilla, 20 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tortillas de harina El Comal, 20 pzas. Termina el 8 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "guerrerorasp", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Guerrero Tortillas Raspadas, 20 ct — $2.99",
+      titleEs: "Tostadas Guerrero, 20 pzas — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Guerrero tortillas raspadas, 20 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tostadas Guerrero, 20 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pericos", storeId: "vallarta", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Los Pericos Tostadas, 10 ct — $1.50 each (2/$3)",
+      titleEs: "Tostadas Los Pericos, 10 pzas — $1.50 c/u (2/$3)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Los Pericos tostadas, 10 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tostadas Los Pericos, 10 pzas. Termina el 8 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pericoscasera", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Los Pericos Tostadas Casera, 12.5 oz — $2.99",
+      titleEs: "Tostadas caseras Los Pericos, 12.5 oz — $2.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Los Pericos tostadas casera, 12.5 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tostadas caseras Los Pericos, 12.5 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "simplyoj", storeId: "vallarta", price: 4.49, was: 5.99,
+      type: "shelf", dealType: "weekly",
+      title: "Simply Orange Juice, 46 oz — $4.49",
+      titleEs: "Jugo Simply, 46 oz — $4.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Simply Orange Juice, selected varieties, 46 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jugo de naranja Simply, variedades selectas, 46 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "barsfranks", storeId: "vallarta", price: 4.49, was: 5.99,
+      type: "shelf", dealType: "weekly",
+      title: "Bar-S Family Pack Bun Length Meat or Chicken Franks, 3 lb — $4.49",
+      titleEs: "Salchichas Bar-S, 3 lb — $4.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Bar-S family pack bun length meat or chicken franks, 3 lb. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Salchichas Bar-S, 3 lb. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "oikos4", storeId: "vallarta", price: 4.49, was: 5.99,
+      type: "shelf", dealType: "weekly",
+      title: "Danone Oikos Triple Zero Yogurt, 4 pack — $4.49",
+      titleEs: "Yogur Oikos, 4 pzas — $4.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Danone Oikos triple zero yogurt, 4 pack. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Yogur Oikos triple cero, 4 pzas. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "minutemaid59", storeId: "vallarta", price: 2, was: 2.59,
+      type: "shelf", dealType: "weekly",
+      title: "Minute Maid Punch & Ade, 59 oz — $2.00 each (3/$6)",
+      titleEs: "Minute Maid, 59 oz — $2.00 c/u (3/$6)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Minute Maid punch & ade, selected varieties, 59 oz. Buy 3. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Minute Maid, variedades selectas, 59 oz. Compra 3. Termina el 8 de dic.",
+      qty: "Buy 3 for $6", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "minutemaidzero", storeId: "vallarta", price: 2, was: 2.59,
+      type: "shelf", dealType: "weekly",
+      title: "Minute Maid Zero Lemonade, 52 oz — $2.00 each (3/$6)",
+      titleEs: "Limonada Minute Maid Zero, 52 oz — $2.00 c/u (3/$6)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Minute Maid zero lemonade, 52 oz. Buy 3. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Limonada Minute Maid Zero, 52 oz. Compra 3. Termina el 8 de dic.",
+      qty: "Buy 3 for $6", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chobani20g", storeId: "vallarta", price: 2, was: 2.59,
+      type: "shelf", dealType: "weekly",
+      title: "Chobani 20g Protein Drinks, 10 oz — $2.00 each (3/$6)",
+      titleEs: "Chobani 20g, 10 oz — $2.00 c/u (3/$6)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Chobani 20g protein drinks, selected varieties, 10 oz. Buy 3. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Bebidas proteicas Chobani 20g, variedades selectas, 10 oz. Compra 3. Termina el 8 de dic.",
+      qty: "Buy 3 for $6", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "caciquefresco", storeId: "vallarta", price: 2.49, was: 2.99,
+      type: "shelf", dealType: "weekly",
+      title: "Cacique Queso Fresco, 10 oz — $2.49",
+      titleEs: "Queso fresco Cacique, 10 oz — $2.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Cacique queso fresco, 10 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso fresco Cacique, 10 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "caciquecrema", storeId: "vallarta", price: 2.49, was: 2.99,
+      type: "shelf", dealType: "weekly",
+      title: "Cacique Crema Salvadoreña or Crema Mexicana Agria, 15 oz — $2.49",
+      titleEs: "Crema Cacique, 15 oz — $2.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Cacique crema salvadoreña or crema mexicana agria, 15 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Crema Cacique, 15 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "caciqueshred", storeId: "vallarta", price: 2.49, was: 2.99,
+      type: "shelf", dealType: "weekly",
+      title: "Cacique Shredded Cheese, 7 oz — $2.49",
+      titleEs: "Queso rallado Cacique, 7 oz — $2.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Cacique shredded cheese, selected flavors, 7 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso rallado Cacique, sabores selectos, 7 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "landofrostshaved", storeId: "vallarta", price: 2.49, was: 2.99,
+      type: "shelf", dealType: "weekly",
+      title: "Land O' Frost Deli Shaved, 9 oz — $2.49",
+      titleEs: "Jamón Land O' Frost, 9 oz — $2.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Land O' Frost deli shaved, selected varieties, 9 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jamón rebanado Land O' Frost, variedades selectas, 9 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cafecompliments", storeId: "vallarta", price: 2.49, was: 2.99,
+      type: "shelf", dealType: "weekly",
+      title: "Café Compliments Coffee Creamer, 32 oz — $2.49",
+      titleEs: "Crema Café Compliments, 32 oz — $2.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Café Compliments coffee creamer, selected varieties, 32 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Crema para café Café Compliments, variedades selectas, 32 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "milostea", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Milo's Tea, 128 oz — $4.99",
+      titleEs: "Té Milo's, 128 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Milo's tea, selected varieties, 128 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Té Milo's, variedades selectas, 128 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "elmexyogurt", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "El Mexicano Yogurts Drinkable, 28 oz — $4.99",
+      titleEs: "Yogur El Mexicano, 28 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. El Mexicano yogurts drinkable, selected varieties, 28 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Yogur bebible El Mexicano, variedades selectas, 28 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "borden32", storeId: "vallarta", price: 9.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Borden Shredded Cheese, 32 oz — $9.49",
+      titleEs: "Queso rallado Borden, 32 oz — $9.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Borden shredded cheese, selected flavors, 32 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso rallado Borden, sabores selectos, 32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "yocrunch", storeId: "vallarta", price: 9.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Yo Crunch Fridge Pack, 8 pack, 6 oz — $9.49",
+      titleEs: "Yo Crunch, 8 pzas — $9.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Yo Crunch fridge pack, selected varieties, 8 pack, 6 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Yo Crunch, variedades selectas, 8 pzas, 6 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "yoplaitsmooth", storeId: "vallarta", price: 9.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Yoplait Smoothies, 12 pack, 7 oz — $9.49",
+      titleEs: "Smoothies Yoplait, 12 pzas — $9.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Yoplait smoothies, selected varieties, 12 pack, 7 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Smoothies Yoplait, variedades selectas, 12 pzas, 7 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tropicana89", storeId: "vallarta", price: 9.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tropicana 100% Premium Orange Juice, 89 oz — $9.49",
+      titleEs: "Jugo Tropicana, 89 oz — $9.49",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Tropicana 100% premium orange juice, 89 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jugo de naranja Tropicana, 89 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "josephfarms4lbv", storeId: "vallarta", price: 16.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Joseph Farms Cheese, 4 lb — $16.99",
+      titleEs: "Queso Joseph Farms, 4 lb — $16.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Joseph Farms cheese, block or shredded, Monterey Jack or Mozzarella, 4 lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso Joseph Farms en bloque o rallado, 4 lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "elmexyogurt12", storeId: "vallarta", price: 16.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "El Mexicano Yogurt, 12 pack, 7 oz — $16.99",
+      titleEs: "Yogur El Mexicano, 12 pzas — $16.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. El Mexicano yogurt, 12 pack, 7 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Yogur El Mexicano, 12 pzas, 7 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lactaidvall", storeId: "vallarta", price: 5.99, was: 6.99,
+      type: "shelf", dealType: "weekly",
+      title: "Lactaid Milk, 96 oz — $5.99",
+      titleEs: "Leche Lactaid, 96 oz — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Lactaid milk, selected varieties, 96 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Leche Lactaid, variedades selectas, 96 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "almondbreeze", storeId: "vallarta", price: 5.99, was: 6.99,
+      type: "shelf", dealType: "weekly",
+      title: "Almond Breeze Almond Milk, 96 oz — $5.99",
+      titleEs: "Leche de almendra Almond Breeze, 96 oz — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Almond Breeze almond milk, selected varieties, 96 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Leche de almendra Almond Breeze, variedades selectas, 96 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "oikos32", storeId: "vallarta", price: 5.99, was: 6.99,
+      type: "shelf", dealType: "weekly",
+      title: "Oikos Triple Zero Yogurt, 32 oz — $5.99",
+      titleEs: "Yogur Oikos, 32 oz — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Oikos triple zero yogurt, selected varieties, 32 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Yogur Oikos triple cero, variedades selectas, 32 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tinas4oz", storeId: "vallarta", price: 0.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tina's Burritos, 4 oz — $0.50 each (2/$1)",
+      titleEs: "Burritos Tina's, 4 oz — $0.50 c/u (2/$1)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Tina's burritos, 4 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Burritos Tina's, 4 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $1", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "flavrpac", storeId: "vallarta", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Flav-R-Pac Corn Cobettes, 6 ct — $2.50 each (2/$5)",
+      titleEs: "Elotitos Flav-R-Pac, 6 pzas — $2.50 c/u (2/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Flav-R-Pac corn cobettes, 6 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Elotitos Flav-R-Pac, 6 pzas. Termina el 8 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "chuckecheese", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chuck E Cheese Pizza, 22.2–29.3 oz — $4.99",
+      titleEs: "Pizza Chuck E Cheese, 22.2–29.3 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Chuck E Cheese pizza, 22.2–29.3 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Pizza Chuck E Cheese, 22.2–29.3 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "melona", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Melona Frozen Dessert, 48 oz — $4.99",
+      titleEs: "Helado Melona, 48 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Melona frozen dessert, 48 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Postre congelado Melona, 48 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "eeveg12", storeId: "vallarta", price: 1.25, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Vegetables, 12 oz — $1.25 each (4/$5)",
+      titleEs: "Vegetales Essential Everyday, 12 oz — $1.25 c/u (4/$5)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Essential Everyday vegetables, 12 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Vegetales Essential Everyday, 12 oz. Termina el 8 de dic.",
+      qty: "Buy 4 for $5", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "eggo", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Eggo Waffles, 24 ct — $5.99",
+      titleEs: "Waffles Eggo, 24 pzas — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Eggo waffles, 24 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Waffles Eggo, 24 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "jimmydean", storeId: "vallarta", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Jimmy Dean Breakfast Sandwiches, 4 ct — $6.99",
+      titleEs: "Sándwiches Jimmy Dean, 4 pzas — $6.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Jimmy Dean breakfast sandwiches, 4 count. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Sándwiches Jimmy Dean, 4 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "dinobuddiesvall", storeId: "vallarta", price: 11.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Yummy Dino Buddies, 56 oz — $11.99",
+      titleEs: "Dino Buddies, 56 oz — $11.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Yummy Dino Buddies, 56 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Dino Buddies, 56 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "laladrink8", storeId: "vallarta", price: 6.99, was: 8.49,
+      type: "shelf", dealType: "weekly",
+      title: "Lala Drinkables, 8 pack, 7 oz — $6.99",
+      titleEs: "Lala Drinkables, 8 pzas — $6.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Lala Drinkables, selected varieties, 8 pack, 7 oz. Buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Lala Drinkables, variedades selectas, 8 pzas, 7 oz. Compra 2. Termina el 8 de dic.",
+      qty: "Buy 2", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lalapostres", storeId: "vallarta", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lala Drinkable Yogurts or Postres Autenticos, 4 pack, 6.7 oz — $3.99",
+      titleEs: "Yogur Lala, 4 pzas — $3.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Lala drinkable yogurts or Lala postres autenticos, selected varieties, 4 pack, 6.7 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Yogur bebible Lala o postres auténticos, variedades selectas, 4 pzas, 6.7 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "laladrink32", storeId: "vallarta", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lala Drinkable Yogurts, 32 oz — $3.99",
+      titleEs: "Yogur Lala, 32 oz — $3.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Lala drinkable yogurts, selected varieties, 32 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Yogur bebible Lala, variedades selectas, 32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lalablended", storeId: "vallarta", price: 2.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lala Blended Yogurts, 32 oz — $2.69",
+      titleEs: "Yogur licuado Lala, 32 oz — $2.69",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Lala blended yogurts, selected varieties, 32 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Yogur licuado Lala, variedades selectas, 32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lalayog7", storeId: "vallarta", price: 1, was: 1.59,
+      type: "shelf", dealType: "weekly",
+      title: "Lala Yogurts & Licuados, 7 oz — $1.00 each (4/$4)",
+      titleEs: "Yogur Lala, 7 oz — $1.00 c/u (4/$4)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Lala yogurts & licuados, selected varieties, 7 oz. Buy 4. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Yogur y licuados Lala, variedades selectas, 7 oz. Compra 4. Termina el 8 de dic.",
+      qty: "Buy 4 for $4", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lalacrema15", storeId: "vallarta", price: 3.59, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lala Crema Mexicana, 15 oz — $3.59",
+      titleEs: "Crema Lala, 15 oz — $3.59",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Lala crema mexicana, 15 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Crema mexicana Lala, 15 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lalacrema24", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lala Crema Mexicana, 24 oz — $4.99",
+      titleEs: "Crema Lala, 24 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Lala crema mexicana, 24 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Crema mexicana Lala, 24 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "lalauht", storeId: "vallarta", price: 3.39, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lala UHT Milk, 2% Lactose Free or Whole, 33.8 oz — $3.39",
+      titleEs: "Leche Lala UHT, 33.8 oz — $3.39",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Lala UHT milk, 2% lactose free or whole, 33.8 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Leche Lala UHT, 2% sin lactosa o entera, 33.8 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "persiancukesvall", storeId: "vallarta", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Persian Cucumbers — $0.99/lb",
+      titleEs: "Pepinos persas — $0.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Persian cucumbers, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Pepinos persas, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "jicama", storeId: "vallarta", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Whole Jicama — $0.99/lb",
+      titleEs: "Jícama — $0.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh whole jicama, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Jícama entera, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "squashcastilla", storeId: "vallarta", price: 0.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Whole or Cut Castilla Squash — $0.50/lb (2 lbs $1.00)",
+      titleEs: "Calabaza castilla — $0.50/lb (2 lb $1.00)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Whole or cut Castilla squash, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Calabaza castilla entera o en trozos, por libra. Termina el 8 de dic.",
+      qty: "Buy 2 for $1", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "mintbasil", storeId: "vallarta", price: 0.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mint or Basil — $0.79 each",
+      titleEs: "Menta o albahaca — $0.79 c/u",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Mint or basil, bunch. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Menta o albahaca, manojo. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "greencabbage", storeId: "vallarta", price: 0.89, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Green Cabbage — $0.89/lb",
+      titleEs: "Repollo verde — $0.89/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh green cabbage, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Repollo verde, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "yuca", storeId: "vallarta", price: 1.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Yuca Root — $1.29/lb",
+      titleEs: "Yuca — $1.29/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh yuca root, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Raíz de yuca, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "bolthouse", storeId: "vallarta", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bolthouse Soup N' Stewin' Carrot, 12 oz bag — $1.50 each (2/$3)",
+      titleEs: "Zanahorias Bolthouse, 12 oz — $1.50 c/u (2/$3)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Bolthouse Soup N' Stewin' carrot, 12 oz bag. (Soup carrots — not the baby carrots on the price list.) Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Zanahorias Bolthouse, bolsa de 12 oz. (Zanahorias para sopa, no las baby de la lista.) Termina el 8 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fujiapples", storeId: "vallarta", price: 1.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fuji or Red Delicious Apples — $1.49/lb",
+      titleEs: "Manzanas Fuji o Red Delicious — $1.49/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fuji or Red Delicious apples, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Manzanas Fuji o Red Delicious, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "englishpeas", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "English Pea (BULK) — $2.99/lb",
+      titleEs: "Chícharos — $2.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. English pea, bulk, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Chícharos a granel, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "dutchpotatoes", storeId: "vallarta", price: 3, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dutch Yellow & Dutch Red Baby Potatoes, 24 oz bag — $3.00 each (2/$6)",
+      titleEs: "Papas baby, 24 oz — $3.00 c/u (2/$6)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Dutch yellow & Dutch red baby potatoes, 24 oz bag. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Papas baby amarillas y rojas, bolsa de 24 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "littleleaf", storeId: "vallarta", price: 3, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Little Leaf Greens, 4 oz clamshell — $3.00 each (2/$6)",
+      titleEs: "Little Leaf Greens, 4 oz — $3.00 c/u (2/$6)",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Little Leaf greens, assorted varieties, 4 oz clamshell. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Little Leaf Greens, variedades, 4 oz. Termina el 8 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "avocadominis", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Avocado Minis, 6 count bag — $4.99",
+      titleEs: "Aguacates mini, 6 pzas — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Avocado minis, 6 count bag. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Aguacates mini, bolsa de 6 pzas. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "drychile", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dry California Chile (BULK) — $4.99/lb",
+      titleEs: "Chile california seco — $4.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Dry California chile, bulk, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Chile california seco a granel, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "flanken", storeId: "vallarta", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Beef Flanken Ribs — $7.99/lb",
+      titleEs: "Costillas flanken — $7.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Beef flanken ribs, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Costillas flanken de res, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "eyeround", storeId: "vallarta", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Choice Beef Eye Round Steak or Roast — $6.99/lb",
+      titleEs: "Bistec de res eye round — $6.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Choice beef eye round steak or roast, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Bistec o asado de res eye round, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "tbone", storeId: "vallarta", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Thick Cut T-Bone or Porterhouse Steak — $6.99/lb",
+      titleEs: "T-Bone o porterhouse — $6.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Thick cut T-bone or porterhouse steak, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Bistec T-Bone o porterhouse, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "porkribs", storeId: "vallarta", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Pork Spare Ribs — $3.99/lb",
+      titleEs: "Costillas de puerco — $3.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh pork spare ribs, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Costillas de puerco, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "shortribs", storeId: "vallarta", price: 10.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "USDA Choice Beef Short Ribs — $10.99/lb",
+      titleEs: "Costillas cortas de res — $10.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. USDA Choice beef short ribs, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Costillas cortas de res, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "u15shrimp", storeId: "vallarta", price: 8.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "U-15 Extra Large Shrimp — $8.99/lb",
+      titleEs: "Camarón extra grande U-15 — $8.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. U-15 extra large shrimp, previously frozen, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Camarón extra grande U-15, previamente congelado, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "catfishnug", storeId: "vallarta", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Catfish Nuggets — $3.49/lb",
+      titleEs: "Nuggets de bagre — $3.49/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Catfish nuggets, previously frozen, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Nuggets de bagre, previamente congelados, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "headonshrimp", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Head on Shrimp, 36/40 ct — $5.99/lb (2 lb bag $11.98)",
+      titleEs: "Camarón con cabeza, 36/40 — $5.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Head on shrimp, 36/40 count, per lb. Also available in 2 lb bag, $11.98. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Camarón con cabeza, 36/40, por libra. También bolsa de 2 lb, $11.98. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cookedshrimp", storeId: "vallarta", price: 8.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Large Cooked Shrimp, 21/25 ct — $8.99/lb",
+      titleEs: "Camarón cocido grande, 21/25 — $8.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Large cooked shrimp, 21/25 count, previously frozen, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Camarón cocido grande, 21/25, previamente congelado, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "octopus", storeId: "vallarta", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Wild Mayan Octopus — $6.99/lb",
+      titleEs: "Pulpo maya — $6.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Wild Mayan octopus, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Pulpo maya silvestre, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "pdshrimp", storeId: "vallarta", price: 8.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Peeled and Deveined Shrimp, 26/30 ct — $8.99/lb (2 lb bag $17.98)",
+      titleEs: "Camarón pelado, 26/30 — $8.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Peeled and deveined shrimp, 26/30 count, per lb. Also available in 2 lb bag, $17.98. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Camarón pelado y desvenado, 26/30, por libra. También bolsa de 2 lb, $17.98. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "elmontereyvall", storeId: "vallarta", price: 5.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "El Monterey Burritos, 30–32 oz — $5.69",
+      titleEs: "Burritos El Monterey, 30–32 oz — $5.69",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. El Monterey burritos, selected varieties, 30–32 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Burritos El Monterey, variedades selectas, 30–32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "fosterwings", storeId: "vallarta", price: 8.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Foster Farms Take Out Crispy Chicken Wings, 16 oz — $8.99",
+      titleEs: "Alitas Foster Farms, 16 oz — $8.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Foster Farms take out crispy chicken wings, Buffalo or sweet chipotle, 16 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Alitas Foster Farms, Buffalo o chipotle dulce, 16 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "barmsausage", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bar-M Sausage Links, 32 oz — $4.99",
+      titleEs: "Salchichas Bar-M, 32 oz — $4.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Bar-M sausage links, hot, mild, Louisiana, chipotle, Sriracha or applewood with bacon, 32 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Salchichas Bar-M, 32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "sunnyvalley", storeId: "vallarta", price: 16.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sunny Valley Hickory Smoked Bacon, 40 oz — $16.99",
+      titleEs: "Tocino Sunny Valley, 40 oz — $16.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Sunny Valley hickory smoked bacon, 40 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Tocino ahumado Sunny Valley, 40 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "casero", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Casero Cheese — $4.99/lb",
+      titleEs: "Queso casero — $4.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Casero cheese, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso casero, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cremoso", storeId: "vallarta", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cremoso Cheese — $4.99/lb",
+      titleEs: "Queso cremoso — $4.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Cremoso cheese, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso cremoso, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "cotija", storeId: "vallarta", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Mexican Cotija Cheese — $7.99/lb",
+      titleEs: "Queso cotija — $7.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh Mexican cotija cheese, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso cotija mexicano, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "panela", storeId: "vallarta", price: 6.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Panela Cheese — $6.49/lb",
+      titleEs: "Queso panela — $6.49/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Fresh panela cheese, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso panela, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "mexicancream", storeId: "vallarta", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mexican Cream, 16 oz — $3.99",
+      titleEs: "Crema mexicana, 16 oz — $3.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Mexican cream, 16 oz. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Crema mexicana, 16 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "oaxacrema", storeId: "vallarta", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Oaxaqueña Mexican Crema — $2.99/lb",
+      titleEs: "Crema oaxaqueña — $2.99/lb",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Oaxaqueña Mexican crema, per lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Crema oaxaqueña, por libra. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "quesofresco16", storeId: "vallarta", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Queso Fresco / Cremoso, 16 oz tray — $5.99",
+      titleEs: "Queso fresco, 16 oz — $5.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Queso fresco / cremoso, 16 oz tray. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso fresco / cremoso, 16 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "oaxacacotija", storeId: "vallarta", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Oaxaca or Cotija Cheese, 15 oz tray — $7.99",
+      titleEs: "Queso Oaxaca o cotija, 15 oz — $7.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Oaxaca or cotija cheese, 15 oz tray. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso Oaxaca o cotija, 15 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
+    {
+      itemId: "quesadilla32", storeId: "vallarta", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Quesadilla Shredded Cheese, 32 oz bag — $9.99",
+      titleEs: "Queso rallado para quesadilla, 32 oz — $9.99",
+      terms: "Vallarta Supermarkets weekly ad, Dec 2–8. Quesadilla shredded cheese, 32 oz bag. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Vallarta Supermarkets, 2–8 de dic. Queso rallado para quesadilla, bolsa de 32 oz. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-02"
+    },
   ]
 };
 
