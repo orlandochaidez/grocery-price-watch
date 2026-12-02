@@ -39,7 +39,7 @@ body {
   padding: 10px 14px 12px;
   text-align: center;
 }
-.masthead-inner { max-width: 860px; margin: 0 auto; }
+.masthead-inner { max-width: 1280px; margin: 0 auto; }
 .masthead-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
 .masthead-left { display: flex; gap: 8px; align-items: center; }
 .masthead-top .view-btn { background: transparent; border-color: rgba(255,255,255,.65); color: #fff; flex-shrink: 0; }
@@ -59,7 +59,7 @@ body {
    Wraps to at most two lines on a tiny screen; the countdown keeps
    ticking every second (tickCountdowns writes #clock-countdown). */
 .clock-strip { background: var(--strip-bg); padding: 8px 14px; text-align: center; }
-.clock-line { margin: 0 auto; max-width: 860px; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 2px 8px; font-size: 0.85rem; }
+.clock-line { margin: 0 auto; max-width: 1280px; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 2px 8px; font-size: 0.85rem; }
 .clock-label { font-weight: 800; letter-spacing: 0.06em; color: var(--masthead-dark); }
 .clock-time { font-weight: 800; color: var(--masthead-dark); font-variant-numeric: tabular-nums; }
 
@@ -70,13 +70,13 @@ body {
   position: sticky; top: 0; z-index: 40;
   background: var(--bg); border-bottom: 1px solid var(--border);
 }
-.search-bar-inner { max-width: 860px; margin: 0 auto; padding: 10px 12px 8px; }
+.search-bar-inner { max-width: 1280px; margin: 0 auto; padding: 10px 12px 8px; }
 .search-bar .search-row { margin: 0 0 4px; }
 /* Typing in the top bar jumps to the results — leave room for the sticky
    bar so the section heading isn't hidden under it. */
 #prices-section { scroll-margin-top: 76px; }
 
-main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
+main { max-width: 1280px; margin: 0 auto; padding: 8px 12px 40px; }
 
 .ad-page {
   background: var(--paper);
@@ -171,6 +171,8 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 }
 .item-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
 @media (min-width: 700px) { .item-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1000px) { .item-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (min-width: 1280px) { .item-grid { grid-template-columns: repeat(5, 1fr); } }
 .ad-cat {
   margin: 18px 0 10px; font-size: 0.85rem; letter-spacing: 0.08em;
   text-transform: uppercase; color: var(--muted);
@@ -248,7 +250,7 @@ td.best .unit-price { color: var(--green); }
 
 /* Upload */
 
-footer { max-width: 860px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 0.85rem; text-align: center; }
+footer { max-width: 1280px; margin: 0 auto; padding: 0 16px 40px; color: var(--muted); font-size: 0.85rem; text-align: center; }
 footer p { margin: 6px 0; }
 .fineprint { font-size: 0.78rem; }
 

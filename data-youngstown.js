@@ -14,8 +14,8 @@ const GPW_YOUNGSTOWN = {
     city: "Youngstown, OH",
     kicker: "YOUNGSTOWN, OHIO",
     updated: "2026-11-29",
-    updatedLabel: "All 8 stores checked — 63 of 64 items verified Nov 30, 2026; ALDI now priced (shelf prices); whole Sparkle Nov 27–Dec 2 ad added Dec 1 (68 deals incl. non-food, ends Dec 2); Marc's Austintown ad Dec 2–8 added Dec 1 (food deals only); 87 more items added Dec 2 (151 total — new items unpriced until Hank's monthly sweep lands)",
-    updatedLabelEs: "Las 8 tiendas revisadas — 63 de 64 artículos verificados el 30 de nov. de 2026; ALDI ya tiene precio (precios en tienda); todo el anuncio de Sparkle del 27 de nov.–2 de dic. añadido el 1 de dic. (68 ofertas incl. no comestibles, termina el 2 de dic.); anuncio de Marc's Austintown del 2–8 de dic. añadido el 1 de dic. (solo comida); 87 artículos más añadidos el 2 de dic. (151 en total — los artículos nuevos no tienen precio hasta el próximo chequeo mensual)",
+    updatedLabel: "All 8 stores checked — 63 of 64 items verified Nov 30, 2026; ALDI now priced (shelf prices); whole Sparkle Nov 27–Dec 2 ad added Dec 1 (68 deals incl. non-food, ends Dec 2); Marc's Austintown ad Dec 2–8 added Dec 1 (food deals only); 87 more items added Dec 2 (151 total — new items unpriced until Hank's monthly sweep lands); whole Sparkle Dec 3–9 ad added Dec 2 (73 deals incl. non-food, ends Dec 9)",
+    updatedLabelEs: "Las 8 tiendas revisadas — 63 de 64 artículos verificados el 30 de nov. de 2026; ALDI ya tiene precio (precios en tienda); todo el anuncio de Sparkle del 27 de nov.–2 de dic. añadido el 1 de dic. (68 ofertas incl. no comestibles, termina el 2 de dic.); anuncio de Marc's Austintown del 2–8 de dic. añadido el 1 de dic. (solo comida); 87 artículos más añadidos el 2 de dic. (151 en total — los artículos nuevos no tienen precio hasta el próximo chequeo mensual); todo el anuncio de Sparkle del 3–9 de dic. añadido el 2 de dic. (73 ofertas incl. no comestibles, termina el 9 de dic.)",
     // Giant Eagle ads run Thu–Wed, so the rollover is Wed 11:59pm ET.
     adRollover: "2026-12-02T23:59:00-05:00",
     adRolloverLabel: "⏰ DEAL CLOCK — GIANT EAGLE AD ENDS",
@@ -52,7 +52,7 @@ const GPW_YOUNGSTOWN = {
     { id: "uncrust8",  name: "Uncrustables, protein strawberry, 8-pack", aka: "pb&j sandwich", img: "https://i5.walmartimages.com/seo/Smucker-s-Uncrustables-Bright-Eyed-Berry-Morning-Protein-Snacks-Peanut-Butter-Strawberry-Jam-Sandwiches-Wheat-Bread-8-Count-2-8-oz-Frozen_77fe4b2b-fef7-4ac0-8f4f-054561f2f47e.ef05343b52281b3bf69b2b4bf9b51a7f.jpeg", cat: "Staples", size: "8-pack", unit: 1, unitLabel: "pack", staple: true },
     { id: "oil",       name: "Cooking oil, vegetable, 48 oz", img: "https://i5.walmartimages.com/seo/Great-Value-Vegetable-Oil-48-fl-oz_442d7376-6c1e-437a-b7ff-9a6b7b25210f.08fc3c061a0b9ee2c379f122c98484c5.jpeg", cat: "Staples", size: "48 oz", unit: 48,  unitLabel: "oz",   staple: true },
     { id: "bustelo",   name: "Cafe Bustelo brick", aka: "coffee", img: "https://i5.walmartimages.com/seo/Cafe-Bustelo-Espresso-Style-Dark-Roast-Ground-Coffee-Vacuum-Packed-10-oz-Brick_4c3fb1f7-6418-4a7f-a5d1-fe1f4f4731b0.eba0f86bcfee48952cc30ca52f971e30.jpeg",     cat: "Staples", size: "10 oz",        unit: 10,   unitLabel: "oz",   staple: true },
-    { id: "cheddar",   name: "Shredded cheddar, 8 oz", img: "https://live.staticflickr.com/3553/3383312438_821872d273.jpg", cat: "Staples", size: "8 oz",         unit: 8,    unitLabel: "oz",   staple: true },
+    { id: "cheddar",   name: "Shredded cheddar, 8 oz", img: "https://i5.walmartimages.com/seo/Great-Value-Finely-Shredded-Sharp-Cheddar-Cheese-8-oz_3f490f17-2f67-4e06-9080-4d1c1aa9312e.783aa9b49dcdb9e518be4f97f7a4f158.jpeg", cat: "Staples", size: "8 oz",         unit: 8,    unitLabel: "oz",   staple: true },
     { id: "tortflour", name: "Tortillas, flour", img: "https://upload.wikimedia.org/wikipedia/commons/7/74/Corn_tortilla%2C_medium_flour_tortilla%2C_and_large_flour_tortilla%2C_stacked.jpg",       cat: "Staples", size: "per tortilla", unit: 1,   unitLabel: "tortilla", staple: true },
     { id: "tortcorn",  name: "Tortillas, corn", img: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Stacks_of_corn_tortillas_and_flour_tortillas%2C_with_the_top_one_rolled%2C_side_view_%282%29.jpg",        cat: "Staples", size: "per tortilla", unit: 1,   unitLabel: "tortilla", staple: true },
     { id: "doritos",   name: "Doritos, party size", aka: "chips", img: "https://i5.walmartimages.com/seo/Doritos-Nacho-Cheese-Tortilla-Snack-Chips-Party-Size-14-5-Ounce-Bag_e5f41929-fd15-43ec-bf70-fe0b4a554257.910461210dd12b19bad6d943cb5a8fac.jpeg",    cat: "Staples", size: "14.5 oz",      unit: 14.5, unitLabel: "oz",   staple: true },
@@ -86,14 +86,14 @@ const GPW_YOUNGSTOWN = {
     { id: "thighs",    name: "Chicken thighs / drumsticks", img: "https://i5.walmartimages.com/seo/Freshness-Guaranteed-Boneless-Skinless-Chicken-Thighs-2-75-4-0-lb-Tray_8d322aa9-8df3-4777-8ee4-7eab035867dc.8f0b38d12ee415368873227f44d30c6a.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "porkchops", name: "Pork chops", img: "https://i5.walmartimages.com/seo/Pork-Loin-Chops-Boneless-Family-Pack-6-count-1-56-2-93-lb-Tray_96a572f3-a9ec-49c6-be70-cd513643827e.f06cc40e67df34a31a804592da1286e8.png",             cat: "Meat", size: "per lb",   unit: 1, unitLabel: "lb" },
     { id: "steak",     name: "NY strip steak", aka: "ny strip", img: "https://i5.walmartimages.com/seo/New-York-Strip-Steak-Choice-Angus-Beef-2-per-Tray-1-25-1-90-lb_a0dcc810-0864-4b47-8cd7-bef86060f050.e40c9f7a839db6011932d240df617101.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "bacon",     name: "Bacon", img: "https://live.staticflickr.com/6142/5930403567_99a845a0b9_b.jpg",                  cat: "Meat", size: "16 oz pack", unit: 1, unitLabel: "pack" },
+    { id: "bacon",     name: "Bacon", img: "https://i5.walmartimages.com/seo/Great-Value-Hickory-Smoked-Bacon-16-oz_bec0a7e1-33b8-474c-b763-3be98ae6b465.c1006c76ccc807894ab50a45c2618299.jpeg",                  cat: "Meat", size: "16 oz pack", unit: 1, unitLabel: "pack" },
     { id: "turkey",    name: "Ground turkey", img: "https://i5.walmartimages.com/seo/JENNIE-O-Fresh-Lean-Ground-Turkey-Fresh-Meat-93-Lean-7-Fat-All-Natural-16-oz-Plastic-Tray_98193c97-d3b7-4d3e-bdf2-fa63160602ef.e0d7910cd86c1478489360e8f3403f61.jpeg",          cat: "Meat", size: "per lb",   unit: 1, unitLabel: "lb" },
     { id: "ribeye",    name: "Ribeye steak", aka: "ribeye steak", img: "https://i5.walmartimages.com/seo/Thin-Ribeye-Steak-Choice-Angus-Beef-2-Per-Tray-0-43-1-68-lb_aa5726dc-6f85-434d-a716-9775dd56890a.d80fd414589640972ea180f6d459d4a4.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "sirloin",   name: "Sirloin steak", aka: "sirloin steak", img: "https://i5.walmartimages.com/seo/Sirloin-Tender-Steak-Choice-Angus-Beef-3-4-per-Tray-Fresh-0-6-1-62-lb_035ae12e-3e41-4fd5-9ee3-d13ab054e07f.005db02400a3f05a1afb676d859dff29.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "chuckroast", name: "Chuck roast", aka: "chuck roast", img: "https://i5.walmartimages.com/seo/Chuck-Roast-Choice-Angus-Beef-Tray-Fresh-2-00-2-65-lb_c228e3a1-347e-4229-beb8-daa7d22ce8f1.bb7e51cd2465e586d41dee20e35843b2.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "wings",     name: "Chicken wings", aka: "chicken wings", img: "https://i5.walmartimages.com/seo/Tyson-All-Natural-Fresh-Chicken-Wings-Family-Pack-4-25-5-3-lb-Tray_929bc873-36b5-4696-82a1-968dda21d95d.cb6be3347da6a918dd17c50898f8f198.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "wholechicken", name: "Whole chicken", aka: "whole chicken", img: "https://i5.walmartimages.com/seo/Tyson-All-Natural-Fresh-Premium-Young-Whole-Chicken-5-0-6-5-lb_748d8fa7-a559-4880-b168-8a752e5ac769.a59168826a86878fbd3d5e8f91dbd8e3.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
-    { id: "rotisserie", name: "Rotisserie chicken", aka: "rotisserie chicken", img: "https://live.staticflickr.com/167/485914710_7359b6efe4.jpg", cat: "Meat", size: "1 chicken", unit: 1, unitLabel: "each" },
+    { id: "rotisserie", name: "Rotisserie chicken", aka: "rotisserie chicken", img: "https://i5.walmartimages.com/seo/Hot-Freshness-Guaranteed-Traditional-Rotisserie-Whole-Chicken-2-25-lb_24492fe8-6825-4228-8f16-6615006c86c4.5c70a30e685ec453a13d5eba877529a8.jpeg", cat: "Meat", size: "1 chicken", unit: 1, unitLabel: "each" },
     { id: "porkloin", name: "Pork loin roast", img: "https://i5.walmartimages.com/seo/Tyson-All-Natural-Fresh-Pork-Half-Loin-Roast-Boneless-3-8-6-0-lb_2c373e74-f418-4660-91a1-73b0da58e806.8e11823de57795f8bc2cc69ab5bc1a0f.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "stewmeat", name: "Beef stew meat", img: "https://i5.walmartimages.com/seo/Beef-Stew-Meat-Tray-Family-Pack-Fresh-2-15-3-0-lb_ced6b790-0933-46cb-9cfa-71600b5e4e24.dc8e73ae719b9f406538a256970148ff.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "deliham", name: "Sliced deli ham", img: "https://i5.walmartimages.com/seo/Prima-Della-Black-Forest-Ham-Pre-Sliced_ceb15dde-d74a-41c1-9c53-acc40594bc9f.c1b4654d80cc7ce36c7a8505ea00ecc6.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
@@ -101,7 +101,7 @@ const GPW_YOUNGSTOWN = {
     { id: "chickentenders", name: "Chicken tenders", img: "https://i5.walmartimages.com/seo/Freshness-Guaranteed-Chicken-Breast-Tenderloins-2-25-3-2-lb-Tray_71631179-1a59-455d-8c15-becbc2dc9ee7.4e8693b1f8abc387ebe752031f49bf72.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
     // ---- Dairy ----
     { id: "milkgal",   name: "Milk, whole, gallon", img: "https://i5.walmartimages.com/seo/Great-Value-Whole-Vitamin-D-Milk-Gallon-Plastic-Jug-128-Fl-Oz_6a7b09b4-f51d-4bea-a01c-85767f1b481a.86876244397d83ce6cdedb030abe6e4a.jpeg",    cat: "Dairy", size: "1 gal",    unit: 1, unitLabel: "gal" },
-    { id: "butter",    name: "Butter", img: "https://live.staticflickr.com/7459/16400501775_1bc92608c2_b.jpg",                 cat: "Dairy", size: "1 lb (4 sticks)", unit: 1, unitLabel: "pack" },
+    { id: "butter",    name: "Butter", img: "https://i5.walmartimages.com/seo/Great-Value-Sweet-Cream-Salted-Butter-16-oz-Box-4-Sticks-Refrigerated_13aeac46-d123-4f57-9fc2-661690cb2c56.2f42f6922d0a285a1cb901c7f40bb0a2.jpeg",                 cat: "Dairy", size: "1 lb (4 sticks)", unit: 1, unitLabel: "pack" },
     { id: "slicedcheese", name: "Sliced cheese", img: "https://i5.walmartimages.com/seo/Sargento-Natural-American-Sliced-Natural-Cheese-12-Slices_8ef96e19-4101-4b6b-9d57-252a506af496.e3bb37c2b3ab4990bff629ded4ef4bf6.jpeg",       cat: "Dairy", size: "8 oz pack", unit: 8, unitLabel: "oz" },
     { id: "creamcheese", name: "Cream cheese", img: "https://i5.walmartimages.com/seo/Philadelphia-Cream-Cheese-1-Block-for-Recipes-and-Baking-Original-Style-No-Artificial-Preservatives-Flavors-or-Dye-8-oz_0f902ad1-879d-46e0-9129-28ee3bfc26d5.671df66c7d736ec03286b456d8855d3f.jpeg", cat: "Dairy", size: "8 oz", unit: 8, unitLabel: "oz" },
     { id: "sourcream", name: "Sour cream", img: "https://i5.walmartimages.com/seo/Great-Value-Original-Sour-Cream-16-oz-Tub_1dce8dd9-506d-4ce8-b4d7-f4019f23e635.8b223761c45dfbffa4c361ed7d5abf13.jpeg", cat: "Dairy", size: "16 oz", unit: 16, unitLabel: "oz" },
@@ -113,7 +113,7 @@ const GPW_YOUNGSTOWN = {
     { id: "mozzshred", name: "Shredded mozzarella", img: "https://i5.walmartimages.com/seo/Great-Value-Finely-Shredded-Low-Moisture-Part-Skim-Mozzarella-Cheese-8-oz-Bag_44660dd0-9402-4b99-89a7-effe4448d607.6804cfbc9e4e8abe7d4b5fd5ffc3c34b.jpeg", cat: "Dairy", size: "8 oz", unit: 8, unitLabel: "oz" },
     { id: "almondmilk", name: "Almond milk", img: "https://i5.walmartimages.com/seo/Almond-Breeze-Unsweetened-Original-Almond-Milk-64-oz_c5f77823-38f3-4e1a-8f19-fb03f9b3d0f0.12d0bb28558dca7f271223e10b970d27.jpeg", cat: "Dairy", size: "1/2 gal", unit: 0.5, unitLabel: "gal" },
     // ---- Bread ----
-    { id: "whitebread", name: "White bread loaf", img: "https://live.staticflickr.com/3102/3116061949_af2181804f_b.jpg",       cat: "Bread", size: "1 loaf",  unit: 1, unitLabel: "loaf" },
+    { id: "whitebread", name: "White bread loaf", img: "https://i5.walmartimages.com/seo/Great-Value-White-Sandwich-Bread-20-oz_b61644ef-cf31-438a-a445-30eb615b8e7b.ab3a9171e3107e8f706412c54fb1a4d4.jpeg",       cat: "Bread", size: "1 loaf",  unit: 1, unitLabel: "loaf" },
     { id: "buns",      name: "Hamburger buns", img: "https://upload.wikimedia.org/wikipedia/commons/1/10/Sesame_seed_hamburger_buns.jpg",         cat: "Bread", size: "8 ct pack", unit: 1, unitLabel: "pack" },
     { id: "wheatbread", name: "Wheat bread loaf", img: "https://i5.walmartimages.com/seo/Great-Value-100-Whole-Wheat-Round-Top-Bread-20-oz_087c7ba1-b2ab-491c-aac1-7a22a7769f27.29dc3af7a24b0acccc6ac7ca57ad9264.jpeg", cat: "Bread", size: "1 loaf", unit: 1, unitLabel: "loaf" },
     { id: "bagels", name: "Bagels, plain", img: "https://i5.walmartimages.com/seo/Great-Value-Pre-Sliced-Plain-Bagels-RTE-20-oz-6-Count_0d29550b-1cb2-4c4e-8b34-e8d4e3ae134f.23ca75533f81e03112ebdda97479fe2c.jpeg", cat: "Bread", size: "6 ct", unit: 6, unitLabel: "bagel" },
@@ -122,11 +122,11 @@ const GPW_YOUNGSTOWN = {
     // ---- Pantry ----
     { id: "rice",      name: "White rice", img: "https://i5.walmartimages.com/seo/Great-Value-Long-Grain-Enriched-Rice-5-lbs_09965949-2682-4387-910f-000a191374eb.ce4065f73a1fd4dd22467bb8b016aad8.jpeg",             cat: "Pantry", size: "5 lb bag", unit: 5, unitLabel: "lb" },
     { id: "spaghetti", name: "Spaghetti", img: "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvYTAxMC1tYXJrdXNzcGlza2Utbm92MTgtbXNwXzA3MTBfOTE0MS5qcGc.jpg",              cat: "Pantry", size: "1 lb box", unit: 1, unitLabel: "box" },
-    { id: "blackbeans", name: "Canned black beans", img: "https://live.staticflickr.com/2641/4067657770_d38a140369.jpg",    cat: "Pantry", size: "15 oz can", unit: 1, unitLabel: "can" },
+    { id: "blackbeans", name: "Canned black beans", img: "https://i5.walmartimages.com/seo/Great-Value-Black-Beans-15-oz-Can_eda74fce-1af9-45bc-8f56-05721b6abb52.111c67135274d7670ad44553d567d9d6.jpeg",    cat: "Pantry", size: "15 oz can", unit: 1, unitLabel: "can" },
     { id: "tuna",      name: "Canned tuna", img: "https://upload.wikimedia.org/wikipedia/commons/3/39/Pirkka_Sweet_Chili_canned_tuna.jpg",            cat: "Pantry", size: "5 oz can", unit: 1, unitLabel: "can" },
-    { id: "peanutbutter", name: "Peanut butter", img: "https://live.staticflickr.com/7363/12906446373_b6c8b785fd_b.jpg",       cat: "Pantry", size: "16 oz jar", unit: 1, unitLabel: "jar" },
+    { id: "peanutbutter", name: "Peanut butter", img: "https://i5.walmartimages.com/seo/Jif-Creamy-Peanut-Butter-16-Ounce-Jar_d789ab3e-f8b8-4391-869a-32e1a059667e.876f99dfc9f7c529d86bc6af3918ea85.jpeg",       cat: "Pantry", size: "16 oz jar", unit: 1, unitLabel: "jar" },
     { id: "cheerios",  name: "Cereal, Cheerios", img: "https://i5.walmartimages.com/seo/Honey-Nut-Cheerios-Heart-Healthy-Cereal-Limited-Edition-Happy-Heart-Shapes-10-8-oz_8ad02f6d-635b-433f-9240-e5574c6e57a5.23c6667c73725253e3cc8b4cffb65735.jpeg",       cat: "Pantry", size: "10.8 oz box", unit: 10.8, unitLabel: "oz" },
-    { id: "sugar",     name: "Sugar", img: "https://live.staticflickr.com/4123/4905066798_9cc1912239.jpg",                  cat: "Pantry", size: "4 lb bag", unit: 4, unitLabel: "lb" },
+    { id: "sugar",     name: "Sugar", img: "https://i5.walmartimages.com/seo/Great-Value-Pure-Granulated-Sugar-4-lb_0697b95e-eb68-4da1-afce-499793e190ac.267330310c7c523c5f187e59f93d3cd4.jpeg",                  cat: "Pantry", size: "4 lb bag", unit: 4, unitLabel: "lb" },
     { id: "flour",     name: "Flour", img: "https://upload.wikimedia.org/wikipedia/commons/6/64/All-Purpose_Flour_%284107895947%29.jpg",                  cat: "Pantry", size: "5 lb bag", unit: 5, unitLabel: "lb" },
     { id: "cannedcorn", name: "Canned corn", aka: "corn", img: "https://i5.walmartimages.com/seo/Del-Monte-Fresh-Cut-Golden-Sweet-Whole-Kernel-Corn-Canned-Vegetables-15-25-oz-Can_e6203919-e59a-45b1-ab71-75969d0b496e.d0d498ab98f4545f2e5c7e9376c66204.jpeg", cat: "Pantry", size: "15 oz", unit: 15, unitLabel: "oz" },
     { id: "greenbeans", name: "Canned green beans", aka: "green beans", img: "https://i5.walmartimages.com/seo/Great-Value-Cut-Green-Beans-Canned-Green-Beans-14-5-oz-Can_52599de6-2a05-4460-b331-f2c66fcb635a.a5e6cc6c0e96f1e1f1e24aa29f54d1b8.jpeg", cat: "Pantry", size: "14.5 oz", unit: 14.5, unitLabel: "oz" },
@@ -158,7 +158,7 @@ const GPW_YOUNGSTOWN = {
     { id: "teabags", name: "Black tea bags", img: "https://i5.walmartimages.com/seo/Great-Value-Black-Tea-Bags-8-oz-100-Count_19557e7c-3e62-4beb-9b30-57b0ef5eb7d0.57c05521acfb28e96f2832bcbbc6d2a5.jpeg", cat: "Pantry", size: "100 ct", unit: 100, unitLabel: "bag" },
     { id: "instantmash", name: "Instant mashed potatoes", img: "https://i5.walmartimages.com/seo/Idahoan-13-75-oz-Original-Mashed-Potatoes-13-75-oz_71a9fa25-8454-4703-8efb-41483d864e7d.810306a071cc6c3e6753bf243a8ed59d.jpeg", cat: "Pantry", size: "13.75 oz", unit: 13.75, unitLabel: "oz" },
     // ---- Frozen ----
-    { id: "frozenpizza", name: "Frozen pizza", img: "https://live.staticflickr.com/31/201482385_e79d332d5e.jpg",          cat: "Frozen", size: "1 pizza", unit: 1, unitLabel: "pizza" },
+    { id: "frozenpizza", name: "Frozen pizza", img: "https://i5.walmartimages.com/seo/Red-Baron-Pepperoni-Brick-Oven-Frozen-Pizza-17-89-oz_1e06ab9c-c69c-444f-9670-cc81d5088778.f9ded93d05afed79f4b49c9432956fea.jpeg",          cat: "Frozen", size: "1 pizza", unit: 1, unitLabel: "pizza" },
     { id: "frozenveg", name: "Frozen mixed vegetables", aka: "mixed vegetables", img: "https://i5.walmartimages.com/seo/Great-Value-Frozen-Mixed-Vegetables-12-oz-Steamable-Bag_be5bbcae-3ed8-443b-abc5-07cac8ec48e7_4.bc7a328bba4613224aec09e646e41d05.jpeg", cat: "Frozen", size: "12 oz", unit: 12, unitLabel: "oz" },
     { id: "frozenbroccoli", name: "Frozen broccoli florets", img: "https://i5.walmartimages.com/seo/Great-Value-Frozen-Broccoli-Florets-12-oz-Steamable-Bag_c6e47501-d339-4baa-ac33-94518223ff3b.e6736cdc6c8437702d6a2f6db2d243c0.jpeg", cat: "Frozen", size: "12 oz", unit: 12, unitLabel: "oz" },
     { id: "frozenfries", name: "Frozen french fries", img: "https://i5.walmartimages.com/seo/Great-Value-Crinkle-Cut-French-Fried-Potatoes-32-oz-Bag-Frozen_0c86403f-0228-408c-8b53-d8fc33657a4c_1.cf80a4df96e7650e3d76e06fbde19539.jpeg", cat: "Frozen", size: "32 oz", unit: 32, unitLabel: "oz" },
@@ -168,7 +168,7 @@ const GPW_YOUNGSTOWN = {
     { id: "icecream", name: "Vanilla ice cream", aka: "vanilla", img: "https://i5.walmartimages.com/seo/Great-Value-Homestyle-Vanilla-Flavored-Ice-Cream-48-fl-oz_dee31be5-3d2a-432e-9f4e-009d310788ba.1ad7e6f36c9250d755a604031d9f4e23.jpeg", cat: "Frozen", size: "48 oz", unit: 48, unitLabel: "oz" },
     { id: "frozenburritos", name: "Frozen burritos", img: "https://i5.walmartimages.com/seo/El-Monterey-Beef-Bean-Burritos-32-oz-8-Count-Frozen_b0b752f2-e4c0-493e-b753-273036de8137.b8fb63231e7dfa452968bfdfca848801.png", cat: "Frozen", size: "4-pack", unit: 1, unitLabel: "pack" },
     // ---- Drinks ----
-    { id: "water24",   name: "Water, 24-pack", img: "https://live.staticflickr.com/1/128127862_57af5ac93f.jpg",         cat: "Drinks", size: "24 × 16.9 oz", unit: 24, unitLabel: "bottle" },
+    { id: "water24",   name: "Water, 24-pack", img: "https://i5.walmartimages.com/seo/Great-Value-Purified-Drinking-Water-16-9-fl-oz-24-Count_ccb7a298-8772-4ef2-bf1f-e50b467979ea.77cc0effbfcdfd781b754be92d2d098c.jpeg",         cat: "Drinks", size: "24 × 16.9 oz", unit: 24, unitLabel: "bottle" },
     { id: "watergal",  name: "Water, gallon", img: "https://i5.walmartimages.com/seo/Great-Value-Purified-Drinking-Water-PET-1-Gallon-bottle_94c16124-37ca-482f-b65b-180a1dca27de.d6f52b2f4e4ff15b20365d59c51c528d.jpeg",          cat: "Drinks", size: "1 gal",   unit: 1, unitLabel: "gal" },
     { id: "oj",        name: "Orange juice, half gal", aka: "oj", img: "https://i5.walmartimages.com/seo/Great-Value-100-Orange-Juice-from-Concentrate-No-Pulp-64-fl-oz_9977be56-f6c3-441a-bea5-20411022906d.08989268db9d0b308c42355822b3017e.jpeg", cat: "Drinks", size: "64 oz",   unit: 64, unitLabel: "oz" },
     { id: "gatorade", name: "Gatorade", img: "https://i5.walmartimages.com/seo/Gatorade-Cool-Blue-flavor-Thirst-Quencher-28-fl-oz-Bottle_0f50bffd-3294-4032-aa45-e38cd59cb8f8.b41b542c328ba7f2089fefb836b3f988.jpeg", cat: "Drinks", size: "28 oz", unit: 28, unitLabel: "oz" },
@@ -182,7 +182,7 @@ const GPW_YOUNGSTOWN = {
     // ---- Extra deals from the Nov 27–Dec 1 Albertsons ad + Orlando's Nov 29 order ----
     { id: "porkshoulder", name: "Pork shoulder butt roast, bone-in", img: "https://i5.walmartimages.com/seo/Farmer-John-Pork-Shoulder-Butt-Roast-4-9-10lbs-Fresh-20-Grams-of-Protein-per-4-oz-Serving_04b94829-5cd4-48dd-b7d6-9fb168f7e2d9.4ac2c6d2d9729e5f15f246d2fa07f4ba.jpeg", cat: "Meat", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "salmon",    name: "Fresh Atlantic salmon portion", img: "https://i5.walmartimages.com/seo/Marketside-Skinless-Atlantic-Salmon-Fillet-0-95-1-2-lb_770f71e9-d3c1-4070-bf3d-58f9d3d89475.b08f6dc4611d11f630541d4261421cd2.jpeg", cat: "Seafood", size: "5 oz", unit: 1, unitLabel: "each" },
-    { id: "shrimp",    name: "Shrimp, raw", aka: "shrimp", img: "https://live.staticflickr.com/4034/4526126815_4e1e4dcba5_b.jpg", cat: "Seafood", size: "per lb", unit: 1, unitLabel: "lb" },
+    { id: "shrimp",    name: "Shrimp, raw", aka: "shrimp", img: "https://i5.walmartimages.com/seo/Frozen-Seafood-26-30-Peeled-and-Deveined-Tail-On-Raw-Shrimp-2-Pound-5-per-case_be30404b-4632-4673-9758-9029c5b42423.a7138701db1ae114dabfa3ff14d97240.jpeg", cat: "Seafood", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "tilapia",   name: "Tilapia fillets", aka: "tilapia", img: "https://i5.walmartimages.com/seo/Great-Value-Frozen-Tilapia-Skinless-Boneless-Fillets-2-lb-Bag_750c9994-5b6e-47d4-9d9a-9ae621552300.fd48420acaf6e3a884951321179d7016.jpeg", cat: "Seafood", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "cod", name: "Cod fillets", img: "https://i5.walmartimages.com/seo/Great-Value-Wild-Caught-Skinless-Cod-Fillets-2-lb-Bag-Frozen-Fish_0db38a79-f3bb-435a-93a9-9e940a36aaf5.9644f87d8d959026a54b5adc172a4f3b.jpeg", cat: "Seafood", size: "per lb", unit: 1, unitLabel: "lb" },
     { id: "catfish", name: "Catfish fillets", img: "https://i5.walmartimages.com/seo/Great-Value-Frozen-Catfish-Skinless-Fillets-2-lb-Bag_2ae7c883-b9d4-4ddc-8f4b-088cea4ad8eb.3195fd08c3caeba272dad504db520153.jpeg", cat: "Seafood", size: "per lb", unit: 1, unitLabel: "lb" },
@@ -214,19 +214,22 @@ const GPW_YOUNGSTOWN = {
     uncrust8: { walmart: { p: 9.94, t: "shelf", v: "2026-11-29", note: "Smuckers Uncrustables Bright-Eyed Berry Morning Protein Snacks, PB & Strawberry Jam on Wheat Bread, 8 Count, 2.8 oz Each (Frozen), 8-pack" }, target: { p: 9.99, t: "shelf", v: "2026-11-29", size: "22.4 oz / 8 ct", note: "Smucker's Uncrustables Peanut Butter & Strawberry Jam Sandwich - 12g Protein, 22.4 oz / 8 ct" } },
     oil: { gianteagle: { p: 5.99, t: "online", v: "2026-11-29", note: "Giant Eagle, 48 oz — 2 for $10" }, walmart: { p: 3.82, t: "shelf", v: "2026-11-29", size: "48 fl oz", note: "Great Value Vegetable Oil, Heart Healthy and Versatile, 48 fl oz Bottle, 48 fl oz" }, meijer: { p: 4.19, t: "shelf", v: "2026-11-29", note: "Meijer Vegetable Oil, 48 oz, 48 oz" }, aldi: { p: 3.75, t: "shelf", v: "2026-11-30", note: "Carlini Pure Vegetable Oil, 48 fl oz — Aldi (API.SH)" } },
     bustelo: { gianteagle: { p: 8.99, t: "online", v: "2026-11-29", note: "Café Bustelo, 10 oz brick" }, walmart: { p: 5.96, t: "shelf", v: "2026-11-29", size: "10 oz brick", note: "Cafe Bustelo, Espresso Style Dark Roast Ground Coffee, Vacuum Packed 10 oz Brick, 10 oz brick" }, meijer: { p: 6.49, t: "shelf", v: "2026-11-29", size: "10 oz (brick)", note: "Café Bustelo, Espresso Style Dark Roast Ground Coffee, Vacuum-Packed 10 oz. Brick, 10 oz (brick)" }, target: { p: 6.39, t: "shelf", v: "2026-11-29", note: "Cafe Bustelo Espresso Dark Roast Ground Coffee Vacuum-Packed Brick, 10 oz" } },
-    cheddar: { gianteagle: { p: 2.49, t: "online", v: "2026-11-29", note: "Giant Eagle sharp cheddar, 8 oz" }, walmart: { p: 1.97, t: "shelf", v: "2026-11-29", note: "Great Value Sharp Cheddar Finely Shredded Cheese, 8 oz Bag, 8 oz" }, meijer: { p: 2.19, t: "shelf", v: "2026-11-29", note: "Meijer Shredded Sharp Cheddar Cheese, 8 oz, 8 oz" }, aldi: { p: 1.57, t: "shelf", v: "2026-11-30", size: "bulk pack", note: "Happy Farms Shredded Mild Cheddar, 32 oz $6.29; 8 oz equiv $1.57 — Aldi (API.SH)" }, target: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Good & Gather Shredded Sharp Cheddar Cheese - 8oz, 8 oz" }, marcs: { p: 1.5, t: "shelf", v: "2026-12-01", note: "Hillandale Farms Shredded Cheese 8 oz, 2/$3 — weekly ad, Dec 2–8" } },
+    cheddar: { gianteagle: { p: 2.49, t: "online", v: "2026-11-29", note: "Giant Eagle sharp cheddar, 8 oz" }, walmart: { p: 1.97, t: "shelf", v: "2026-11-29", note: "Great Value Sharp Cheddar Finely Shredded Cheese, 8 oz Bag, 8 oz" }, meijer: { p: 2.19, t: "shelf", v: "2026-11-29", note: "Meijer Shredded Sharp Cheddar Cheese, 8 oz, 8 oz" }, aldi: { p: 1.57, t: "shelf", v: "2026-11-30", size: "bulk pack", note: "Happy Farms Shredded Mild Cheddar, 32 oz $6.29; 8 oz equiv $1.57 — Aldi (API.SH)" }, sparkle: { p: 1.79, t: "shelf", v: "2026-12-02", note: "Hillandale Farms Shredded Mild Cheddar, 8 oz — Sparkle weekly ad, Dec 3–9" }, target: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Good & Gather Shredded Sharp Cheddar Cheese - 8oz, 8 oz" }, marcs: { p: 1.5, t: "shelf", v: "2026-12-01", note: "Hillandale Farms Shredded Cheese 8 oz, 2/$3 — weekly ad, Dec 2–8" } },
     tortflour: { gianteagle: { p: 1.79, t: "online", v: "2026-11-29", note: "Giant Eagle soft flour, 12 ct" }, walmart: { p: 2.12, t: "shelf", v: "2026-11-29", size: "22.5 oz, 20 Count (≈10.6¢/tortilla)", note: "Great Value Small Fajita Flour Tortillas, 22.5 oz, 20 Count (≈10.6¢/tortilla)" }, meijer: { p: 2.19, t: "shelf", v: "2026-11-29", size: "20 ct", note: "Meijer Fajita Flour Tortillas Family Pack, 20 Count, 20 ct" }, aldi: { p: 1.85, t: "shelf", v: "2026-11-30", size: "20 ct", note: "Pueblo Lindo Small Fajita Flour Tortillas, 20 ct — Aldi (API.SH); 10 ct $1.95" }, sams: { p: 5.68, t: "member", v: "2026-11-29", size: "40 ct", note: "Mission Soft Flour Taco Tortillas, 40 ct., 40 ct" }, target: { p: 3.99, t: "shelf", v: "2026-11-29", size: "23 oz / 20 ct", note: "Mission Fajita Size Super Soft Flour Tortillas - 23oz/20ct, 23 oz / 20 ct" } },
     tortcorn: { gianteagle: { p: 2.59, t: "online", v: "2026-11-29", note: "La Banderita yellow corn, 30 ct" }, walmart: { p: 2.97, t: "shelf", v: "2026-11-29", size: "80 Count (≈3.7¢/tortilla)", note: "Great Value White Corn Tortillas, 80 Count (≈3.7¢/tortilla)" }, meijer: { p: 1.99, t: "shelf", v: "2026-11-29", size: "30 ct", note: "Meijer Yellow Corn Tortillas, 30 count, 30 ct" }, aldi: { p: 1.95, t: "shelf", v: "2026-11-30", size: "30 ct", note: "Pueblo Lindo White Corn Tortillas, 30 ct — Aldi (API.SH)" }, target: { p: 2.79, t: "shelf", v: "2026-11-29", size: "25 oz / 30 ct", note: "Mission Super Soft White Corn Tortillas - 25oz/30ct: Gluten-Free, 25 oz / 30 ct" } },
     doritos: { gianteagle: { p: 7.29, t: "online", v: "2026-11-29", note: "Nacho Cheese party size, 14.5 oz" }, walmart: { p: 4.94, t: "shelf", v: "2026-11-29", size: "14.5 oz Bag", note: "Doritos Nacho Cheese Tortilla Snack Chips, Party Size, 14.5 oz Bag — Rollback" }, meijer: { p: 6.39, t: "shelf", v: "2026-11-29", note: "Doritos Tortilla Chips Nacho Cheese Flavored, 14 1/2 Oz, 14.5 oz" }, aldi: { p: 3.97, t: "shelf", v: "2026-11-30", size: "9.25 oz", note: "Doritos Nacho Cheese, 9.25 oz — Aldi (API.SH)" }, target: { p: 6.69, t: "shelf", v: "2026-11-29", note: "Doritos Nacho Cheese Flavored Party Size Tortilla Chips, 14.5 oz" } },
     funyuns: { gianteagle: { p: 7.29, t: "online", v: "2026-11-29", note: "party size, 8.25 oz" }, walmart: { p: 5.94, t: "shelf", v: "2026-11-29", size: "8.25 oz Bag", note: "Funyuns Onion Flavored Rings Original Snacks, Party Size, 8.25 oz Bag" }, meijer: { p: 6.39, t: "shelf", v: "2026-11-29", note: "Funyuns Onion Flavored Rings Original, 8.25 Oz, 8.25 oz" }, target: { p: 6.69, t: "shelf", v: "2026-11-29", note: "Funyuns Onion Flavored Rings Regular Party Size Chips, 8.25 oz" } },
     bananas: { gianteagle: { p: 0.39, t: "online", v: "2026-11-29", note: "sale 39¢/lb" }, walmart: { p: 0.5, t: "shelf", v: "2026-11-29", note: "Fresh Banana, Each, Each (priced by weight)" }, meijer: { p: 0.56, t: "shelf", v: "2026-11-29", note: "Bananas, per lb (Approx. 0.5 lb)" }, aldi: { p: 0.49, t: "shelf", v: "2026-11-30", note: "Bananas, per lb — Aldi (API.SH)" }, sparkle: { p: 0.49, t: "shelf", v: "2026-11-29", note: "Fresh Bananas, per lb — weekly ad, ends Dec 2" }, sams: { p: 0.52, t: "member", v: "2026-11-29", note: "Bananas, 3 lbs. (fresh), 3 lb" }, marcs: { p: 0.49, t: "shelf", v: "2026-12-01", note: "Dole Fresh Bananas — weekly ad, Dec 2–8" } },
     tomatoes: { gianteagle: { p: 2.49, t: "online", v: "2026-11-29", note: "Heirloom, 11 oz avg — sale $2.49/lb (was $2.99/lb)" }, walmart: { p: 1.25, t: "shelf", v: "2026-11-29", note: "Fresh Roma Tomato, Each, Each (priced by weight)" }, meijer: { p: 2.28, t: "shelf", v: "2026-11-29", note: "Roma Tomato Extra Large, per lb (Approx. 0.25 lb)" }, aldi: { p: 1.93, t: "shelf", v: "2026-11-30", size: "24 oz", note: "Tomatoes On the Vine, 24 oz $2.89 ($1.93/lb) — Aldi (API.SH)" }, sams: { p: 1.84, t: "member", v: "2026-11-29", note: "Tomatoes on the Vine, 3 lbs. (fresh), 3 lb" }, target: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Fresh Organic Roma Tomatoes - 1lb, 1 lb" } },
-    onions: { sparkle: { p: 0.66, t: "shelf", v: "2026-12-01", note: "3 lb bag $1.99 — Sparkle weekly ad, ends Dec 2" }, gianteagle: { p: 1.2, t: "online", v: "2026-11-29", note: "5 lb bag $5.99" }, walmart: { p: 0.77, t: "shelf", v: "2026-11-29", note: "Fresh Yellow Onions, Bag, 3 lb Bag" }, meijer: { p: 1.13, t: "shelf", v: "2026-11-29", note: "Yellow Onions, 3 lb, 3 lb bag" }, aldi: { p: 2.39, t: "shelf", v: "2026-11-30", size: "3 lb", note: "Fresh Yellow Onions, 3 lb $2.39 — Aldi (API.SH)" }, sams: { p: 0.83, t: "member", v: "2026-11-29", note: "Yellow Onions, 10 lbs., 10 lb" }, target: { p: 2, t: "shelf", v: "2026-11-29", note: "Organic Yellow Onions - 2lb, 2 lb" } },
-    potatoes: { gianteagle: { p: 0.7, t: "online", v: "2026-11-29", note: "10 lb bag $6.99" }, walmart: { p: 0.45, t: "shelf", v: "2026-11-29", note: "Fresh Whole Russet Potatoes, Bag, 10 lb Bag — Rollback" }, meijer: { p: 1, t: "shelf", v: "2026-11-29", note: "Russet Potato, per lb (Approx. 0.5 lb)" }, aldi: { p: 3.99, t: "shelf", v: "2026-11-30", size: "10 lb", note: "Russet Potatoes, 10 lb $3.99 — Aldi (API.SH)" }, sams: { p: 0.65, t: "member", v: "2026-11-29", note: "Russet Potatoes, 10 lbs., 10 lb" }, target: { p: 0.6, t: "shelf", v: "2026-11-29", note: "Good & Gather Fresh Idaho Russet Potatoes - 5lbs (Brand May Vary), 5 lb" } },
-    lettuce: { gianteagle: { p: 2.99, t: "online", v: "2026-11-29", note: "whole head" }, walmart: { p: 2.49, t: "shelf", v: "2026-11-29", size: "1 Each (head)", note: "Fresh Iceberg Lettuce, Each, 1 Each (head)" }, meijer: { p: 2.89, t: "shelf", v: "2026-11-29", note: "Iceberg Head Lettuce, 1 head" }, aldi: { p: 2.49, t: "shelf", v: "2026-11-30", note: "Iceberg Lettuce, each — Aldi (API.SH)" }, target: { p: 2.79, t: "shelf", v: "2026-11-29", size: "1 head (each)", note: "Fresh Iceberg Lettuce Head - each, 1 head (each)" } },
-    carrots: { gianteagle: { p: 1.79, t: "online", v: "2026-11-29", note: "Giant Eagle baby cut, 1 lb" }, walmart: { p: 0.93, t: "shelf", v: "2026-11-29", note: "Fresh Produce, Baby Peeled Carrots, Bag, 1 lb Bag — Rollback" }, meijer: { p: 1.19, t: "shelf", v: "2026-11-29", size: "1 lb pkg", note: "Fresh from Meijer Baby-Cut Carrots, 1 lb, 1 lb pkg — Save $0.20" }, aldi: { p: 0.89, t: "shelf", v: "2026-11-30", note: "Baby Peeled Carrots, 16 oz — Aldi (API.SH)" }, target: { p: 1.39, t: "shelf", v: "2026-11-29", size: "1 lb", note: "Good & Gather™ Fresh Baby-Cut Carrots, 1 lb — New lower price" } },
+    onions: { sparkle: { p: 0.76, t: "shelf", v: "2026-12-02", note: "3 lb bag $2.29 — Sparkle weekly ad, Dec 3–9" }, gianteagle: { p: 1.2, t: "online", v: "2026-11-29", note: "5 lb bag $5.99" }, walmart: { p: 0.77, t: "shelf", v: "2026-11-29", note: "Fresh Yellow Onions, Bag, 3 lb Bag" }, meijer: { p: 1.13, t: "shelf", v: "2026-11-29", note: "Yellow Onions, 3 lb, 3 lb bag" }, aldi: { p: 2.39, t: "shelf", v: "2026-11-30", size: "3 lb", note: "Fresh Yellow Onions, 3 lb $2.39 — Aldi (API.SH)" }, sams: { p: 0.83, t: "member", v: "2026-11-29", note: "Yellow Onions, 10 lbs., 10 lb" }, target: { p: 2, t: "shelf", v: "2026-11-29", note: "Organic Yellow Onions - 2lb, 2 lb" } },
+    potatoes: { gianteagle: { p: 0.7, t: "online", v: "2026-11-29", note: "10 lb bag $6.99" }, walmart: { p: 0.45, t: "shelf", v: "2026-11-29", note: "Fresh Whole Russet Potatoes, Bag, 10 lb Bag — Rollback" }, meijer: { p: 1, t: "shelf", v: "2026-11-29", note: "Russet Potato, per lb (Approx. 0.5 lb)" }, aldi: { p: 3.99, t: "shelf", v: "2026-11-30", size: "10 lb", note: "Russet Potatoes, 10 lb $3.99 — Aldi (API.SH)" }, sparkle: { p: 0.6, t: "shelf", v: "2026-12-02", note: "5 lb bag $2.99 — Sparkle weekly ad, Dec 3–9" }, sams: { p: 0.65, t: "member", v: "2026-11-29", note: "Russet Potatoes, 10 lbs., 10 lb" }, target: { p: 0.6, t: "shelf", v: "2026-11-29", note: "Good & Gather Fresh Idaho Russet Potatoes - 5lbs (Brand May Vary), 5 lb" } },
+    lettuce: { gianteagle: { p: 2.99, t: "online", v: "2026-11-29", note: "whole head" }, walmart: { p: 2.49, t: "shelf", v: "2026-11-29", size: "1 Each (head)", note: "Fresh Iceberg Lettuce, Each, 1 Each (head)" }, meijer: { p: 2.89, t: "shelf", v: "2026-11-29", note: "Iceberg Head Lettuce, 1 head" }, aldi: { p: 2.49, t: "shelf", v: "2026-11-30", note: "Iceberg Lettuce, each — Aldi (API.SH)" }, sparkle: { p: 1.99, t: "shelf", v: "2026-12-02", note: "Iceberg Head Lettuce — Sparkle weekly ad, Dec 3–9" }, target: { p: 2.79, t: "shelf", v: "2026-11-29", size: "1 head (each)", note: "Fresh Iceberg Lettuce Head - each, 1 head (each)" } },
+    carrots: { gianteagle: { p: 1.79, t: "online", v: "2026-11-29", note: "Giant Eagle baby cut, 1 lb" }, walmart: { p: 0.93, t: "shelf", v: "2026-11-29", note: "Fresh Produce, Baby Peeled Carrots, Bag, 1 lb Bag — Rollback" }, meijer: { p: 1.19, t: "shelf", v: "2026-11-29", size: "1 lb pkg", note: "Fresh from Meijer Baby-Cut Carrots, 1 lb, 1 lb pkg — Save $0.20" }, aldi: { p: 0.89, t: "shelf", v: "2026-11-30", note: "Baby Peeled Carrots, 16 oz — Aldi (API.SH)" }, sparkle: { p: 1.5, t: "shelf", v: "2026-12-02", note: "Shortcuts Baby-Cut Carrots, 1 lb bag, 2/$3 — Sparkle weekly ad, Dec 3–9" }, target: { p: 1.39, t: "shelf", v: "2026-11-29", size: "1 lb", note: "Good & Gather™ Fresh Baby-Cut Carrots, 1 lb — New lower price" } },
     avocados: { gianteagle: { p: 0.99, t: "online", v: "2026-11-29", note: "sale $0.99 each (was $1.50)" }, walmart: { p: 0.64, t: "shelf", v: "2026-11-29", note: "Fresh Hass Avocados, Each, Each" }, meijer: { p: 2.59, t: "shelf", v: "2026-11-29", note: "Avocado, extra large, each" }, aldi: { p: 0.65, t: "shelf", v: "2026-11-30", note: "Large Avocados, each — Aldi (API.SH)" }, sams: { p: 1.51, t: "member", v: "2026-11-29", size: "5 ct", note: "Avocados, 5 ct $7.57" }, target: { p: 1.19, t: "shelf", v: "2026-11-29", note: "West Pak Large Hass Avocado - each, each" } },
     peppers: { gianteagle: { p: 1.09, t: "online", v: "2026-11-29", note: "green pepper, 5 oz avg, $3.49/lb" }, walmart: { p: 0.86, t: "shelf", v: "2026-11-29", note: "Fresh Green Bell Pepper, Each, Each" }, meijer: { p: 1.19, t: "shelf", v: "2026-11-29", note: "Green Bell Pepper, each" }, aldi: { p: 0.9, t: "shelf", v: "2026-11-30", size: "3 ct", note: "Freshire Farms Green Peppers, 3 ct $2.69 — Aldi (API.SH)" }, sams: { p: 0.83, t: "member", v: "2026-11-29", size: "6 ct", note: "Green Bell Peppers, 6 ct $4.97" }, target: { p: 1.89, t: "shelf", v: "2026-11-29", size: "2 ct", note: "Good & Gather™ Fresh Green Bell Peppers - 2ct, 2 ct" } },
+    mushrooms: { sparkle: { p: 2, t: "shelf", v: "2026-12-02", note: "Fresh Mushrooms, 8 oz, 2/$4 — Sparkle weekly ad, Dec 3–9" } },
+    cucumbers: { sparkle: { p: 1.5, t: "shelf", v: "2026-12-02", note: "Fresh Seedless Cucumbers, 2/$3 — Sparkle weekly ad, Dec 3–9" } },
+    grapes: { sparkle: { p: 2.99, t: "shelf", v: "2026-12-02", note: "Red or green seedless grapes, per lb — Sparkle weekly ad, Dec 3–9" } },
     chicken: { gianteagle: { p: 3.29, t: "online", v: "2026-11-29", note: "Nature's Basket, 1.5 lb avg — sale $3.29/lb (was $6.99/lb)" }, walmart: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Boneless, Skinless Chicken Breasts Mega Pack, Tray, 6.5 - 8.0 lb Tray" }, meijer: { p: 2.59, t: "shelf", v: "2026-11-29", note: "Meijer 100% All Natural Boneless Skinless Chicken Breasts, Family Pack, Approx. 4.94 lb pkg" }, aldi: { p: 1.99, t: "shelf", v: "2026-11-30", note: "Kirkwood Boneless Skinless Chicken Breasts Family Pack, $1.99/lb — Aldi (API.SH)" }, sams: { p: 2.88, t: "member", v: "2026-11-29", note: "Member's Mark Boneless and Skinless Chicken Breast, priced per pound (fresh), per lb" }, target: { p: 2.29, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh All Natural Boneless & Skinless Chicken Breast Value Pack - 2.5-5.25lbs - price per lb, 2.5–5.25 lb (priced per lb) — Bestseller" }, marcs: { p: 2.49, t: "shelf", v: "2026-12-01", note: "Tyson Boneless/Skinless Chicken Breasts — weekly ad, Dec 2–8" } },
     groundbeef: { gianteagle: { p: 4.49, t: "online", v: "2026-11-29", note: "Giant Eagle 80% lean, 10 lb tube, $44.90" }, walmart: { p: 4.98, t: "shelf", v: "2026-11-29", note: "Ground Beef 80% Lean/20% Fat, All Natural*, Tray, 4 lb Tray — Rollback" }, meijer: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Fresh from Meijer 80/20 Ground Beef Family Pack, Approx. 3 lb pkg — Save $3.00/lb (was $6.79)" }, aldi: { p: 5.29, t: "shelf", v: "2026-11-30", note: "80% Lean 20% Fat Ground Beef, $5.29/lb — Aldi (API.SH)" }, sams: { p: 5.57, t: "member", v: "2026-11-29", note: "Member's Mark 80/20 Ground Chuck Roll, Vacuum Pack, priced per pound, per lb" }, target: { p: 6.89, t: "shelf", v: "2026-11-29", note: "Our Certified 80/20 Ground Chuck Beef - 1lb, 1 lb" } },
     thighs: { gianteagle: { p: 2.49, t: "online", v: "2026-11-29", note: "Market District bone-in, 2.5 lb avg — Pick 5 for $25" }, walmart: { p: 1.77, t: "shelf", v: "2026-11-29", note: "Perdue, No Antibiotics Ever, Fresh Chicken Thighs, Tray, 3.6-7.1 lb Tray" }, meijer: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Meijer 100% All Natural Bone-In Chicken Thighs, Family Pack, Approx. 4.5 lb pkg" }, aldi: { p: 1.55, t: "shelf", v: "2026-11-30", note: "Family Pack Bone-In Skin-On Chicken Thighs, $1.55/lb — Aldi (API.SH); leg quarters $1.19/lb" }, sparkle: { p: 1.29, t: "shelf", v: "2026-11-29", note: "Chicken Drumsticks Or Thighs, Family Pack, per lb — weekly ad, ends Dec 2" }, sams: { p: 1.38, t: "member", v: "2026-11-29", note: "Member's Mark Bone-In Chicken Thighs, priced per pound, per lb" }, target: { p: 4.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ No Antibiotics Ever Air Chilled Boneless Skinless Chicken Thighs - 0.75-1.90lbs - price per lb, 0.75–1.90 lb (priced per lb)" } },
@@ -234,30 +237,37 @@ const GPW_YOUNGSTOWN = {
     steak: { gianteagle: { p: 12.95, t: "online", v: "2026-11-29", note: "Market District strip boneless, 3 lb value pack — sale $12.95/lb (was $17.99/lb)" }, walmart: { p: 14.87, t: "shelf", v: "2026-11-29", note: "New York Strip Steak, Choice Angus Beef, 1 per Package, Fresh, 0.6 - 1.5 lb" }, meijer: { p: 18.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Boneless New York Strip Steak, Approx. 1 lb pkg" }, aldi: { p: 11.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Boneless New York Strip Steak, $11.99/lb — Aldi (API.SH); Choice Black Angus strip $14.79/lb" }, sams: { p: 13.97, t: "member", v: "2026-11-29", note: "Member's Mark USDA Choice Angus Beef Boneless NY Strip Steak, priced per pound, per lb" }, target: { p: 17.49, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh USDA Choice Angus Beef New York Strip Steak - 0.63-1.50 lbs - price per lb, 0.63–1.50 lb (priced per lb)" } },
     bacon: { gianteagle: { p: 4.99, t: "online", v: "2026-11-29", note: "Giant Eagle original sliced, 16 oz — sale $4.99 (was $5.99)" }, walmart: { p: 4.24, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Great Value Naturally Hickory Smoked Sliced Bacon, 16 oz" }, meijer: { p: 4.49, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Meijer Hardwood Smoked Bacon, 16 oz, 16 oz" }, aldi: { p: 3.95, t: "shelf", v: "2026-11-30", note: "Appleton Farms Premium Sliced Bacon, 16 oz — Aldi (API.SH)" }, target: { p: 4.39, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Market Pantry™ Hardwood Smoked Thick Cut Bacon - 16oz, 16 oz — Bestseller" }, marcs: { p: 3.99, t: "shelf", v: "2026-12-01", size: "16 oz pack", note: "Smithfield Original Bacon 12 oz $2.99 — $3.99 per 16 oz; Hillandale Farms 12 oz also $2.99 — weekly ad, Dec 2–8" } },
     turkey: { gianteagle: { p: 5, t: "online", v: "2026-11-29", note: "Shady Brook 85% lean, 3 lb tray" }, walmart: { p: 1.98, t: "shelf", v: "2026-11-29", note: "FESTIVE Ground Turkey, Frozen, Roll, 1 lb Roll" }, meijer: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Meijer 85/15 Ground Turkey Roll, 16 oz Frozen, 16 oz" }, aldi: { p: 2.19, t: "shelf", v: "2026-11-30", note: "Kirkwood Ground Turkey, 16 oz — Aldi (API.SH)" }, sams: { p: 4.55, t: "member", v: "2026-11-29", note: "Jennie-O 93/7 Ground Turkey, 2.5 lbs., 2 pk., 2 × 2.5 lb" }, target: { p: 5.29, t: "shelf", v: "2026-11-29", note: "Good & Gather 93/7 All Ground Turkey - 16oz: Lean, High Protein, Gluten-Free, 16 oz (1 lb) — Bestseller" } },
-    ribeye: { gianteagle: { p: 12.99, t: "online", v: "2026-11-29", note: "Market District lip-on whole ribeye, 18 lb, $233.82" }, walmart: { p: 15.87, t: "shelf", v: "2026-11-29", note: "Ribeye Steak, Choice Angus Beef, 1 per Package, Fresh, 0.9 - 1.6 lb" }, meijer: { p: 21.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Boneless Ribeye Steak, Approx. 0.75 lb pkg" }, aldi: { p: 12.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Ribeye Steak, $12.99/lb — Aldi (API.SH); Choice Black Angus ribeye $15.79/lb" }, sams: { p: 16.47, t: "member", v: "2026-11-29", note: "Member's Mark USDA Choice Angus Beef Bone In Cowboy Ribeye Steak, priced per pound, per lb" }, target: { p: 19.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh USDA Choice Angus Beef Ribeye Steak - 0.62-1.13 lbs - price per lb, 0.62–1.13 lb (priced per lb)" } },
+    ribeye: { gianteagle: { p: 12.99, t: "online", v: "2026-11-29", note: "Market District lip-on whole ribeye, 18 lb, $233.82" }, walmart: { p: 15.87, t: "shelf", v: "2026-11-29", note: "Ribeye Steak, Choice Angus Beef, 1 per Package, Fresh, 0.9 - 1.6 lb" }, meijer: { p: 21.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Boneless Ribeye Steak, Approx. 0.75 lb pkg" }, aldi: { p: 12.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Ribeye Steak, $12.99/lb — Aldi (API.SH); Choice Black Angus ribeye $15.79/lb" }, sparkle: { p: 8.99, t: "shelf", v: "2026-12-02", note: "Ribeye Steak, USDA Inspected, per lb — Sparkle weekly ad, Dec 3–9" }, sams: { p: 16.47, t: "member", v: "2026-11-29", note: "Member's Mark USDA Choice Angus Beef Bone In Cowboy Ribeye Steak, priced per pound, per lb" }, target: { p: 19.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh USDA Choice Angus Beef Ribeye Steak - 0.62-1.13 lbs - price per lb, 0.62–1.13 lb (priced per lb)" } },
     sirloin: { gianteagle: { p: 13.99, t: "online", v: "2026-11-29", note: "Petite Top Sirloin Value Pack, 3 lb avg — cheapest true top sirloin; the $7.49/lb row is sirloin tip" }, walmart: { p: 11.94, t: "shelf", v: "2026-11-29", note: "Top Sirloin Steak, Choice Angus Beef, 4 or 6 per Tray, Family Pack, Fresh, Family Pack" }, meijer: { p: 14.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Top Sirloin Strip Steak, per lb — cheapest true top sirloin; the $13.99/lb best row is sirloin tip thin sliced" }, aldi: { p: 9.99, t: "shelf", v: "2026-11-30", note: "USDA Choice Black Angus Top Sirloin Steak, $9.99/lb — Aldi (API.SH)" }, sams: { p: 9.97, t: "member", v: "2026-11-29", note: "Member's Mark USDA Choice Angus Beef Boneless Top Sirloin Steaks, priced per lb — cheapest true top sirloin; the $8.34/lb best row is bottom sirloin ball tip" }, target: { p: 12.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh USDA Choice Angus Petite Sirloin Steak - price per lb, 0.60-1.06 lb, sold per lb — New lower price; final price based on weight (was $14.99)" } },
     chuckroast: { gianteagle: { p: 7.99, t: "online", v: "2026-11-29", note: "Market District boneless chuck, 2.4 lb avg — sale $7.99/lb (was $8.99/lb)" }, walmart: { p: 7.97, t: "shelf", v: "2026-11-29", note: "Chuck Roast, Choice Angus Beef, Fresh, 1.6 – 2.85 lb" }, meijer: { p: 8.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Chuck Shoulder Roast, per lb (approx. 2.5 lb/pkg)" }, aldi: { p: 7.89, t: "shelf", v: "2026-11-30", note: "USDA Choice Black Angus Chuck Roast, $7.89/lb — Aldi (API.SH); seasoned chuck $6.99/lb" }, sams: { p: 7.47, t: "member", v: "2026-11-29", note: "Member's Mark USDA Choice Angus Beef Boneless Chuck Roast, priced per pound, priced per lb" } },
     wings: { gianteagle: { p: 3, t: "online", v: "2026-11-29", note: "Bell & Evans family pack, 2.5 lb" }, walmart: { p: 2.5, t: "shelf", v: "2026-11-29", note: "Great Value All Natural Chicken Wing Sections (Frozen), 8 lb" }, meijer: { p: 3.29, t: "shelf", v: "2026-11-29", note: "Meijer All Natural Bone-In Chicken Wings, Family Pack, per lb (approx. 4.25 lb/pkg)" }, aldi: { p: 2.49, t: "shelf", v: "2026-11-30", note: "Kirkwood Chicken Wings Family Pack, $2.49/lb — Aldi (API.SH)" }, sams: { p: 2.88, t: "member", v: "2026-11-29", note: "Member's Mark Bone-In Chicken Wings, priced per pound, priced per lb" }, target: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ No Antibiotics Ever Air Chilled Chicken Wings - price per lb, 0.75-1.90 lb, sold per lb — Final price based on weight; Sponsored" } },
-    wholechicken: { gianteagle: { p: 2.49, t: "online", v: "2026-11-29", note: "Giant Eagle whole fryer, 6.25 lb avg" }, walmart: { p: 1.64, t: "shelf", v: "2026-11-29", note: "Perdue No Antibiotics Ever Fresh Whole Chicken with Giblets, 3.5 – 7.6 lb bag" }, meijer: { p: 1.49, t: "shelf", v: "2026-11-29", note: "Meijer 100% All Natural Bone-In Whole Chicken, per lb (approx. 5.59 lb)" }, aldi: { p: 2.79, t: "shelf", v: "2026-11-30", note: "Simply Nature Organic Whole Chicken, $2.79/lb — Aldi (API.SH)" }, sams: { p: 2.47, t: "member", v: "2026-11-29", note: "Member's Mark Organic Whole Chickens, priced per pound, priced per lb" } },
+    wholechicken: { gianteagle: { p: 2.49, t: "online", v: "2026-11-29", note: "Giant Eagle whole fryer, 6.25 lb avg" }, walmart: { p: 1.64, t: "shelf", v: "2026-11-29", note: "Perdue No Antibiotics Ever Fresh Whole Chicken with Giblets, 3.5 – 7.6 lb bag" }, meijer: { p: 1.49, t: "shelf", v: "2026-11-29", note: "Meijer 100% All Natural Bone-In Whole Chicken, per lb (approx. 5.59 lb)" }, aldi: { p: 2.79, t: "shelf", v: "2026-11-30", note: "Simply Nature Organic Whole Chicken, $2.79/lb — Aldi (API.SH)" }, sparkle: { p: 1.49, t: "shelf", v: "2026-12-02", note: "Whole Chicken Fryer, USDA Grade A, per lb — Sparkle weekly ad, Dec 3–9" }, sams: { p: 2.47, t: "member", v: "2026-11-29", note: "Member's Mark Organic Whole Chickens, priced per pound, priced per lb" } },
     rotisserie: { walmart: { p: 5.97, t: "shelf", v: "2026-11-29", size: "2.25 lb (1 whole hot chicken)", note: "(Hot) Freshness Guaranteed Traditional Rotisserie Whole Chicken, 2.25 lb (1 whole hot chicken)" }, sams: { p: 4.98, t: "member", v: "2026-11-29", size: "1 whole hot chicken", note: "Member's Mark Seasoned Rotisserie Chicken, 1 whole hot chicken" } },
+    deliham: { sparkle: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Glen Rock Ham, assorted varieties, per lb — Sparkle weekly ad, Dec 3–9" } },
     milkgal: { gianteagle: { p: 2.99, t: "online", v: "2026-11-29", note: "Giant Eagle whole milk" }, walmart: { p: 3.04, t: "shelf", v: "2026-11-29", size: "1 gal (128 fl oz)", note: "Great Value Whole Vitamin D Milk, Gallon, 1 gal (128 fl oz)" }, meijer: { p: 3.04, t: "shelf", v: "2026-11-29", note: "Meijer Whole Milk, Gallon, 1 gal" }, aldi: { p: 3.03, t: "shelf", v: "2026-11-30", note: "Friendly Farms Whole Milk, 1 gal — Aldi (API.SH)" }, sams: { p: 3.84, t: "member", v: "2026-11-29", size: "1 gal.", note: "Member's Mark Vitamin D Whole Milk, 1 gal., 1 gal." }, target: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Vitamin D Whole Milk - 1gal, 1 gal" } },
-    butter: { gianteagle: { p: 2.99, t: "online", v: "2026-11-29", note: "Giant Eagle salted, 4 sticks" }, walmart: { p: 2.96, t: "shelf", v: "2026-11-29", size: "1 lb / 4 sticks", note: "Great Value Sweet Cream Salted Butter, 16 oz Box, 4 Sticks, Refrigerated, 1 lb / 4 sticks" }, meijer: { p: 3.49, t: "shelf", v: "2026-11-29", size: "4 sticks (1 lb)", note: "Meijer Salted Butter Sticks, 4 Count, 4 sticks (1 lb)" }, aldi: { p: 1.99, t: "shelf", v: "2026-11-30", note: "Countryside Creamery Salted Butter Quarters, 16 oz — was $2.89 — Aldi (API.SH)" }, sams: { p: 2.44, t: "member", v: "2026-11-29", note: "Member's Mark Salted Sweet Cream Butter, 1 lb., 4 ct., 1 lb., 4 ct. — 4-pack $9.74" }, target: { p: 3.19, t: "shelf", v: "2026-11-29", size: "1 lb / 4 sticks", note: "Good & Gather™ Salted Stick Butter - 1lb, 1 lb / 4 sticks" }, marcs: { p: 1.0, t: "shelf", v: "2026-12-01", note: "Essential Everyday Butter Quarters 16 oz — 5/$5 mix & match (also 2/$5) — weekly ad, Dec 2–8" } },
+    butter: { gianteagle: { p: 2.99, t: "online", v: "2026-11-29", note: "Giant Eagle salted, 4 sticks" }, walmart: { p: 2.96, t: "shelf", v: "2026-11-29", size: "1 lb / 4 sticks", note: "Great Value Sweet Cream Salted Butter, 16 oz Box, 4 Sticks, Refrigerated, 1 lb / 4 sticks" }, meijer: { p: 3.49, t: "shelf", v: "2026-11-29", size: "4 sticks (1 lb)", note: "Meijer Salted Butter Sticks, 4 Count, 4 sticks (1 lb)" }, aldi: { p: 1.99, t: "shelf", v: "2026-11-30", note: "Countryside Creamery Salted Butter Quarters, 16 oz — was $2.89 — Aldi (API.SH)" }, sparkle: { p: 2.49, t: "shelf", v: "2026-12-02", note: "Hillandale Farms Butter, 1 lb quarters — Sparkle weekly ad, Dec 3–9" }, sams: { p: 2.44, t: "member", v: "2026-11-29", note: "Member's Mark Salted Sweet Cream Butter, 1 lb., 4 ct., 1 lb., 4 ct. — 4-pack $9.74" }, target: { p: 3.19, t: "shelf", v: "2026-11-29", size: "1 lb / 4 sticks", note: "Good & Gather™ Salted Stick Butter - 1lb, 1 lb / 4 sticks" }, marcs: { p: 1.0, t: "shelf", v: "2026-12-01", note: "Essential Everyday Butter Quarters 16 oz — 5/$5 mix & match (also 2/$5) — weekly ad, Dec 2–8" } },
     slicedcheese: { gianteagle: { p: 2.69, t: "online", v: "2026-11-29", note: "Giant Eagle Colby Jack, 10 slices" }, walmart: { p: 1.78, t: "shelf", v: "2026-11-29", size: "8 oz", note: "Great Value Colby Jack Deli Style Sliced Cheese, 8 oz, 12 Slices, 8 oz" }, meijer: { p: 2.19, t: "shelf", v: "2026-11-29", size: "8 oz", note: "Meijer Sliced Colby Jack Cheese, 8 oz, 8 oz" }, aldi: { p: 1.59, t: "shelf", v: "2026-11-30", note: "Happy Farms Deli Sliced Sharp Cheddar, 8 oz — Aldi (API.SH)" }, sparkle: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Sargento Sliced Cheese, 6-8 oz — weekly ad, ends Dec 2" }, target: { p: 1.79, t: "shelf", v: "2026-11-29", size: "8 oz", note: "Good & Gather™ Colby Jack Deli Sliced Cheese - 8oz/12 slices, 8 oz" }, marcs: { p: 1.0, t: "shelf", v: "2026-12-01", note: "Essential Everyday Sliced Cheese 7–8 oz — 5/$5 mix & match (also 2/$5) — weekly ad, Dec 2–8" } },
+    mozzshred: { sparkle: { p: 1.79, t: "shelf", v: "2026-12-02", note: "Hillandale Farms Shredded Mozzarella, 8 oz — Sparkle weekly ad, Dec 3–9" } },
     whitebread: { gianteagle: { p: 2.69, t: "online", v: "2026-11-29", note: "Bimbo soft white, 20 oz — sale $2.69 (was $3.19)" }, walmart: { p: 1.52, t: "shelf", v: "2026-11-29", size: "1 loaf, 20 oz", note: "Great Value White Sandwich Bread, 20 oz, 1 loaf, 20 oz" }, meijer: { p: 1.69, t: "shelf", v: "2026-11-29", size: "1 loaf (20 oz)", note: "Meijer Round Top White Bread, 20 oz, 1 loaf (20 oz)" }, aldi: { p: 1.45, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Classic White Bread, 20 oz — Aldi (API.SH)" }, target: { p: 1.69, t: "shelf", v: "2026-11-29", size: "1 loaf / 20 oz", note: "Market Pantry™ White Sandwich Bread - 20oz, 1 loaf / 20 oz — Sponsored" }, marcs: { p: 1.79, t: "shelf", v: "2026-12-01", size: "1 loaf, 20 oz", note: "Heiner’s Old Fashioned Bread 20 oz $1.79; Giant White Bread 24 oz also $1.99 (2/$3.98) — weekly ad, Dec 2–8" } },
     buns: { gianteagle: { p: 1.79, t: "online", v: "2026-11-29", note: "Old Home, 8 ct" }, walmart: { p: 1.97, t: "shelf", v: "2026-11-29", size: "8 ct", note: "Bimbo Bimbollos Hamburger Buns, 8 Count, 15 oz, 8 ct" }, meijer: { p: 1.59, t: "shelf", v: "2026-11-29", size: "8 ct", note: "Meijer Hamburger Buns, 14 oz, 8 ct, 8 ct" }, aldi: { p: 2.99, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Artisanal Hamburger Buns, 8 count, 18 oz — Aldi (API.SH)" }, sparkle: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Hamburger Rolls or Hot Dog Buns, 8 ct — weekly ad, ends Dec 2" }, target: { p: 1.69, t: "shelf", v: "2026-11-29", size: "8 ct / 11 oz", note: "Market Pantry™ Hamburger Buns - 11oz/8ct, 8 ct / 11 oz" } },
+    bagels: { sparkle: { p: 1.79, t: "shelf", v: "2026-12-02", note: "Hillandale Farms Bagels, 6 ct (plain incl. in assorted) — Sparkle weekly ad, Dec 3–9" } },
     rice: { gianteagle: { p: 3.99, t: "online", v: "2026-11-29", note: "Giant Eagle long grain, 5 lb" }, walmart: { p: 3.52, t: "shelf", v: "2026-11-29", size: "5 lb", note: "Great Value Long Grain Enriched Rice, 5 lbs, 5 lb" }, meijer: { p: 7.39, t: "shelf", v: "2026-11-29", size: "5 lb", note: "Mahatma Authentic Aromatic Thai Jasmine White Rice 5 lb, 5 lb" }, aldi: { p: 3.99, t: "shelf", v: "2026-11-30", size: "5 lb", note: "Earthly Grains Enriched Parboiled Long Grain Rice, 5 lb $3.99 — Aldi (API.SH); 3 lb long grain $2.65" }, target: { p: 3.79, t: "shelf", v: "2026-11-29", size: "5 lb", note: "Good & Gather™ Enriched Long Grain White Rice - 5lbs, 5 lb" } },
     spaghetti: { gianteagle: { p: 1.99, t: "online", v: "2026-11-29", note: "Barilla, 1 lb — sale $1.99 (was $2.09)" }, walmart: { p: 1.36, t: "shelf", v: "2026-11-29", size: "1 lb (16 oz)", note: "Great Value Spaghetti, 16 oz, 1 lb (16 oz)" }, meijer: { p: 1.29, t: "shelf", v: "2026-11-29", size: "16 oz (1 lb)", note: "Meijer Spaghetti Pasta, 16 oz, 16 oz (1 lb)" }, aldi: { p: 0.95, t: "shelf", v: "2026-11-30", size: "32 oz", note: "Reggano Spaghetti, 32 oz $1.89 — Aldi (API.SH)" }, sams: { p: 1.17, t: "member", v: "2026-11-29", note: "Barilla Pasta Thin Spaghetti 1 lb., 6 pk., 1 lb. boxes, 6 pk. — 6-pack $7.02 — Instant Savings" }, target: { p: 1.39, t: "shelf", v: "2026-11-29", size: "16 oz (1 lb)", note: "Good & Gather™ Pot-Size Spaghetti - 16oz, 16 oz (1 lb)" } },
     blackbeans: { gianteagle: { p: 1.39, t: "online", v: "2026-11-29", note: "Joan of Arc, 15 oz" }, walmart: { p: 0.92, t: "shelf", v: "2026-11-29", note: "Great Value Black Beans, 15 oz, 15 oz can" }, meijer: { p: 0.99, t: "shelf", v: "2026-11-29", size: "15 oz", note: "Meijer Reduced Sodium Black Beans, 15 oz, 15 oz" }, aldi: { p: 0.85, t: "shelf", v: "2026-11-30", note: "ALDI Black Beans, 15 oz — Aldi (API.SH)" }, sams: { p: 1.12, t: "member", v: "2026-11-29", note: "Bush's Black Beans 15 oz., 6 pk., 15 oz. cans, 6 pk. — 6-pack $6.74" }, target: { p: 0.99, t: "shelf", v: "2026-11-29", size: "15.5 oz can", note: "Good & Gather™ Low Sodium Black Beans - 15.5oz, 15.5 oz can" }, marcs: { p: 1.25, t: "shelf", v: "2026-12-01", note: "Ortega Black Beans 15 oz, 4/$5 — weekly ad, Dec 2–8" } },
-    tuna: { gianteagle: { p: 1.09, t: "online", v: "2026-11-29", note: "Chicken of the Sea, 5 oz — sale $1.09 (was $1.29)" }, walmart: { p: 0.96, t: "shelf", v: "2026-11-29", note: "Great Value Chunk Light Tuna in Water, 5 oz, 5 oz can" }, meijer: { p: 0.99, t: "shelf", v: "2026-11-29", note: "Meijer Chunk Light Tuna In Water Low Sodium, 5 oz, 5 oz can" }, aldi: { p: 0.95, t: "shelf", v: "2026-11-30", note: "Northern Catch Chunk Light Tuna in Water, 5 oz — Aldi (API.SH)" }, sams: { p: 0.92, t: "member", v: "2026-11-29", note: "StarKist Chunk Light Tuna in Water, 5 oz., 12 pk., 5 oz. cans, 12 pk. — 12-pack $10.98" }, target: { p: 1.19, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Chunk Light Tuna in Water - 5oz, 5 oz can" } },
+    tuna: { gianteagle: { p: 1.09, t: "online", v: "2026-11-29", note: "Chicken of the Sea, 5 oz — sale $1.09 (was $1.29)" }, walmart: { p: 0.96, t: "shelf", v: "2026-11-29", note: "Great Value Chunk Light Tuna in Water, 5 oz, 5 oz can" }, meijer: { p: 0.99, t: "shelf", v: "2026-11-29", note: "Meijer Chunk Light Tuna In Water Low Sodium, 5 oz, 5 oz can" }, aldi: { p: 0.95, t: "shelf", v: "2026-11-30", note: "Northern Catch Chunk Light Tuna in Water, 5 oz — Aldi (API.SH)" }, sparkle: { p: 0.99, t: "shelf", v: "2026-12-02", note: "StarKist Chunk Light Tuna, 5 oz — Sparkle weekly ad, Dec 3–9" }, sams: { p: 0.92, t: "member", v: "2026-11-29", note: "StarKist Chunk Light Tuna in Water, 5 oz., 12 pk., 5 oz. cans, 12 pk. — 12-pack $10.98" }, target: { p: 1.19, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Chunk Light Tuna in Water - 5oz, 5 oz can" } },
     peanutbutter: { gianteagle: { p: 2.19, t: "online", v: "2026-11-29", note: "Giant Eagle creamy, 16 oz" }, walmart: { p: 2.24, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Great Value Creamy Peanut Butter 16oz (sponsored), 16 oz" }, meijer: { p: 2.29, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Meijer Creamy Peanut Butter, 16 oz, 16 oz" }, aldi: { p: 1.49, t: "shelf", v: "2026-11-30", note: "Peanut Delight No-Stir Creamy Peanut Butter, 16 oz — Aldi (API.SH); 18 oz $1.59" }, target: { p: 2.29, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Good & Gather™ Creamy Peanut Butter - 16oz, 16 oz — Sponsored" } },
-    cheerios: {},
+    cheerios: { sparkle: { p: 2.5, t: "shelf", v: "2026-12-02", note: "General Mills Cereal incl. Cheerios 10.8 oz, 2/$5 — Sparkle weekly ad, Dec 3–9" } },
     sugar: { gianteagle: { p: 3.49, t: "online", v: "2026-11-29", note: "Giant Eagle granulated, 4 lb — sale $3.49 (was $3.99)" }, walmart: { p: 2.97, t: "shelf", v: "2026-11-29", size: "4 lb", note: "Great Value Pure Granulated Sugar, 4 lbs, 4 lb" }, meijer: { p: 2.89, t: "shelf", v: "2026-11-29", size: "4 lb", note: "Meijer Granulated Sugar, 4 lbs, 4 lb — Save $0.30" }, aldi: { p: 2.79, t: "shelf", v: "2026-11-30", note: "Baker's Corner Granulated Sugar, 4 lb — Aldi (API.SH)" }, target: { p: 3.19, t: "shelf", v: "2026-11-29", size: "4 lb", note: "Good & Gather™ Granulated Sugar - 4lbs, 4 lb" }, marcs: { p: 2.5, t: "shelf", v: "2026-12-01", note: "Pioneer Sugar 4 lb, 2/$5 — weekly ad, Dec 2–8" } },
     flour: { gianteagle: { p: 2.69, t: "online", v: "2026-11-29", note: "Giant Eagle all-purpose, 5 lb — sale $2.69 (was $2.99)" }, walmart: { p: 1.97, t: "shelf", v: "2026-11-29", size: "5 lb", note: "Great Value All-Purpose Enriched Bleached Wheat Flour, 5 lb Bag (sponsored), 5 lb — Rollback" }, meijer: { p: 1.99, t: "shelf", v: "2026-11-29", size: "5 lb", note: "Meijer All-Purpose Bleached Flour, 5 lbs, 5 lb — Save $0.60" }, aldi: { p: 1.85, t: "shelf", v: "2026-11-30", note: "Baker's Corner All Purpose Flour, 5 lb — was $1.95 — Aldi (API.SH)" }, target: { p: 2.69, t: "shelf", v: "2026-11-29", size: "5 lb", note: "Good & Gather™ Unbleached All Purpose Flour - 5lbs, 5 lb — Sponsored" }, marcs: { p: 2.0, t: "shelf", v: "2026-12-01", note: "Gold Medal All Purpose Flour 5 lb, 2/$4 — 4-day deal Dec 3–6 — weekly ad, Dec 2–8" } },
+    dicedtomatoes: { sparkle: { p: 0.99, t: "shelf", v: "2026-12-02", note: "Dei Fratelli Petite Diced Tomatoes, 14.5 oz — Sparkle weekly ad, Dec 3–9" } },
+    pastasauce: { sparkle: { p: 0.99, t: "shelf", v: "2026-12-02", note: "Del Grosso Marinara Pasta Sauce, 24 oz — Sparkle weekly ad, Dec 3–9" } },
+    ketchup: { sparkle: { p: 3.15, t: "shelf", v: "2026-12-02", note: "Heinz Ketchup, 38 oz $5.99 — Sparkle weekly ad, Dec 3–9" } },
     frozenpizza: { gianteagle: { p: 1.99, t: "online", v: "2026-11-29", note: "Totino's Party Pizza pepperoni — sale $1.99 (was $2.49)" }, walmart: { p: 2.96, t: "shelf", v: "2026-11-29", size: "18.56 oz (1 pizza)", note: "Tony's Pepperoni Pizzeria Style Crust Frozen Pizza, 18.56 oz (1 pizza)" }, meijer: { p: 1.99, t: "shelf", v: "2026-11-29", size: "10.2 oz", note: "Totino's Party Pizza, Pepperoni, Frozen Pizza, Game Day Football Snacks, 10.2 oz" }, aldi: { p: 2.99, t: "shelf", v: "2026-11-30", note: "Mama Cozzi's Original Thin Crust Pepperoni Pizza — Aldi (API.SH)" }, sparkle: { p: 4.99, t: "shelf", v: "2026-11-29", note: "DiGiorno Pizza, assorted, 14.1-29.3 oz — weekly ad, ends Dec 2" }, target: { p: 3.89, t: "shelf", v: "2026-11-29", size: "1 pizza / 14.3 oz", note: "Jack's Original Thin Crust Pepperoni Frozen Pizza - 14.3oz, 1 pizza / 14.3 oz" }, marcs: { p: 4.49, t: "shelf", v: "2026-12-01", note: "DiGiorno Classic Crust Pizza 16.9–19.1 oz — weekly ad, Dec 2–8" } },
+    icecream: { sparkle: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Breyers Homemade Vanilla Ice Cream, 48 oz — Sparkle weekly ad, Dec 3–9" } },
     water24: { gianteagle: { p: 4.29, t: "online", v: "2026-11-29", note: "Giant Eagle purified, 24 × 16.9 oz — Buy 3 for $10" }, walmart: { p: 3.97, t: "shelf", v: "2026-11-29", size: "24 x 16.9 fl oz", note: "Great Value Purified Drinking Water, 16.9 fl oz, 24 Count, 24 x 16.9 fl oz" }, meijer: { p: 3.49, t: "shelf", v: "2026-11-29", size: "24 x 16.9 oz", note: "Meijer Purified Drinking Water Bottles 24-Pack, 16.9 oz, 24 x 16.9 oz — Save $0.50" }, aldi: { p: 3.19, t: "shelf", v: "2026-11-30", note: "Puraqua Purified Water, 24 pack — Aldi (API.SH)" }, target: { p: 4.19, t: "shelf", v: "2026-11-29", size: "24 × 16.9 fl oz", note: "Good & Gather™ Purified Drinking Water - 24pk/16.9 fl oz Bottles, 24 × 16.9 fl oz" }, marcs: { p: 3.5, t: "shelf", v: "2026-12-01", note: "Niagara Purified Drinking Water .5L 24 pk, 2/$7 — weekly ad, Dec 2–8" } },
     watergal: { gianteagle: { p: 1.79, t: "online", v: "2026-11-29", note: "Giant Eagle spring water, 1 gal" }, walmart: { p: 1.47, t: "shelf", v: "2026-11-29", note: "Great Value Purified Drinking Water, PET 1 Gallon bottle, 1 gal" }, meijer: { p: 1.49, t: "shelf", v: "2026-11-29", size: "128 oz (1 gal)", note: "Meijer Purified Drinking Water Gallon, 128 oz, 128 oz (1 gal)" }, aldi: { p: 1.35, t: "shelf", v: "2026-11-30", note: "Puraqua Purified Gallon Water, 1 gal — Aldi (API.SH)" }, sams: { p: 0.98, t: "member", v: "2026-11-29", note: "Member's Mark Purified Water, 1 gal., 6 pk., 1 gal., 6 pk. — 6-pack $5.88" }, target: { p: 1.49, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Purified Water - 128 fl oz (1 gal), 1 gal" } },
     oj: { gianteagle: { p: 3.69, t: "online", v: "2026-11-29", note: "Giant Eagle 100% OJ, 64 oz" }, walmart: { p: 4.27, t: "shelf", v: "2026-11-29", size: "64 fl oz", note: "Great Value 100% Orange Juice from Concentrate, No Pulp, 64 fl oz (sponsored), 64 fl oz" }, aldi: { p: 3.75, t: "shelf", v: "2026-11-30", size: "52 oz", note: "Nature's Nectar Pulp Free Orange Juice, 52 fl oz $3.75 — Aldi (API.SH)" }, target: { p: 4.59, t: "shelf", v: "2026-11-29", size: "64 fl oz", note: "Good & Gather™ Pulp Free 100% Orange Juice From Concentrate w/ Calcium & Vitamin D - 64 fl oz, 64 fl oz" } },
-    porkshoulder: { gianteagle: { p: 2.99, t: "online", v: "2026-11-29", note: "Giant Eagle bone-in butt, whole 7 lb — sale $2.99/lb (was $4.49/lb)" }, walmart: { p: 1.84, t: "shelf", v: "2026-11-29", note: "Tyson All Natural, Fresh Pork Shoulder Butt Roast, Bone in, 6.84 - 8.3 lb (Rollback, sponsored slot), 6.84–8.3 lb — Rollback" }, meijer: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Fresh from Meijer All-Natural Bone-In Pork Shoulder Butt, Approx. 7 lb (pkg) — Save $1.00 /lb" }, aldi: { p: 2.99, t: "shelf", v: "2026-11-30", note: "USDA Premium Bone-In Butt Pork Shoulder Steak, $2.99/lb — Aldi (API.SH); boneless half butt $2.99/lb" }, sams: { p: 2.48, t: "member", v: "2026-11-29", note: "Member's Mark Bone In Pork Boston Butt, Vacuum Pack, priced per pound, per pound" } },
+    porkshoulder: { gianteagle: { p: 2.99, t: "online", v: "2026-11-29", note: "Giant Eagle bone-in butt, whole 7 lb — sale $2.99/lb (was $4.49/lb)" }, walmart: { p: 1.84, t: "shelf", v: "2026-11-29", note: "Tyson All Natural, Fresh Pork Shoulder Butt Roast, Bone in, 6.84 - 8.3 lb (Rollback, sponsored slot), 6.84–8.3 lb — Rollback" }, meijer: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Fresh from Meijer All-Natural Bone-In Pork Shoulder Butt, Approx. 7 lb (pkg) — Save $1.00 /lb" }, aldi: { p: 2.99, t: "shelf", v: "2026-11-30", note: "USDA Premium Bone-In Butt Pork Shoulder Steak, $2.99/lb — Aldi (API.SH); boneless half butt $2.99/lb" }, sparkle: { p: 1.99, t: "shelf", v: "2026-12-02", note: "Boston Style Pork Butt Roast, per lb — Sparkle weekly ad, Dec 3–9" }, sams: { p: 2.48, t: "member", v: "2026-11-29", note: "Member's Mark Bone In Pork Boston Butt, Vacuum Pack, priced per pound, per pound" } },
     salmon: { aldi: { p: 2.81, t: "shelf", v: "2026-11-30", size: "5 oz", note: "Fresh Never Frozen Atlantic Salmon Portion, $8.99/lb; 5 oz portion — Aldi (API.SH)" } },
     shrimp: { gianteagle: { p: 7.99, t: "online", v: "2026-11-29", note: "Seamazz raw tail-on, 2 lb — sale $7.99/lb (was $9.99/lb)" }, walmart: { p: 6.58, t: "shelf", v: "2026-11-29", note: "Ecuagold Frozen Raw Shrimp Head-on, 1.5 lb (14-23 Count per lb) (Rollback), 1.5 lb (14–23/lb) — Rollback" }, meijer: { p: 8.99, t: "shelf", v: "2026-11-29", note: "Meijer Raw Shrimp, Peeled & Deveined, Tail-Off, 61-70 per lb, 32oz, 32 oz (2 lb)" }, aldi: { p: 9.49, t: "shelf", v: "2026-11-30", note: "Peeled, Deveined & Tail-Off Raw Shrimp, $9.49/lb — Aldi (API.SH); EZ Peel 12 oz $6.29 ($8.39/lb); Extra Jumbo Raw 32 oz $13.99 ($6.99/lb)" }, sams: { p: 5.99, t: "member", v: "2026-11-29", note: "Member's Mark Farm Raised Jumbo Raw EZ Peel Shrimp, Frozen, 21-30 ct. per pound, 3 lbs., 3 lbs." }, target: { p: 8.49, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Large Tail Off Peeled & Deveined Raw Shrimp - Frozen - 41-50ct per lb/16oz, 1 lb (16 oz)" } },
     tilapia: { gianteagle: { p: 8.99, t: "online", v: "2026-11-29", note: "Giant Eagle farmed fillet, 1 lb — sale $8.99/lb (was $9.99/lb)" }, walmart: { p: 4.43, t: "shelf", v: "2026-11-29", note: "Great Value Frozen Tilapia Skinless & Boneless Fillets, 2 lb Bag, 2 lb" }, meijer: { p: 5, t: "shelf", v: "2026-11-29", note: "Meijer Tilapia Fillets, 2 lb, 2 lb" }, aldi: { p: 4.43, t: "shelf", v: "2026-11-30", size: "32 oz", note: "Fremont Fish Market Tilapia Fillets, 32 oz $8.85 — Aldi (API.SH); fresh fillets $6.79/lb" }, sams: { p: 4.21, t: "member", v: "2026-11-29", note: "Member's Mark Farm Raised Skinless and Boneless Tilapia Fillet Portions, Frozen, 3 lbs., 3 lbs." }, target: { p: 6.66, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Tilapia Skinless Fillets - Frozen - 24oz, 24 oz (1.5 lb) — Sponsored" } },
@@ -2411,6 +2421,663 @@ const GPW_YOUNGSTOWN = {
       terms: "Marc's weekly ad, Dec 2\u20138. Daisy Brand sour cream, original or light, 8 oz. Ends Dec 8.",
       termsEs: "Anuncio semanal de Marc's, 2\u20138 de dic. Crema agria Daisy, original o light, 8 oz. Termina el 8 de dic.",
       qty: "Buy 2 for $3", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "ribeye", storeId: "sparkle", price: 8.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ribeye steak — $8.99/lb",
+      titleEs: "Bistec ribeye — $8.99/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. USDA Inspected ribeye steak. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Bistec ribeye inspeccionado por USDA. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "lettuce", storeId: "sparkle", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Iceberg lettuce — $1.99 each",
+      titleEs: "Lechuga iceberg — $1.99 c/u",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh iceberg head lettuce. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Lechuga iceberg fresca. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "porkshoulder", storeId: "sparkle", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pork butt roast — $1.99/lb",
+      titleEs: "Paleta de cerdo para asar — $1.99/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. Boston Style Pork Butt Roast, USDA Inspected 'All Natural' pork. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Paleta de cerdo estilo Boston, cerdo 'All Natural' inspeccionado por USDA. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "wholechicken", storeId: "sparkle", price: 1.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Whole chicken fryer — $1.49/lb",
+      titleEs: "Pollo entero — $1.49/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. Whole Chicken Fryer, USDA Grade A. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Pollo entero grado A de USDA. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "butter", storeId: "sparkle", price: 2.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Butter, 1 lb — $2.49",
+      titleEs: "Mantequilla, 1 lb — $2.49",
+      terms: "Sparkle weekly ad, Dec 3–9. Hillandale Farms Butter, salted or unsalted, 1 lb quarters. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Mantequilla Hillandale Farms, con o sin sal, 1 lb en cuartos. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "mozzshred", storeId: "sparkle", price: 1.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Shredded mozzarella, 8 oz — $1.79",
+      titleEs: "Queso mozzarella rallado, 8 oz — $1.79",
+      terms: "Sparkle weekly ad, Dec 3–9. Hillandale Farms Shredded Cheese, assorted variety, 8 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Queso rallado Hillandale Farms, variedad surtida, 8 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "cheddar", storeId: "sparkle", price: 1.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Shredded cheddar, 8 oz — $1.79",
+      titleEs: "Queso cheddar rallado, 8 oz — $1.79",
+      terms: "Sparkle weekly ad, Dec 3–9. Hillandale Farms Shredded Mild Cheddar, 8 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Queso cheddar suave rallado Hillandale Farms, 8 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "pastasauce", storeId: "sparkle", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pasta sauce, 24 oz — 99¢",
+      titleEs: "Salsa para pasta, 24 oz — 99¢",
+      terms: "Sparkle weekly ad, Dec 3–9. Del Grosso Marinara Pasta Sauce, 24 oz. Also San Giorgio Pasta or Dei Fratelli Tomatoes at 99¢. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Salsa marinara para pasta Del Grosso, 24 oz. También pasta San Giorgio o tomates Dei Fratelli a 99¢. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "dicedtomatoes", storeId: "sparkle", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Diced tomatoes, 14.5 oz — 99¢",
+      titleEs: "Tomates en cubos, 14.5 oz — 99¢",
+      terms: "Sparkle weekly ad, Dec 3–9. Dei Fratelli Petite Diced Tomatoes, 14.5 oz. Also San Giorgio Pasta or Del Grosso Pasta Sauce at 99¢. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Tomates en cubos pequeños Dei Fratelli, 14.5 oz. También pasta San Giorgio o salsa Del Grosso a 99¢. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "cheerios", storeId: "sparkle", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cheerios, 10.8 oz — $2.50 each (2/$5)",
+      titleEs: "Cheerios, 10.8 oz — $2.50 c/u (2/$5)",
+      terms: "Sparkle weekly ad, Dec 3–9. General Mills Cereal, assorted variety, 8.9–12.3 oz, 2/$5. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Cereal General Mills, variedad surtida, 8.9–12.3 oz, 2/$5. Termina el 9 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "carrots", storeId: "sparkle", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Baby carrots, 1 lb bag — $1.50 each (2/$3)",
+      titleEs: "Zanahorias bebé, bolsa de 1 lb — $1.50 c/u (2/$3)",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh Shortcuts Carrots, 1 lb bag. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Zanahorias frescas Shortcuts, bolsa de 1 lb. Termina el 9 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "onions", storeId: "sparkle", price: 0.76, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Yellow onions — 76¢/lb (3 lb bag $2.29)",
+      titleEs: "Cebollas amarillas — 76¢/lb (bolsa de 3 lb $2.29)",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh All Purpose Yellow Onions, 3 lb bag $2.29. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Cebollas amarillas frescas, bolsa de 3 lb $2.29. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "potatoes", storeId: "sparkle", price: 0.6, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Russet potatoes — 60¢/lb (5 lb bag $2.99)",
+      titleEs: "Papas russet — 60¢/lb (bolsa de 5 lb $2.99)",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh All Purpose Idaho Potatoes, 5 lb bag $2.99. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Papas Idaho frescas, bolsa de 5 lb $2.99. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "grapes", storeId: "sparkle", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Grapes — $2.99/lb",
+      titleEs: "Uvas — $2.99/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh, seedless red or green grapes. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Uvas frescas sin semilla, rojas o verdes. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "mushrooms", storeId: "sparkle", price: 2, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mushrooms, 8 oz — $2.00 each (2/$4)",
+      titleEs: "Champiñones, 8 oz — $2.00 c/u (2/$4)",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh mushrooms, whole or sliced, 8 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Champiñones frescos, enteros o rebanados, 8 oz. Termina el 9 de dic.",
+      qty: "Buy 2 for $4", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "cucumbers", storeId: "sparkle", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cucumbers — $1.50 each (2/$3)",
+      titleEs: "Pepinos — $1.50 c/u (2/$3)",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh, seedless cucumbers. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Pepinos frescos sin semilla. Termina el 9 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "deliham", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sliced deli ham — $4.99/lb",
+      titleEs: "Jamón rebanado — $4.99/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. Deli Fresh! Glen Rock Ham, assorted varieties. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Jamón Glen Rock, variedades surtidas. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "tuna", storeId: "sparkle", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Canned tuna, 5 oz — 99¢",
+      titleEs: "Atún enlatado, 5 oz — 99¢",
+      terms: "Sparkle weekly ad, Dec 3–9. StarKist Chunk Light Tuna, in oil or water or 25% less sodium, 5 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Atún StarKist Chunk Light, en aceite o agua o 25% menos sodio, 5 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "ketchup", storeId: "sparkle", price: 3.15, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ketchup, 20 oz — $3.15",
+      titleEs: "Kétchup, 20 oz — $3.15",
+      terms: "Sparkle weekly ad, Dec 3–9. Heinz Ketchup, 38 oz $5.99. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Kétchup Heinz, 38 oz $5.99. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "bagels", storeId: "sparkle", price: 1.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bagels, 6 ct — $1.79",
+      titleEs: "Bagels, 6 uds. — $1.79",
+      terms: "Sparkle weekly ad, Dec 3–9. Hillandale Farms Bagels, assorted variety incl. plain, 6 ct. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Bagels Hillandale Farms, variedad surtida incl. natural, 6 uds. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "icecream", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Vanilla ice cream, 48 oz — $4.99",
+      titleEs: "Helado de vainilla, 48 oz — $4.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Breyers Ice Cream, assorted variety incl. Homemade Vanilla, 48 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Helado Breyers, variedad surtida incl. vainilla casera, 48 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "clementines", storeId: "sparkle", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Clementines, 3 lb bag — $2.99",
+      titleEs: "Clementinas, bolsa de 3 lb — $2.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh, sweet clementines, 3 lb bag. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Clementinas frescas y dulces, bolsa de 3 lb. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "toproundroast", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Top round roast — $4.99/lb",
+      titleEs: "Asado de round — $4.99/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. Boneless Top Round Roast, USDA Choice Beef Round. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Asado de round sin hueso, res Choice de USDA. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "westernporkribs", storeId: "sparkle", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Western style pork ribs, bone-in — $2.99/lb",
+      titleEs: "Costillas de cerdo estilo western, con hueso — $2.99/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. Bone In Western Style Pork Ribs, USDA Inspected 'All Natural' pork. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Costillas de cerdo con hueso estilo western, cerdo 'All Natural' inspeccionado por USDA. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "porksteak", storeId: "sparkle", price: 2.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pork steak — $2.29/lb",
+      titleEs: "Bistec de cerdo — $2.29/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. Pork Steak, USDA Inspected All Natural pork. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Bistec de cerdo, cerdo All Natural inspeccionado por USDA. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "italiansausage", storeId: "sparkle", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Italian sausage, bulk — $3.99/lb",
+      titleEs: "Salchicha italiana a granel — $3.99/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh, store made, rope style Italian sausage or bulk sausage, hot or mild. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Salchicha italiana fresca hecha en tienda, estilo cuerda o a granel, picante o suave. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "friedchicken8pc", storeId: "sparkle", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fried chicken, 8 piece — $9.99/pkg",
+      titleEs: "Pollo frito, 8 piezas — $9.99/paq.",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh, hand breaded in store, fully cooked 8 piece fried chicken. Available 11 AM–6 PM, hot or cold. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Pollo frito de 8 piezas, recién empanizado en tienda, totalmente cocido. Disponible 11 AM–6 PM, caliente o frío. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "chocchunkcookies", storeId: "sparkle", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chocolate chunk cookies, 12 ct — $3.99",
+      titleEs: "Galletas con trozos de chocolate, 12 uds. — $3.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Premium Chocolate Chunk Cookies, 12 ct, bakery. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Galletas premium con trozos de chocolate, 12 uds., panadería. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "foodclubbroth", storeId: "sparkle", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Food Club broth, 32 oz — 99¢",
+      titleEs: "Caldo Food Club, 32 oz — 99¢",
+      terms: "Sparkle weekly ad, Dec 3–9. Food Club Broth, assorted variety, 32 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Caldo Food Club, variedad surtida, 32 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "sangiorgiopasta99c", storeId: "sparkle", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "San Giorgio pasta, 16 oz — 99¢",
+      titleEs: "Pasta San Giorgio, 16 oz — 99¢",
+      terms: "Sparkle weekly ad, Dec 3–9. San Giorgio Pasta, assorted variety, 16 oz. Also Del Grosso Pasta Sauce or Dei Fratelli Tomatoes at 99¢. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Pasta San Giorgio, variedad surtida, 16 oz. También salsa Del Grosso o tomates Dei Fratelli a 99¢. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "fioratissue", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fiora bath tissue or paper towels — $4.99",
+      titleEs: "Papel higiénico o toallas de papel Fiora — $4.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Fiora Bath Tissue, 12 Double Plus Rolls, or Paper Towels, 6 Double Plus Rolls. Non-food. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Papel higiénico Fiora, 12 rollos Double Plus, o toallas de papel, 6 rollos Double Plus. No es comida. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "hostessmultipack", storeId: "sparkle", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hostess multi-pack or Donettes — $2.50 each (2/$5)",
+      titleEs: "Hostess multi-pack o Donettes — $2.50 c/u (2/$5)",
+      terms: "Sparkle weekly ad, Dec 3–9. Hostess Multi-Pack or Donettes, assorted variety, 8.17–13.58 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Hostess multi-pack o Donettes, variedad surtida, 8.17–13.58 oz. Termina el 9 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "breyersicecream", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Breyers ice cream, 48 oz — $4.99",
+      titleEs: "Helado Breyers, 48 oz — $4.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Breyers Ice Cream, assorted variety, 48 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Helado Breyers, variedad surtida, 48 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "shelledwalnuts", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Shelled walnuts, 16 oz — $4.99",
+      titleEs: "Nueces peladas, 16 oz — $4.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Shelled Walnuts, 16 oz bag. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Nueces peladas, bolsa de 16 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "broccolicrowns", storeId: "sparkle", price: 2.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Broccoli crowns — $2.49/lb",
+      titleEs: "Coronas de brócoli — $2.49/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. Fresh broccoli crowns. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Coronas de brócoli frescas. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "toproundsteaks", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Top round steaks — $5.99/lb",
+      titleEs: "Bistecs de round — $5.99/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. Boneless Top Round Steaks, USDA Choice Beef Round. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Bistecs de round sin hueso, res Choice de USDA. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "turkeybacon", storeId: "sparkle", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Butterball turkey bacon, 12 oz — $3.99",
+      titleEs: "Tocino de pavo Butterball, 12 oz — $3.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Butterball Turkey Bacon, original or lower sodium, 12 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Tocino de pavo Butterball, original o bajo en sodio, 12 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "turkeysausage", storeId: "sparkle", price: 4.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Butterball turkey sausage, 13 oz — $4.29",
+      titleEs: "Salchicha de pavo Butterball, 13 oz — $4.29",
+      terms: "Sparkle weekly ad, Dec 3–9. Butterball Turkey Sausage or Polska Sausage, 13 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Salchicha de pavo o polska Butterball, 13 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "aquastarshrimp", storeId: "sparkle", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Aquastar breaded butterfly shrimp, 24 oz — $9.99",
+      titleEs: "Camarón empanizado Aquastar, 24 oz — $9.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Oven Ready, Aquastar Crunchy Breaded Butterfly Shrimp, original or coconut, 24 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Camarón mariposa crujiente empanizado Aquastar, original o coco, 24 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "whitecheddarmac", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "White cheddar mac & cheese — $4.99/lb",
+      titleEs: "Macarrones con queso cheddar blanco — $4.99/lb",
+      terms: "Sparkle weekly ad, Dec 3–9. White Cheddar Mac & Cheese, hot foods. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Macarrones con queso cheddar blanco, comidas calientes. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "calzones", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Calzones — $5.99 each",
+      titleEs: "Calzones — $5.99 c/u",
+      terms: "Sparkle weekly ad, Dec 3–9. Calzones, hot foods. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Calzones, comidas calientes. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "sausagerolls", storeId: "sparkle", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sausage rolls, 6 ct — $1.99",
+      titleEs: "Rollos de salchicha, 6 uds. — $1.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Sausage Rolls, 6 ct, bakery. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Rollos de salchicha, 6 uds., panadería. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "strawberrystrudel", storeId: "sparkle", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Strawberry cheese mini strudel, 8 ct — $3.99",
+      titleEs: "Mini strudel de queso con fresa, 8 uds. — $3.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Strawberry Cheese Mini Strudel, 8 ct, bakery. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Mini strudel de queso con fresa, 8 uds., panadería. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "kelloggscereal", storeId: "sparkle", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kellogg's cereal, 12–20.9 oz — $3.99",
+      titleEs: "Cereal Kellogg's, 12–20.9 oz — $3.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Kellogg's Cereal, assorted variety, 12–20.9 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Cereal Kellogg's, variedad surtida, 12–20.9 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "dunkincoffee", storeId: "sparkle", price: 8.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dunkin coffee, 11–12 oz — $8.99",
+      titleEs: "Café Dunkin, 11–12 oz — $8.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Dunkin Coffee, assorted variety, 11 or 12 oz bag or 10 ct K-Cups. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Café Dunkin, variedad surtida, bolsa de 11 o 12 oz o 10 K-Cups. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "layercake", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pepperidge Farm layer cake, 19.6 oz — $5.99",
+      titleEs: "Pastel de capas Pepperidge Farm, 19.6 oz — $5.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Pepperidge Farm Layer Cake, assorted variety, 19.6 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Pastel de capas Pepperidge Farm, variedad surtida, 19.6 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "pillsburycakemix", storeId: "sparkle", price: 2.19, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pillsbury cake mix, 15.25 oz — $2.19",
+      titleEs: "Mezcla para pastel Pillsbury, 15.25 oz — $2.19",
+      terms: "Sparkle weekly ad, Dec 3–9. Pillsbury Cake Mix, assorted variety, 15.25 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Mezcla para pastel Pillsbury, variedad surtida, 15.25 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "redroseteabags", storeId: "sparkle", price: 3.39, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Red Rose tea bags, 48–100 ct — $3.39",
+      titleEs: "Bolsitas de té Red Rose, 48–100 uds. — $3.39",
+      terms: "Sparkle weekly ad, Dec 3–9. Red Rose Tea Bags, assorted variety, 48–100 ct. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Bolsitas de té Red Rose, variedad surtida, 48–100 uds. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "banquetdinners", storeId: "sparkle", price: 2.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Banquet dinners, 10 oz — $2.29",
+      titleEs: "Cenas Banquet, 10 oz — $2.29",
+      terms: "Sparkle weekly ad, Dec 3–9. Banquet Dinners, assorted variety, 10 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Cenas Banquet, variedad surtida, 10 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "toasterstrudel", storeId: "sparkle", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pillsbury Toaster Strudel, 6 ct — $3.49",
+      titleEs: "Toaster Strudel Pillsbury, 6 uds. — $3.49",
+      terms: "Sparkle weekly ad, Dec 3–9. Pillsbury Toaster Strudel, assorted variety, 6 ct, or Mini-Cinnis, 4 ct. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Toaster Strudel Pillsbury, variedad surtida, 6 uds., o Mini-Cinnis, 4 uds. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "campbellssoup", storeId: "sparkle", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Campbell's condensed soup — $1.67 each (3/$5)",
+      titleEs: "Sopa condensada Campbell's — $1.67 c/u (3/$5)",
+      terms: "Sparkle weekly ad, Dec 3–9. Campbell's Condensed Soup, assorted variety, 10.5–11.5 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Sopa condensada Campbell's, variedad surtida, 10.5–11.5 oz. Termina el 9 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "faygo2liter", storeId: "sparkle", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Faygo, 2 liter — $1.50 each (2/$3)",
+      titleEs: "Faygo, 2 litros — $1.50 c/u (2/$3)",
+      terms: "Sparkle weekly ad, Dec 3–9. Faygo, assorted variety, 2 liter. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Faygo, variedad surtida, 2 litros. Termina el 9 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "bertollivoila", storeId: "sparkle", price: 8.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bertolli, P.F. Chang's or Birds Eye Voila! — $8.99",
+      titleEs: "Bertolli, P.F. Chang's o Birds Eye Voila! — $8.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Bertolli, P.F. Chang's or Birds Eye Voila!, assorted variety, 18.2–42 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Bertolli, P.F. Chang's o Birds Eye Voila!, variedad surtida, 18.2–42 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "foodclubvegblends", storeId: "sparkle", price: 2, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Food Club vegetable blends, 16 oz — $2.00 each (2/$4)",
+      titleEs: "Mezclas de verduras Food Club, 16 oz — $2.00 c/u (2/$4)",
+      terms: "Sparkle weekly ad, Dec 3–9. Food Club Vegetable Blends, assorted variety, 16 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Mezclas de verduras Food Club, variedad surtida, 16 oz. Termina el 9 de dic.",
+      qty: "Buy 2 for $4", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "chefboyardeepasta", storeId: "sparkle", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chef Boyardee pasta — $1.50 each (2/$3)",
+      titleEs: "Pasta Chef Boyardee — $1.50 c/u (2/$3)",
+      terms: "Sparkle weekly ad, Dec 3–9. Chef Boyardee Pasta, assorted variety, 15 oz can or Micro Bowls 7.5 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Pasta Chef Boyardee, variedad surtida, lata de 15 oz o Micro Bowls de 7.5 oz. Termina el 9 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "royalreadyrice", storeId: "sparkle", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Royal Ready Rice, 8.5 oz — $1.67 each (3/$5)",
+      titleEs: "Arroz listo Royal, 8.5 oz — $1.67 c/u (3/$5)",
+      terms: "Sparkle weekly ad, Dec 3–9. Royal Ready Rice, assorted variety, 8.5 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Arroz listo Royal, variedad surtida, 8.5 oz. Termina el 9 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "birdseyeveg", storeId: "sparkle", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Birds Eye vegetables — $3.50 each (2/$7)",
+      titleEs: "Verduras Birds Eye — $3.50 c/u (2/$7)",
+      terms: "Sparkle weekly ad, Dec 3–9. Birds Eye Vegetables, assorted variety, 6–12 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Verduras Birds Eye, variedad surtida, 6–12 oz. Termina el 9 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "seapakseafod", storeId: "sparkle", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "SeaPak seafood, 16–22 oz — $9.99",
+      titleEs: "Mariscos SeaPak, 16–22 oz — $9.99",
+      terms: "Sparkle weekly ad, Dec 3–9. SeaPak Seafood, assorted variety, 16–22 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Mariscos SeaPak, variedad surtida, 16–22 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "kraftdeluxemac", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kraft Deluxe Mac & Cheese, 9.4–14 oz — $5.99",
+      titleEs: "Macarrones con queso Kraft Deluxe, 9.4–14 oz — $5.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Kraft Deluxe Mac & Cheese or Velveeta Shells & Cheese, assorted variety, 9.4–14 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Macarrones con queso Kraft Deluxe o Velveeta Shells & Cheese, variedad surtida, 9.4–14 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "foodclubgravy", storeId: "sparkle", price: 1.89, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Food Club gravy, 12 oz — $1.89",
+      titleEs: "Salsa gravy Food Club, 12 oz — $1.89",
+      terms: "Sparkle weekly ad, Dec 3–9. Food Club Gravy, assorted variety, 12 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Salsa gravy Food Club, variedad surtida, 12 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "hotpockets", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hot Pockets, 4 ct — $4.99",
+      titleEs: "Hot Pockets, 4 uds. — $4.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Hot Pockets, assorted variety, 4 ct. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Hot Pockets, variedad surtida, 4 uds. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "heftysliderbags", storeId: "sparkle", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hefty slider bags — $2.50 each (2/$5)",
+      titleEs: "Bolsas Hefty con cierre — $2.50 c/u (2/$5)",
+      terms: "Sparkle weekly ad, Dec 3–9. Hefty Slider Bags, assorted variety, 15 or 20 ct. Non-food. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Bolsas Hefty con cierre, variedad surtida, 15 o 20 uds. No es comida. Termina el 9 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "kleenextissue", storeId: "sparkle", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kleenex facial tissue, 3 or 4 pack — $7.99",
+      titleEs: "Pañuelos Kleenex, paquete de 3 o 4 — $7.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Kleenex Facial Tissue, assorted variety, 3 or 4 pack. Non-food. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Pañuelos Kleenex, variedad surtida, paquete de 3 o 4. No es comida. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "cookedperfectmeatballs", storeId: "sparkle", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cooked Perfect meatballs, 18–28 oz — $7.99",
+      titleEs: "Albóndigas Cooked Perfect, 18–28 oz — $7.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Cooked Perfect Meatballs, assorted variety, 18–28 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Albóndigas Cooked Perfect, variedad surtida, 18–28 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "pringles", storeId: "sparkle", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pringles, 6.84 or 7.16 oz — $2.99",
+      titleEs: "Pringles, 6.84 o 7.16 oz — $2.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Pringles, assorted variety, 6.84 or 7.16 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Pringles, variedad surtida, 6.84 o 7.16 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "littledebbie", storeId: "sparkle", price: 3, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Little Debbie snacks — $3.00 each (2/$6)",
+      titleEs: "Snacks Little Debbie — $3.00 c/u (2/$6)",
+      terms: "Sparkle weekly ad, Dec 3–9. Little Debbie Snacks, assorted variety, 9.47–16.2 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Snacks Little Debbie, variedad surtida, 9.47–16.2 oz. Termina el 9 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "slimjim", storeId: "sparkle", price: 1.25, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Slim Jim, 0.97 oz — $1.25 each (4/$5)",
+      titleEs: "Slim Jim, 0.97 oz — $1.25 c/u (4/$5)",
+      terms: "Sparkle weekly ad, Dec 3–9. Slim Jim, original or mild, 0.97 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Slim Jim, original o suave, 0.97 oz. Termina el 9 de dic.",
+      qty: "Buy 4 for $5", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "poptarts", storeId: "sparkle", price: 3.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kellogg's Pop-Tarts, 12 ct — $3.79",
+      titleEs: "Pop-Tarts Kellogg's, 12 uds. — $3.79",
+      terms: "Sparkle weekly ad, Dec 3–9. Kellogg's Pop-Tarts, assorted variety, 12 ct. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Pop-Tarts Kellogg's, variedad surtida, 12 uds. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "unitedmilk96oz", storeId: "sparkle", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "United Dairy milk, 96 oz — $2.99",
+      titleEs: "Leche United Dairy, 96 oz — $2.99",
+      terms: "Sparkle weekly ad, Dec 3–9. United Dairy Milk, Vitamin D, 2% or 1%, 96 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Leche United Dairy, vitamina D, 2% o 1%, 96 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "unitedeggnog", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "United Dairy egg nog, half gal — $5.99",
+      titleEs: "Ponche de huevo United Dairy, medio galón — $5.99",
+      terms: "Sparkle weekly ad, Dec 3–9. United Dairy Egg Nog, assorted variety, half gallon. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Ponche de huevo United Dairy, variedad surtida, medio galón. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "cottagecheese", storeId: "sparkle", price: 3.59, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "United Dairy cottage cheese, 24 oz — $3.59",
+      titleEs: "Requesón United Dairy, 24 oz — $3.59",
+      terms: "Sparkle weekly ad, Dec 3–9. United Dairy Cottage Cheese, assorted variety, 24 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Requesón United Dairy, variedad surtida, 24 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "heluvagooddip", storeId: "sparkle", price: 1.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Heluva Good French onion dip, 8 oz — $1.69",
+      titleEs: "Dip de cebolla Heluva Good, 8 oz — $1.69",
+      terms: "Sparkle weekly ad, Dec 3–9. Heluva Good French Onion Dip, 8 oz. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Dip de cebolla francesa Heluva Good, 8 oz. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
+    },
+    {
+      itemId: "philadelphiacreamcheese", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kraft Philadelphia cream cheese, 2-pack — $5.99",
+      titleEs: "Queso crema Philadelphia Kraft, paquete de 2 — $5.99",
+      terms: "Sparkle weekly ad, Dec 3–9. Kraft Philadelphia Cream Cheese, assorted variety, 2 pack. Ends Dec 9.",
+      termsEs: "Anuncio semanal de Sparkle, 3–9 de dic. Queso crema Philadelphia Kraft, variedad surtida, paquete de 2. Termina el 9 de dic.",
+      qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-02", src: "https://www.sparklemarkets.com/_files/ugd/13e71f_504259d10a494294adc9d83c89036afc.pdf"
     },
   ]
 };
