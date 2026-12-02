@@ -178,6 +178,9 @@ main { max-width: 860px; margin: 0 auto; padding: 8px 12px 40px; }
 .ad-unit { font-size: 0.85rem; color: var(--muted); font-weight: 700; }
 .ad-store { font-weight: 800; font-size: 0.9rem; }
 .ad-deal { margin-top: 4px; font-size: 0.8rem; font-weight: 800; color: var(--red-dark); }
+/* Freshness colors on verified dates: orange at 14 days, red at 28+ days. */
+.ad-verified.fresh-warn, .verified.fresh-warn, .modal-note.fresh-warn { color: #b96a00; }
+.ad-verified.fresh-stale, .verified.fresh-stale, .modal-note.fresh-stale { color: #c0392b; font-weight: 600; }
 .ad-verified { font-size: 0.75rem; color: var(--muted); margin-top: 2px; }
 .ad-unpriced { margin-top: 8px; color: var(--muted); font-weight: 700; }
 .ad-save {

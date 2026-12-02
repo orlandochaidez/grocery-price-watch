@@ -218,6 +218,15 @@ function applyStaticStrings() {
   if (cartClose) cartClose.setAttribute("aria-label", t("closeAria"));
 }
 
+/* Freshness: verified-date color by age — under 14 days normal, 14-27 orange, 28+ red. */
+function freshClass(iso) {
+  if (!iso) return "";
+  const days = (Date.now() - new Date(iso + "T12:00:00-08:00").getTime()) / 86400000;
+  if (days >= 28) return " fresh-stale";
+  if (days >= 14) return " fresh-warn";
+  return "";
+}
+
 function fmtDateShort(iso) {
   const d = new Date(iso + "T12:00:00-08:00");
   return d.toLocaleDateString(GPW_LANG === "es" ? "es-US" : "en-US", { month: "short", day: "numeric" });
@@ -383,7 +392,7 @@ function renderAdGrid() {
         `<span class="ad-unit">${money(best.up)}/${unitLabelFor(item.unitLabel)}</span></div>` +
         `<div class="ad-store">${tf("atStore", { store: best.store.name })}${tag}</div>` +
         dealLine +
-        `<div class="ad-verified">${tf("verifiedShort", { d: fmtDateShort(best.entry.v) })}</div>` +
+        `<div class="ad-verified${freshClass(best.entry.v)}">${tf("verifiedShort", { d: fmtDateShort(best.entry.v) })}</div>` +
         addControlHTML(item.id, null, "grid") +
         `<span class="tap-hint">${t("tapHint")}</span></div>`;
     }
@@ -431,7 +440,7 @@ function renderTable() {
       const note = e.note ? `<span class="verified">${e.note}</span>` : "";
       return `<td${isBest ? ' class="best"' : ""}>${money(e.p)}${tag}` +
         `<span class="unit-price">${money(up)}/${unitLabelFor(item.unitLabel)}</span>` +
-        `<span class="verified">${tf("verifiedShort", { d: fmtDateShort(e.v) })}</span>${sizeNote}${note}</td>`;
+        `<span class="verified${freshClass(e.v)}">${tf("verifiedShort", { d: fmtDateShort(e.v) })}</span>${sizeNote}${note}</td>`;
     }).join("");
     html += `<tr><td class="item-cell" data-item="${item.id}">${itemName(item)}<span class="item-size">${sizeText(item.size)}</span></td>${cells}</tr>`;
   }
@@ -599,7 +608,7 @@ function renderItemDetail() {
       `<span class="addr">${r.store.address}${r.store.member ? t("memberOnly") : ""}</span></div>` +
       `<div class="modal-price">${money(r.entry.p)}` +
       `<span class="unit-price">${money(r.up)}/${unitLabelFor(item.unitLabel)}</span>` +
-      `<span class="modal-note">${tf("verifiedShort", { d: fmtDateShort(r.entry.v) })}</span>${sizeNote}${note}` +
+      `<span class="modal-note${freshClass(r.entry.v)}">${tf("verifiedShort", { d: fmtDateShort(r.entry.v) })}</span>${sizeNote}${note}` +
       addControlHTML(item.id, r.store.id, "row") + `</div>` +
       `</div>`;
   }
