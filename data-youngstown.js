@@ -14,8 +14,8 @@ const GPW_YOUNGSTOWN = {
     city: "Youngstown, OH",
     kicker: "YOUNGSTOWN, OHIO",
     updated: "2026-11-29",
-    updatedLabel: "All 7 stores checked — 63 of 64 items verified Nov 30, 2026; ALDI now priced (shelf prices), Sparkle ad only",
-    updatedLabelEs: "Las 7 tiendas revisadas — 63 de 64 artículos verificados el 30 de nov. de 2026; ALDI ya tiene precio (precios en tienda), solo el anuncio de Sparkle",
+    updatedLabel: "All 7 stores checked — 63 of 64 items verified Nov 30, 2026; ALDI now priced (shelf prices); whole Sparkle Nov 27–Dec 2 ad added Dec 1 (68 deals incl. non-food, ends Dec 2)",
+    updatedLabelEs: "Las 7 tiendas revisadas — 63 de 64 artículos verificados el 30 de nov. de 2026; ALDI ya tiene precio (precios en tienda); todo el anuncio de Sparkle del 27 de nov.–2 de dic. añadido el 1 de dic. (68 ofertas incl. no comestibles, termina el 2 de dic.)",
     // Giant Eagle ads run Thu–Wed, so the rollover is Wed 11:59pm ET.
     adRollover: "2026-12-02T23:59:00-05:00",
     adRolloverLabel: "⏰ DEAL CLOCK — GIANT EAGLE AD ENDS",
@@ -133,7 +133,7 @@ const GPW_YOUNGSTOWN = {
     funyuns: { gianteagle: { p: 7.29, t: "online", v: "2026-11-29", note: "party size, 8.25 oz" }, walmart: { p: 5.94, t: "shelf", v: "2026-11-29", size: "8.25 oz Bag", note: "Funyuns Onion Flavored Rings Original Snacks, Party Size, 8.25 oz Bag" }, meijer: { p: 6.39, t: "shelf", v: "2026-11-29", note: "Funyuns Onion Flavored Rings Original, 8.25 Oz, 8.25 oz" }, target: { p: 6.69, t: "shelf", v: "2026-11-29", note: "Funyuns Onion Flavored Rings Regular Party Size Chips, 8.25 oz" } },
     bananas: { gianteagle: { p: 0.39, t: "online", v: "2026-11-29", note: "sale 39¢/lb" }, walmart: { p: 0.5, t: "shelf", v: "2026-11-29", note: "Fresh Banana, Each, Each (priced by weight)" }, meijer: { p: 0.56, t: "shelf", v: "2026-11-29", note: "Bananas, per lb (Approx. 0.5 lb)" }, aldi: { p: 0.49, t: "shelf", v: "2026-11-30", note: "Bananas, per lb — Aldi (API.SH)" }, sparkle: { p: 0.49, t: "shelf", v: "2026-11-29", note: "Fresh Bananas, per lb — weekly ad, ends Dec 2" }, sams: { p: 0.52, t: "member", v: "2026-11-29", note: "Bananas, 3 lbs. (fresh), 3 lb" } },
     tomatoes: { gianteagle: { p: 2.49, t: "online", v: "2026-11-29", note: "Heirloom, 11 oz avg — sale $2.49/lb (was $2.99/lb)" }, walmart: { p: 1.25, t: "shelf", v: "2026-11-29", note: "Fresh Roma Tomato, Each, Each (priced by weight)" }, meijer: { p: 2.28, t: "shelf", v: "2026-11-29", note: "Roma Tomato Extra Large, per lb (Approx. 0.25 lb)" }, aldi: { p: 1.93, t: "shelf", v: "2026-11-30", size: "24 oz", note: "Tomatoes On the Vine, 24 oz $2.89 ($1.93/lb) — Aldi (API.SH)" }, sams: { p: 1.84, t: "member", v: "2026-11-29", note: "Tomatoes on the Vine, 3 lbs. (fresh), 3 lb" }, target: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Fresh Organic Roma Tomatoes - 1lb, 1 lb" } },
-    onions: { gianteagle: { p: 1.2, t: "online", v: "2026-11-29", note: "5 lb bag $5.99" }, walmart: { p: 0.77, t: "shelf", v: "2026-11-29", note: "Fresh Yellow Onions, Bag, 3 lb Bag" }, meijer: { p: 1.13, t: "shelf", v: "2026-11-29", note: "Yellow Onions, 3 lb, 3 lb bag" }, aldi: { p: 2.39, t: "shelf", v: "2026-11-30", size: "3 lb", note: "Fresh Yellow Onions, 3 lb $2.39 — Aldi (API.SH)" }, sams: { p: 0.83, t: "member", v: "2026-11-29", note: "Yellow Onions, 10 lbs., 10 lb" }, target: { p: 2, t: "shelf", v: "2026-11-29", note: "Organic Yellow Onions - 2lb, 2 lb" } },
+    onions: { sparkle: { p: 0.66, t: "shelf", v: "2026-12-01", note: "3 lb bag $1.99 — Sparkle weekly ad, ends Dec 2" }, gianteagle: { p: 1.2, t: "online", v: "2026-11-29", note: "5 lb bag $5.99" }, walmart: { p: 0.77, t: "shelf", v: "2026-11-29", note: "Fresh Yellow Onions, Bag, 3 lb Bag" }, meijer: { p: 1.13, t: "shelf", v: "2026-11-29", note: "Yellow Onions, 3 lb, 3 lb bag" }, aldi: { p: 2.39, t: "shelf", v: "2026-11-30", size: "3 lb", note: "Fresh Yellow Onions, 3 lb $2.39 — Aldi (API.SH)" }, sams: { p: 0.83, t: "member", v: "2026-11-29", note: "Yellow Onions, 10 lbs., 10 lb" }, target: { p: 2, t: "shelf", v: "2026-11-29", note: "Organic Yellow Onions - 2lb, 2 lb" } },
     potatoes: { gianteagle: { p: 0.7, t: "online", v: "2026-11-29", note: "10 lb bag $6.99" }, walmart: { p: 0.45, t: "shelf", v: "2026-11-29", note: "Fresh Whole Russet Potatoes, Bag, 10 lb Bag — Rollback" }, meijer: { p: 1, t: "shelf", v: "2026-11-29", note: "Russet Potato, per lb (Approx. 0.5 lb)" }, aldi: { p: 3.99, t: "shelf", v: "2026-11-30", size: "10 lb", note: "Russet Potatoes, 10 lb $3.99 — Aldi (API.SH)" }, sams: { p: 0.65, t: "member", v: "2026-11-29", note: "Russet Potatoes, 10 lbs., 10 lb" }, target: { p: 0.6, t: "shelf", v: "2026-11-29", note: "Good & Gather Fresh Idaho Russet Potatoes - 5lbs (Brand May Vary), 5 lb" } },
     lettuce: { gianteagle: { p: 2.99, t: "online", v: "2026-11-29", note: "whole head" }, walmart: { p: 2.49, t: "shelf", v: "2026-11-29", size: "1 Each (head)", note: "Fresh Iceberg Lettuce, Each, 1 Each (head)" }, meijer: { p: 2.89, t: "shelf", v: "2026-11-29", note: "Iceberg Head Lettuce, 1 head" }, aldi: { p: 2.49, t: "shelf", v: "2026-11-30", note: "Iceberg Lettuce, each — Aldi (API.SH)" }, target: { p: 2.79, t: "shelf", v: "2026-11-29", size: "1 head (each)", note: "Fresh Iceberg Lettuce Head - each, 1 head (each)" } },
     carrots: { gianteagle: { p: 1.79, t: "online", v: "2026-11-29", note: "Giant Eagle baby cut, 1 lb" }, walmart: { p: 0.93, t: "shelf", v: "2026-11-29", note: "Fresh Produce, Baby Peeled Carrots, Bag, 1 lb Bag — Rollback" }, meijer: { p: 1.19, t: "shelf", v: "2026-11-29", size: "1 lb pkg", note: "Fresh from Meijer Baby-Cut Carrots, 1 lb, 1 lb pkg — Save $0.20" }, aldi: { p: 0.89, t: "shelf", v: "2026-11-30", note: "Baby Peeled Carrots, 16 oz — Aldi (API.SH)" }, target: { p: 1.39, t: "shelf", v: "2026-11-29", size: "1 lb", note: "Good & Gather™ Fresh Baby-Cut Carrots, 1 lb — New lower price" } },
@@ -190,6 +190,564 @@ const GPW_YOUNGSTOWN = {
       terms: "Sparkle weekly ad, Nov 27–Dec 2. Hillandale Farms Large Eggs, 1 dozen. Limit 6.",
       termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Huevos grandes Hillandale Farms, 1 docena. Límite de 6.",
       qty: "Limit 6", expires: "2026-12-02T23:59:00-05:00", verified: "2026-11-29"
+    },
+    {
+      itemId: "onions", storeId: "sparkle", price: 0.66, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Yellow onions — 66¢/lb (3 lb bag $1.99)",
+      titleEs: "Cebollas amarillas — 66¢/lb (bolsa de 3 lb $1.99)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Fresh onions, 3 lb bag $1.99. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Cebollas frescas, bolsa de 3 lb $1.99. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "sirlointiproast", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sirloin tip roast, USDA Choice — $4.99/lb",
+      titleEs: "Roast de punta de solomillo, USDA Choice — $4.99/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Boneless, center cut sirloin tip roast, USDA Choice Angus beef round. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Roast de punta de solomillo deshuesado, USDA Choice Angus. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "porktenderloin", storeId: "sparkle", price: 2.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Whole pork tenderloin — $2.49/lb",
+      titleEs: "Lomo de cerdo entero — $2.49/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. USDA inspected “All Natural” pork. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Cerdo “All Natural” inspeccionado por USDA. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "brownies", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fudge iced brownies — $4.99/pkg",
+      titleEs: "Brownies de chocolate glaseados — $4.99/paq.",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Bakery dept. fudge iced brownies, per package. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Brownies de chocolate glaseados de panadería, por paquete. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "isalysham", storeId: "sparkle", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Isaly’s chopped ham — $3.49/lb",
+      titleEs: "Jamón picado Isaly’s — $3.49/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Deli fresh Isaly’s chopped ham. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Jamón picado Isaly’s, fresco de deli. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "isalysbbq", storeId: "sparkle", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Isaly’s Original BBQ Sauce, 16 oz — $3.49",
+      titleEs: "Salsa BBQ Original Isaly’s, 16 oz — $3.49",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Isaly’s Original BBQ Sauce, 16 oz jar. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Salsa BBQ Original Isaly’s, frasco de 16 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "postcereal", storeId: "sparkle", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Post Cereal, 10–14.75 oz — $2.50 each (2/$5)",
+      titleEs: "Cereal Post, 10–14.75 oz — $2.50 c/u (2/$5)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 10–14.75 oz boxes. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, cajas de 10–14.75 oz. Termina mañana (2 de dic.).",
+      qty: "Buy 2 for $5", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "cardinaltissue", storeId: "sparkle", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cardinal Bath Tissue, 12 rolls or Paper Towels, 6 rolls — $3.99",
+      titleEs: "Papel higiénico Cardinal, 12 rollos o toallas de papel, 6 rollos — $3.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Cardinal bath tissue 12 rolls or paper towels 6 rolls. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Papel higiénico Cardinal de 12 rollos o toallas de papel de 6 rollos. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "hanoverveg", storeId: "sparkle", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hanover Classic Vegetables, 10–14 oz — 99¢",
+      titleEs: "Vegetales clásicos Hanover, 10–14 oz — 99¢",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 10–14 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 10–14 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "unclerays", storeId: "sparkle", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Uncle Ray’s Potato Chips — $2.50 each (2/$5)",
+      titleEs: "Papas fritas Uncle Ray’s — $2.50 c/u (2/$5)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida. Termina mañana (2 de dic.).",
+      qty: "Buy 2 for $5", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "faygo", storeId: "sparkle", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Faygo, 8 pk — $2.99",
+      titleEs: "Faygo, paquete de 8 — $2.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 8 pack. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, paquete de 8. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "greatlakescheese", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Great Lakes Shredded Cheese, 2 lb — $5.99",
+      titleEs: "Queso rallado Great Lakes, 2 lb — $5.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Shredded cheese, 2 lb bag. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Queso rallado, bolsa de 2 lb. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "carrotswhole", storeId: "sparkle", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh carrots, 1 lb bag — 99¢",
+      titleEs: "Zanahorias frescas, bolsa de 1 lb — 99¢",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Fresh carrots, 1 lb bag. (Whole carrots — not the baby carrots on the price list.) Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Zanahorias frescas, bolsa de 1 lb. (Zanahorias enteras, no las baby de la lista de precios.) Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "broccolicrowns", storeId: "sparkle", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Broccoli crowns — $1.99/lb",
+      titleEs: "Coronas de brócoli — $1.99/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Large, crisp broccoli crowns, per lb. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Coronas de brócoli grandes y frescas, por libra. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "naveloranges", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Navel oranges, 4 lb bag — $5.99",
+      titleEs: "Naranjas navel, bolsa de 4 lb — $5.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Fresh navel oranges, 4 lb bag. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Naranjas navel frescas, bolsa de 4 lb. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "cabbage", storeId: "sparkle", price: 0.59, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Green cabbage — 59¢/lb",
+      titleEs: "Repollo verde — 59¢/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Fresh green cabbage, per lb. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Repollo verde fresco, por libra. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "grapes", storeId: "sparkle", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Red or green grapes — $2.99/lb",
+      titleEs: "Uvas rojas o verdes — $2.99/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Fresh red or green grapes, per lb. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Uvas frescas rojas o verdes, por libra. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "cucumbers", storeId: "sparkle", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cucumbers — 99¢/lb",
+      titleEs: "Pepinos — 99¢/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Fresh cucumbers, per lb. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Pepinos frescos, por libra. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "squash", storeId: "sparkle", price: 1.19, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Squash — $1.19/lb",
+      titleEs: "Calabaza — $1.19/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Fresh squash, per lb. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Calabaza fresca, por libra. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "sirlointipsteaks", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sirloin tip steaks, USDA Choice — $5.99/lb",
+      titleEs: "Bistecs de punta de solomillo, USDA Choice — $5.99/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Boneless, center cut sirloin tip steaks, USDA Choice Angus beef round. (Tip steaks — not the top sirloin on the price list.) Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Bistecs de punta de solomillo deshuesados, USDA Choice Angus. (Punta, no el solomillo superior de la lista de precios.) Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "kentuckyham", storeId: "sparkle", price: 12.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kentucky Legend Ham Quarters, 2 lb — $12.99",
+      titleEs: "Jamón Kentucky Legend, 2 lb — $12.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Sliced & unsliced ham quarters, assorted variety, 2 lb. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Jamón en cuartos, rebanado o sin rebanar, variedad surtida, 2 lb. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "sauerkraut", storeId: "sparkle", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cortland Valley Sauerkraut, 2 lb — $2.50 each (2/$5)",
+      titleEs: "Chucrut Cortland Valley, 2 lb — $2.50 c/u (2/$5)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Cortland Valley sauerkraut, 2 lb pkg. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Chucrut Cortland Valley, paquete de 2 lb. Termina mañana (2 de dic.).",
+      qty: "Buy 2 for $5", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "shrimprings", storeId: "sparkle", price: 12.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cocktail Shrimp Rings with Sauce, 16 oz — $12.99",
+      titleEs: "Aros de camarón para cóctel con salsa, 16 oz — $12.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Cocktail shrimp rings with sauce, 16 oz. (Party rings — not the raw shrimp on the price list.) Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Aros de camarón para cóctel con salsa, 16 oz. (Para fiestas, no el camarón crudo de la lista de precios.) Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "guggisberg", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Guggisberg Swiss Cheese — $5.99/lb",
+      titleEs: "Queso suizo Guggisberg — $5.99/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Deli fresh Guggisberg Swiss cheese, per lb. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Queso suizo Guggisberg, fresco de deli, por libra. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "chickentenders", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Jumbo Chicken Tenders, fully cooked — $5.99/lb",
+      titleEs: "Tiras de pollo jumbo, cocidas — $5.99/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Fresh, hand breaded in store, fully cooked. Available 11AM–6 PM, hot or cold. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Empanizadas a mano en tienda, cocidas. Disponibles 11AM–6 PM, calientes o frías. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "cheesypotatoes", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cheesy Potatoes — $5.99/lb",
+      titleEs: "Papas con queso — $5.99/lb",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Hot foods dept. cheesy potatoes, per lb. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Papas con queso del deli, por libra. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "kelloggscereal", storeId: "sparkle", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kellogg’s Cereal, 8.8–16 oz — $3.49",
+      titleEs: "Cereal Kellogg’s, 8.8–16 oz — $3.49",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 8.8–16 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 8.8–16 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "kcup", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Green Mountain K-Cups, 8 or 10 ct — $5.99",
+      titleEs: "K-Cups Green Mountain, 8 o 10 uds. — $5.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 8 or 10 ct. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 8 o 10 uds. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "foodclubpasta", storeId: "sparkle", price: 1.25, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Food Club Pasta, 16 oz — $1.25 each (4/$5)",
+      titleEs: "Pasta Food Club, 16 oz — $1.25 c/u (4/$5)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 16 oz. (Assorted shapes — not necessarily spaghetti.) Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 16 oz. (Varias formas, no necesariamente espagueti.) Termina mañana (2 de dic.).",
+      qty: "Buy 4 for $5", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "banquetbowls", storeId: "sparkle", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Banquet Mega Bowls, 13–14 oz or Marie Callender’s Pot Pies, 10 oz — $3.50 each (2/$7)",
+      titleEs: "Banquet Mega Bowls, 13–14 oz o pot pies Marie Callender’s, 10 oz — $3.50 c/u (2/$7)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida. Termina mañana (2 de dic.).",
+      qty: "Buy 2 for $7", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "smarticecream", storeId: "sparkle", price: 8.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "That’s Smart Ice Cream, 1 gallon — $8.99",
+      titleEs: "Helado That’s Smart, 1 galón — $8.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 1 gallon. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 1 galón. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "dannonyogurt", storeId: "sparkle", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dannon Greek Yogurt, 5.3 oz — $1.67 each (3/$5)",
+      titleEs: "Yogur griego Dannon, 5.3 oz — $1.67 c/u (3/$5)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 5.3 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 5.3 oz. Termina mañana (2 de dic.).",
+      qty: "Buy 3 for $5", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "quakercereal", storeId: "sparkle", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Quaker Cereal, Cap’n Crunch or Life, 10.3–13 oz — $3.49",
+      titleEs: "Cereal Quaker, Cap’n Crunch o Life, 10.3–13 oz — $3.49",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 10.3–13 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 10.3–13 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "swissmiss", storeId: "sparkle", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Swiss Miss Cocoa Mix, 10 or 11.04 oz — $2.99",
+      titleEs: "Chocolate Swiss Miss, 10 u 11.04 oz — $2.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 10 or 11.04 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 10 u 11.04 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "pastasauce", storeId: "sparkle", price: 1.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Food Club Pasta Sauce, 24 oz — $1.79",
+      titleEs: "Salsa para pasta Food Club, 24 oz — $1.79",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 24 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 24 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "foodclubwaffles", storeId: "sparkle", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Food Club Waffles, 12.3 oz — $2.50 each (2/$5)",
+      titleEs: "Waffles Food Club, 12.3 oz — $2.50 c/u (2/$5)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 12.3 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 12.3 oz. Termina mañana (2 de dic.).",
+      qty: "Buy 2 for $5", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "unitedsourcream", storeId: "sparkle", price: 2.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "United Dairy Sour Cream or French Onion Dip, 16 oz — $2.29",
+      titleEs: "Crema agria o dip de cebolla United Dairy, 16 oz — $2.29",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 16 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 16 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "quakeroatmeal", storeId: "sparkle", price: 3.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Quaker Instant Oatmeal, 8.4–14.1 oz or Oats, 18 oz — $3.79",
+      titleEs: "Avena instantánea Quaker, 8.4–14.1 oz o avena, 18 oz — $3.79",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "oldelpaso", storeId: "sparkle", price: 4.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Old El Paso, 8.28–13.25 oz — $4.49",
+      titleEs: "Old El Paso, 8.28–13.25 oz — $4.49",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 8.28–13.25 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 8.28–13.25 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "garlicbread", storeId: "sparkle", price: 2.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Food Club Garlic Bread, Toast, Rolls or Breadsticks, 8–16 oz — $2.79",
+      titleEs: "Pan de ajo Food Club, 8–16 oz — $2.79",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Garlic bread, garlic toast, rolls or breadsticks, assorted variety, 8–16 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Pan de ajo, pan tostado, panecillos o palitos de pan, variedad surtida, 8–16 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "baysmuffins", storeId: "sparkle", price: 3.59, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bay’s English Muffins, 6 ct — $3.59",
+      titleEs: "Muffins ingleses Bay’s, 6 uds. — $3.59",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 6 ct. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 6 uds. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "totinosrolls", storeId: "sparkle", price: 5.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Totino’s Pizza Rolls, 50 ct — $5.49",
+      titleEs: "Rollos de pizza Totino’s, 50 uds. — $5.49",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 50 ct. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 50 uds. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "logcabin", storeId: "sparkle", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Log Cabin Syrup, 24 oz — $2.99",
+      titleEs: "Jarabe Log Cabin, 24 oz — $2.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Original or sugar free, 24 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Original o sin azúcar, 24 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "tacosauce", storeId: "sparkle", price: 3.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Old El Paso Taco Sauce, 12 oz — $3.29",
+      titleEs: "Salsa para tacos Old El Paso, 12 oz — $3.29",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 12 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 12 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "kraftmac", storeId: "sparkle", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kraft Mac & Cheese, 5.5 or 7.25 oz — $1.67 each (3/$5)",
+      titleEs: "Kraft Mac & Cheese, 5.5 o 7.25 oz — $1.67 c/u (3/$5)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 5.5 or 7.25 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 5.5 o 7.25 oz. Termina mañana (2 de dic.).",
+      qty: "Buy 3 for $5", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "greengiantveg", storeId: "sparkle", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Green Giant Box Vegetables, 7 or 8 oz — 99¢",
+      titleEs: "Vegetales Green Giant, 7 u 8 oz — 99¢",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 7 or 8 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 7 u 8 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "juicyjuice", storeId: "sparkle", price: 4.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Juicy Juice, 8 pk — $4.29",
+      titleEs: "Juicy Juice, paquete de 8 — $4.29",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 8 pk. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, paquete de 8. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "kinders", storeId: "sparkle", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kinders Seasoning, 5–6.25 oz — $4.99",
+      titleEs: "Sazonador Kinders, 5–6.25 oz — $4.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 5–6.25 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 5–6.25 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "chefboyardee", storeId: "sparkle", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chef Boyardee Skillet Meals, 5.5 oz — $1.67 each (3/$5)",
+      titleEs: "Chef Boyardee Skillet Meals, 5.5 oz — $1.67 c/u (3/$5)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 5.5 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 5.5 oz. Termina mañana (2 de dic.).",
+      qty: "Buy 3 for $5", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "campbellssoup", storeId: "sparkle", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Campbell’s Condensed Soup, 10.5–11.5 oz — $1.67 each (3/$5)",
+      titleEs: "Sopa condensada Campbell’s, 10.5–11.5 oz — $1.67 c/u (3/$5)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 10.5–11.5 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 10.5–11.5 oz. Termina mañana (2 de dic.).",
+      qty: "Buy 3 for $5", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "farmrich", storeId: "sparkle", price: 7.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Farm Rich Snacks, 13–22 oz — $7.79",
+      titleEs: "Snacks Farm Rich, 13–22 oz — $7.79",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 13–22 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 13–22 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "cottagecheese", storeId: "sparkle", price: 3.59, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "United Dairy Cottage Cheese, 24 oz — $3.59",
+      titleEs: "Requesón United Dairy, 24 oz — $3.59",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 24 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 24 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "chexmix", storeId: "sparkle", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chex Mix, 8 oz — $3.00 each (2/$6)",
+      titleEs: "Chex Mix, 8 oz — $3.00 c/u (2/$6)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 8 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 8 oz. Termina mañana (2 de dic.).",
+      qty: "Buy 2 for $6", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "kelloggcrackers", storeId: "sparkle", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kellogg’s Snack Crackers, 8–13.8 oz — $3.49",
+      titleEs: "Galletas Kellogg’s, 8–13.8 oz — $3.49",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 8–13.8 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 8–13.8 oz. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "littledebbie", storeId: "sparkle", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Little Debbie Snacks, 9.47–16.2 oz — $3.00 each (2/$6)",
+      titleEs: "Snacks Little Debbie, 9.47–16.2 oz — $3.00 c/u (2/$6)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 9.47–16.2 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 9.47–16.2 oz. Termina mañana (2 de dic.).",
+      qty: "Buy 2 for $6", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "bugles", storeId: "sparkle", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bugles or Gardetto’s, 7.5–8.6 oz — $3.00 each (2/$6)",
+      titleEs: "Bugles o Gardetto’s, 7.5–8.6 oz — $3.00 c/u (2/$6)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 7.5–8.6 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 7.5–8.6 oz. Termina mañana (2 de dic.).",
+      qty: "Buy 2 for $6", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "quakerbars", storeId: "sparkle", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Quaker Bars, 5.6–7.4 oz — $3.00 each (2/$6)",
+      titleEs: "Barras Quaker, 5.6–7.4 oz — $3.00 c/u (2/$6)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 5.6–7.4 oz. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 5.6–7.4 oz. Termina mañana (2 de dic.).",
+      qty: "Buy 2 for $6", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "poptarts", storeId: "sparkle", price: 3.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kellogg’s Pop-Tarts, 12 ct — $3.79",
+      titleEs: "Pop-Tarts Kellogg’s, 12 uds. — $3.79",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 12 ct. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 12 uds. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "tidepods", storeId: "sparkle", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tide Pods, 11 or 14 ct — $5.99",
+      titleEs: "Tide Pods, 11 o 14 uds. — $5.99",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 11 or 14 ct. Non-food. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 11 o 14 uds. No es comida. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "downy", storeId: "sparkle", price: 6.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Downy Fabric Softener, 44 oz — $6.49",
+      titleEs: "Suavizante Downy, 44 oz — $6.49",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, 44 oz. Non-food. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, 44 oz. No es comida. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "puffs", storeId: "sparkle", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Puffs Facial Tissue, 124 ct — $2.50 each (2/$5)",
+      titleEs: "Pañuelos Puffs, 124 uds. — $2.50 c/u (2/$5)",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Plus Lotion or Ultra Soft, 124 ct. Non-food. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Plus Lotion o Ultra Soft, 124 uds. No es comida. Termina mañana (2 de dic.).",
+      qty: "Buy 2 for $5", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "heftybags", storeId: "sparkle", price: 4.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hefty Press To Close Bags, 28–110 ct — $4.79",
+      titleEs: "Bolsas Hefty Press To Close, 28–110 uds. — $4.79",
+      terms: "Sparkle weekly ad, Nov 27–Dec 2. Assorted variety, sandwich, storage or freezer, 28–110 ct. Non-food. Ends tomorrow (Dec 2).",
+      termsEs: "Anuncio semanal de Sparkle, 27 de nov.–2 de dic. Variedad surtida, para sándwich, almacenaje o congelador, 28–110 uds. No es comida. Termina mañana (2 de dic.).",
+      qty: "No limit shown", expires: "2026-12-02T23:59:00-05:00", verified: "2026-12-01"
     },
     {
       itemId: "bananas", storeId: "sparkle", price: 0.49, was: null,
