@@ -17,15 +17,15 @@ const GPW_COLUMBUS = {
   meta: {
     city: "Columbus (Easton), OH",
     kicker: "COLUMBUS (EASTON), OHIO",
-    updated: "2026-11-29",
-    updatedLabel: "All 64 items priced Nov 29, 2026 at 9 of 9 Easton stores, plus 5 Polaris-area stores spot-checked on 15 items (12–15 priced each) — Kroger 64, Walmart 63, Target 55, Meijer 53, Giant Eagle 51, Sam's 45, Whole Foods 36, Costco 28, Aldi 51 (priced Nov 30); Marc's Henderson Rd ad Dec 2–8 added Dec 1 (food deals only); 87 more items added Dec 2 (151 total — new items unpriced until Hank's monthly sweep lands)",
-    updatedLabelEs: "Los 64 artículos con precio el 29 de nov. de 2026 en las 9 tiendas de Easton, más 5 tiendas del área de Polaris revisadas en 15 artículos (12–15 con precio cada una) — Kroger 64, Walmart 63, Target 55, Meijer 53, Giant Eagle 51, Sam's 45, Whole Foods 36, Costco 28, Aldi 51 (con precio el 30 de nov.); anuncio de Marc's Henderson Rd del 2–8 de dic. añadido el 1 de dic. (solo comida); 87 artículos más añadidos el 2 de dic. (151 en total — los artículos nuevos no tienen precio hasta el próximo chequeo mensual)",
+    updated: "2026-12-03",
+    updatedLabel: "All 64 items priced Nov 29, 2026 at 9 of 9 Easton stores, plus 5 Polaris-area stores spot-checked on 15 items (12–15 priced each) — Kroger 64, Walmart 63, Target 55, Meijer 53, Giant Eagle 51, Sam's 45, Whole Foods 36, Costco 28, Aldi 51 (priced Nov 30); Marc's Henderson Rd ad Dec 2–8 added Dec 1 (food deals only); 87 more items added Dec 2 (151 total — new items unpriced until Hank's monthly sweep lands); Kroger E Broad ad Dec 2–8 added Dec 3 (87 food deals + 9 shelf changes; clock rolled to Dec 8)",
+    updatedLabelEs: "Los 64 artículos con precio el 29 de nov. de 2026 en las 9 tiendas de Easton, más 5 tiendas del área de Polaris revisadas en 15 artículos (12–15 con precio cada una) — Kroger 64, Walmart 63, Target 55, Meijer 53, Giant Eagle 51, Sam's 45, Whole Foods 36, Costco 28, Aldi 51 (con precio el 30 de nov.); anuncio de Marc's Henderson Rd del 2–8 de dic. añadido el 1 de dic. (solo comida); 87 artículos más añadidos el 2 de dic. (151 en total — los artículos nuevos no tienen precio hasta el próximo chequeo mensual); anuncio de Kroger E Broad del 2–8 de dic. añadido el 3 de dic. (87 ofertas de comida + 9 cambios de precio; reloj hasta el 8 de dic.)",
     // Kroger ads run Wed–Tue, so the rollover is Tue 11:59pm ET.
-    adRollover: "2026-12-01T23:59:00-05:00",
+    adRollover: "2026-12-08T23:59:00-05:00",
     adRolloverLabel: "⏰ DEAL CLOCK — KROGER AD ENDS",
     adRolloverLabelEs: "⏰ RELOJ DE OFERTAS — TERMINA EL ANUNCIO DE KROGER",
-    clockSub: "Kroger's weekly ad turns over Tuesdays — new ad drops Wednesday. Target Circle deals end tonight; Sam’s spaghetti + flour Instant Savings end tonight. Aldi is now priced too (51 items, Nov 30).",
-    clockSubEs: "El anuncio semanal de Kroger cambia los martes — el nuevo anuncio sale el miércoles. Las ofertas de Target Circle terminan esta noche; los Instant Savings de espagueti + harina de Sam's terminan esta noche. Aldi ya también tiene precio (51 artículos, 30 de nov.).",
+    clockSub: "Kroger's new weekly ad runs Dec 2–8 — 87 food deals at E Broad Whitehall, including 4 three-day deals Dec 5–7.",
+    clockSubEs: "El nuevo anuncio semanal de Kroger es del 2–8 de dic. — 87 ofertas de comida en E Broad Whitehall, incluyendo 4 ofertas de tres días del 5–7 de dic.",
     pricesSub: "Ad view shows the best deals first, like a weekly ad — photo, giant cheapest price, tap any card to compare every store. Table view has all 15 stores side by side (9 Easton + 5 Polaris-area + Marc's Henderson Rd; Polaris stores spot-checked on 15 items, 12–15 priced each; Marc's priced on 13); blue = cheapest verified price for that item. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. <span class=\"tag tag-online\">ONLINE</span> means online-only — the shelf price may differ. Verified dates turn orange after 2 weeks and red after 4 weeks, so you can see how fresh a price is.",
     pricesSubEs: "La vista de anuncio muestra primero las mejores ofertas, como un anuncio semanal — foto, precio más barato en grande, toca cualquier tarjeta para comparar todas las tiendas. La vista de tabla tiene las 15 tiendas lado a lado (9 de Easton + 5 del área de Polaris + Marc's Henderson Rd; las tiendas de Polaris revisadas en 15 artículos, 12–15 con precio cada una; Marc's con precio en 13); azul = precio verificado más barato de ese artículo. Los precios se comparan por precio unitario ($/lb, $/oz, $/huevo) con un solo tamaño fijo por artículo. <span class=\"tag tag-clip\">CUPÓN</span> significa que primero hay que recortar un cupón. <span class=\"tag tag-online\">EN LÍNEA</span> significa solo en línea — el precio en tienda puede ser diferente. Las fechas de verificación se vuelven naranjas después de 2 semanas y rojas después de 4 semanas, para que veas qué tan fresco es un precio.",
     tableNote: "Kroger (free official API), Giant Eagle, Meijer, Walmart, Target, Costco, Sam's Club and Whole Foods are priced as of Nov 29. Kroger is the Easton-area anchor, 3675 E Broad St, Whitehall — the nearest Kroger to Easton, confirmed by the API. Giant Eagle is 2900 Stelzer Rd, Meijer is 5050 Hamilton Rd, Walmart #2098 is 3900 Morse Rd, Target is 4199 Morse Crossing, Costco is 3888 Stelzer Rd, Sam's Club is 3950 Morse Rd, Whole Foods is 4100 Easton Gateway Dr, Aldi is 5531 N Hamilton Rd (priced Nov 30, 51 items). Online prices can differ from in-store prices. Meijer items pork chops through rice are first-pass captures — meijer.com blocked the re-check. Kroger’s 8 meat & seafood prices are now priced at the E Broad anchor (3675 E Broad St, Whitehall) via Scavio, Nov 30. Polaris-area stores were spot-checked Nov 29 on 15 items each: Target Polaris 1485 Polaris Pkwy, Walmart Lewis Center 8659 Columbus Pike, Meijer Lewis Center 8870 Columbus Pike, Giant Eagle Westerville 650 N State St, Kroger Polaris 1177 Polaris Pkwy. Prices run basically the same chain-wide — the only real diffs: Meijer Lewis Center milk $2.39 vs $2.74, Walmart Lewis Center milk $2.54 vs $2.94, Kroger Polaris milk $2.39 vs $2.89, Walmart Lewis Center ground beef $4.73/lb (4 lb tray) vs $4.99. Marc's is 1828 W Henderson Rd, Columbus (Upper Arlington) — its weekly ad (Dec 2–8) is the source for its prices, food deals only, no alcohol.",
@@ -217,16 +217,16 @@ const GPW_COLUMBUS = {
 
   prices: {
     eggs12: { kroger: { p: 1.79, t: "shelf", v: "2026-11-29", size: "12 ct", note: "Kroger Grade A Large White — Kroger API" }, krogerpolaris: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Kroger® Grade A Large White Eggs, 12 ct" }, gianteagle: { p: 1.99, t: "shelf", v: "2026-11-29", size: "12 ct", note: "Crystal Spring Large White" }, gewesterville: { p: 1.99, t: "online", v: "2026-11-29", note: "Crystal Spring Large White Eggs, 12 Ct, 12 each" }, meijer: { p: 1.69, t: "shelf", v: "2026-11-29", size: "12 ct", note: "Penny Smart Grade A Large" }, meijerlewis: { p: 1.69, t: "shelf", v: "2026-11-29", note: "Penny Smart Grade A Large Eggs, Dozen, Dozen (12 ct)" }, walmart: { p: 1.67, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, walmartlewis: { p: 1.67, t: "shelf", v: "2026-11-29", note: "Great Value Large White Eggs, 12 Count, 12 ct" }, target: { p: 1.69, t: "shelf", v: "2026-11-29", size: "12 ct", note: "Good & Gather Grade A Large" }, targetpolaris: { p: 1.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Grade A Large Eggs - 12ct/1dz (Packaging May Vary), 12ct/1dz" }, wholefoods: { p: 3.99, t: "shelf", v: "2026-11-29", size: "12 ct", note: "365 Large White Grade A Eggs" }, aldi: { p: 1.66, t: "shelf", v: "2026-11-30", note: "Goldhen Large Grade A Eggs, 12 ct — Aldi (API.SH)" }, marcs: { p: 2.5, t: "shelf", v: "2026-12-01", note: "Cage Free Omega 3 Eggs, 1 dozen, 2/$5 — weekly ad, Dec 2–8" } },
-    eggs18: { kroger: { p: 2.65, t: "shelf", v: "2026-11-29", size: "18 ct", note: "Kroger Grade A Large White — Kroger API" }, walmart: { p: 2.47, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 2.69, t: "shelf", v: "2026-11-29", size: "18 ct", note: "Crystal Spring Large White" }, meijer: { p: 3.19, t: "shelf", v: "2026-11-29", size: "18 ct", note: "Meijer Cage Free Grade A Large" }, target: { p: 2.49, t: "shelf", v: "2026-11-29", size: "18 ct", note: "Good & Gather Grade A Large" }, sams: { p: 6.42, t: "member", v: "2026-11-29", size: "18 ct", note: "Member's Mark Pasture Raised Grade A Large Brown Eggs" } },
+    eggs18: { kroger: { p: 1.77, t: "clip", v: "2026-12-02", size: "18 ct", note: "Kroger Grade A Large White 18 ct — $2.65 regular, $1.77 with digital coupon (ad)" }, walmart: { p: 2.47, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 2.69, t: "shelf", v: "2026-11-29", size: "18 ct", note: "Crystal Spring Large White" }, meijer: { p: 3.19, t: "shelf", v: "2026-11-29", size: "18 ct", note: "Meijer Cage Free Grade A Large" }, target: { p: 2.49, t: "shelf", v: "2026-11-29", size: "18 ct", note: "Good & Gather Grade A Large" }, sams: { p: 6.42, t: "member", v: "2026-11-29", size: "18 ct", note: "Member's Mark Pasture Raised Grade A Large Brown Eggs" } },
     milkhalf: { kroger: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Kroger Vitamin D whole — Kroger API" }, walmart: { p: 1.78, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 1.89, t: "shelf", v: "2026-11-29", note: "Giant Eagle Whole Milk, Vitamin D" }, meijer: { p: 1.89, t: "shelf", v: "2026-11-29", note: "Meijer Whole Milk, 1/2 gal" }, costco: { p: 4.66, t: "online", v: "2026-11-29", size: "3-pack", note: "Kirkland Organic A2 Whole Milk, 3 x 64 fl oz $13.99" }, sams: { p: 4.61, t: "member", v: "2026-11-29", size: "bulk pack", note: "Member's Mark Organic Whole Milk, 3 x 64 fl oz $13.84" }, wholefoods: { p: 3.39, t: "shelf", v: "2026-11-29", note: "365 Whole Milk, 64 fl oz" }, aldi: { p: 1.64, t: "shelf", v: "2026-11-30", note: "Friendly Farms Vitamin D Whole Milk, 0.5 gal — Aldi (API.SH)" } },
     musclemilk: { kroger: { p: 9, t: "shelf", v: "2026-11-29", size: "4-pack", note: "Muscle Milk Chocolate 4 pk — Kroger API" }, walmart: { p: 6.98, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 11.99, t: "shelf", v: "2026-11-29", size: "4-pack", note: "Muscle Milk PRO 4x11 oz; regular 4-pack out of stock" }, meijer: { p: 9.99, t: "shelf", v: "2026-11-29", size: "4-pack", note: "Muscle Milk UF Pro Chocolate, 4x11 oz" }, target: { p: 8.79, t: "online", v: "2026-11-29", size: "4-pack", note: "Muscle Milk Genuine Chocolate, 4x11 oz; shipping only, no pickup at #1072 (arrives Dec 3)" }, sams: { p: 7.14, t: "member", v: "2026-11-29", size: "15 ct", note: "Muscle Milk 33g Pro Chocolate, 15 ct $26.78" } },
-    chicken: { kroger: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Heritage Farm boneless skinless, sale price — Kroger API" }, krogerpolaris: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Heritage Farm® Boneless Skinless Chicken Breasts, about $8.96 each (fresh) — Sale, discounted from $11.66" }, gianteagle: { p: 3.33, t: "shelf", v: "2026-11-29", note: "3 lb tray $9.99" }, gewesterville: { p: 3.33, t: "online", v: "2026-11-29", note: "Giant Eagle Chicken Breasts, Skinless & Boneless, 3 lb" }, meijer: { p: 2.59, t: "shelf", v: "2026-11-29", note: "Family Pack ~4.94 lb $12.79" }, meijerlewis: { p: 2.59, t: "shelf", v: "2026-11-29", note: "Meijer 100% All Natural Boneless Skinless Chicken Breasts, Family Pack, Approx. 4.94 lb" }, walmart: { p: 2.23, t: "shelf", v: "2026-11-29", note: "Freshness Guaranteed boneless skinless tray, $2.23/lb unit price (tray $11.15, was $12.85; Walmart connector, ZIP 43219)" }, walmartlewis: { p: 2.5, t: "shelf", v: "2026-11-29", note: "Great Value All Natural Boneless Skinless Chicken Breast 8 lb Frozen, 8 lb — Rollback" }, target: { p: 2.29, t: "shelf", v: "2026-11-29", note: "Good & Gather Boneless Skinless, priced per lb" }, targetpolaris: { p: 2.29, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh All Natural Boneless & Skinless Chicken Breast Value Pack - 2.5-5.25lbs - price per lb, 2.5-5.25lbs — Final price based on weight" }, costco: { p: 2.99, t: "online", v: "2026-11-29", note: "Kirkland Air-Chilled Boneless Skinless, $2.99/lb; in-warehouse price on costco.com" }, sams: { p: 2.88, t: "member", v: "2026-11-29", note: "Member's Mark Boneless Skinless, ~5.7 lb pkg $16.39" }, wholefoods: { p: 5.99, t: "shelf", v: "2026-11-29", note: "365 Boneless Skinless Chicken Breast, per lb" }, aldi: { p: 1.99, t: "shelf", v: "2026-11-30", note: "Kirkwood Boneless Skinless Chicken Breasts Family Pack, $1.99/lb — Aldi (API.SH)" }, marcs: { p: 2.49, t: "shelf", v: "2026-12-01", note: "Tyson Boneless/Skinless Chicken Breasts — weekly ad, Dec 2–8" } },
+    chicken: { kroger: { p: 2.29, t: "member", v: "2026-12-02", note: "Heritage Farm boneless skinless — $2.59/lb regular, $2.29/lb card (ad)" }, krogerpolaris: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Heritage Farm® Boneless Skinless Chicken Breasts, about $8.96 each (fresh) — Sale, discounted from $11.66" }, gianteagle: { p: 3.33, t: "shelf", v: "2026-11-29", note: "3 lb tray $9.99" }, gewesterville: { p: 3.33, t: "online", v: "2026-11-29", note: "Giant Eagle Chicken Breasts, Skinless & Boneless, 3 lb" }, meijer: { p: 2.59, t: "shelf", v: "2026-11-29", note: "Family Pack ~4.94 lb $12.79" }, meijerlewis: { p: 2.59, t: "shelf", v: "2026-11-29", note: "Meijer 100% All Natural Boneless Skinless Chicken Breasts, Family Pack, Approx. 4.94 lb" }, walmart: { p: 2.23, t: "shelf", v: "2026-11-29", note: "Freshness Guaranteed boneless skinless tray, $2.23/lb unit price (tray $11.15, was $12.85; Walmart connector, ZIP 43219)" }, walmartlewis: { p: 2.5, t: "shelf", v: "2026-11-29", note: "Great Value All Natural Boneless Skinless Chicken Breast 8 lb Frozen, 8 lb — Rollback" }, target: { p: 2.29, t: "shelf", v: "2026-11-29", note: "Good & Gather Boneless Skinless, priced per lb" }, targetpolaris: { p: 2.29, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh All Natural Boneless & Skinless Chicken Breast Value Pack - 2.5-5.25lbs - price per lb, 2.5-5.25lbs — Final price based on weight" }, costco: { p: 2.99, t: "online", v: "2026-11-29", note: "Kirkland Air-Chilled Boneless Skinless, $2.99/lb; in-warehouse price on costco.com" }, sams: { p: 2.88, t: "member", v: "2026-11-29", note: "Member's Mark Boneless Skinless, ~5.7 lb pkg $16.39" }, wholefoods: { p: 5.99, t: "shelf", v: "2026-11-29", note: "365 Boneless Skinless Chicken Breast, per lb" }, aldi: { p: 1.99, t: "shelf", v: "2026-11-30", note: "Kirkwood Boneless Skinless Chicken Breasts Family Pack, $1.99/lb — Aldi (API.SH)" }, marcs: { p: 2.49, t: "shelf", v: "2026-12-01", note: "Tyson Boneless/Skinless Chicken Breasts — weekly ad, Dec 2–8" } },
     coke: { kroger: { p: 7.49, t: "shelf", v: "2026-11-29", note: "Coca-Cola 6 pk bottles — Kroger API" }, walmart: { p: 4.37, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 7.99, t: "shelf", v: "2026-11-29", note: "6 x 16.9 oz; Buy 2 for $11.98" }, meijer: { p: 5.79, t: "shelf", v: "2026-11-29", note: "6 x 16.9 oz; 3 for $15 mix & match" }, target: { p: 5.19, t: "shelf", v: "2026-11-29", note: "Coca-Cola 6 x 16.9 oz" }, sams: { p: 4, t: "member", v: "2026-11-29", size: "24 pk", note: "Coca-Cola 24 x 16.9 oz $15.98; Instant Savings $1.80 off (was $17.78), ends Jan 03" } },
     broccoli: { kroger: { p: 3.49, t: "shelf", v: "2026-11-29", size: "12 oz", note: "Kroger fresh florets — Kroger API" }, walmart: { p: 2.58, t: "shelf", v: "2026-11-29", size: "12 oz", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Giant Eagle Broccoli Florets, 12 oz" }, meijer: { p: 2.89, t: "shelf", v: "2026-11-29", note: "Fresh from Meijer Broccoli Florets, 12 oz" }, target: { p: 2.79, t: "shelf", v: "2026-11-29", note: "Good & Gather Broccoli Florets, 12 oz" }, costco: { p: 1.84, t: "online", v: "2026-11-29", size: "bulk pack", note: "Kirkland Organic Broccoli Florets, 4 x 1 lb $9.79" }, sams: { p: 1.86, t: "member", v: "2026-11-29", size: "bulk pack", note: "Broccoli Florets, 2 lb $4.97" }, wholefoods: { p: 2.99, t: "shelf", v: "2026-11-29", note: "365 Broccoli Florets, 12 oz" }, aldi: { p: 1.15, t: "shelf", v: "2026-11-30", note: "Season's Choice Frozen Steamed Broccoli Florets, 12 oz — Aldi (API.SH)" } },
     benjerrys: { kroger: { p: 4.49, t: "shelf", v: "2026-11-29", note: "Half Baked pint, sale price — Kroger API" }, walmart: { p: 4.87, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 6.49, t: "shelf", v: "2026-11-29", note: "Half Baked pint" }, meijer: { p: 5.39, t: "shelf", v: "2026-11-29", note: "Half Baked pint, 16 oz" }, target: { p: 4, t: "shelf", v: "2026-11-29", note: "Half Baked pint; Target Circle 2 for $8, ends tonight" }, wholefoods: { p: 5.79, t: "shelf", v: "2026-11-29", note: "Ben & Jerry's Half Baked pint" } },
     uncrust4: { kroger: { p: 4.19, t: "shelf", v: "2026-11-29", size: "4 ct", note: "Smucker's PB & Strawberry — Kroger API" }, walmart: { p: 3.97, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 4.99, t: "shelf", v: "2026-11-29", size: "4 ct", note: "Smucker's PB & Strawberry, 4 ct" }, meijer: { p: 4.49, t: "shelf", v: "2026-11-29", size: "4 ct", note: "Smucker's PB & Strawberry, 4 ct" }, target: { p: 3.99, t: "shelf", v: "2026-11-29", size: "4 ct", note: "Smucker's PB & Strawberry, 4 ct" }, sams: { p: 3.08, t: "member", v: "2026-11-29", size: "bulk pack", note: "Smucker's PB & Strawberry, 18 ct $13.87" } },
     uncrust8: { kroger: { p: 9.99, t: "shelf", v: "2026-11-29", size: "8 ct", note: "Uncrustables Protein PB & Strawberry — Kroger API" }, walmart: { p: 9.94, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, target: { p: 9.99, t: "shelf", v: "2026-11-29", size: "8 ct", note: "Smucker's PB & Strawberry 12g Protein, 8 ct" } },
-    oil: { kroger: { p: 4.39, t: "shelf", v: "2026-11-29", note: "Kroger 48 fl oz — Kroger API" }, walmart: { p: 3.82, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 5.99, t: "shelf", v: "2026-11-29", note: "Giant Eagle Vegetable Oil, 48 oz; 2 for $10.00" }, meijer: { p: 4.19, t: "shelf", v: "2026-11-29", note: "Meijer Vegetable Oil, 48 oz" }, target: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Good & Gather Vegetable Oil, 48 oz" }, costco: { p: 3.87, t: "online", v: "2026-11-29", size: "bulk pack", note: "Kirkland Vegetable Oil, 2 x 3 qt $15.49" }, sams: { p: 14.98, t: "member", v: "2026-11-29", size: "192 oz", note: "Member's Mark Vegetable Oil, 192 oz $14.98" }, aldi: { p: 3.75, t: "shelf", v: "2026-11-30", note: "Carlini Pure Vegetable Oil, 48 fl oz — Aldi (API.SH)" } },
+    oil: { kroger: { p: 3.79, t: "member", v: "2026-12-02", note: "Kroger 48 fl oz — $4.39 regular, $3.79 card (ad)" }, walmart: { p: 3.82, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 5.99, t: "shelf", v: "2026-11-29", note: "Giant Eagle Vegetable Oil, 48 oz; 2 for $10.00" }, meijer: { p: 4.19, t: "shelf", v: "2026-11-29", note: "Meijer Vegetable Oil, 48 oz" }, target: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Good & Gather Vegetable Oil, 48 oz" }, costco: { p: 3.87, t: "online", v: "2026-11-29", size: "bulk pack", note: "Kirkland Vegetable Oil, 2 x 3 qt $15.49" }, sams: { p: 14.98, t: "member", v: "2026-11-29", size: "192 oz", note: "Member's Mark Vegetable Oil, 192 oz $14.98" }, aldi: { p: 3.75, t: "shelf", v: "2026-11-30", note: "Carlini Pure Vegetable Oil, 48 fl oz — Aldi (API.SH)" } },
     bustelo: { kroger: { p: 6.29, t: "shelf", v: "2026-11-29", note: "Cafe Bustelo 10 oz, sale price — Kroger API" }, walmart: { p: 5.96, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 8.99, t: "shelf", v: "2026-11-29", note: "Cafe Bustelo 10 oz brick (first pass; re-verify logged the 10 oz can $11.49 instead)" }, meijer: { p: 6.49, t: "shelf", v: "2026-11-29", note: "Cafe Bustelo 10 oz brick" }, target: { p: 6.39, t: "shelf", v: "2026-11-29", note: "Cafe Bustelo 10 oz brick" } },
     cheddar: { kroger: { p: 1.5, t: "shelf", v: "2026-11-29", size: "bulk pack", note: "Kroger 16 oz $2.99 sale price; 8 oz equiv $1.50 — Kroger API" }, walmart: { p: 1.97, t: "shelf", v: "2026-11-29", size: "8 oz", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 2.49, t: "shelf", v: "2026-11-29", note: "Giant Eagle Shredded Sharp Cheddar, 8 oz" }, meijer: { p: 2.19, t: "shelf", v: "2026-11-29", note: "Meijer Mild Cheddar Shredded, 8 oz" }, target: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Good & Gather Shredded Mild Cheddar, 8 oz" }, sams: { p: 1.2, t: "member", v: "2026-11-29", size: "bulk pack", note: "Member's Mark Shredded Mild Yellow Cheddar, 5 lb $11.98" }, wholefoods: { p: 2.99, t: "shelf", v: "2026-11-29", note: "365 Sharp Cheddar Shreds, 8 oz" }, aldi: { p: 1.57, t: "shelf", v: "2026-11-30", size: "bulk pack", note: "Happy Farms Shredded Mild Cheddar, 32 oz $6.29; 8 oz equiv $1.57 — Aldi (API.SH)" }, marcs: { p: 1.5, t: "shelf", v: "2026-12-01", note: "Hillandale Farms Shredded Cheese 8 oz, 2/$3 — weekly ad, Dec 2–8" } },
     tortflour: { kroger: { p: 1.99, t: "shelf", v: "2026-11-29", size: "Kroger Soft Taco 10 ct", note: "lowest unit price — Kroger API" }, walmart: { p: 3.48, t: "shelf", v: "2026-11-29", size: "Mission fajita 20 ct", note: "lowest unit price at #2098 (Walmart connector, ZIP 43219)" }, gianteagle: { p: 1.89, t: "shelf", v: "2026-11-29", size: "10 ct", note: "Giant Eagle Flour Tortillas, 10 ct" }, meijer: { p: 2.19, t: "shelf", v: "2026-11-29", size: "20 ct", note: "Meijer Fajita Flour Tortillas, 20 ct" }, target: { p: 2.49, t: "shelf", v: "2026-11-29", size: "20 ct", note: "Market Pantry Flour Tortillas, 20 ct" }, sams: { p: 5.68, t: "member", v: "2026-11-29", size: "40 ct", note: "Mission Soft Flour Taco Tortillas, 40 ct" }, wholefoods: { p: 5.99, t: "shelf", v: "2026-11-29", size: "18 ct", note: "365 Flour Tortillas, 18 ct $5.99 (8 ct $3.99 also listed)" }, aldi: { p: 1.85, t: "shelf", v: "2026-11-30", size: "20 ct", note: "Pueblo Lindo Small Fajita Flour Tortillas, 20 ct — Aldi (API.SH); 10 ct $1.95" } },
@@ -235,7 +235,7 @@ const GPW_COLUMBUS = {
     funyuns: { kroger: { p: 6.49, t: "shelf", v: "2026-11-29", note: "Party Size 8.25 oz, sale price — Kroger API" }, walmart: { p: 5.94, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 7.29, t: "shelf", v: "2026-11-29", note: "Party Size, 8.25 oz" }, meijer: { p: 6.39, t: "shelf", v: "2026-11-29", note: "Original, 8.25 oz" }, target: { p: 6.69, t: "shelf", v: "2026-11-29", note: "Party Size, 8.25 oz; Target Circle 2 for $10, ends tonight" }, costco: { p: 5.06, t: "online", v: "2026-11-29", size: "bulk pack", note: "Funyuns, 50 x 0.75 oz $22.99" }, sams: { p: 4.48, t: "member", v: "2026-11-29", size: "8.75 oz", note: "Funyuns, 8.75 oz bag (8.25 oz on list)" } },
     bananas: { kroger: { p: 0.49, t: "shelf", v: "2026-11-29", note: "fresh bunch — Kroger API" }, gianteagle: { p: 0.39, t: "shelf", v: "2026-11-29", note: "sale, orig. $0.59/lb" }, gewesterville: { p: 0.4, t: "online", v: "2026-11-29", note: "Produce Bananas, 4 oz (avg.) — sale" }, meijer: { p: 0.48, t: "shelf", v: "2026-11-29", note: "per lb; ~$0.24 each" }, meijerlewis: { p: 0.55, t: "shelf", v: "2026-11-29", note: "Bananas, per lb (loose)" }, walmart: { p: 0.5, t: "shelf", v: "2026-11-29", note: "Fresh Banana, sold by the pound; ~$0.20 each" }, walmartlewis: { p: 0.5, t: "shelf", v: "2026-11-29", note: "Fresh Banana, Each, each / per lb" }, target: { p: 0.9, t: "shelf", v: "2026-11-29", note: "2 lb organic bag $1.79; loose $0.29 each, no per-lb price shown" }, costco: { p: 1.49, t: "online", v: "2026-11-29", size: "3 lb", note: "Bananas, 3 lb $1.49" }, sams: { p: 1.47, t: "member", v: "2026-11-29", size: "3 lb", note: "Bananas, 3 lb $1.47" }, wholefoods: { p: 0.69, t: "shelf", v: "2026-11-29", note: "Bananas (conventional), per lb" }, aldi: { p: 0.49, t: "shelf", v: "2026-11-30", note: "Bananas, per lb — Aldi (API.SH)" }, marcs: { p: 0.49, t: "shelf", v: "2026-12-01", note: "Dole Fresh Bananas — weekly ad, Dec 2–8" } },
     tomatoes: { kroger: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Roma — Kroger API" }, walmart: { p: 2.66, t: "shelf", v: "2026-11-29", note: "on-the-vine bag, $2.66/lb unit price (Walmart connector, ZIP 43219)" }, gianteagle: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Stem Tomatoes, per lb" }, meijer: { p: 2.29, t: "shelf", v: "2026-11-29", note: "Roma, per lb; ~$0.57 each" }, target: { p: 2.99, t: "shelf", v: "2026-11-29", size: "1 lb pack", note: "Organic Roma Tomatoes, 1 lb pack; no loose tomatoes" }, costco: { p: 5.49, t: "online", v: "2026-11-29", size: "2 lb", note: "Campari Tomatoes, 2 lb $5.49" }, sams: { p: 5.52, t: "member", v: "2026-11-29", size: "3 lb", note: "Tomatoes on the Vine, 3 lb $5.52" }, wholefoods: { p: 2.49, t: "shelf", v: "2026-11-29", note: "Vine Ripe Tomatoes, per lb" }, aldi: { p: 1.93, t: "shelf", v: "2026-11-30", size: "24 oz", note: "Tomatoes On the Vine, 24 oz $2.89 ($1.93/lb) — Aldi (API.SH)" } },
-    onions: { kroger: { p: 1.13, t: "shelf", v: "2026-11-29", note: "3 lb bag $3.39 — Kroger API" }, walmart: { p: 1.11, t: "shelf", v: "2026-11-29", note: "3 lb bag $3.34 (Walmart connector, ZIP 43219)" }, gianteagle: { p: 1.2, t: "shelf", v: "2026-11-29", note: "5 lb bag $5.99" }, meijer: { p: 1.13, t: "shelf", v: "2026-11-29", note: "3 lb bag $3.39 (no loose yellow onions)" }, target: { p: 1.16, t: "shelf", v: "2026-11-29", note: "3 lb bag $3.49" }, sams: { p: 6.57, t: "member", v: "2026-11-29", size: "10 lb", note: "Yellow Onions, 10 lb $6.57" }, wholefoods: { p: 1.49, t: "shelf", v: "2026-11-29", note: "Yellow Onion, per lb" }, aldi: { p: 2.39, t: "shelf", v: "2026-11-30", size: "3 lb", note: "Fresh Yellow Onions, 3 lb $2.39 — Aldi (API.SH)" } },
+    onions: { kroger: { p: 1.13, t: "shelf", v: "2026-12-02", note: "3 lb bag $3.39 — Kroger API; ad card price $3.39, Dec 2–8" }, walmart: { p: 1.11, t: "shelf", v: "2026-11-29", note: "3 lb bag $3.34 (Walmart connector, ZIP 43219)" }, gianteagle: { p: 1.2, t: "shelf", v: "2026-11-29", note: "5 lb bag $5.99" }, meijer: { p: 1.13, t: "shelf", v: "2026-11-29", note: "3 lb bag $3.39 (no loose yellow onions)" }, target: { p: 1.16, t: "shelf", v: "2026-11-29", note: "3 lb bag $3.49" }, sams: { p: 6.57, t: "member", v: "2026-11-29", size: "10 lb", note: "Yellow Onions, 10 lb $6.57" }, wholefoods: { p: 1.49, t: "shelf", v: "2026-11-29", note: "Yellow Onion, per lb" }, aldi: { p: 2.39, t: "shelf", v: "2026-11-30", size: "3 lb", note: "Fresh Yellow Onions, 3 lb $2.39 — Aldi (API.SH)" } },
     potatoes: { kroger: { p: 0.5, t: "shelf", v: "2026-11-29", note: "10 lb bag $5.00 — Kroger API" }, walmart: { p: 0.4, t: "shelf", v: "2026-11-29", note: "5 lb bag $2.00 sale (Walmart connector, ZIP 43219)" }, gianteagle: { p: 0.7, t: "shelf", v: "2026-11-29", note: "10 lb bag $6.99" }, meijer: { p: 0.5, t: "shelf", v: "2026-11-29", note: "5 lb bag $2.49 sale (orig. $3.49); loose $0.99/lb" }, target: { p: 0.5, t: "shelf", v: "2026-11-29", note: "5 lb bag $2.49; new lower price (was $3.49)" }, costco: { p: 4.99, t: "online", v: "2026-11-29", size: "10 lb", note: "Baking Potatoes (russet), 10 lb $4.99" }, sams: { p: 4.98, t: "member", v: "2026-11-29", size: "10 lb", note: "Russet Potatoes, 10 lb $4.98" }, wholefoods: { p: 1.09, t: "shelf", v: "2026-11-29", note: "Russet Potato, per lb" }, aldi: { p: 3.99, t: "shelf", v: "2026-11-30", size: "10 lb", note: "Russet Potatoes, 10 lb $3.99 — Aldi (API.SH)" } },
     lettuce: { kroger: { p: 2.59, t: "shelf", v: "2026-11-29", note: "wrapped iceberg head — Kroger API" }, walmart: { p: 2.49, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Iceberg head" }, meijer: { p: 2.89, t: "shelf", v: "2026-11-29", note: "Iceberg head" }, target: { p: 2.79, t: "shelf", v: "2026-11-29", note: "Iceberg head" }, sams: { p: 1.87, t: "member", v: "2026-11-29", size: "2 heads", note: "Iceberg Lettuce, 2 heads $3.74" }, aldi: { p: 2.49, t: "shelf", v: "2026-11-30", note: "Iceberg Lettuce, each — Aldi (API.SH)" } },
     carrots: { kroger: { p: 0.94, t: "shelf", v: "2026-11-29", note: "Grimmway 5 lb bag $4.69 — Kroger API" }, walmart: { p: 0.93, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Baby Cut Carrots, 1 lb" }, meijer: { p: 1.19, t: "shelf", v: "2026-11-29", note: "Baby-Cut Carrots, 1 lb; sale, orig. $1.39" }, target: { p: 0.99, t: "shelf", v: "2026-11-29", note: "Good & Gather Baby-Cut Carrots, 1 lb; new lower price (was $1.39)" }, costco: { p: 1.4, t: "online", v: "2026-11-29", size: "bulk pack", note: "Organic Peeled Carrots, 2 x 2 lb $5.59" }, sams: { p: 1.58, t: "member", v: "2026-11-29", size: "bulk pack", note: "Organic Sweet Petite Baby Carrots, 3 lb $4.74" }, wholefoods: { p: 1.49, t: "shelf", v: "2026-11-29", note: "Baby Carrots Cut & Peeled, 1 lb" }, aldi: { p: 0.89, t: "shelf", v: "2026-11-30", note: "Baby Peeled Carrots, 16 oz — Aldi (API.SH)" } },
@@ -244,18 +244,20 @@ const GPW_COLUMBUS = {
     groundbeef: { kroger: { p: 6.99, t: "shelf", v: "2026-11-29", note: "Kroger 80/20 1 lb roll — Kroger API" }, krogerpolaris: { p: 4, t: "shelf", v: "2026-11-29", note: "Kroger® 80/20 Ground Beef Roll 3 LB (Limit 2 at sale price), 3 lb — Limit 2 at sale price" }, gianteagle: { p: 6.99, t: "shelf", v: "2026-11-29", note: "80/20 Value Pack, 3 lb $20.97" }, gewesterville: { p: 6.99, t: "online", v: "2026-11-29", note: "Giant Eagle Ground Beef, 80% Lean 20% Fat, Value Pack, 3 lb (avg.)" }, meijer: { p: 3.79, t: "shelf", v: "2026-11-29", note: "80/20 Family Pack ~3 lb $11.37; sale, save $3.00/lb (orig. $20.37/pkg)" }, meijerlewis: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Fresh from Meijer 80/20 Ground Beef Family Pack, Approx. 3 lb — Save $3.00/lb" }, walmart: { p: 4.99, t: "shelf", v: "2026-11-29", note: "2 lb pack $9.97 (Walmart connector, ZIP 43219)" }, walmartlewis: { p: 4.73, t: "shelf", v: "2026-11-29", note: "Ground Beef 80% Lean/20% Fat, All Natural, 4 lb Tray, 4 lb — Rollback" }, target: { p: 6.89, t: "shelf", v: "2026-11-29", note: "Our Certified 80/20 Ground Chuck, 1 lb" }, targetpolaris: { p: 7.39, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh All Natural 80/20 Ground Beef - 1lb, 1lb" }, sams: { p: 5.57, t: "member", v: "2026-11-29", note: "Member's Mark 80/20 Ground Chuck Roll, ~10.8 lb $59.99" }, wholefoods: { p: 7.49, t: "shelf", v: "2026-11-29", note: "365 Ground Beef 80/20, 16 oz" }, aldi: { p: 5.29, t: "shelf", v: "2026-11-30", note: "80% Lean 20% Fat Ground Beef, $5.29/lb — Aldi (API.SH)" } },
     thighs: { kroger: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Heritage Farm bone-in skin-on — Kroger API" }, walmart: { p: 1.19, t: "shelf", v: "2026-11-29", note: "5 lb bag drumsticks $5.94 (Walmart connector, ZIP 43219)" }, gianteagle: { p: 2.79, t: "shelf", v: "2026-11-29", note: "3.5 lb tray $9.77" }, meijer: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Bone-In Thighs Family Pack ~4.5 lb $8.06" }, target: { p: 2.29, t: "shelf", v: "2026-11-29", note: "Good & Gather Air Chilled Drumsticks, priced per lb" }, sams: { p: 0.98, t: "member", v: "2026-11-29", note: "Member's Mark Chicken Drumsticks, ~5 lb pkg $4.89; bone-in thighs $1.38/lb" }, wholefoods: { p: 5.99, t: "shelf", v: "2026-11-29", note: "365 Chicken Thighs, per lb" }, aldi: { p: 1.55, t: "shelf", v: "2026-11-30", note: "Family Pack Bone-In Skin-On Chicken Thighs, $1.55/lb — Aldi (API.SH); leg quarters $1.19/lb" } },
     porkchops: { kroger: { p: 3.99, t: "shelf", v: "2026-11-29", note: "bone-in assorted end — Kroger API" }, walmart: { p: 3.77, t: "shelf", v: "2026-11-29", note: "boneless family pack tray, $3.77/lb unit price (Walmart connector, ZIP 43219)" }, gianteagle: { p: 2.49, t: "shelf", v: "2026-11-29", note: "Boneless Loin Center Cut, 1 lb tray; sale, orig. $7.49/lb" }, meijer: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Assorted Bone-In ~3.75 lb pkg $7.46; sale, save $2.00/lb (orig. $14.96/pkg); first pass — site blocked re-check" }, target: { p: 4.29, t: "shelf", v: "2026-11-29", note: "Good & Gather Bone-in Thin Cut Center Cut, priced per lb" }, sams: { p: 2.48, t: "member", v: "2026-11-29", note: "Member's Mark Boneless Center Cut Pork Loin Chops, priced per lb" }, wholefoods: { p: 6.49, t: "shelf", v: "2026-11-29", note: "Bone-In Pork Loin Chops, per lb" }, aldi: { p: 2.79, t: "shelf", v: "2026-11-30", note: "Assorted Pork Chops, $2.79/lb — Aldi (API.SH); boneless center cut $3.99/lb" }, marcs: { p: 3.99, t: "shelf", v: "2026-12-01", note: "Bone-In Center Cut Pork Chops — weekly ad, Dec 2–8" } },
-    steak: { kroger: { p: 17.99, t: "shelf", v: "2026-11-29", note: "Choice boneless strip, ~2.35 lb, sale $42.28 (was $44.63), Northland Village" }, krogerpolaris: { p: 17.99, t: "shelf", v: "2026-11-29", note: "Choice Boneless Beef Strip Steak, about $42.28 each" }, gianteagle: { p: 16.95, t: "shelf", v: "2026-11-29", note: "Prime Certified Angus strip, 1.5 lb tray $25.43; sale, orig. $40.49" }, gewesterville: { p: 12.95, t: "online", v: "2026-11-29", note: "Market District Steak, Strip, Boneless, Value Pack, 3 lb (avg.) — sale" }, meijer: { p: 18.99, t: "shelf", v: "2026-11-29", note: "Certified Angus NY Strip, ~1 lb pkg; first pass — site blocked re-check" }, meijerlewis: { p: 18.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Boneless New York Strip Steak, approx. 1 lb/pkg" }, walmart: { p: 14.87, t: "shelf", v: "2026-11-29", note: "Choice Angus 1 per pack 0.6–1.5 lb $13.38" }, walmartlewis: { p: 14.87, t: "shelf", v: "2026-11-29", note: "New York Strip Steak, Choice Angus Beef, 1 per Package, Fresh, 0.6–1.5 lb" }, target: { p: 17.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Choice Angus NY Strip, priced per lb (ribeye $19.99/lb)" }, sams: { p: 14.12, t: "member", v: "2026-11-29", note: "Member's Mark Grass Fed NY Strip, priced per lb (USDA Choice Angus NY strip $13.97/lb, $47.50 pkg, also listed)" }, wholefoods: { p: 25.99, t: "shelf", v: "2026-11-29", note: "New York Strip Steak, per lb (ribeye $26.99/lb)" }, aldi: { p: 11.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Boneless New York Strip Steak, $11.99/lb — Aldi (API.SH); Choice Black Angus strip $14.79/lb" } },
+    steak: { kroger: { p: 15.99, t: "member", v: "2026-12-02", note: "Choice boneless strip, value pack — $18.99/lb regular, $15.99/lb card (ad)" }, krogerpolaris: { p: 17.99, t: "shelf", v: "2026-11-29", note: "Choice Boneless Beef Strip Steak, about $42.28 each" }, gianteagle: { p: 16.95, t: "shelf", v: "2026-11-29", note: "Prime Certified Angus strip, 1.5 lb tray $25.43; sale, orig. $40.49" }, gewesterville: { p: 12.95, t: "online", v: "2026-11-29", note: "Market District Steak, Strip, Boneless, Value Pack, 3 lb (avg.) — sale" }, meijer: { p: 18.99, t: "shelf", v: "2026-11-29", note: "Certified Angus NY Strip, ~1 lb pkg; first pass — site blocked re-check" }, meijerlewis: { p: 18.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Boneless New York Strip Steak, approx. 1 lb/pkg" }, walmart: { p: 14.87, t: "shelf", v: "2026-11-29", note: "Choice Angus 1 per pack 0.6–1.5 lb $13.38" }, walmartlewis: { p: 14.87, t: "shelf", v: "2026-11-29", note: "New York Strip Steak, Choice Angus Beef, 1 per Package, Fresh, 0.6–1.5 lb" }, target: { p: 17.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Choice Angus NY Strip, priced per lb (ribeye $19.99/lb)" }, sams: { p: 14.12, t: "member", v: "2026-11-29", note: "Member's Mark Grass Fed NY Strip, priced per lb (USDA Choice Angus NY strip $13.97/lb, $47.50 pkg, also listed)" }, wholefoods: { p: 25.99, t: "shelf", v: "2026-11-29", note: "New York Strip Steak, per lb (ribeye $26.99/lb)" }, aldi: { p: 11.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Boneless New York Strip Steak, $11.99/lb — Aldi (API.SH); Choice Black Angus strip $14.79/lb" } },
     ribeye: { kroger: { p: 20.99, t: "shelf", v: "2026-11-30", note: "Choice boneless ribeye — E Broad (Scavio)" }, krogerpolaris: { p: 19.99, t: "shelf", v: "2026-11-29", note: "Kroger® Thin Sliced Beef Ribeye Steak, about $28.59 each" }, gewesterville: { p: 20.49, t: "online", v: "2026-11-29", note: "Market District Beef, Semi Boneless, Rib MD Cab, 1.2 lb (avg.)" }, meijerlewis: { p: 21.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Boneless Ribeye Steak, approx. 0.75 lb/pkg" }, walmart: { p: 15.87, t: "shelf", v: "2026-11-29", note: "Choice Angus 1 per pack 0.9–1.6 lb $17.46" }, walmartlewis: { p: 15.87, t: "shelf", v: "2026-11-29", note: "Ribeye Steak, Choice Angus Beef, 1 per Package, Fresh, 0.9–1.6 lb" }, target: { p: 19.99, t: "shelf", v: "2026-11-29", note: "Good & Gather Choice Angus ribeye, priced per lb" }, targetpolaris: { p: 19.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh USDA Choice Angus Beef Ribeye Steak - 0.62-1.13 lbs - price per lb, 0.62-1.13 lbs — Final price based on weight" }, costco: { p: 22.86, t: "online", v: "2026-11-29", note: "Great Southern Grass Fed Ribeye Steaks, 14 x 12 oz, 10.5 lb $239.99" }, aldi: { p: 12.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Ribeye Steak, $12.99/lb — Aldi (API.SH); Choice Black Angus ribeye $15.79/lb" } },
     sirloin: { target: { p: 12.99, t: "shelf", v: "2026-11-29", note: "Good & Gather top sirloin, was $14.99/lb, new lower price" }, aldi: { p: 9.99, t: "shelf", v: "2026-11-30", note: "USDA Choice Black Angus Top Sirloin Steak, $9.99/lb — Aldi (API.SH)" }, kroger: { p: 17.58, t: "shelf", v: "2026-11-30", note: "Private Selection Choice Angus top sirloin, 10 oz $10.99 — E Broad (Scavio); per-lb cut temporarily out of stock" }, walmart: { p: 11.94, t: "shelf", v: "2026-11-29", note: "Top sirloin family pack 1.15–2.0 lb $17.31; sirloin tender $14.94/lb also listed" } },
-    chuckroast: { walmart: { p: 7.97, t: "shelf", v: "2026-11-29", note: "Choice Angus 1.6–2.85 lb $17.93" }, target: { p: 8.99, t: "shelf", v: "2026-11-29", note: "Good & Gather boneless, was $9.99/lb, new lower price" }, aldi: { p: 7.89, t: "shelf", v: "2026-11-30", note: "USDA Choice Black Angus Chuck Roast, $7.89/lb — Aldi (API.SH); seasoned chuck $6.99/lb" }, kroger: { p: 10.99, t: "shelf", v: "2026-11-30", note: "Choice chuck roast — E Broad (Scavio)" } },
-    wings: { kroger: { p: 3.49, t: "shelf", v: "2026-11-30", note: "Heritage Farm fresh, per lb — E Broad (Scavio); Kroger frozen $4.00/lb" }, krogerpolaris: { p: 2.25, t: "shelf", v: "2026-11-29", note: "Heritage Farm® Bone In Skin On Chicken Party Wings, 64 oz (4 lb)" }, gewesterville: { p: 3, t: "online", v: "2026-11-29", note: "Bell & Evans Cut Chicken Wings Family Pack 2.5 lb, 2.5 lb" }, meijerlewis: { p: 4.19, t: "shelf", v: "2026-11-29", note: "Meijer Bone-In Chicken Wings 100% All Natural, approx. 1.75 lb/pkg — Buy 1 Get 1 50% Off" }, walmart: { p: 3.84, t: "shelf", v: "2026-11-29", note: "Tyson tray 1.0–3.0 lb $7.53" }, walmartlewis: { p: 2.5, t: "shelf", v: "2026-11-29", note: "Great Value All Natural Chicken Wing Sections, 8 lb (Frozen), 8 lb" }, target: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Good & Gather air chilled 0.75–1.90 lb, max $7.58" }, targetpolaris: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ No Antibiotics Ever Air Chilled Chicken Wings - 0.75-1.90lbs - price per lb, 0.75-1.90lbs — Final price based on weight" }, aldi: { p: 2.49, t: "shelf", v: "2026-11-30", note: "Kirkwood Chicken Wings Family Pack, $2.49/lb — Aldi (API.SH)" } },
+    chuckroast: { walmart: { p: 7.97, t: "shelf", v: "2026-11-29", note: "Choice Angus 1.6–2.85 lb $17.93" }, target: { p: 8.99, t: "shelf", v: "2026-11-29", note: "Good & Gather boneless, was $9.99/lb, new lower price" }, aldi: { p: 7.89, t: "shelf", v: "2026-11-30", note: "USDA Choice Black Angus Chuck Roast, $7.89/lb — Aldi (API.SH); seasoned chuck $6.99/lb" }, kroger: { p: 7.99, t: "clip", v: "2026-12-02", note: "Choice chuck roast — $10.99/lb regular, $9.99/lb card, $7.99/lb with $2 digital coupon (ad)" } },
+    wings: { kroger: { p: 2.29, t: "member", v: "2026-12-02", note: "Heritage Farm bone-in — $3.49/lb regular, $2.29/lb card (ad)" }, krogerpolaris: { p: 2.25, t: "shelf", v: "2026-11-29", note: "Heritage Farm® Bone In Skin On Chicken Party Wings, 64 oz (4 lb)" }, gewesterville: { p: 3, t: "online", v: "2026-11-29", note: "Bell & Evans Cut Chicken Wings Family Pack 2.5 lb, 2.5 lb" }, meijerlewis: { p: 4.19, t: "shelf", v: "2026-11-29", note: "Meijer Bone-In Chicken Wings 100% All Natural, approx. 1.75 lb/pkg — Buy 1 Get 1 50% Off" }, walmart: { p: 3.84, t: "shelf", v: "2026-11-29", note: "Tyson tray 1.0–3.0 lb $7.53" }, walmartlewis: { p: 2.5, t: "shelf", v: "2026-11-29", note: "Great Value All Natural Chicken Wing Sections, 8 lb (Frozen), 8 lb" }, target: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Good & Gather air chilled 0.75–1.90 lb, max $7.58" }, targetpolaris: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ No Antibiotics Ever Air Chilled Chicken Wings - 0.75-1.90lbs - price per lb, 0.75-1.90lbs — Final price based on weight" }, aldi: { p: 2.49, t: "shelf", v: "2026-11-30", note: "Kirkwood Chicken Wings Family Pack, $2.49/lb — Aldi (API.SH)" } },
     wholechicken: { walmart: { p: 1.46, t: "shelf", v: "2026-11-29", note: "Tyson whole 3.5–8.5 lb $8.73" }, aldi: { p: 1.59, t: "shelf", v: "2026-11-30", note: "Never Any! Fresh Whole Chicken, $1.59/lb — Aldi (API.SH)" }, kroger: { p: 1.49, t: "shelf", v: "2026-11-30", note: "Heritage Farm whole chicken, per lb — E Broad (Scavio)" } },
     rotisserie: { kroger: { p: 7.99, t: "shelf", v: "2026-11-30", note: "Private Selection Classic Seasoned hot, 32 oz — E Broad (Scavio); $6.00 promo shown, no end date" }, walmart: { p: 5.97, t: "shelf", v: "2026-11-29", note: "hot, 2.25 lb" }, walmartlewis: { p: 5.97, t: "shelf", v: "2026-11-29", size: "1 whole hot chicken, 2.25 lb", note: "(Hot) Freshness Guaranteed Traditional Rotisserie Whole Chicken, 2.25 lb, 1 whole hot chicken, 2.25 lb" } },
+    deliham: { kroger: { p: 9.99, t: "clip", v: "2026-12-02", note: "Private Selection Black Forest, sliced to order — $10.99/lb card, $9.99/lb with digital coupon (ad)" } },
     bacon: { kroger: { p: 5.99, t: "shelf", v: "2026-11-29", note: "Smithfield 16 oz, sale price — Kroger API" }, krogerpolaris: { p: 3.99, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Kroger® Naturally Hardwood Smoked Bacon, 16 oz" }, gianteagle: { p: 4.99, t: "shelf", v: "2026-11-29", note: "Giant Eagle Bacon, 16 oz; sale, orig. $5.99" }, gewesterville: { p: 4.99, t: "online", v: "2026-11-29", size: "16 oz", note: "Giant Eagle Bacon, Original, Sliced, 16 oz — sale" }, meijer: { p: 4.49, t: "shelf", v: "2026-11-29", note: "Meijer Hardwood Smoked Bacon, 16 oz; first pass — site blocked re-check" }, meijerlewis: { p: 4.49, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Meijer Hardwood Smoked Bacon, 16 oz, 16 oz" }, walmart: { p: 3.94, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, walmartlewis: { p: 4.24, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Great Value Naturally Hickory Smoked Thick Cut Sliced Bacon, 16 oz" }, target: { p: 4.39, t: "shelf", v: "2026-11-29", note: "Market Pantry Hardwood Smoked Thick Cut Bacon, 16 oz" }, targetpolaris: { p: 4.39, t: "shelf", v: "2026-11-29", size: "16oz", note: "Market Pantry™ Hardwood Smoked Thick Cut Bacon - 16oz, 16oz" }, sams: { p: 3.49, t: "member", v: "2026-11-29", size: "bulk pack", note: "Member's Mark Hickory Smoked Bacon, 3 x 1 lb $10.47" }, aldi: { p: 3.95, t: "shelf", v: "2026-11-30", note: "Appleton Farms Premium Sliced Bacon, 16 oz — Aldi (API.SH)" }, marcs: { p: 3.99, t: "shelf", v: "2026-12-01", size: "16 oz pack", note: "Smithfield Original Bacon 12 oz $2.99 — $3.99 per 16 oz; Hillandale Farms 12 oz also $2.99 — weekly ad, Dec 2–8" } },
     turkey: { kroger: { p: 3.33, t: "shelf", v: "2026-11-29", note: "85/15, 3 lb tray $10.00 — Kroger API" }, walmart: { p: 1.98, t: "shelf", v: "2026-11-29", note: "FESTIVE frozen 1 lb roll (Walmart connector, ZIP 43219)" }, gianteagle: { p: 5.99, t: "shelf", v: "2026-11-29", note: "85% Lean, 16 oz; Pick 5 for $25" }, meijer: { p: 3.99, t: "shelf", v: "2026-11-29", note: "85/15 Ground Turkey Roll, 16 oz frozen (fresh Jennie-O 85% 16 oz $5.29); first pass — site blocked re-check" }, target: { p: 5.29, t: "shelf", v: "2026-11-29", note: "Good & Gather 93/7 Ground Turkey, 1 lb" }, costco: { p: 109.99, t: "online", v: "2026-11-29", size: "12 lb", note: "Jaindl Premium Ground Turkey, 12 x 1 lb $109.99" }, sams: { p: 4.55, t: "member", v: "2026-11-29", note: "Jennie-O 93/7 Ground Turkey, 2 x 2.5 lb $22.77" }, wholefoods: { p: 5.99, t: "shelf", v: "2026-11-29", note: "365 93% Lean Ground Turkey, 16 oz" }, aldi: { p: 2.19, t: "shelf", v: "2026-11-30", note: "Kirkwood Ground Turkey, 16 oz — Aldi (API.SH)" } },
     milkgal: { kroger: { p: 2.89, t: "shelf", v: "2026-11-29", note: "Kroger Vitamin D whole — Kroger API" }, krogerpolaris: { p: 2.39, t: "shelf", v: "2026-11-29", note: "Kroger® Vitamin D Whole Milk Gallon, 1 gal" }, gianteagle: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Giant Eagle Whole Milk, 1 gal" }, gewesterville: { p: 2.99, t: "online", v: "2026-11-29", note: "Giant Eagle Whole Milk, with Vitamin D, Grade A, 1 gl" }, meijer: { p: 2.74, t: "shelf", v: "2026-11-29", note: "Meijer Whole Milk, 1 gal; first pass — site blocked re-check" }, meijerlewis: { p: 2.39, t: "shelf", v: "2026-11-29", note: "Meijer Whole Milk, Gallon, 1 gal" }, walmart: { p: 2.94, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, walmartlewis: { p: 2.54, t: "shelf", v: "2026-11-29", note: "Great Value Whole Vitamin D Milk, Gallon, 1 gal (128 fl oz)" }, target: { p: 2.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Vitamin D Whole Milk, 1 gal" }, targetpolaris: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Vitamin D Whole Milk - 1gal, 1gal" }, sams: { p: 3.87, t: "member", v: "2026-11-29", note: "Member's Mark Vitamin D Whole Milk, 1 gal" }, wholefoods: { p: 6.39, t: "shelf", v: "2026-11-29", note: "365 Whole Milk, 1 gal" }, aldi: { p: 2.49, t: "shelf", v: "2026-11-30", note: "Friendly Farms Whole Milk, 1 gal — Aldi (API.SH)" } },
-    butter: { kroger: { p: 3.29, t: "shelf", v: "2026-11-29", note: "Kroger salted butter 4 sticks — Kroger API" }, krogerpolaris: { p: 3.29, t: "shelf", v: "2026-11-29", size: "4 sticks / 16 oz", note: "Kroger® Salted Butter Sticks, 4 sticks / 16 oz — Everyday Low Price" }, gianteagle: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Giant Eagle Salted Butter, 4 sticks" }, gewesterville: { p: 2.99, t: "online", v: "2026-11-29", size: "16 oz", note: "Giant Eagle Salted Butter, 4 Sticks, 16 oz" }, meijer: { p: 3.49, t: "shelf", v: "2026-11-29", note: "Meijer Salted Butter Sticks, 4 ct; first pass — site blocked re-check" }, meijerlewis: { p: 2.99, t: "shelf", v: "2026-11-29", size: "16 oz (1 lb, 4 quarters)", note: "Challenge Salted Butter Quarters, 16 oz, 16 oz (1 lb, 4 quarters) — Save $1.50" }, walmart: { p: 2.96, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, walmartlewis: { p: 2.96, t: "shelf", v: "2026-11-29", size: "16 oz / 1 lb, 4 sticks", note: "Great Value Sweet Cream Salted Butter, 4 Sticks, 16 oz / 1 lb, 4 sticks" }, target: { p: 3.19, t: "shelf", v: "2026-11-29", note: "Good & Gather Salted Stick Butter, 1 lb" }, targetpolaris: { p: 3.19, t: "shelf", v: "2026-11-30", note: "Good & Gather™ Salted Stick Butter - 1lb, 1lb/4ct — 4-pack $3.19" }, costco: { p: 5.5, t: "online", v: "2026-11-29", size: "bulk pack", note: "Kirkland Grass-Fed Butter, 4 x 8 oz (2 lb) $10.99" }, sams: { p: 2.25, t: "member", v: "2026-11-29", size: "bulk pack", note: "Member's Mark Unsalted Sweet Cream Butter, 16 sticks (4 lb) $8.98" }, wholefoods: { p: 3.99, t: "shelf", v: "2026-11-29", note: "365 Salted Butter, 4 sticks" }, aldi: { p: 1.99, t: "shelf", v: "2026-11-30", note: "Countryside Creamery Salted Butter Quarters, 16 oz — was $2.89 — Aldi (API.SH)" }, marcs: { p: 1.0, t: "shelf", v: "2026-12-01", note: "Essential Everyday Butter Quarters 16 oz — 5/$5 mix & match (also 2/$5) — weekly ad, Dec 2–8" } },
+    butter: { kroger: { p: 3.00, t: "member", v: "2026-12-02", note: "Challenge 16 oz — $5.99 regular, Buy 1 Get 1 Free with card = $3.00 each when you buy 2 (ad); stick format not confirmed in API" }, krogerpolaris: { p: 3.29, t: "shelf", v: "2026-11-29", size: "4 sticks / 16 oz", note: "Kroger® Salted Butter Sticks, 4 sticks / 16 oz — Everyday Low Price" }, gianteagle: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Giant Eagle Salted Butter, 4 sticks" }, gewesterville: { p: 2.99, t: "online", v: "2026-11-29", size: "16 oz", note: "Giant Eagle Salted Butter, 4 Sticks, 16 oz" }, meijer: { p: 3.49, t: "shelf", v: "2026-11-29", note: "Meijer Salted Butter Sticks, 4 ct; first pass — site blocked re-check" }, meijerlewis: { p: 2.99, t: "shelf", v: "2026-11-29", size: "16 oz (1 lb, 4 quarters)", note: "Challenge Salted Butter Quarters, 16 oz, 16 oz (1 lb, 4 quarters) — Save $1.50" }, walmart: { p: 2.96, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, walmartlewis: { p: 2.96, t: "shelf", v: "2026-11-29", size: "16 oz / 1 lb, 4 sticks", note: "Great Value Sweet Cream Salted Butter, 4 Sticks, 16 oz / 1 lb, 4 sticks" }, target: { p: 3.19, t: "shelf", v: "2026-11-29", note: "Good & Gather Salted Stick Butter, 1 lb" }, targetpolaris: { p: 3.19, t: "shelf", v: "2026-11-30", note: "Good & Gather™ Salted Stick Butter - 1lb, 1lb/4ct — 4-pack $3.19" }, costco: { p: 5.5, t: "online", v: "2026-11-29", size: "bulk pack", note: "Kirkland Grass-Fed Butter, 4 x 8 oz (2 lb) $10.99" }, sams: { p: 2.25, t: "member", v: "2026-11-29", size: "bulk pack", note: "Member's Mark Unsalted Sweet Cream Butter, 16 sticks (4 lb) $8.98" }, wholefoods: { p: 3.99, t: "shelf", v: "2026-11-29", note: "365 Salted Butter, 4 sticks" }, aldi: { p: 1.99, t: "shelf", v: "2026-11-30", note: "Countryside Creamery Salted Butter Quarters, 16 oz — was $2.89 — Aldi (API.SH)" }, marcs: { p: 1.0, t: "shelf", v: "2026-12-01", note: "Essential Everyday Butter Quarters 16 oz — 5/$5 mix & match (also 2/$5) — weekly ad, Dec 2–8" } },
     slicedcheese: { kroger: { p: 1.65, t: "shelf", v: "2026-11-29", size: "bulk pack", note: "Kroger Singles 16 oz $3.29; 8 oz equiv $1.65 — Kroger API" }, walmart: { p: 2.48, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 2.69, t: "shelf", v: "2026-11-29", note: "Giant Eagle Sliced Sharp Cheddar, 8 oz" }, meijer: { p: 2.19, t: "shelf", v: "2026-11-29", note: "Meijer Sliced Mild Cheddar, 8 oz; first pass — site blocked re-check" }, target: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Good & Gather Mild Cheddar Deli Sliced, 8 oz" }, costco: { p: 2.25, t: "online", v: "2026-11-29", size: "bulk pack", note: "Finlandia Premium Cheese Slices, 2 lb $8.99" }, sams: { p: 1.61, t: "member", v: "2026-11-29", size: "bulk pack", note: "Member's Mark Sliced Mild Cheddar, 2 lb $6.42" }, wholefoods: { p: 3.69, t: "shelf", v: "2026-11-29", note: "365 Sharp Cheddar Slices, 8 oz" }, aldi: { p: 1.59, t: "shelf", v: "2026-11-30", note: "Happy Farms Deli Sliced Sharp Cheddar, 8 oz — Aldi (API.SH)" }, marcs: { p: 1.0, t: "shelf", v: "2026-12-01", note: "Essential Everyday Sliced Cheese 7–8 oz — 5/$5 mix & match (also 2/$5) — weekly ad, Dec 2–8" } },
+    creamcheese: { kroger: { p: 2.49, t: "member", v: "2026-12-02", note: "Philadelphia Original 8 oz — $3.49 regular, $2.49 card (ad)" } },
     whitebread: { kroger: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Kroger 20 oz loaf — Kroger API" }, krogerpolaris: { p: 1.29, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Smart Way™ Enriched White Bread, 16 oz — Everyday Low Price" }, gianteagle: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Old Home White Bread, 20 oz loaf" }, gewesterville: { p: 2.69, t: "online", v: "2026-11-29", size: "20 oz", note: "Bimbo Soft White Bread, 20 oz, White Bread, Bag, 20 oz — sale" }, meijer: { p: 1.69, t: "shelf", v: "2026-11-29", note: "Meijer Round Top White Bread, 20 oz; first pass — site blocked re-check" }, meijerlewis: { p: 1.69, t: "shelf", v: "2026-11-29", size: "1 loaf (20 oz)", note: "Meijer Round Top White Bread, 20 oz, 1 loaf (20 oz)" }, walmart: { p: 1.43, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, walmartlewis: { p: 1.52, t: "shelf", v: "2026-11-29", size: "1 loaf (20 oz)", note: "Great Value White Sandwich Bread, 20 oz, 1 loaf (20 oz)" }, target: { p: 1.69, t: "shelf", v: "2026-11-29", note: "Market Pantry White Sandwich Bread, 20 oz" }, targetpolaris: { p: 1.69, t: "shelf", v: "2026-11-29", size: "20oz loaf", note: "Market Pantry™ White Sandwich Bread - 20oz, 20oz loaf" }, sams: { p: 4.98, t: "member", v: "2026-11-29", size: "24 oz loaf", note: "Oroweat Protein White Bread, 24 oz loaf" }, wholefoods: { p: 2.69, t: "shelf", v: "2026-11-29", size: "16 oz", note: "365 Classic White Bread, 16 oz loaf" }, aldi: { p: 1.45, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Classic White Bread, 20 oz — Aldi (API.SH)" }, marcs: { p: 1.79, t: "shelf", v: "2026-12-01", size: "1 loaf, 20 oz", note: "Heiner’s Old Fashioned Bread 20 oz $1.79; Giant White Bread 24 oz also $1.99 (2/$3.98) — weekly ad, Dec 2–8" } },
     buns: { kroger: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Kroger 8 ct — Kroger API" }, walmart: { p: 1.97, t: "shelf", v: "2026-11-29", size: "8 ct", note: "Bimbo 8 ct (Walmart connector, ZIP 43219)" }, gianteagle: { p: 1.79, t: "shelf", v: "2026-11-29", size: "8 ct", note: "Old Home Buns, 8 ct" }, meijer: { p: 1.59, t: "shelf", v: "2026-11-29", size: "8 ct", note: "Meijer Hamburger Buns, 8 ct; first pass — site blocked re-check" }, target: { p: 1.69, t: "shelf", v: "2026-11-29", size: "8 ct", note: "Market Pantry Hamburger Buns, 8 ct" }, sams: { p: 1.79, t: "member", v: "2026-11-29", size: "bulk pack", note: "Aunt Millie's Hamburger Buns, 16 ct $3.58" }, wholefoods: { p: 3.59, t: "shelf", v: "2026-11-29", size: "8 ct", note: "365 Classic White Hamburger Buns, 8 ct" }, aldi: { p: 2.99, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Artisanal Hamburger Buns, 8 count, 18 oz — Aldi (API.SH)" } },
     rice: { kroger: { p: 4.73, t: "shelf", v: "2026-11-29", size: "32 oz bag", note: "Kroger 32 oz $1.89; 5 lb equiv $4.73 — Kroger API" }, walmart: { p: 3.52, t: "shelf", v: "2026-11-29", note: "Walmart connector, ZIP 43219" }, gianteagle: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Giant Eagle Long Grain White Rice, 5 lb" }, meijer: { p: 3.69, t: "shelf", v: "2026-11-29", note: "Meijer Extra Long Grain Rice, 5 lb; first pass — site blocked re-check" }, target: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Good & Gather Enriched Long Grain White Rice, 5 lb" }, costco: { p: 15.99, t: "online", v: "2026-11-29", size: "25 lb", note: "Supreme Long Grain Rice, 25 lb $15.99" }, sams: { p: 3.49, t: "member", v: "2026-11-29", size: "bulk pack", note: "ParExcellence Long Grain Rice, 10 lb $6.98 (Minute Instant 72 oz $5.84 also listed; Instant Savings $1.00 off Minute, ends Dec 15)" }, wholefoods: { p: 4.29, t: "shelf", v: "2026-11-29", note: "365 Long Grain White Rice, 5 lb" }, aldi: { p: 3.99, t: "shelf", v: "2026-11-30", size: "5 lb", note: "Earthly Grains Enriched Parboiled Long Grain Rice, 5 lb $3.99 — Aldi (API.SH); 3 lb long grain $2.65" } },
@@ -1956,6 +1958,793 @@ const GPW_COLUMBUS = {
       terms: "Marc's weekly ad, Dec 2–8. Pioneer sugar, 2 lb. (2 lb — not the 4 lb on the price list.) Ends Dec 8.",
       termsEs: "Anuncio semanal de Marc's, 2–8 de dic. Azúcar Pioneer, 2 lb. (2 lb, no las 4 lb de la lista de precios.) Termina el 8 de dic.",
       qty: "Buy 2 for $5", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-01"
+    },
+    {
+      itemId: "eggs18", storeId: "kroger", price: 1.77, was: 2.65,
+      type: "clip", dealType: "weekly",
+      title: "Eggs, 18 ct — $1.77 ea",
+      titleEs: "Huevos, 18 ct — $1.77 c/u",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger Grade A Large White eggs, 18 ct, $1.77 ea with digital coupon. Regular $2.65. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Huevos Kroger Grade A Large White, 18 ct, $1.77 c/u con cupón digital. Regular $2.65. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "oil", storeId: "kroger", price: 3.79, was: 4.39,
+      type: "member", dealType: "weekly",
+      title: "Vegetable oil, Kroger — $3.79",
+      titleEs: "Aceite vegetal Kroger — $3.79",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger 100% pure vegetable oil, 48 fl oz, $3.79 with card. Regular $4.39. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Aceite vegetal 100% puro Kroger, 48 fl oz, $3.79 con tarjeta. Regular $4.39. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "onions", storeId: "kroger", price: 1.13, was: null,
+      type: "member", dealType: "weekly",
+      title: "Yellow onions — $1.13/lb",
+      titleEs: "Cebollas amarillas — $1.13/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger yellow onions, 3 lb bag $3.39 with card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Cebollas amarillas Kroger, bolsa de 3 lb $3.39 con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "chicken", storeId: "kroger", price: 2.29, was: 2.59,
+      type: "member", dealType: "weekly",
+      title: "Chicken breast, boneless — $2.29/lb",
+      titleEs: "Pechuga de pollo sin hueso — $2.29/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Heritage Farm boneless chicken breast $2.29/lb with card. Regular $2.59/lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Pechuga de pollo sin hueso Heritage Farm $2.29/lb con tarjeta. Regular $2.59/lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "steak", storeId: "kroger", price: 15.99, was: 18.99,
+      type: "member", dealType: "weekly",
+      title: "Strip steak, boneless — $15.99/lb",
+      titleEs: "Bistec de tira sin hueso — $15.99/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Choice boneless strip steak, value pack, $15.99/lb with card. Regular $18.99/lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Bistec de tira sin hueso Choice, paquete económico, $15.99/lb con tarjeta. Regular $18.99/lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "chuckroast", storeId: "kroger", price: 7.99, was: 10.99,
+      type: "clip", dealType: "weekly",
+      title: "Chuck roast, boneless — $7.99/lb",
+      titleEs: "Roast de res (chuck) sin hueso — $7.99/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Choice boneless chuck roast $7.99/lb with card + $2 digital coupon. Card price $9.99/lb, regular $10.99/lb. Limit 5. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Roast de res (chuck) sin hueso Choice $7.99/lb con tarjeta + cupón digital de $2. Precio con tarjeta $9.99/lb, regular $10.99/lb. Límite de 5. Termina el 8 de dic.",
+      qty: "Limit 5", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "wings", storeId: "kroger", price: 2.29, was: 3.49,
+      type: "member", dealType: "weekly",
+      title: "Chicken wings, bone-in — $2.29/lb",
+      titleEs: "Alitas de pollo con hueso — $2.29/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Heritage Farm bone-in chicken wings $2.29/lb with card. Regular $3.49/lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Alitas de pollo con hueso Heritage Farm $2.29/lb con tarjeta. Regular $3.49/lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "deliham", storeId: "kroger", price: 9.99, was: 11.99,
+      type: "clip", dealType: "weekly",
+      title: "Sliced deli ham, Black Forest — $9.99/lb",
+      titleEs: "Jamón Black Forest rebanado — $9.99/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Private Selection Black Forest ham, sliced to order, $9.99/lb with digital coupon. Card price $10.99/lb. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Jamón Black Forest de Private Selection, cortado al momento, $9.99/lb con cupón digital. Precio con tarjeta $10.99/lb. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "butter", storeId: "kroger", price: 3, was: 5.99,
+      type: "member", dealType: "weekly",
+      title: "Butter, Challenge — $3.00 each (Buy 1 Get 1 Free)",
+      titleEs: "Mantequilla Challenge — $3.00 c/u (compra 1 y llévate 1 gratis)",
+      terms: "Kroger weekly ad, Dec 2–8. Challenge butter, 16 oz, Buy 1 Get 1 Free with card. $5.99 regular; $3.00 each when you buy 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Mantequilla Challenge, 16 oz, compra 1 y llévate 1 gratis con tarjeta. Regular $5.99; $3.00 c/u al comprar 2. Termina el 8 de dic.",
+      qty: "Buy 1 Get 1 Free", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "creamcheese", storeId: "kroger", price: 2.49, was: 3.49,
+      type: "member", dealType: "weekly",
+      title: "Cream cheese, Philadelphia — $2.49",
+      titleEs: "Queso crema Philadelphia — $2.49",
+      terms: "Kroger weekly ad, Dec 2–8. Philadelphia Original cream cheese, 8 oz, $2.49 with card. Regular $3.49. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Queso crema Philadelphia Original, 8 oz, $2.49 con tarjeta. Regular $3.49. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "krogerhickorysmokedspiralham", storeId: "kroger", price: 0.89, was: null,
+      type: "member", dealType: "weekly",
+      title: "Kroger Hickory Smoked Spiral Ham — 89¢/lb",
+      titleEs: "Kroger Hickory Smoked Spiral Ham — 89¢/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger Hickory Smoked Spiral Ham. With card. Limit 2. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Kroger Hickory Smoked Spiral Ham. Con tarjeta. Límite de 2. Termina el 8 de dic.",
+      qty: "Limit 2", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "kedemgrapejuice", storeId: "kroger", price: 7.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Kedem Grape Juice, 64 fl oz — $7.99",
+      titleEs: "Kedem Grape Juice, 64 fl oz — $7.99",
+      terms: "Kroger weekly ad, Dec 2–8. Kedem Grape Juice, 64 fl oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Kedem Grape Juice, 64 fl oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "roteldicedtomatoes10ozorhuntst", storeId: "kroger", price: 1.33, was: null,
+      type: "member", dealType: "weekly",
+      title: "Rotel Diced Tomatoes 10 oz or Hunt's Tomatoes, 14.5-15 oz — $1.33",
+      titleEs: "Rotel Diced Tomatoes 10 oz or Hunt's Tomatoes, 14.5-15 oz — $1.33",
+      terms: "Kroger weekly ad, Dec 2–8. Rotel Diced Tomatoes 10 oz or Hunt's Tomatoes, 14.5-15 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Rotel Diced Tomatoes 10 oz or Hunt's Tomatoes, 14.5-15 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "Buy 3 for $4", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "spanglercandycanes", storeId: "kroger", price: 1.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Spangler Candy Canes, 12 ct — $1.99",
+      titleEs: "Spangler Candy Canes, 12 ct — $1.99",
+      terms: "Kroger weekly ad, Dec 2–8. Spangler Candy Canes, 12 ct. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Spangler Candy Canes, 12 ct. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "beechnutorganicsbabyfood", storeId: "kroger", price: 1.59, was: null,
+      type: "member", dealType: "weekly",
+      title: "Beech-Nut Organics Baby Food, 4 oz — $1.59 each",
+      titleEs: "Beech-Nut Organics Baby Food, 4 oz — $1.59 each",
+      terms: "Kroger weekly ad, Dec 2–8. Beech-Nut Organics Baby Food, 4 oz. With card. Save an extra $15 when you spend $60 on select baby items with card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Beech-Nut Organics Baby Food, 4 oz. Con tarjeta. Ahorra $15 extra al gastar $60 en artículos selectos para bebé con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "celsiusenergydrink", storeId: "kroger", price: 2, was: null,
+      type: "member", dealType: "weekly",
+      title: "Celsius Energy Drink, 12 fl oz — $2",
+      titleEs: "Celsius Energy Drink, 12 fl oz — $2",
+      terms: "Kroger weekly ad, Dec 2–8. Celsius Energy Drink, 12 fl oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Celsius Energy Drink, 12 fl oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "Buy 3 for $6", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "happybabyorganicsbabyfoodpouch", storeId: "kroger", price: 1.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Happy Baby Organics Baby Food Pouch, 4 oz — $1.99 each",
+      titleEs: "Happy Baby Organics Baby Food Pouch, 4 oz — $1.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Happy Baby Organics Baby Food Pouch, 4 oz. With card. Save an extra $15 when you spend $60 on select baby items with card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Happy Baby Organics Baby Food Pouch, 4 oz. Con tarjeta. Ahorra $15 extra al gastar $60 en artículos selectos para bebé con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "generalmillschexcereal", storeId: "kroger", price: 1.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "General Mills Chex Cereal, 12-14 oz — $1.99 each",
+      titleEs: "General Mills Chex Cereal, 12-14 oz — $1.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. General Mills Chex Cereal, 12-14 oz. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. General Mills Chex Cereal, 12-14 oz. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "rufflespartysize", storeId: "kroger", price: 3.99, was: null,
+      type: "member", dealType: "daily",
+      title: "Ruffles Party Size — $3.99",
+      titleEs: "Ruffles Party Size — $3.99",
+      terms: "Kroger weekly ad, Dec 2–8. Ruffles Party Size. With card. Limit 5 pkgs. Valid Dec 5–7 only.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Ruffles Party Size. Con tarjeta. Límite de 5 paquetes. Válido solo del 5 al 7 de dic.",
+      qty: "Limit 5",
+      starts: "2026-12-05T00:00:00-05:00", expires: "2026-12-07T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "40packkrogerpurifiedwater", storeId: "kroger", price: 3.49, was: null,
+      type: "member", dealType: "daily",
+      title: "40-Pack Kroger Purified Water, 16.9 fl oz — $3.49",
+      titleEs: "40-Pack Kroger Purified Water, 16.9 fl oz — $3.49",
+      terms: "Kroger weekly ad, Dec 2–8. 40-Pack Kroger Purified Water, 16.9 fl oz. With card. Limit 5 pkgs. Valid Dec 5–7 only.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. 40-Pack Kroger Purified Water, 16.9 fl oz. Con tarjeta. Límite de 5 paquetes. Válido solo del 5 al 7 de dic.",
+      qty: "Limit 5",
+      starts: "2026-12-05T00:00:00-05:00", expires: "2026-12-07T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "dotspretzels1416ozorredbaronpi", storeId: "kroger", price: 6.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Dot's Pretzels 14-16 oz or Red Baron Pizza, 22.75-28.4 oz — $6.99",
+      titleEs: "Dot's Pretzels 14-16 oz or Red Baron Pizza, 22.75-28.4 oz — $6.99",
+      terms: "Kroger weekly ad, Dec 2–8. Dot's Pretzels 14-16 oz or Red Baron Pizza, 22.75-28.4 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Dot's Pretzels 14-16 oz or Red Baron Pizza, 22.75-28.4 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "tysonfamilypackfrozenchicken", storeId: "kroger", price: 12.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Tyson Family Pack Frozen Chicken, 40-64 oz — $12.99",
+      titleEs: "Tyson Family Pack Frozen Chicken, 40-64 oz — $12.99",
+      terms: "Kroger weekly ad, Dec 2–8. Tyson Family Pack Frozen Chicken, 40-64 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Tyson Family Pack Frozen Chicken, 40-64 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "oscarmayerlunchables", storeId: "kroger", price: 1, was: null,
+      type: "member", dealType: "weekly",
+      title: "Oscar Mayer Lunchables, 1.3-1.9 oz — $1 each",
+      titleEs: "Oscar Mayer Lunchables, 1.3-1.9 oz — $1 each",
+      terms: "Kroger weekly ad, Dec 2–8. Oscar Mayer Lunchables, 1.3-1.9 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Oscar Mayer Lunchables, 1.3-1.9 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "Buy 5 for $5", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "freshbakedchocolatechipcookies", storeId: "kroger", price: 3, was: null,
+      type: "member", dealType: "weekly",
+      title: "Fresh Baked Chocolate Chip Cookies or Other Varieties, 12 ct — $3",
+      titleEs: "Fresh Baked Chocolate Chip Cookies or Other Varieties, 12 ct — $3",
+      terms: "Kroger weekly ad, Dec 2–8. Fresh Baked Chocolate Chip Cookies or Other Varieties, 12 ct. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Fresh Baked Chocolate Chip Cookies or Other Varieties, 12 ct. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "manischewitzpancakemix", storeId: "kroger", price: 3.49, was: null,
+      type: "member", dealType: "weekly",
+      title: "Manischewitz Pancake Mix, 6 oz — $3.49",
+      titleEs: "Manischewitz Pancake Mix, 6 oz — $3.49",
+      terms: "Kroger weekly ad, Dec 2–8. Manischewitz Pancake Mix, 6 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Manischewitz Pancake Mix, 6 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "gerberlilcrunchies", storeId: "kroger", price: 3.19, was: null,
+      type: "member", dealType: "weekly",
+      title: "Gerber Lil' Crunchies, 1.48 oz — $3.19 each",
+      titleEs: "Gerber Lil' Crunchies, 1.48 oz — $3.19 each",
+      terms: "Kroger weekly ad, Dec 2–8. Gerber Lil' Crunchies, 1.48 oz. With card. Save an extra $15 when you spend $60 on select baby items with card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Gerber Lil' Crunchies, 1.48 oz. Con tarjeta. Ahorra $15 extra al gastar $60 en artículos selectos para bebé con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "lindtlindortruffles", storeId: "kroger", price: 10.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Lindt Lindor Truffles, 8.5 oz — $10.99",
+      titleEs: "Lindt Lindor Truffles, 8.5 oz — $10.99",
+      terms: "Kroger weekly ad, Dec 2–8. Lindt Lindor Truffles, 8.5 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Lindt Lindor Truffles, 8.5 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "pepperidgefarmcookies", storeId: "kroger", price: 3.49, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Pepperidge Farm Cookies, 5-8.6 oz — $3.49 each",
+      titleEs: "Pepperidge Farm Cookies, 5-8.6 oz — $3.49 each",
+      terms: "Kroger weekly ad, Dec 2–8. Pepperidge Farm Cookies, 5-8.6 oz. With digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Pepperidge Farm Cookies, 5-8.6 oz. Con cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "simpletruthcranberryblueberryt", storeId: "kroger", price: 10, was: null,
+      type: "member", dealType: "weekly",
+      title: "Simple Truth Cranberry Blueberry Trail Mix, 28 oz — $10",
+      titleEs: "Simple Truth Cranberry Blueberry Trail Mix, 28 oz — $10",
+      terms: "Kroger weekly ad, Dec 2–8. Simple Truth Cranberry Blueberry Trail Mix, 28 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Simple Truth Cranberry Blueberry Trail Mix, 28 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "boneinorbonelesschickenwings", storeId: "kroger", price: 8.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Bone-In or Boneless Chicken Wings — $8.99/lb",
+      titleEs: "Bone-In or Boneless Chicken Wings — $8.99/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Bone-In or Boneless Chicken Wings. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Bone-In or Boneless Chicken Wings. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "bodyarmor", storeId: "kroger", price: 1, was: null,
+      type: "member", dealType: "weekly",
+      title: "Body Armor, 16 fl oz — $1",
+      titleEs: "Body Armor, 16 fl oz — $1",
+      terms: "Kroger weekly ad, Dec 2–8. Body Armor, 16 fl oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Body Armor, 16 fl oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "Buy 10 for $10", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "leancuisineentre", storeId: "kroger", price: 1.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Lean Cuisine Entrée, 5-10.5 oz — $1.99 each",
+      titleEs: "Lean Cuisine Entrée, 5-10.5 oz — $1.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Lean Cuisine Entrée, 5-10.5 oz. With digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Lean Cuisine Entrée, 5-10.5 oz. Con cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "nerdssweetartsortrollicandy", storeId: "kroger", price: 3.79, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Nerds, Sweetarts or Trolli Candy, 7.15-14 oz — $3.79 each",
+      titleEs: "Nerds, Sweetarts or Trolli Candy, 7.15-14 oz — $3.79 each",
+      terms: "Kroger weekly ad, Dec 2–8. Nerds, Sweetarts or Trolli Candy, 7.15-14 oz. With digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Nerds, Sweetarts or Trolli Candy, 7.15-14 oz. Con cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "krogercheese", storeId: "kroger", price: 2.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Kroger Cheese, 12-16 oz — $2.99",
+      titleEs: "Kroger Cheese, 12-16 oz — $2.99",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger Cheese, 12-16 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Kroger Cheese, 12-16 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "privateselectiongourmetpotatoe", storeId: "kroger", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Private Selection Gourmet Potatoes, 1.5 lb Bag — $3.49",
+      titleEs: "Private Selection Gourmet Potatoes, 1.5 lb Bag — $3.49",
+      terms: "Kroger weekly ad, Dec 2–8. Private Selection Gourmet Potatoes, 1.5 lb Bag. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Private Selection Gourmet Potatoes, 1.5 lb Bag. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "johnsonvillepartypacksmokedsau", storeId: "kroger", price: 9, was: null,
+      type: "member", dealType: "weekly",
+      title: "Johnsonville Party Pack Smoked Sausage, 28 oz or Kroger 73% Lean Beef Patties Frozen, 2 lb Package — $9",
+      titleEs: "Johnsonville Party Pack Smoked Sausage, 28 oz or Kroger 73% Lean Beef Patties Frozen, 2 lb Package — $9",
+      terms: "Kroger weekly ad, Dec 2–8. Johnsonville Party Pack Smoked Sausage, 28 oz or Kroger 73% Lean Beef Patties Frozen, 2 lb Package. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Johnsonville Party Pack Smoked Sausage, 28 oz or Kroger 73% Lean Beef Patties Frozen, 2 lb Package. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "starbuckscoffee", storeId: "kroger", price: 7.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Starbucks Coffee, 10-12 oz Bag or K-Cups, 10 ct — $7.99 each",
+      titleEs: "Starbucks Coffee, 10-12 oz Bag or K-Cups, 10 ct — $7.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Starbucks Coffee, 10-12 oz Bag or K-Cups, 10 ct. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Starbucks Coffee, 10-12 oz Bag or K-Cups, 10 ct. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "doublelranchbonelessham", storeId: "kroger", price: 80, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Double L Ranch Boneless Ham — $80",
+      titleEs: "Double L Ranch Boneless Ham — $80",
+      terms: "Kroger weekly ad, Dec 2–8. Double L Ranch Boneless Ham. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Double L Ranch Boneless Ham. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "opalormcintoshapples", storeId: "kroger", price: 1.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Opal or McIntosh Apples — $1.99/lb",
+      titleEs: "Opal or McIntosh Apples — $1.99/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Opal or McIntosh Apples. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Opal or McIntosh Apples. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "doleortaylorfarmssaladkit", storeId: "kroger", price: 2.99, was: null,
+      type: "member", dealType: "daily",
+      title: "Dole or Taylor Farms Salad Kit, 7.1-13.5 oz — $2.99",
+      titleEs: "Dole or Taylor Farms Salad Kit, 7.1-13.5 oz — $2.99",
+      terms: "Kroger weekly ad, Dec 2–8. Dole or Taylor Farms Salad Kit, 7.1-13.5 oz. With card. Valid Dec 5–7 only.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Dole or Taylor Farms Salad Kit, 7.1-13.5 oz. Con tarjeta. Válido solo del 5 al 7 de dic.",
+      qty: "No limit shown",
+      starts: "2026-12-05T00:00:00-05:00", expires: "2026-12-07T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "kettlebrandpartysizepotatochip", storeId: "kroger", price: 4.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Kettle Brand Party Size Potato Chips, 11.25-13 oz — $4.99",
+      titleEs: "Kettle Brand Party Size Potato Chips, 11.25-13 oz — $4.99",
+      terms: "Kroger weekly ad, Dec 2–8. Kettle Brand Party Size Potato Chips, 11.25-13 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Kettle Brand Party Size Potato Chips, 11.25-13 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "nestldrumstickcones", storeId: "kroger", price: 6.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Nestlé Drumstick Cones, 8-20 ct — $6.99 each",
+      titleEs: "Nestlé Drumstick Cones, 8-20 ct — $6.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Nestlé Drumstick Cones, 8-20 ct. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Nestlé Drumstick Cones, 8-20 ct. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "justbarefrozenchicken", storeId: "kroger", price: 9.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Just Bare Frozen Chicken, 19.2-24 oz — $9.99 each",
+      titleEs: "Just Bare Frozen Chicken, 19.2-24 oz — $9.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Just Bare Frozen Chicken, 19.2-24 oz. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Just Bare Frozen Chicken, 19.2-24 oz. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "hersheyskissesadventcalendar", storeId: "kroger", price: 9.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Hershey's Kisses Advent Calendar — $9.99",
+      titleEs: "Hershey's Kisses Advent Calendar — $9.99",
+      terms: "Kroger weekly ad, Dec 2–8. Hershey's Kisses Advent Calendar. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Hershey's Kisses Advent Calendar. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "glazeddonuts", storeId: "kroger", price: 5, was: null,
+      type: "member", dealType: "weekly",
+      title: "Glazed Donuts, 12 ct or Fritter Bites, , 12-14 oz — $5",
+      titleEs: "Glazed Donuts, 12 ct or Fritter Bites, , 12-14 oz — $5",
+      terms: "Kroger weekly ad, Dec 2–8. Glazed Donuts, 12 ct or Fritter Bites, , 12-14 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Glazed Donuts, 12 ct or Fritter Bites, , 12-14 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "hormelpepperoniorfullycookedba", storeId: "kroger", price: 4.49, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Hormel Pepperoni or Fully Cooked Bacon, 2.51-6 oz — $4.49 each",
+      titleEs: "Hormel Pepperoni or Fully Cooked Bacon, 2.51-6 oz — $4.49 each",
+      terms: "Kroger weekly ad, Dec 2–8. Hormel Pepperoni or Fully Cooked Bacon, 2.51-6 oz. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Hormel Pepperoni or Fully Cooked Bacon, 2.51-6 oz. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "honeycrisporsugarbeeapplesorba", storeId: "kroger", price: 1.77, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Honeycrisp or SugarBee Apples or Bartlett Pears — $1.77/lb",
+      titleEs: "Honeycrisp or SugarBee Apples or Bartlett Pears — $1.77/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Honeycrisp or SugarBee Apples or Bartlett Pears. With digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Honeycrisp or SugarBee Apples or Bartlett Pears. Con cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "krogereggnog", storeId: "kroger", price: 3.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Kroger Egg Nog — $3.99 each",
+      titleEs: "Kroger Egg Nog — $3.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger Egg Nog. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Kroger Egg Nog. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "privateselectionfreshbakedchal", storeId: "kroger", price: 4.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Private Selection Fresh Baked Challah, 16 oz — $4.99",
+      titleEs: "Private Selection Fresh Baked Challah, 16 oz — $4.99",
+      terms: "Kroger weekly ad, Dec 2–8. Private Selection Fresh Baked Challah, 16 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Private Selection Fresh Baked Challah, 16 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "cocacola", storeId: "kroger", price: 9.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Coca-Cola, 24-Pack, 12 fl oz Cans — $9.99 each",
+      titleEs: "Coca-Cola, 24-Pack, 12 fl oz Cans — $9.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Coca-Cola, 24-Pack, 12 fl oz Cans. With digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Coca-Cola, 24-Pack, 12 fl oz Cans. Con cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "goldenblintzes", storeId: "kroger", price: 6.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Golden Blintzes, 13 oz — $6.99",
+      titleEs: "Golden Blintzes, 13 oz — $6.99",
+      terms: "Kroger weekly ad, Dec 2–8. Golden Blintzes, 13 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Golden Blintzes, 13 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "manischewitzmatzomix", storeId: "kroger", price: 2.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Manischewitz Matzo Mix, 4.5-5 oz — $2.99",
+      titleEs: "Manischewitz Matzo Mix, 4.5-5 oz — $2.99",
+      terms: "Kroger weekly ad, Dec 2–8. Manischewitz Matzo Mix, 4.5-5 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Manischewitz Matzo Mix, 4.5-5 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "bensoriginalreadyrice", storeId: "kroger", price: 1.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Ben's Original Ready Rice, 8.47-8.8 oz — $1.99 each",
+      titleEs: "Ben's Original Ready Rice, 8.47-8.8 oz — $1.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Ben's Original Ready Rice, 8.47-8.8 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Ben's Original Ready Rice, 8.47-8.8 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "chobanigreekyogurt", storeId: "kroger", price: 1, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chobani Greek Yogurt, 4.5-5.3 oz — $1",
+      titleEs: "Chobani Greek Yogurt, 4.5-5.3 oz — $1",
+      terms: "Kroger weekly ad, Dec 2–8. Chobani Greek Yogurt, 4.5-5.3 oz. Extra $2 off 10 with digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Chobani Greek Yogurt, 4.5-5.3 oz. $2 extra de descuento en 10 con cupón digital. Termina el 8 de dic.",
+      qty: "Buy 10 for $10", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "krogerorangejuice", storeId: "kroger", price: 3.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Kroger Orange Juice, 46 fl oz — $3.99",
+      titleEs: "Kroger Orange Juice, 46 fl oz — $3.99",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger Orange Juice, 46 fl oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Kroger Orange Juice, 46 fl oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "krogerbrownorpowderedsugar", storeId: "kroger", price: 2, was: null,
+      type: "member", dealType: "weekly",
+      title: "Kroger Brown or Powdered Sugar, 2 lb or Flour, 5 lb — $2",
+      titleEs: "Kroger Brown or Powdered Sugar, 2 lb or Flour, 5 lb — $2",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger Brown or Powdered Sugar, 2 lb or Flour, 5 lb. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Kroger Brown or Powdered Sugar, 2 lb or Flour, 5 lb. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "delikitchenfriedorbakedchicken", storeId: "kroger", price: 8.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Deli Kitchen Fried or Baked Chicken — $8.99",
+      titleEs: "Deli Kitchen Fried or Baked Chicken — $8.99",
+      terms: "Kroger weekly ad, Dec 2–8. Deli Kitchen Fried or Baked Chicken. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Deli Kitchen Fried or Baked Chicken. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "goldfishcrackersor", storeId: "kroger", price: 7.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Goldfish Crackers or, 26.7-27.3 oz or Annie's Pasta & Cheese Cups, 8 ct — $7.99 each",
+      titleEs: "Goldfish Crackers or, 26.7-27.3 oz or Annie's Pasta & Cheese Cups, 8 ct — $7.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Goldfish Crackers or, 26.7-27.3 oz or Annie's Pasta & Cheese Cups, 8 ct. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Goldfish Crackers or, 26.7-27.3 oz or Annie's Pasta & Cheese Cups, 8 ct. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "wholeporkshoulder", storeId: "kroger", price: 0.99, was: null,
+      type: "member", dealType: "daily",
+      title: "Whole Pork Shoulder — 99¢/lb",
+      titleEs: "Whole Pork Shoulder — 99¢/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Whole Pork Shoulder. With card. Limit 2. Valid Dec 5–7 only.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Whole Pork Shoulder. Con tarjeta. Límite de 2. Válido solo del 5 al 7 de dic.",
+      qty: "Limit 2",
+      starts: "2026-12-05T00:00:00-05:00", expires: "2026-12-07T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "manischewitzchocolatecoins", storeId: "kroger", price: 0.79, was: null,
+      type: "member", dealType: "weekly",
+      title: "Manischewitz Chocolate Coins, 53 oz — 79¢",
+      titleEs: "Manischewitz Chocolate Coins, 53 oz — 79¢",
+      terms: "Kroger weekly ad, Dec 2–8. Manischewitz Chocolate Coins, 53 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Manischewitz Chocolate Coins, 53 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "krogeradorbsseedlessmandarins", storeId: "kroger", price: 4.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Kroger Adorbs Seedless Mandarins, 5 lb Bag — $4.99",
+      titleEs: "Kroger Adorbs Seedless Mandarins, 5 lb Bag — $4.99",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger Adorbs Seedless Mandarins, 5 lb Bag. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Kroger Adorbs Seedless Mandarins, 5 lb Bag. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "raospastasauce", storeId: "kroger", price: 7.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Rao's Pasta Sauce, 32 oz — $7.99 each",
+      titleEs: "Rao's Pasta Sauce, 32 oz — $7.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Rao's Pasta Sauce, 32 oz. With digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Rao's Pasta Sauce, 32 oz. Con cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "outshinefruitbar", storeId: "kroger", price: 2.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Outshine Fruit Bar, 6 ct or Oreo Frozen Dairy Dessert Sandwich, 4 ct — $2.99 each",
+      titleEs: "Outshine Fruit Bar, 6 ct or Oreo Frozen Dairy Dessert Sandwich, 4 ct — $2.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Outshine Fruit Bar, 6 ct or Oreo Frozen Dairy Dessert Sandwich, 4 ct. With digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Outshine Fruit Bar, 6 ct or Oreo Frozen Dairy Dessert Sandwich, 4 ct. Con cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "krogercosmiccrisporpinkladyapp", storeId: "kroger", price: 3.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Kroger Cosmic Crisp or Pink Lady Apples, 3 lb Bag — $3.99",
+      titleEs: "Kroger Cosmic Crisp or Pink Lady Apples, 3 lb Bag — $3.99",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger Cosmic Crisp or Pink Lady Apples, 3 lb Bag. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Kroger Cosmic Crisp or Pink Lady Apples, 3 lb Bag. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "privateselectioncolossalbluebe", storeId: "kroger", price: 5.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Private Selection Colossal Blueberries, 9.8 oz — $5.99",
+      titleEs: "Private Selection Colossal Blueberries, 9.8 oz — $5.99",
+      terms: "Kroger weekly ad, Dec 2–8. Private Selection Colossal Blueberries, 9.8 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Private Selection Colossal Blueberries, 9.8 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "naturalblisscreamer", storeId: "kroger", price: 3.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Natural Bliss Creamer, 32 fl oz or Oatly Oatmilk, 64 fl oz — $3.99 each",
+      titleEs: "Natural Bliss Creamer, 32 fl oz or Oatly Oatmilk, 64 fl oz — $3.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Natural Bliss Creamer, 32 fl oz or Oatly Oatmilk, 64 fl oz. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Natural Bliss Creamer, 32 fl oz or Oatly Oatmilk, 64 fl oz. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "digiornopizza", storeId: "kroger", price: 1, was: null,
+      type: "member", dealType: "weekly",
+      title: "DiGiorno Pizza, 14.14-30.3 oz — $1",
+      titleEs: "DiGiorno Pizza, 14.14-30.3 oz — $1",
+      terms: "Kroger weekly ad, Dec 2–8. DiGiorno Pizza, 14.14-30.3 oz. With card. When you buy 2 with card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. DiGiorno Pizza, 14.14-30.3 oz. Con tarjeta. Al comprar 2 con tarjeta. Termina el 8 de dic.",
+      qty: "Buy 10 for $10", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "kingshawaiiandinnerrolls", storeId: "kroger", price: 6.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "King's Hawaiian Dinner Rolls, 24 ct — $6.99",
+      titleEs: "King's Hawaiian Dinner Rolls, 24 ct — $6.99",
+      terms: "Kroger weekly ad, Dec 2–8. King's Hawaiian Dinner Rolls, 24 ct. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. King's Hawaiian Dinner Rolls, 24 ct. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "avocados-ad", storeId: "kroger", price: 4.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Avocados, 4 ct — $4.99",
+      titleEs: "Avocados, 4 ct — $4.99",
+      terms: "Kroger weekly ad, Dec 2–8. Avocados, 4 ct. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Avocados, 4 ct. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "greenmountainormccafekcups", storeId: "kroger", price: 6.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Green Mountain or McCafe K-Cups, 10 ct or Peet's Coffee, 10.5 oz Bag or K-Cups, 10 ct — $6.99 each",
+      titleEs: "Green Mountain or McCafe K-Cups, 10 ct or Peet's Coffee, 10.5 oz Bag or K-Cups, 10 ct — $6.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Green Mountain or McCafe K-Cups, 10 ct or Peet's Coffee, 10.5 oz Bag or K-Cups, 10 ct. With digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Green Mountain or McCafe K-Cups, 10 ct or Peet's Coffee, 10.5 oz Bag or K-Cups, 10 ct. Con cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "jifpeanutbutter", storeId: "kroger", price: 2.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Jif Peanut Butter, 28 oz or Orville Redenbacher's Popcorn 6 ct — $2.99 each",
+      titleEs: "Jif Peanut Butter, 28 oz or Orville Redenbacher's Popcorn 6 ct — $2.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Jif Peanut Butter, 28 oz or Orville Redenbacher's Popcorn 6 ct. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Jif Peanut Butter, 28 oz or Orville Redenbacher's Popcorn 6 ct. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "butterballboneinturkey", storeId: "kroger", price: 95, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Butterball Bone-In Turkey — $95",
+      titleEs: "Butterball Bone-In Turkey — $95",
+      terms: "Kroger weekly ad, Dec 2–8. Butterball Bone-In Turkey. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Butterball Bone-In Turkey. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "nestltollhousemorsels", storeId: "kroger", price: 4.49, was: null,
+      type: "member", dealType: "weekly",
+      title: "Nestlé Toll House Morsels, 9-12 oz or Toll House Cookie Dough, 14-16.5 oz — $4.49",
+      titleEs: "Nestlé Toll House Morsels, 9-12 oz or Toll House Cookie Dough, 14-16.5 oz — $4.49",
+      terms: "Kroger weekly ad, Dec 2–8. Nestlé Toll House Morsels, 9-12 oz or Toll House Cookie Dough, 14-16.5 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Nestlé Toll House Morsels, 9-12 oz or Toll House Cookie Dough, 14-16.5 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "bettycrockercakeorbrowniemix", storeId: "kroger", price: 0.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Betty Crocker Cake or Brownie Mix, 13.25-16.3 oz — 99¢ each",
+      titleEs: "Betty Crocker Cake or Brownie Mix, 13.25-16.3 oz — 99¢ each",
+      terms: "Kroger weekly ad, Dec 2–8. Betty Crocker Cake or Brownie Mix, 13.25-16.3 oz. With digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Betty Crocker Cake or Brownie Mix, 13.25-16.3 oz. Con cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "happybabyorganicsteethers", storeId: "kroger", price: 5.29, was: null,
+      type: "member", dealType: "weekly",
+      title: "Happy Baby Organics Teethers, 12 ct — $5.29 each",
+      titleEs: "Happy Baby Organics Teethers, 12 ct — $5.29 each",
+      terms: "Kroger weekly ad, Dec 2–8. Happy Baby Organics Teethers, 12 ct. With card. Save an extra $15 when you spend $60 on select baby items with card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Happy Baby Organics Teethers, 12 ct. Con tarjeta. Ahorra $15 extra al gastar $60 en artículos selectos para bebé con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "privateselectionboneinham", storeId: "kroger", price: 85, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Private Selection Bone-In Ham — $85",
+      titleEs: "Private Selection Bone-In Ham — $85",
+      terms: "Kroger weekly ad, Dec 2–8. Private Selection Bone-In Ham. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Private Selection Bone-In Ham. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "ghirardellichocolatesquares", storeId: "kroger", price: 10.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Ghirardelli Chocolate Squares, 5.7-9 oz — $10.99",
+      titleEs: "Ghirardelli Chocolate Squares, 5.7-9 oz — $10.99",
+      terms: "Kroger weekly ad, Dec 2–8. Ghirardelli Chocolate Squares, 5.7-9 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Ghirardelli Chocolate Squares, 5.7-9 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "hersheyssnacksizecandy", storeId: "kroger", price: 5.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Hershey's Snack Size Candy, 6.8-9.6 oz — $5.99",
+      titleEs: "Hershey's Snack Size Candy, 6.8-9.6 oz — $5.99",
+      terms: "Kroger weekly ad, Dec 2–8. Hershey's Snack Size Candy, 6.8-9.6 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Hershey's Snack Size Candy, 6.8-9.6 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "raspberriesorblackberries", storeId: "kroger", price: 3.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Raspberries or Blackberries, 12 oz — $3.99",
+      titleEs: "Raspberries or Blackberries, 12 oz — $3.99",
+      terms: "Kroger weekly ad, Dec 2–8. Raspberries or Blackberries, 12 oz. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Raspberries or Blackberries, 12 oz. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "privateselectionrockitorwildtw", storeId: "kroger", price: 4.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Private Selection Rockit or WildTwist Apples, 2 lb Bag — $4.99",
+      titleEs: "Private Selection Rockit or WildTwist Apples, 2 lb Bag — $4.99",
+      terms: "Kroger weekly ad, Dec 2–8. Private Selection Rockit or WildTwist Apples, 2 lb Bag. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Private Selection Rockit or WildTwist Apples, 2 lb Bag. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "privateselectionangus90leangro", storeId: "kroger", price: 7.99, was: null,
+      type: "member", dealType: "weekly",
+      title: "Private Selection Angus 90% Lean Ground Sirloin, 1 lb Package — $7.99",
+      titleEs: "Private Selection Angus 90% Lean Ground Sirloin, 1 lb Package — $7.99",
+      terms: "Kroger weekly ad, Dec 2–8. Private Selection Angus 90% Lean Ground Sirloin, 1 lb Package. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Private Selection Angus 90% Lean Ground Sirloin, 1 lb Package. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "krogershrimptray", storeId: "kroger", price: 5, was: null,
+      type: "member", dealType: "weekly",
+      title: "Kroger Shrimp Tray — $5",
+      titleEs: "Kroger Shrimp Tray — $5",
+      terms: "Kroger weekly ad, Dec 2–8. Kroger Shrimp Tray. With card. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Kroger Shrimp Tray. Con tarjeta. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "bettycrockercookiemix", storeId: "kroger", price: 2.49, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Betty Crocker Cookie Mix, 17.5 oz or Voortman Bakery Cookies, 8-11.3 oz — $2.49 each",
+      titleEs: "Betty Crocker Cookie Mix, 17.5 oz or Voortman Bakery Cookies, 8-11.3 oz — $2.49 each",
+      terms: "Kroger weekly ad, Dec 2–8. Betty Crocker Cookie Mix, 17.5 oz or Voortman Bakery Cookies, 8-11.3 oz. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Betty Crocker Cookie Mix, 17.5 oz or Voortman Bakery Cookies, 8-11.3 oz. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "wildcaughtsnowcrabclusters", storeId: "kroger", price: 11.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Wild-Caught Snow Crab Clusters — $11.99/lb",
+      titleEs: "Wild-Caught Snow Crab Clusters — $11.99/lb",
+      terms: "Kroger weekly ad, Dec 2–8. Wild-Caught Snow Crab Clusters. With digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Wild-Caught Snow Crab Clusters. Con cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "naturevalleybars", storeId: "kroger", price: 1.99, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Nature Valley Bars, 5-12 ct or Betty Crocker Fruit Snacks, 6-10 ct — $1.99 each",
+      titleEs: "Nature Valley Bars, 5-12 ct or Betty Crocker Fruit Snacks, 6-10 ct — $1.99 each",
+      terms: "Kroger weekly ad, Dec 2–8. Nature Valley Bars, 5-12 ct or Betty Crocker Fruit Snacks, 6-10 ct. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Nature Valley Bars, 5-12 ct or Betty Crocker Fruit Snacks, 6-10 ct. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "barillapasta", storeId: "kroger", price: 1.49, was: null,
+      type: "clip", dealType: "weekly",
+      title: "Barilla Pasta, 12-16 oz — $1.49 each",
+      titleEs: "Barilla Pasta, 12-16 oz — $1.49 each",
+      terms: "Kroger weekly ad, Dec 2–8. Barilla Pasta, 12-16 oz. With card & digital coupon. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Barilla Pasta, 12-16 oz. Con tarjeta y cupón digital. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
+    },
+    {
+      itemId: "doublelranchbonelessturkey", storeId: "kroger", price: 95, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Double L Ranch Boneless Turkey — $95",
+      titleEs: "Double L Ranch Boneless Turkey — $95",
+      terms: "Kroger weekly ad, Dec 2–8. Double L Ranch Boneless Turkey. Ends Dec 8.",
+      termsEs: "Anuncio semanal de Kroger, 2–8 de dic. Double L Ranch Boneless Turkey. Termina el 8 de dic.",
+      qty: "No limit shown", expires: "2026-12-08T23:59:00-05:00", verified: "2026-12-02", src: "https://www.kroger.com/weeklyad"
     },
   ]
 };
