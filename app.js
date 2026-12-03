@@ -73,6 +73,94 @@ function lowestTotal(item) {
   return best;
 }
 
+/* ---------- Per-oz + cheapest real jar ----------
+   Bulk packs are real prices, but their entry p is NORMALIZED to the
+   locked size — a $2.16 "jar" at Costco is really a 96 oz pack for
+   $12.99. Two honest numbers, both shown: $/oz (bulk competes fairly)
+   and the cheapest jar you can actually buy (bulk excluded). */
+/* Weight of the locked size in ounces, parsed from the item size
+   ("16 oz jar" -> 16, "1 lb box" -> 16, "per lb" -> 16). Null when the
+   size isn't a weight (counts, heads, bunches, chickens). */
+function lockedOz(item) {
+  const s = item.size || "";
+  let m = s.match(/([\d.]+)\s*oz/i);
+  if (m) return parseFloat(m[1]);
+  m = s.match(/([\d.]+)\s*lb/i);
+  if (m) return parseFloat(m[1]) * 16;
+  if (/per\s*lb/i.test(s)) return 16;
+  return null;
+}
+
+/* Total ounces in a store's pack, parsed from the entry size
+   ("2 × 48 oz" -> 96, "2 x 40 oz" -> 80, "38 oz" -> 38). Null when the
+   entry carries the locked size or no size at all. */
+function packOz(entry) {
+  if (!entry || !entry.size) return null;
+  const m = entry.size.match(/(\d+)\s*[×x]\s*([\d.]+)\s*oz/i);
+  if (m) return parseFloat(m[1]) * parseFloat(m[2]);
+  const s = entry.size.match(/([\d.]+)\s*oz/i);
+  if (s) return parseFloat(s[1]);
+  return null;
+}
+
+/* A bulk pack: the store's pack holds meaningfully more than the locked
+   size (over 5% more — a 16.3 oz jar is not bulk, a 2 × 48 oz pack is). */
+function isBulkEntry(item, entry) {
+  const lo = lockedOz(item), po = packOz(entry);
+  if (lo == null || po == null) return false;
+  return po > lo * 1.05;
+}
+
+/* $/oz: entry.p is always normalized to the locked size, so p / lockedOz
+   is the true $/oz for every store, bulk packs included. Null when the
+   item has no weight. */
+function perOz(item, entry) {
+  const oz = lockedOz(item);
+  if (!entry || oz == null || oz <= 0) return null;
+  return entry.p / oz;
+}
+
+/* Cheapest jar/pack at the locked size — bulk packs excluded, so the
+   number is a price you can actually pay. Falls back to cheapestStore
+   when every entry is bulk. */
+function cheapestLocked(item) {
+  let best = null;
+  for (const s of GPW.stores) {
+    const e = priceEntry(item.id, s.id);
+    if (!e || isBulkEntry(item, e)) continue;
+    const up = unitPrice(item, e);
+    if (up != null && (best == null || up < best.up)) best = { store: s, entry: e, up };
+  }
+  return best || cheapestStore(item);
+}
+
+/* Best $/oz across all stores, bulk included — that is the point: a big
+   pack can win per oz while a small jar wins at checkout. */
+function bestPerOz(item) {
+  let best = null;
+  for (const s of GPW.stores) {
+    const e = priceEntry(item.id, s.id);
+    const oz = perOz(item, e);
+    if (oz != null && (best == null || oz < best.oz)) best = { store: s, entry: e, oz };
+  }
+  return best;
+}
+
+/* The small unit line under a price. When the per-unit price just repeats
+   the total (unit = 1 jar / 1 chicken), show $/oz if the size is a weight,
+   otherwise show nothing — never "$2.16/jar" next to "$2.16". Weight units
+   ($/lb, $/oz) and real per-piece prices keep their line as today. */
+function unitLine(item, entry) {
+  const up = unitPrice(item, entry);
+  if (up == null) return "";
+  const label = unitLabelFor(item.unitLabel);
+  if (/^(lb|oz)$/i.test(item.unitLabel)) return money(up) + "/" + label;
+  if (up !== entry.p) return money(up) + "/" + label;
+  const oz = lockedOz(item);
+  if (oz != null) return money(entry.p / oz) + "/oz";
+  return "";
+}
+
 /* ---------- Cities: Bakersfield + Columbus (Easton) + Youngstown ----------
    One dataset per city, same 64 items. GPW is the ACTIVE dataset — every
    render function reads it, so switching cities is just re-point + re-render.
@@ -105,11 +193,13 @@ function updateSearchCount() {
     : tf("searchNoMatch", { q: searchQuery });
 }
 
-/* ---------- Filters: store / category / sort, in a left drawer ----------
-   Persisted in localStorage; the store drops on city switch if the new
+/* ---------- Filters: stores / categories / sort, in a left drawer ----------
+   Multi-select: stores and categories are ARRAYS — tap a pill to add it,
+   tap it again to remove it. "All stores" / "All categories" clears that
+   group. Persisted in localStorage; a store drops on city switch if the new
    city doesn't carry it. Composes with matchesSearch everywhere it
    matters, so search + filters narrow the same list together. */
-let filters = { store: null, category: null, sort: "savings" }; // sort: "savings" | "price" | "az"
+let filters = { stores: [], categories: [], sort: "savings" }; // sort: "savings" | "price" | "az"
 
 function loadFilters() {
   try {
@@ -117,8 +207,12 @@ function loadFilters() {
     if (raw) {
       const p = JSON.parse(raw);
       if (p && typeof p === "object") {
-        if (typeof p.store === "string" || p.store === null) filters.store = p.store;
-        if (typeof p.category === "string" || p.category === null) filters.category = p.category;
+        // New shape: arrays. Old shape (pre multi-select): single
+        // store/category strings — migrate them into one-item arrays.
+        if (Array.isArray(p.stores)) filters.stores = p.stores.filter(s => typeof s === "string");
+        else if (typeof p.store === "string") filters.stores = [p.store];
+        if (Array.isArray(p.categories)) filters.categories = p.categories.filter(c => typeof c === "string");
+        else if (typeof p.category === "string") filters.categories = [p.category];
         if (p.sort === "savings" || p.sort === "price" || p.sort === "az") filters.sort = p.sort;
       }
     }
@@ -128,31 +222,43 @@ function loadFilters() {
 
 function saveFilters() { try { localStorage.setItem("gpw-filters", JSON.stringify(filters)); } catch (e) {} }
 
-/* A saved store/category only survives if the ACTIVE city has it — called
-   at boot and on every city switch. */
+/* Saved stores/categories only survive if the ACTIVE city has them —
+   called at boot and on every city switch. */
 function validateFilters() {
-  const fs = filters.store && GPW.stores.find(s => s.id === filters.store);
-  if (filters.store && (!fs || fs.dealsOnly)) filters.store = null;
-  if (filters.category && !GPW.items.some(i => i.cat === filters.category)) filters.category = null;
+  if (!Array.isArray(filters.stores)) filters.stores = [];
+  if (!Array.isArray(filters.categories)) filters.categories = [];
+  filters.stores = filters.stores.filter(id => {
+    const s = GPW.stores.find(x => x.id === id);
+    return s && !s.dealsOnly;
+  });
+  filters.categories = filters.categories.filter(c => GPW.items.some(i => i.cat === c));
 }
 
 function filtersActive() {
-  return !!(filters.store || filters.category || filters.sort !== "savings");
+  return !!(filters.stores.length || filters.categories.length || filters.sort !== "savings");
 }
 
 function matchesFilters(item) {
-  if (filters.category && item.cat !== filters.category) return false;
-  if (filters.store && !priceEntry(item.id, filters.store)) return false;
+  if (filters.categories.length && !filters.categories.includes(item.cat)) return false;
+  if (filters.stores.length && !filters.stores.some(s => priceEntry(item.id, s))) return false;
   return matchesSearch(item);
 }
 
-/* The price a grid card shows: that store's price when a store filter is
-   on, otherwise the cheapest store (best per unit) as today. Same shape
-   as cheapestStore() so the card code reads it the same way. */
+/* The price a grid card shows: cheapest among the SELECTED stores when a
+   store filter is on, otherwise the cheapest store (best per unit) as
+   today. Same shape as cheapestStore() so the card code reads it the
+   same way. */
 function gridPrice(item) {
-  if (filters.store) {
-    const e = priceEntry(item.id, filters.store);
-    return e ? { store: storeById(filters.store), entry: e, up: unitPrice(item, e) } : null;
+  if (filters.stores.length) {
+    let best = null;
+    for (const sid of filters.stores) {
+      const e = priceEntry(item.id, sid);
+      if (!e) continue;
+      const up = unitPrice(item, e);
+      if (up == null) continue;
+      if (!best || up < best.up) best = { store: storeById(sid), entry: e, up };
+    }
+    return best;
   }
   return cheapestStore(item);
 }
@@ -235,8 +341,29 @@ function setFilter(key, value) {
   renderAll();
 }
 
+/* Tap a store/category pill to add it, tap it again to remove it. */
+function toggleFilter(key, value) {
+  const arr = filters[key];
+  const i = arr.indexOf(value);
+  if (i >= 0) arr.splice(i, 1);
+  else arr.push(value);
+  listExpanded = false;
+  saveFilters();
+  renderFilterDrawer();
+  renderAll();
+}
+
+/* "All stores" / "All categories" pill: empty that group only. */
+function clearFilterGroup(key) {
+  filters[key] = [];
+  listExpanded = false;
+  saveFilters();
+  renderFilterDrawer();
+  renderAll();
+}
+
 function clearFilters() {
-  filters = { store: null, category: null, sort: "savings" };
+  filters = { stores: [], categories: [], sort: "savings" };
   listExpanded = false;
   saveFilters();
   renderFilterDrawer();
@@ -464,13 +591,15 @@ function renderHotDeals() {
     scored.push({ item, lo, hi, savePct });
   }
   scored.sort((a, b) => b.savePct - a.savePct);
-  // Store filter: only the deals that store actually wins.
-  const filtered = filters.store ? scored.filter(d => d.lo.store.id === filters.store) : scored;
+  // Store filter: only the deals the SELECTED stores actually win.
+  const filtered = filters.stores.length ? scored.filter(d => filters.stores.includes(d.lo.store.id)) : scored;
   const top = filtered.slice(0, 6);
   const el = document.getElementById("hot-deals");
   if (!top.length) {
-    el.innerHTML = "<p class='section-sub'>" +
-      (filters.store ? tf("noHotDealsStore", { store: storeById(filters.store).name }) : t("noPricesYet")) + "</p>";
+    const msg = !filters.stores.length ? t("noPricesYet")
+      : filters.stores.length === 1 ? tf("noHotDealsStore", { store: storeById(filters.stores[0]).name })
+      : t("noHotDealsStores");
+    el.innerHTML = "<p class='section-sub'>" + msg + "</p>";
     return;
   }
   el.innerHTML = top.map(d => {
@@ -513,7 +642,7 @@ function dealSrcLink(d) {
 function renderTimedDeals() {
   const el = document.getElementById("timed-deals");
   let live = GPW.deals.filter(dealIsLive);
-  if (filters.store) live = live.filter(d => d.storeId === filters.store);
+  if (filters.stores.length) live = live.filter(d => filters.stores.includes(d.storeId));
   if (!live.length) { el.innerHTML = "<p class='section-sub'>" + t("noTimedDeals") + "</p>"; return; }
   el.innerHTML = live.map(d => {
     const item = itemById(d.itemId), store = storeById(d.storeId);
@@ -542,15 +671,15 @@ function renderTimedDeals() {
 
 /* ---------- Ad view: weekly-ad grid, big photo + giant cheapest price ----------
    The main list is ONE ranked list, best savings first (spread % desc) —
-   flat, no category headings. With a store filter on, each card shows
-   THAT store's price (not the cheapest across stores) and the SAVE badge
-   goes away — a one-store spread isn't a saving. Sort "price" / "az"
-   reorder the same ranked list; "savings" is the spread ranking. */
+   flat, no category headings. With store filters on, each card shows the
+   cheapest price among the SELECTED stores and the SAVE badge goes away —
+   a filtered spread isn't a saving. Sort "price" / "az" reorder the same
+   ranked list; "savings" is the spread ranking. */
 function adCardHTML(item) {
   const shown = gridPrice(item);
-  const deal = GPW.deals.find(d => d.itemId === item.id && dealIsLive(d) && (!filters.store || d.storeId === filters.store));
+  const deal = GPW.deals.find(d => d.itemId === item.id && dealIsLive(d) && (!filters.stores.length || filters.stores.includes(d.storeId)));
   let savePct = null;
-  if (!filters.store) {
+  if (!filters.stores.length) {
     const ups = [];
     for (const s of GPW.stores) {
       const e = priceEntry(item.id, s.id);
@@ -575,11 +704,12 @@ function adCardHTML(item) {
   const was = deal && deal.price === shown.entry.p && deal.was != null
     ? `<span class="ad-was">${money(deal.was)}</span>` : "";
   const dealLine = deal ? `<div class="ad-deal">🔥 ${dealTitle(deal)} — ${countdownText(deal.expires).text}${deal.src ? ` · ${dealSrcLink(deal)}` : ""}</div>` : "";
+  const ul = unitLine(item, shown.entry);
   return `<div class="item-card" data-item="${item.id}">${img}` +
     (savePct != null ? `<span class="ad-save">${tf("savePct", { n: savePct })}</span>` : "") +
     `<div class="ad-name">${itemName(item)}</div><div class="ad-size">${sizeText(shown.entry.size || item.size)}</div>` +
     `<div class="ad-price-row"><span class="ad-price">${money(shown.entry.p)}</span>${was}` +
-    `<span class="ad-unit">${money(shown.up)}/${unitLabelFor(item.unitLabel)}</span></div>` +
+    (ul ? `<span class="ad-unit">${ul}</span>` : "") + `</div>` +
     `<div class="ad-store">${tf("atStore", { store: shown.store.name })}${tag}</div>` +
     dealLine +
     `<div class="ad-verified${freshClass(shown.entry.v)}">${tf("verifiedShort", { d: fmtDateShort(shown.entry.v) })}</div>` +
@@ -591,7 +721,7 @@ function renderAdGrid() {
   const shown = visibleItems();
   if (!shown.length) {
     document.getElementById("ad-grid").innerHTML = "<p class='section-sub'>" +
-      ((filters.store || filters.category) ? t("noItemsFiltered") : t("noMatchGeneric")) + "</p>";
+      ((filters.stores.length || filters.categories.length) ? t("noItemsFiltered") : t("noMatchGeneric")) + "</p>";
     renderShowMore();
     updateSearchCount();
     return;
@@ -617,7 +747,7 @@ function setView(view) {
    counts use the FULL filtered list (not the capped one) so "All 151
    items" stays true while you're looking at the first 64. */
 function renderTable() {
-  const stores = filters.store ? [storeById(filters.store)] : pricedStores();
+  const stores = filters.stores.length ? filters.stores.map(storeById) : pricedStores();
   document.getElementById("price-head").innerHTML =
     "<th>" + t("tableItem") + "</th>" + stores.map(s =>
       `<th>${s.name}${s.member ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : ""}</th>`
@@ -639,15 +769,16 @@ function renderTable() {
         : e.t === "member" ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "";
       const sizeNote = e.size ? `<span class="verified">${sizeText(e.size)}</span>` : "";
       const note = e.note ? `<span class="verified">${e.note}</span>` : "";
+      const ul = unitLine(item, e);
       return `<td${isBest ? ' class="best"' : ""}>${money(e.p)}${tag}` +
-        `<span class="unit-price">${money(up)}/${unitLabelFor(item.unitLabel)}</span>` +
+        (ul ? `<span class="unit-price">${ul}</span>` : "") +
         `<span class="verified${freshClass(e.v)}">${tf("verifiedShort", { d: fmtDateShort(e.v) })}</span>${sizeNote}${note}</td>`;
     }).join("");
     html += `<tr><td class="item-cell" data-item="${item.id}">${itemName(item)}<span class="item-size">${sizeText(item.size)}</span></td>${cells}</tr>`;
   }
   if (!items.length) {
     document.getElementById("price-body").innerHTML = `<tr><td colspan="${stores.length + 1}">` +
-      ((filters.store || filters.category) ? t("noItemsFiltered") : t("noMatchGeneric")) + `</td></tr>`;
+      ((filters.stores.length || filters.categories.length) ? t("noItemsFiltered") : t("noMatchGeneric")) + `</td></tr>`;
     document.getElementById("table-note").textContent = "";
     renderShowMore();
     return;
@@ -779,8 +910,18 @@ function renderItemDetail() {
   if (bestUpRow) {
     html += addControlHTML(item.id, bestUpRow.store.id, "modal");
   }
-  if (bestUpRow) {
-    html += `<p class="modal-summary">${tf("modalBestPer", { u: unitLabelFor(item.unitLabel) })}<strong>${money(bestUpRow.up)}/${unitLabelFor(item.unitLabel)} ${tf("atStore", { store: bestUpRow.store.name })}</strong> (${sizeText(bestUpRow.entry.size || item.size)}, ${money(bestUpRow.entry.p)} ${t("modalTotalWord")})</p>`;
+  // Cheapest real jar: bulk packs excluded, so the number is a price you
+  // can actually pay (a $2.16 "jar" at Costco is really a 96 oz pack).
+  const bestJarRow = cheapestLocked(item);
+  if (bestJarRow) {
+    html += `<p class="modal-summary">${tf("modalBestPer", { u: unitLabelFor(item.unitLabel) })}<strong>${money(bestJarRow.up)}/${unitLabelFor(item.unitLabel)} ${tf("atStore", { store: bestJarRow.store.name })}</strong> (${sizeText(bestJarRow.entry.size || item.size)}, ${money(bestJarRow.entry.p)} ${t("modalTotalWord")})</p>`;
+  }
+  // Best $/oz: bulk included, so a big pack can win here while a small jar
+  // wins at checkout. Only when it adds information (not for $/lb or $/oz
+  // items, where the per-unit line already is a weight price).
+  const bestOz = (/^(lb|oz)$/i.test(item.unitLabel)) ? null : bestPerOz(item);
+  if (bestOz) {
+    html += `<p class="modal-summary">${t("modalBestPerOz")}<strong>${money(bestOz.oz)}/oz ${tf("atStore", { store: bestOz.store.name })}</strong> (${sizeText(bestOz.entry.size || item.size)})</p>`;
   }
   if (bestTotalRow && bestTotalRow !== bestUpRow) {
     html += `<p class="modal-summary">${t("modalLowestTotal")}<strong>${money(bestTotalRow.entry.p)} ${tf("atStore", { store: bestTotalRow.store.name })}</strong> (${sizeText(bestTotalRow.entry.size || item.size)}, ${money(bestTotalRow.up)}/${unitLabelFor(item.unitLabel)})</p>`;
@@ -802,13 +943,14 @@ function renderItemDetail() {
       : r.entry.t === "member" ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "";
     const sizeNote = r.entry.size ? `<span class="modal-note">${sizeText(r.entry.size)}</span>` : "";
     const note = r.entry.note ? `<span class="modal-note">${r.entry.note}</span>` : "";
+    const rul = unitLine(item, r.entry);
     html += `<div class="modal-row${isFirst ? " best" : ""}">` +
       `<div class="modal-store">${r.store.name}` +
       (isBestUp ? ' <span class="modal-best-tag">' + tf("modalCheapestPer", { u: unitLabelFor(item.unitLabel) }) + '</span>' : "") +
       (isBestTotal ? ' <span class="modal-best-tag">' + t("modalLowestTag") + '</span>' : "") + `${tag}` +
       `<span class="addr">${r.store.address}${r.store.member ? t("memberOnly") : ""}</span></div>` +
       `<div class="modal-price">${money(r.entry.p)}` +
-      `<span class="unit-price">${money(r.up)}/${unitLabelFor(item.unitLabel)}</span>` +
+      (rul ? `<span class="unit-price">${rul}</span>` : "") +
       `<span class="modal-note${freshClass(r.entry.v)}">${tf("verifiedShort", { d: fmtDateShort(r.entry.v) })}</span>${sizeNote}${note}` +
       addControlHTML(item.id, r.store.id, "row") + `</div>` +
       `</div>`;
@@ -847,6 +989,31 @@ document.addEventListener("click", (e) => {
   const hit = e.target.closest("[data-item]");
   if (hit) { openItemDetail(hit.getAttribute("data-item")); return; }
   if (e.target.id === "item-modal-close" || e.target.id === "item-modal") closeItemDetail();
+  // Filter drawer controls — ALL of them live here, not on direct
+  // listeners. Direct listeners on drawer elements proved unreliable in
+  // the live browser, and the boot-time ones never attached at all: the
+  // scripts run before the drawer markup parses, so getElementById
+  // returned null (that is why Clear all was dead). Delegation works no
+  // matter when the pills were rendered.
+  const navEl = e.target.closest("[data-nav]");
+  if (navEl) { setPageView(navEl.getAttribute("data-nav")); closeFilter(); return; }
+  const fsEl = e.target.closest("[data-fstore]");
+  if (fsEl) {
+    const v = fsEl.getAttribute("data-fstore");
+    if (v) toggleFilter("stores", v);
+    else clearFilterGroup("stores");
+    return;
+  }
+  const fcEl = e.target.closest("[data-fcat]");
+  if (fcEl) {
+    const v = fcEl.getAttribute("data-fcat");
+    if (v) toggleFilter("categories", v);
+    else clearFilterGroup("categories");
+    return;
+  }
+  const fsortEl = e.target.closest("[data-fsort]");
+  if (fsortEl) { setFilter("sort", fsortEl.getAttribute("data-fsort")); return; }
+  if (e.target.closest("#filter-clear")) { clearFilters(); return; }
   // Drawer close lives here too (same proven path as the modal close):
   // the drawer's own listeners did not fire in the live browser across
   // three checks, so the document handler is the reliable close path.
@@ -876,16 +1043,16 @@ function renderFilterDrawer() {
   }
   html += `</div></div>`;
   html += `<div class="filter-group"><h4 class="filter-h">${t("filterStoresH")}</h4><div class="filter-pills">` +
-    `<button class="filter-pill${!filters.store ? " on" : ""}" data-fstore="">${t("filterAllStores")}</button>`;
+    `<button class="filter-pill${!filters.stores.length ? " on" : ""}" data-fstore="">${t("filterAllStores")}</button>`;
   for (const s of pricedStores()) {
-    html += `<button class="filter-pill${filters.store === s.id ? " on" : ""}" data-fstore="${s.id}">${s.name}` +
+    html += `<button class="filter-pill${filters.stores.includes(s.id) ? " on" : ""}" data-fstore="${s.id}">${s.name}` +
       (s.member ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "") + `</button>`;
   }
   html += `</div></div>`;
   html += `<div class="filter-group"><h4 class="filter-h">${t("filterCatsH")}</h4><div class="filter-pills">` +
-    `<button class="filter-pill${!filters.category ? " on" : ""}" data-fcat="">${t("filterAllCats")}</button>`;
+    `<button class="filter-pill${!filters.categories.length ? " on" : ""}" data-fcat="">${t("filterAllCats")}</button>`;
   for (const c of cats) {
-    html += `<button class="filter-pill${filters.category === c ? " on" : ""}" data-fcat="${c}">${catName(c)}</button>`;
+    html += `<button class="filter-pill${filters.categories.includes(c) ? " on" : ""}" data-fcat="${c}">${catName(c)}</button>`;
   }
   html += `</div></div>`;
   html += `<div class="filter-group"><h4 class="filter-h">${t("filterSortH")}</h4><div class="filter-pills">`;
@@ -895,18 +1062,11 @@ function renderFilterDrawer() {
   }
   html += `</div></div>`;
   body.innerHTML = html;
-  body.querySelectorAll("[data-nav]").forEach(btn => {
-    btn.addEventListener("click", () => { setPageView(btn.getAttribute("data-nav")); closeFilter(); });
-  });
-  body.querySelectorAll("[data-fstore]").forEach(btn => {
-    btn.addEventListener("click", () => setFilter("store", btn.getAttribute("data-fstore") || null));
-  });
-  body.querySelectorAll("[data-fcat]").forEach(btn => {
-    btn.addEventListener("click", () => setFilter("category", btn.getAttribute("data-fcat") || null));
-  });
-  body.querySelectorAll("[data-fsort]").forEach(btn => {
-    btn.addEventListener("click", () => setFilter("sort", btn.getAttribute("data-fsort")));
-  });
+  // No direct listeners here on purpose: the pills are rebuilt on every
+  // render, and direct listeners on drawer elements have proven flaky in
+  // the live browser (see Clear-all: its boot-time listener never attached
+  // because the scripts run before the drawer markup parses). All drawer
+  // taps go through the document click handler below — one reliable path.
   renderFilterDot();
 }
 
@@ -1181,10 +1341,9 @@ if (cartDrawer) cartDrawer.addEventListener("click", (e) => {
 });
 const filterBtn = document.getElementById("filter-btn");
 if (filterBtn) filterBtn.addEventListener("click", openFilter);
-const filterClose = document.getElementById("filter-close");
-if (filterClose) filterClose.addEventListener("click", closeFilter);
-const filterClear = document.getElementById("filter-clear");
-if (filterClear) filterClear.addEventListener("click", clearFilters);
+// No direct listeners for #filter-close / #filter-clear: both live in the
+// document click handler (delegation). Their boot-time attaches used to
+// silently no-op — the scripts ran before the drawer markup parsed.
 const filterDrawer = document.getElementById("filter-drawer");
 if (filterDrawer) filterDrawer.addEventListener("click", (e) => {
   // Same tap-away pattern as the cart drawer (see above).

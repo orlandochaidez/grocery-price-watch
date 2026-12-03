@@ -103,12 +103,6 @@
   <p class="fineprint" id="footer-p3">Membership stores (Costco, Sam's Club) need a membership. Online prices can differ from in-store prices. Always check the shelf tag.</p>
 </footer>
 
-<script src="data.js?v=34"></script>
-<script src="data-columbus.js?v=24"></script>
-<script src="data-youngstown.js?v=14"></script>
-<script src="i18n.js?v=8"></script>
-<script src="app.js?v=27"></script>
-
 <!-- Item detail: tap any item to compare every store's price for it -->
 <div class="modal-backdrop" id="item-modal" hidden>
   <div class="modal" role="dialog" aria-modal="true" aria-label="Item prices">
@@ -138,5 +132,14 @@
     <button class="view-btn" id="filter-clear" type="button">Clear all</button>
   </div>
 </div>
+
+<!-- Scripts go AFTER the drawer/modal markup: app.js wires buttons at load
+     time, and getElementById returns null for elements that haven't parsed
+     yet — that is how Clear all lost its listener. -->
+<script src="data.js?v=34"></script>
+<script src="data-columbus.js?v=25"></script>
+<script src="data-youngstown.js?v=14"></script>
+<script src="i18n.js?v=9"></script>
+<script src="app.js?v=28"></script>
 </body>
 </html>

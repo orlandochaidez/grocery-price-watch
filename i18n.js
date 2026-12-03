@@ -90,6 +90,7 @@ var GPW_I18N = {
     modalStoreOne: "{n} store priced",
     modalStoresMany: "{n} stores priced",
     modalBestPer: "★ Best per {u}: ",
+    modalBestPerOz: "Best per oz: ",
     modalLowestTotal: "💰 Lowest total: ",
     modalTotalWord: "total",
     sortBestPer: "Best per {u}",
@@ -124,7 +125,7 @@ var GPW_I18N = {
     filterBtn: "Filters",
     filterAria: "Open filters",
     filterTitle: "Filters",
-    filterSub: "Narrow the list by store or category, or change the order.",
+    filterSub: "Pick one or more stores or categories — tap a picked one again to remove it — or change the order.",
     filterStoresH: "Stores",
     filterAllStores: "All stores",
     filterCatsH: "Categories",
@@ -142,6 +143,7 @@ var GPW_I18N = {
     showLess: "Show less",
     filterDrawerAria: "Filters",
     noHotDealsStore: "No hot deals at {store} right now.",
+    noHotDealsStores: "No hot deals at the selected stores right now.",
     noItemsFiltered: "No items match these filters."
   },
   es: {
@@ -218,6 +220,7 @@ var GPW_I18N = {
     modalStoreOne: "{n} tienda con precio",
     modalStoresMany: "{n} tiendas con precio",
     modalBestPer: "★ Mejor por {u}: ",
+    modalBestPerOz: "Mejor por onza: ",
     modalLowestTotal: "💰 Total más bajo: ",
     modalTotalWord: "en total",
     sortBestPer: "Mejor por {u}",
@@ -252,7 +255,7 @@ var GPW_I18N = {
     filterBtn: "Filtros",
     filterAria: "Abrir filtros",
     filterTitle: "Filtros",
-    filterSub: "Filtra la lista por tienda o categoría, o cambia el orden.",
+    filterSub: "Elige una o más tiendas o categorías — toca de nuevo una elegida para quitarla — o cambia el orden.",
     filterStoresH: "Tiendas",
     filterAllStores: "Todas las tiendas",
     filterCatsH: "Categorías",
@@ -270,6 +273,7 @@ var GPW_I18N = {
     showLess: "Ver menos",
     filterDrawerAria: "Filtros",
     noHotDealsStore: "No hay ofertas buenísimas en {store} ahora mismo.",
+    noHotDealsStores: "No hay ofertas buenísimas en las tiendas seleccionadas ahora mismo.",
     noItemsFiltered: "Ningún artículo coincide con estos filtros."
   }
 };
