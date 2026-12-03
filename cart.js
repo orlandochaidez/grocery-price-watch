@@ -56,7 +56,51 @@ function cheapestStore(item) {
 
 let GPW = GPW_BAKERSFIELD;
 let CITY = "bakersfield";
-const CITIES = { bakersfield: GPW_BAKERSFIELD, columbus: GPW_COLUMBUS, youngstown: GPW_YOUNGSTOWN };
+/* Same city map as app.js: California zones from data-california.js
+   (Zone A SoCal IS the Bakersfield dataset), Ohio groups Columbus +
+   Youngstown. One cart per city (gpw-cart-<city>), as on the home page. */
+const CITIES = {
+  bakersfield: GPW_BAKERSFIELD, ca_fresno: GPW_CA_FRESNO, ca_sf: GPW_CA_SF,
+  ca_sacramento: GPW_CA_SACRAMENTO, ca_stockton: GPW_CA_STOCKTON,
+  columbus: GPW_COLUMBUS, youngstown: GPW_YOUNGSTOWN,
+};
+const CITY_IDS = ["bakersfield", "ca_fresno", "ca_sf", "ca_sacramento", "ca_stockton", "columbus", "youngstown"];
+function regionFor(city) {
+  return (city === "columbus" || city === "youngstown") ? "ohio" : "california";
+}
+
+/* Region tabs + ZIP row — same as app.js. */
+function applyRegionUI() {
+  const region = regionFor(CITY);
+  const setOn = (id, on) => { const el = document.getElementById(id); if (el) el.classList.toggle("on", on); };
+  setOn("region-california", region === "california");
+  setOn("region-ohio", region === "ohio");
+  const show = (id, on) => { const el = document.getElementById(id); if (el) el.hidden = !on; };
+  show("subrow-california", region === "california");
+  show("subrow-ohio", region === "ohio");
+  show("zip-row", region === "california");
+}
+
+/* ZIP entry — same as app.js: resolve to a zone and switch; an
+   unplaceable ZIP never guesses. */
+function applyZip() {
+  const input = document.getElementById("zip-input");
+  const status = document.getElementById("zip-status");
+  if (!input) return;
+  const digits = input.value.trim().replace(/\D/g, "");
+  if (status) status.hidden = false;
+  if (digits.length !== 5) {
+    if (status) status.textContent = t("zipInvalid");
+    return;
+  }
+  const city = resolveZip(input.value);
+  if (!city) {
+    if (status) status.textContent = t("zipNotCovered");
+    return;
+  }
+  switchCity(city);
+  if (status) status.textContent = tf("zipFound", { zone: GPW.meta.city });
+}
 
 let cart = {}; // itemId -> { qty, storeId }
 let saved = {}; // itemId -> { storeId } — saved for later
@@ -309,9 +353,11 @@ function switchCity(city) {
   document.title = tf("cartPageTitle", { city: GPW.meta.city });
   document.getElementById("updated-label").textContent = metaText(GPW.meta, "updatedLabel");
   applyStaticStrings();
-  document.getElementById("city-bakersfield").classList.toggle("on", city === "bakersfield");
-  document.getElementById("city-columbus").classList.toggle("on", city === "columbus");
-  document.getElementById("city-youngstown").classList.toggle("on", city === "youngstown");
+  for (const id of CITY_IDS) {
+    const btn = document.getElementById("city-" + id.replace(/_/g, "-"));
+    if (btn) btn.classList.toggle("on", city === id);
+  }
+  applyRegionUI();
   loadCart();
   loadSaved();
   renderPage();
@@ -323,6 +369,12 @@ function applyStaticStrings() {
   document.documentElement.lang = GPW_LANG;
   const set = (id, value) => { const el = document.getElementById(id); if (el) el.textContent = value; };
   set("lang-toggle", t("langToggle"));
+  set("region-california", t("regionCalifornia"));
+  set("region-ohio", t("regionOhio"));
+  set("zip-label", t("zipLabel"));
+  const zipInput = document.getElementById("zip-input");
+  if (zipInput) zipInput.placeholder = t("zipPlaceholder");
+  set("zip-go", t("zipGo"));
   set("cart-back", t("backToPrices"));
   set("cart-page-h1", t("drawerTitle"));
   set("saved-h", t("savedLater"));
@@ -335,8 +387,20 @@ function applyStaticStrings() {
 let savedCity = "bakersfield";
 try { savedCity = localStorage.getItem("gpw-city") || "bakersfield"; } catch (e) {}
 document.getElementById("city-bakersfield").addEventListener("click", () => switchCity("bakersfield"));
+document.getElementById("city-ca-fresno").addEventListener("click", () => switchCity("ca_fresno"));
+document.getElementById("city-ca-sf").addEventListener("click", () => switchCity("ca_sf"));
+document.getElementById("city-ca-sacramento").addEventListener("click", () => switchCity("ca_sacramento"));
+document.getElementById("city-ca-stockton").addEventListener("click", () => switchCity("ca_stockton"));
 document.getElementById("city-columbus").addEventListener("click", () => switchCity("columbus"));
 document.getElementById("city-youngstown").addEventListener("click", () => switchCity("youngstown"));
+const regionCaBtn = document.getElementById("region-california");
+if (regionCaBtn) regionCaBtn.addEventListener("click", () => { if (regionFor(CITY) !== "california") switchCity("bakersfield"); });
+const regionOhBtn = document.getElementById("region-ohio");
+if (regionOhBtn) regionOhBtn.addEventListener("click", () => { if (regionFor(CITY) !== "ohio") switchCity("columbus"); });
+const zipGoBtn = document.getElementById("zip-go");
+if (zipGoBtn) zipGoBtn.addEventListener("click", applyZip);
+const zipInputEl = document.getElementById("zip-input");
+if (zipInputEl) zipInputEl.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); applyZip(); } });
 const langBtn = document.getElementById("lang-toggle");
 if (langBtn) langBtn.addEventListener("click", () => setLang(GPW_LANG === "es" ? "en" : "es"));
 switchCity(savedCity);

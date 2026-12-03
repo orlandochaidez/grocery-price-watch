@@ -152,6 +152,18 @@ main { max-width: 1280px; margin: 0 auto; padding: 8px 12px 40px; }
 .city-toggle .view-btn { background: transparent; border-color: rgba(255,255,255,.6); color: #fff; }
 .city-toggle .view-btn.on { background: #fff; border-color: #fff; color: var(--masthead-dark); }
 
+/* Region tabs: the second row holds the cities of the active region
+   (California zones, or the two Ohio cities). The ZIP row lives under
+   the California row only. */
+.city-subrow { margin-top: 6px; }
+.zip-row { display: flex; gap: 8px; margin: 10px 0 0; justify-content: center; align-items: center; flex-wrap: wrap; color: #fff; }
+.zip-row label { font-size: 0.85rem; font-weight: 700; }
+.zip-row input { width: 6.5em; padding: 6px 9px; font-size: 0.9rem; border: 2px solid rgba(255,255,255,.6); border-radius: 999px; background: #fff; color: #222; text-align: center; }
+.zip-row input:focus { outline: 2px solid #fff; outline-offset: 1px; }
+.zip-row .view-btn { background: transparent; border-color: rgba(255,255,255,.6); color: #fff; }
+.zip-status { flex-basis: 100%; margin: 0; font-size: 0.82rem; text-align: center; }
+.zip-row[hidden], .city-subrow[hidden] { display: none; }
+
 /* Small screens: tighter pills so all three cities always fit, and the
    Columbus label shortens to "Columbus" at 360px (CSS only — the button
    text is untouched; the kicker above still says COLUMBUS (EASTON)). */

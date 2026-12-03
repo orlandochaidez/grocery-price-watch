@@ -42,7 +42,7 @@ var GPW_I18N = {
     uploadP1: "Email it to <a href=\"mailto:museagent69@gmail.com?subject=Grocery%20Price%20Watch%20—%20deal%20upload\">museagent69@gmail.com</a> with the photo attached, or send it to us here in chat.",
     uploadP2: "What to include: <strong>1)</strong> photo of the shelf tag or receipt &nbsp; <strong>2)</strong> store name + address &nbsp; <strong>3)</strong> date + time you saw it.",
     uploadP3: "How it gets on the site: we approve it — or it goes up automatically once <strong>3 different people</strong> report the same deal within 48 hours. A deal expires unless somebody re-confirms it, so stale prices die on their own.",
-    footerP1: "<strong>Grocery Price Watch</strong> — Bakersfield first, then Columbus, then Youngstown, then everywhere.",
+    footerP1: "<strong>Grocery Price Watch</strong> — now covering California and Ohio.",
     footerP2: "Prices are verified one store at a time, a few times a week. If a price is wrong, it's because a store changed it — tell us and we'll fix it. Never scraped by bots, never Instacart prices.",
     footerP3: "Membership stores (Costco, Sam's Club) need a membership. Online prices can differ from in-store prices. Always check the shelf tag.",
     searchCountOne: "{n} item matches “{q}”",
@@ -144,7 +144,15 @@ var GPW_I18N = {
     filterDrawerAria: "Filters",
     noHotDealsStore: "No hot deals at {store} right now.",
     noHotDealsStores: "No hot deals at the selected stores right now.",
-    noItemsFiltered: "No items match these filters."
+    noItemsFiltered: "No items match these filters.",
+    regionCalifornia: "California",
+    regionOhio: "Ohio",
+    zipLabel: "ZIP code",
+    zipPlaceholder: "Enter your ZIP",
+    zipGo: "Find my zone",
+    zipFound: "Showing {zone} prices.",
+    zipNotCovered: "We don't cover that ZIP yet — we're in Southern California, Fresno, San Francisco, Sacramento, Monterey & Stockton so far.",
+    zipInvalid: "Enter a 5-digit ZIP code."
   },
   es: {
     langToggle: "English",
@@ -172,7 +180,7 @@ var GPW_I18N = {
     uploadP1: "Envíalo por correo a <a href=\"mailto:museagent69@gmail.com?subject=Grocery%20Price%20Watch%20—%20deal%20upload\">museagent69@gmail.com</a> con la foto adjunta, o mándanoslo aquí en el chat.",
     uploadP2: "Qué incluir: <strong>1)</strong> foto de la etiqueta del estante o del recibo &nbsp; <strong>2)</strong> nombre de la tienda + dirección &nbsp; <strong>3)</strong> fecha + hora en que lo viste.",
     uploadP3: "Cómo llega al sitio: lo aprobamos nosotros — o se publica automáticamente cuando <strong>3 personas diferentes</strong> reportan la misma oferta dentro de 48 horas. Una oferta vence a menos que alguien la vuelva a confirmar, así los precios viejos mueren solos.",
-    footerP1: "<strong>Grocery Price Watch</strong> — primero Bakersfield, luego Columbus, luego Youngstown, luego todas partes.",
+    footerP1: "<strong>Grocery Price Watch</strong> — ahora en California y Ohio.",
     footerP2: "Los precios se verifican tienda por tienda, varias veces por semana. Si un precio está mal, es porque la tienda lo cambió — avísanos y lo corregimos. Nunca sacados por bots, nunca precios de Instacart.",
     footerP3: "Las tiendas de membresía (Costco, Sam's Club) requieren membresía. Los precios en línea pueden diferir de los precios en tienda. Siempre revisa la etiqueta del estante.",
     searchCountOne: "{n} artículo coincide con “{q}”",
@@ -274,7 +282,15 @@ var GPW_I18N = {
     filterDrawerAria: "Filtros",
     noHotDealsStore: "No hay ofertas buenísimas en {store} ahora mismo.",
     noHotDealsStores: "No hay ofertas buenísimas en las tiendas seleccionadas ahora mismo.",
-    noItemsFiltered: "Ningún artículo coincide con estos filtros."
+    noItemsFiltered: "Ningún artículo coincide con estos filtros.",
+    regionCalifornia: "California",
+    regionOhio: "Ohio",
+    zipLabel: "Código postal",
+    zipPlaceholder: "Escribe tu código postal",
+    zipGo: "Buscar mi zona",
+    zipFound: "Mostrando precios de {zone}.",
+    zipNotCovered: "Aún no cubrimos ese código postal — estamos en el sur de California, Fresno, San Francisco, Sacramento, Monterey y Stockton por ahora.",
+    zipInvalid: "Escribe un código postal de 5 dígitos."
   }
 };
 
@@ -450,6 +466,33 @@ function qtyText(q) {
   out = out.replace(/Buy (\d+)/gi, "Compra $1");
   out = out.replace(/Limit (\d+)/gi, "Límite de $1");
   return out;
+}
+
+/* California ZIP -> zone dataset. Only the TESTED ZIPs' 3-digit prefixes,
+   plus 936 (Fresno County, same metro as tested 93704). Anything else is
+   NOT covered — never guess a zone. Shared by app.js and cart.js. */
+var GPW_ZIP_PREFIXES = {
+  // Zone A — Southern California (Bakersfield dataset): 900 LA, 921 San
+  // Diego, 922 Palm Springs, 925 Riverside, 928 Orange, 930 Ventura,
+  // 931 Santa Barbara, 933 Bakersfield, 934 San Luis Obispo.
+  "900": "bakersfield", "921": "bakersfield", "922": "bakersfield",
+  "925": "bakersfield", "928": "bakersfield", "930": "bakersfield",
+  "931": "bakersfield", "933": "bakersfield", "934": "bakersfield",
+  // Zone B — Fresno (Vons): 937 tested, 936 Fresno County.
+  "936": "ca_fresno", "937": "ca_fresno",
+  // Zone C — San Francisco (Safeway): 941 tested.
+  "941": "ca_sf",
+  // Zone D — Sacramento (Safeway): 958 tested; Monterey 939 uses the
+  // Sacramento ad (same prices on the checked basket).
+  "939": "ca_sacramento", "958": "ca_sacramento",
+  // Zone D check — Stockton (Safeway): 952 tested; its own dataset
+  // (apples $0.99/lb vs $1.49 in Sacramento).
+  "952": "ca_stockton",
+};
+function resolveZip(zip) {
+  const digits = String(zip || "").replace(/\D/g, "");
+  if (digits.length !== 5) return null;
+  return GPW_ZIP_PREFIXES[digits.slice(0, 3)] || null;
 }
 
 function cycleText(c) {
