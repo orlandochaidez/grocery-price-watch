@@ -208,7 +208,7 @@ const GPW_BAKERSFIELD = {
     { id: "oreos", name: "Oreos", es: "Oreos", akaEs: "oreo galletas", img: "https://i5.walmartimages.com/seo/OREO-Chocolate-Sandwich-Cookies-13-29-oz_0c0a7e5a-1b55-4295-892e-8000c7e82091.768b59f3877d9bb2c413420259005289.jpeg", cat: "Snacks", size: "14.3 oz", unit: 14.3, unitLabel: "oz" },
     { id: "granolabars", name: "Granola bars", es: "Barras de granola", akaEs: "granola barras", img: "https://i5.walmartimages.com/seo/Nature-Valley-Crunchy-Granola-Bars-Oats-n-Honey-12-Bars-8-94-OZ-6-Pouches_7cee8e8f-a465-49d1-8996-a8b8870c419e.9f9cdbe8d7f0bbbe28eae1c31ee05b2a.jpeg", cat: "Snacks", size: "8 ct", unit: 8, unitLabel: "bar" },
     { id: "bricecream", name: "Baskin Robbins ice cream, 14 oz", es: "Helado Baskin Robbins, 14 oz", akaEs: "helado", img: "https://i5.walmartimages.com/seo/Baskin-Robbins-Pralines-N-Cream-Ice-Cream-14-fl-oz-Cup_a199578f-2e5b-4080-8de8-5496f0bdff45.2a1b9a9b553cba0a42bd872d949809fe.jpeg", cat: "Frozen", size: "14 oz", unit: 1, unitLabel: "tub" },
-    { id: "haagendazs", name: "Häagen-Dazs ice cream, 14 oz", es: "Helado Häagen-Dazs, 14 oz", aka: "ice cream", akaEs: "helado", img: "https://i5.walmartimages.com/seo/Haagen-Dazs-Vanilla-Bean-Ice-Cream-Gluten-Free-Kosher-14-oz_6afa02b7-76da-4c79-8725-e3c2727f1010.a19aa89ac840d01f27e99502bb4bb2b9.jpeg", cat: "Frozen", size: "14 oz", unit: 1, unitLabel: "tub" }
+    { id: "haagendazs", name: "Häagen-Dazs ice cream, 14 oz", es: "Helado Häagen-Dazs, 14 oz", aka: "ice cream haagen haagen-dazs", akaEs: "helado", img: "https://i5.walmartimages.com/seo/Haagen-Dazs-Vanilla-Bean-Ice-Cream-Gluten-Free-Kosher-14-oz_6afa02b7-76da-4c79-8725-e3c2727f1010.a19aa89ac840d01f27e99502bb4bb2b9.jpeg", cat: "Frozen", size: "14 oz", unit: 1, unitLabel: "tub" }
   ],
 
   // prices[itemId][storeId] = { p: price, t: type, v: verified date, note?, size? }
@@ -556,6 +556,7 @@ const GPW_BAKERSFIELD = {
     },
     steak: {
       foodsco: { p: 14.99, t: "shelf", v: "2026-12-02", note: "Choice Boneless Beef Strip Steak, family pack" },
+      albertsons: { p: 11.99, t: "shelf", v: "2026-12-02", note: "USDA Choice boneless NY strip, 1.5 lb $17.99 — Brundage #336; ad has bone-in value pack $7.99/lb member thru Dec 8 (different cut)" },
       walmart: { p: 14.87, t: "shelf", v: "2026-11-29", note: "Choice Angus 1 per pack 0.6–1.5 lb $13.38" },
       aldi:    { p: 13.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Boneless New York Strip Steak, $13.99/lb — Aldi (API.SH)" },
       target:     { p: 17.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Choice Angus NY Strip, priced per lb (thin-sliced $18.49/lb also listed)" },
