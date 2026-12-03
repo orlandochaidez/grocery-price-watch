@@ -88,18 +88,18 @@ function applyZip() {
   const status = document.getElementById("zip-status");
   if (!input) return;
   const digits = input.value.trim().replace(/\D/g, "");
-  if (status) status.hidden = false;
   if (digits.length !== 5) {
-    if (status) status.textContent = t("zipInvalid");
+    if (status) { status.hidden = false; status.textContent = t("zipInvalid"); }
     return;
   }
   const city = resolveZip(input.value);
   if (!city) {
-    if (status) status.textContent = t("zipNotCovered");
+    if (status) { status.hidden = false; status.textContent = t("zipNotCovered"); }
     return;
   }
+  // switchCity clears the note (stale-zone fix); set it fresh after.
   switchCity(city);
-  if (status) status.textContent = tf("zipFound", { zone: GPW.meta.city });
+  if (status) { status.hidden = false; status.textContent = tf("zipFound", { zone: GPW.meta.city }); }
 }
 
 let cart = {}; // itemId -> { qty, storeId }
@@ -350,6 +350,10 @@ function switchCity(city) {
   CITY = city;
   GPW = CITIES[city];
   try { localStorage.setItem("gpw-city", city); } catch (e) {}
+  // Same stale-note fix as app.js: a hand-picked zone switch clears the
+  // ZIP note, which names the zone the lookup found.
+  const zipStatus = document.getElementById("zip-status");
+  if (zipStatus) { zipStatus.textContent = ""; zipStatus.hidden = true; }
   document.title = tf("cartPageTitle", { city: GPW.meta.city });
   document.getElementById("updated-label").textContent = metaText(GPW.meta, "updatedLabel");
   applyStaticStrings();

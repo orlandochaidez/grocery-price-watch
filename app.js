@@ -201,18 +201,18 @@ function applyZip() {
   const status = document.getElementById("zip-status");
   if (!input) return;
   const digits = input.value.trim().replace(/\D/g, "");
-  if (status) status.hidden = false;
   if (digits.length !== 5) {
-    if (status) status.textContent = t("zipInvalid");
+    if (status) { status.hidden = false; status.textContent = t("zipInvalid"); }
     return;
   }
   const city = resolveZip(input.value);
   if (!city) {
-    if (status) status.textContent = t("zipNotCovered");
+    if (status) { status.hidden = false; status.textContent = t("zipNotCovered"); }
     return;
   }
+  // switchCity clears the note (stale-zone fix); set it fresh after.
   switchCity(city);
-  if (status) status.textContent = tf("zipFound", { zone: GPW.meta.city });
+  if (status) { status.hidden = false; status.textContent = tf("zipFound", { zone: GPW.meta.city }); }
 }
 
 /* ---------- Search: filter the catalog by item name ---------- */
@@ -502,6 +502,10 @@ function switchCity(city) {
   CITY = city;
   GPW = CITIES[city];
   try { localStorage.setItem("gpw-city", city); } catch (e) {}
+  // A hand-picked zone switch clears the ZIP note: it names the zone the
+  // lookup found, so it goes stale the moment you pick another zone.
+  const zipStatus = document.getElementById("zip-status");
+  if (zipStatus) { zipStatus.textContent = ""; zipStatus.hidden = true; }
   document.title = "Grocery Price Watch — " + GPW.meta.city;
   document.getElementById("city-kicker").textContent = GPW.meta.kicker;
   document.getElementById("updated-label").textContent = metaText(GPW.meta, "updatedLabel");
@@ -650,6 +654,33 @@ function renderHotDeals() {
   const top = filtered.slice(0, 6);
   const el = document.getElementById("hot-deals");
   if (!top.length) {
+    // No spread anywhere (single-store zone: no item is priced twice).
+    // Fall back to the zone's live timed deals so the section isn't an
+    // empty box — real member/ad prices, shown without a fake SAVE %.
+    if (!scored.length) {
+      const live = GPW.deals.filter(d => d.itemId && itemById(d.itemId) && dealIsLive(d) && priceEntry(d.itemId, d.storeId) && (!filters.stores.length || filters.stores.includes(d.storeId)));
+      if (live.length) {
+        el.innerHTML = live.slice(0, 6).map(d => {
+          const item = itemById(d.itemId), s = storeById(d.storeId);
+          const srcLink = dealSrcLink(d);
+          return `<div class="deal-card hot" data-item="${item.id}">` +
+          (item.img ? `<img class="deal-img" src="${item.img}" alt="${itemName(item)}" loading="lazy">` : "") +
+          `<div class="deal-store">${s.name} · ${s.address}</div>` +
+          `<div class="deal-item">${itemName(item)}</div>` +
+          `<div class="deal-price-row"><span class="deal-price">${money(d.price)}</span></div>` +
+          `<p class="deal-terms">${dealTitle(d)} · ${tf("lastVerified", { d: fmtDateShort(d.verified) })}.</p>` +
+          (srcLink ? `<p class="deal-src-line">${srcLink}</p>` : "") +
+          addControlHTML(item.id, s.id, "grid") +
+          `<span class="tap-hint">${t("tapHint")}</span>` +
+          `</div>`;
+        }).join("");
+        return;
+      }
+      // Prices exist but no live timed deal to show: say so honestly.
+      const hasPrices = GPW.items.some(it => GPW.stores.some(s => priceEntry(it.id, s.id)));
+      el.innerHTML = "<p class='section-sub'>" + (hasPrices ? t("noSpreadYet") : t("noPricesYet")) + "</p>";
+      return;
+    }
     const msg = !filters.stores.length ? t("noPricesYet")
       : filters.stores.length === 1 ? tf("noHotDealsStore", { store: storeById(filters.stores[0]).name })
       : t("noHotDealsStores");

@@ -511,6 +511,9 @@ const GPW_BAKERSFIELD = {
       smartfinal:  { p: 0.99, t: "shelf", v: "2026-11-29" },
       foodmaxx:    { p: 0.99, t: "online", v: "2026-11-29" },
     },
+    apples: {
+      superior: { p: 1.29, t: "shelf", v: "2026-12-02", note: "Fuji, Granny Smith or Gala apples, per lb — Superior weekly ad, Dec 2–8" },
+    },
     groundbeef: {
       foodsco: { p: 6.6, t: "shelf", v: "2026-12-02", note: "3 lb roll $19.79 = $6.60/lb (limit 2); 1 lb roll $6.99/lb" },
       vons: { p: 3.99, t: "member", v: "2026-12-02", note: "RED HOT DEAL, member price, 3 lb pack $11.97" },
