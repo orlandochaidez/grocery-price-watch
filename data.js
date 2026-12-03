@@ -207,7 +207,8 @@ const GPW_BAKERSFIELD = {
     { id: "goldfish", name: "Goldfish crackers", es: "Galletas Goldfish", akaEs: "goldfish galletas", img: "https://i5.walmartimages.com/seo/Goldfish-Cheddar-Cheese-Crackers-Baked-Snack-Crackers-6-6-oz-Bag_7a71181d-2ae6-4fe1-b6e5-614bce8af617.a14af24fcdfcac6f6cef5b4d11041a3e.jpeg", cat: "Snacks", size: "6.6 oz", unit: 6.6, unitLabel: "oz" },
     { id: "oreos", name: "Oreos", es: "Oreos", akaEs: "oreo galletas", img: "https://i5.walmartimages.com/seo/OREO-Chocolate-Sandwich-Cookies-13-29-oz_0c0a7e5a-1b55-4295-892e-8000c7e82091.768b59f3877d9bb2c413420259005289.jpeg", cat: "Snacks", size: "14.3 oz", unit: 14.3, unitLabel: "oz" },
     { id: "granolabars", name: "Granola bars", es: "Barras de granola", akaEs: "granola barras", img: "https://i5.walmartimages.com/seo/Nature-Valley-Crunchy-Granola-Bars-Oats-n-Honey-12-Bars-8-94-OZ-6-Pouches_7cee8e8f-a465-49d1-8996-a8b8870c419e.9f9cdbe8d7f0bbbe28eae1c31ee05b2a.jpeg", cat: "Snacks", size: "8 ct", unit: 8, unitLabel: "bar" },
-    { id: "bricecream", name: "Baskin Robbins ice cream, 14 oz", es: "Helado Baskin Robbins, 14 oz", akaEs: "helado", img: "https://i5.walmartimages.com/seo/Baskin-Robbins-Pralines-N-Cream-Ice-Cream-14-fl-oz-Cup_a199578f-2e5b-4080-8de8-5496f0bdff45.2a1b9a9b553cba0a42bd872d949809fe.jpeg", cat: "Frozen", size: "14 oz", unit: 1, unitLabel: "tub" }
+    { id: "bricecream", name: "Baskin Robbins ice cream, 14 oz", es: "Helado Baskin Robbins, 14 oz", akaEs: "helado", img: "https://i5.walmartimages.com/seo/Baskin-Robbins-Pralines-N-Cream-Ice-Cream-14-fl-oz-Cup_a199578f-2e5b-4080-8de8-5496f0bdff45.2a1b9a9b553cba0a42bd872d949809fe.jpeg", cat: "Frozen", size: "14 oz", unit: 1, unitLabel: "tub" },
+    { id: "haagendazs", name: "Häagen-Dazs ice cream, 14 oz", es: "Helado Häagen-Dazs, 14 oz", aka: "ice cream", akaEs: "helado", img: "https://i5.walmartimages.com/seo/Haagen-Dazs-Vanilla-Bean-Ice-Cream-Gluten-Free-Kosher-14-oz_6afa02b7-76da-4c79-8725-e3c2727f1010.a19aa89ac840d01f27e99502bb4bb2b9.jpeg", cat: "Frozen", size: "14 oz", unit: 1, unitLabel: "tub" }
   ],
 
   // prices[itemId][storeId] = { p: price, t: type, v: verified date, note?, size? }
@@ -908,6 +909,9 @@ const GPW_BAKERSFIELD = {
       foodsco: { p: 4.69, t: "shelf", v: "2026-12-02", note: "Baskin Robbins Mint Chocolate Chip, 14 oz" },
       albertsons: { p: 6.99, t: "shelf", v: "2026-12-02", note: "Member $6.49" },
       walmart:    { p: 3.58, t: "shelf", v: "2026-11-29", note: "Pralines n Cream 14 oz $3.58 (Walmart connector, ZIP 93309)" }
+    },
+    haagendazs: {
+      albertsons: { p: 2.99, t: "clip", v: "2026-12-03", note: "14 oz — $2.99 digital coupon (ad); also 3-ct bars, Outshine 6-ct, Dreyer's 1.5 qt, Halo Top pint; limit 4" }
     }
     // Everything else: not priced yet anywhere. Rows show as "not priced yet".
   },
@@ -1672,8 +1676,8 @@ const GPW_BAKERSFIELD = {
       titleEs: "Helado Häagen-Dazs, Outshine o Dreyer's — $2.99 (solo digital)",
       terms: "Digital coupon only. Häagen-Dazs 14 oz or 3 ct, Outshine fruit bars 6 ct, Dreyer's 1.5 qt or Halo Top 1 pint, selected varieties. Ends with the ad (Dec 8).",
       termsEs: "Solo con cupón digital. Häagen-Dazs 14 oz o 3 uds., barras de fruta Outshine 6 uds., Dreyer's 1.5 qt o Halo Top 1 pinta, variedades seleccionadas. Termina con el anuncio (8 de dic.).",
-      qty: "No limit shown",
-      expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-01"
+      qty: "Limit 4",
+      expires: "2026-12-08T23:59:00-08:00", verified: "2026-12-03"
     },
     {
       itemId: "sweetvalues", storeId: "albertsons", price: 4.99, was: null, type: "member",
