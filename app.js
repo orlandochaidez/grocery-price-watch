@@ -416,17 +416,17 @@ function clearFilters() {
   renderAll();
 }
 
-/* ---------- Page views: main / timed / basket, in the hamburger nav ----------
-   Same page, sections shown/hidden — no new page. Timed Deals and Basket
-   Builder live in the drawer nav; main is Hot Deals + the ranked
-   best-prices list. The search bar and Deal Clock stay visible in every
-   view, and the About section too. */
-let currentView = "main"; // "main" | "timed" | "basket"
+/* ---------- Page views: main / best / timed / basket, in the hamburger nav ----------
+   Same page, sections shown/hidden — no new page. Best Prices, Timed
+   Deals and Basket Builder live in the drawer nav; main is Hot Deals +
+   the ranked best-prices list. The search bar and Deal Clock stay
+   visible in every view, and the About section too. */
+let currentView = "main"; // "main" | "best" | "timed" | "basket"
 
 function loadPageView() {
   try {
     const v = localStorage.getItem("gpw-view");
-    if (v === "main" || v === "timed" || v === "basket") currentView = v;
+    if (v === "main" || v === "best" || v === "timed" || v === "basket") currentView = v;
   } catch (e) {}
 }
 
@@ -434,6 +434,7 @@ function applyPageView() {
   const show = (id, on) => { const el = document.getElementById(id); if (el) el.hidden = !on; };
   show("hot-deals-section", currentView === "main");
   show("prices-section", currentView === "main");
+  show("best-prices-section", currentView === "best");
   show("timed-deals-section", currentView === "timed");
   show("basket-section", currentView === "basket");
   if (typeof document !== "undefined" && document.querySelectorAll) {
@@ -444,7 +445,7 @@ function applyPageView() {
 }
 
 function setPageView(v) {
-  if (v !== "main" && v !== "timed" && v !== "basket") v = "main";
+  if (v !== "main" && v !== "best" && v !== "timed" && v !== "basket") v = "main";
   currentView = v;
   try { localStorage.setItem("gpw-view", v); } catch (e) {}
   applyPageView();
@@ -481,6 +482,7 @@ function refreshAddControls() {
   renderHotDeals();
   renderTimedDeals();
   renderAdGrid();
+  renderBestPrices();
   renderTable();
   const modalEl = document.getElementById("item-modal");
   if (modalItemId && modalEl && !modalEl.hidden) renderItemDetail();
@@ -491,6 +493,7 @@ function renderAll() {
   renderHotDeals();
   renderTimedDeals();
   renderAdGrid();
+  renderBestPrices();
   renderTable();
   renderBasketChips();
   renderBasketResults();
@@ -562,6 +565,8 @@ function applyStaticStrings() {
   set("hot-deals-sub", t("hotDealsSub"));
   set("timed-deals-h", t("timedDealsH"));
   set("timed-deals-sub", t("timedDealsSub"));
+  set("best-prices-h", t("bestPricesH"));
+  set("best-prices-sub", t("bestPricesSub"));
   set("prices-h", t("pricesH"));
   set("view-ad", t("viewAd"));
   set("view-table", t("viewTable"));
@@ -724,25 +729,71 @@ function dealSrcLink(d) {
   return `<a class="deal-src" href="${href}" target="_blank" rel="noopener">${t("seeAd")}</a>`;
 }
 
+/* Timed deals, best first: deals that ARE the cheapest verified price
+   for their item lead, biggest savings spread first — a $2.49 Marc's
+   chicken deal must never headline over $1.99 at Aldi/Kroger just
+   because Marc's merged first. Everything else (pricier deals, extra
+   ad food with no tracked item) follows, ending soonest first, and a
+   pricier deal's card names the cheaper price + store outright. */
 function renderTimedDeals() {
   const el = document.getElementById("timed-deals");
   let live = GPW.deals.filter(dealIsLive);
   if (filters.stores.length) live = live.filter(d => filters.stores.includes(d.storeId));
   if (!live.length) { el.innerHTML = "<p class='section-sub'>" + t("noTimedDeals") + "</p>"; return; }
-  el.innerHTML = live.map(d => {
-    const item = itemById(d.itemId), store = storeById(d.storeId);
+  const spreadCache = {};
+  const itemSpread = (item) => {
+    if (spreadCache[item.id]) return spreadCache[item.id];
+    let lo = null, hi = null;
+    for (const s of GPW.stores) {
+      const e = priceEntry(item.id, s.id);
+      const up = unitPrice(item, e);
+      if (up == null) continue;
+      if (!lo || up < lo.up) lo = { store: s, entry: e, up };
+      if (!hi || up > hi.up) hi = { store: s, entry: e, up };
+    }
+    return (spreadCache[item.id] = { lo, hi });
+  };
+  const scored = live.map(d => {
+    const item = itemById(d.itemId);
+    let group = 1, spread = 0, cheaper = null;
+    if (item) {
+      const { lo, hi } = itemSpread(item);
+      if (lo) {
+        const dealUp = d.price / unitDivisor(item, priceEntry(item.id, d.storeId));
+        if (dealUp <= lo.up + 0.005) {
+          group = 0;
+          spread = hi && hi.up > lo.up ? 1 - lo.up / hi.up : 0;
+        } else {
+          cheaper = lo;
+        }
+      }
+    }
+    return { d, item, group, spread, cheaper };
+  });
+  scored.sort((a, b) =>
+    a.group - b.group ||
+    b.spread - a.spread ||
+    new Date(a.d.expires) - new Date(b.d.expires));
+  el.innerHTML = scored.map(({ d, item, cheaper }) => {
+    const store = storeById(d.storeId);
     const c = countdownText(d.expires);
     const srcLink = dealSrcLink(d);
     const typeLabel = d.dealType === "monthly" ? t("dealMonthly") : d.dealType === "daily" ? t("dealDaily") : t("dealWeekly");
     // Deals for items NOT on the 64-item list (extra ad food) have no item
     // row: no photo, no add-to-cart, no modal — just the deal card itself.
     const known = !!item;
+    const cheaperLine = cheaper
+      ? `<p class="deal-cheaper">${tf("cheaperAt", {
+          price: money(cheaper.entry.p) + (/^lb$/i.test(item.unitLabel) ? "/lb" : ""),
+          store: cheaper.store.name })}</p>`
+      : "";
     return `<div class="deal-card"${known ? ` data-item="${d.itemId}"` : ""}>` +
       (known && item.img ? `<img class="deal-img" src="${item.img}" alt="${itemName(item)}" loading="lazy">` : "") +
       `<div class="deal-store">${store.name} · ${store.address}</div>` +
       `<div class="deal-item">${dealTitle(d)}</div>` +
       `<div class="deal-price-row"><span class="deal-price">${money(d.price)}</span>` +
       (d.was != null ? `<span class="deal-was">${money(d.was)}</span>` : "") + `</div>` +
+      cheaperLine +
       `<p class="deal-terms">${dealTerms(d)}</p>` +
       `<span class="deal-qty">${qtyText(d.qty)} · ${typeLabel}</span>` +
       `<p class="deal-countdown${c.expired ? " expired" : ""}" data-countdown="${d.expires}">${c.text}</p>` +
@@ -815,6 +866,23 @@ function renderAdGrid() {
     `<div class="item-grid">` + shown.map(adCardHTML).join("") + `</div>`;
   renderShowMore();
   updateSearchCount();
+}
+
+/* ---------- Best Prices page: every item at its cheapest ----------
+   The whole catalog, no 64 cap, each card headlined at the cheapest
+   verified price (among the selected stores when a store filter is
+   on, same as the main grid). Tap a card to compare every store.
+   Unpriced items don't belong here — no best price to show. */
+function renderBestPrices() {
+  const el = document.getElementById("best-prices");
+  if (!el) return;
+  const shown = rankedItems().filter(item => gridPrice(item));
+  if (!shown.length) {
+    el.innerHTML = "<p class='section-sub'>" +
+      ((filters.stores.length || filters.categories.length) ? t("noItemsFiltered") : t("noMatchGeneric")) + "</p>";
+    return;
+  }
+  el.innerHTML = `<div class="item-grid">` + shown.map(adCardHTML).join("") + `</div>`;
 }
 
 function setView(view) {
@@ -1122,7 +1190,7 @@ function renderFilterDrawer() {
   // Nav first: the drawer is also how you reach Timed Deals + Basket,
   // which no longer sit on the main page.
   let html = `<div class="filter-group"><h4 class="filter-h">${t("navH")}</h4><div class="filter-pills">`;
-  const navs = [["main", "navMain"], ["timed", "navTimed"], ["basket", "navBasket"]];
+  const navs = [["main", "navMain"], ["best", "navBest"], ["timed", "navTimed"], ["basket", "navBasket"]];
   for (const [v, k] of navs) {
     html += `<button class="filter-pill${currentView === v ? " on" : ""}" data-nav="${v}">${t(k)}</button>`;
   }

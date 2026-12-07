@@ -115,6 +115,7 @@ main { max-width: 1280px; margin: 0 auto; padding: 8px 12px 40px; }
 .deal-was { color: var(--muted); text-decoration: line-through; font-size: 0.95rem; white-space: nowrap; }
 .deal-save { background: var(--green-bg); color: var(--green); font-weight: 800; font-size: 0.8rem; border-radius: 999px; padding: 2px 8px; }
 .deal-terms { font-size: 0.85rem; color: var(--muted); margin: 6px 0 0; }
+.deal-cheaper { font-size: 0.9rem; font-weight: 800; color: var(--green); margin: 6px 0 0; }
 .deal-countdown {
   margin-top: 10px; font-weight: 800; font-size: 0.95rem; color: var(--red-dark);
   font-variant-numeric: tabular-nums;
