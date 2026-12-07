@@ -1459,8 +1459,11 @@ if (langBtn) langBtn.addEventListener("click", () => setLang(GPW_LANG === "es" ?
    where the results live. A fresh query also collapses Show more. */
 function applySearch() {
   listExpanded = false;
-  if (searchQuery && currentView !== "main") setPageView("main");
+  // Search filters Main and Best Prices in place; from Timed/Basket a
+  // search jumps to Main, where the matching items live.
+  if (searchQuery && currentView !== "main" && currentView !== "best") setPageView("main");
   renderAdGrid();
+  renderBestPrices();
   renderTable();
 }
 
@@ -1475,7 +1478,7 @@ if (searchInput) {
     // First keystroke of a new search: jump to the matching items, since
     // the bar sits at the top and the results live further down the page.
     if (searchQuery && !prevQuery) {
-      const section = document.getElementById("prices-section");
+      const section = document.getElementById(currentView === "best" ? "best-prices-section" : "prices-section");
       if (section) section.scrollIntoView({ behavior: "smooth", block: "start" });
     }
   });
@@ -1487,6 +1490,7 @@ if (searchClearBtn) searchClearBtn.addEventListener("click", () => {
   searchClearBtn.hidden = true;
   listExpanded = false;
   renderAdGrid();
+  renderBestPrices();
   renderTable();
   if (searchInput) searchInput.focus();
 });
