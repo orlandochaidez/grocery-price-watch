@@ -421,12 +421,12 @@ function clearFilters() {
    Deals and Basket Builder live in the drawer nav; main is Hot Deals +
    the ranked best-prices list. The search bar and Deal Clock stay
    visible in every view, and the About section too. */
-let currentView = "main"; // "main" | "best" | "timed" | "basket"
+let currentView = "main"; // "main" | "best" | "timed" | "basket" | "map"
 
 function loadPageView() {
   try {
     const v = localStorage.getItem("gpw-view");
-    if (v === "main" || v === "best" || v === "timed" || v === "basket") currentView = v;
+    if (v === "main" || v === "best" || v === "timed" || v === "basket" || v === "map") currentView = v;
   } catch (e) {}
 }
 
@@ -437,6 +437,8 @@ function applyPageView() {
   show("best-prices-section", currentView === "best");
   show("timed-deals-section", currentView === "timed");
   show("basket-section", currentView === "basket");
+  show("map-section", currentView === "map");
+  if (currentView === "map") renderStoreMap();
   if (typeof document !== "undefined" && document.querySelectorAll) {
     document.querySelectorAll("[data-nav]").forEach(btn => {
       btn.classList.toggle("on", btn.getAttribute("data-nav") === currentView);
@@ -445,7 +447,7 @@ function applyPageView() {
 }
 
 function setPageView(v) {
-  if (v !== "main" && v !== "best" && v !== "timed" && v !== "basket") v = "main";
+  if (v !== "main" && v !== "best" && v !== "timed" && v !== "basket" && v !== "map") v = "main";
   currentView = v;
   try { localStorage.setItem("gpw-view", v); } catch (e) {}
   applyPageView();
@@ -571,6 +573,8 @@ function applyStaticStrings() {
   set("view-ad", t("viewAd"));
   set("view-table", t("viewTable"));
   set("basket-h", t("basketH"));
+  set("map-h", t("mapH"));
+  set("map-sub", t("mapSub"));
   set("basket-sub", t("basketSub"));
   setHTML("footer-p1", t("footerP1"));
   set("footer-p2", t("footerP2"));
@@ -1148,6 +1152,13 @@ document.addEventListener("click", (e) => {
   // scripts run before the drawer markup parses, so getElementById
   // returned null (that is why Clear all was dead). Delegation works no
   // matter when the pills were rendered.
+  const mapRow = e.target.closest("[data-map-store]");
+  if (mapRow && !e.target.closest("a") && storeMap && storeMarkers[mapRow.getAttribute("data-map-store")]) {
+    const mk = storeMarkers[mapRow.getAttribute("data-map-store")];
+    storeMap.setView(mk.getLatLng(), Math.max(storeMap.getZoom(), 14));
+    mk.openPopup();
+    return;
+  }
   const navEl = e.target.closest("[data-nav]");
   if (navEl) { setPageView(navEl.getAttribute("data-nav")); closeFilter(); return; }
   const fsEl = e.target.closest("[data-fstore]");
@@ -1190,7 +1201,7 @@ function renderFilterDrawer() {
   // Nav first: the drawer is also how you reach Timed Deals + Basket,
   // which no longer sit on the main page.
   let html = `<div class="filter-group"><h4 class="filter-h">${t("navH")}</h4><div class="filter-pills">`;
-  const navs = [["main", "navMain"], ["best", "navBest"], ["timed", "navTimed"], ["basket", "navBasket"]];
+  const navs = [["main", "navMain"], ["best", "navBest"], ["timed", "navTimed"], ["basket", "navBasket"], ["map", "navMap"]];
   for (const [v, k] of navs) {
     html += `<button class="filter-pill${currentView === v ? " on" : ""}" data-nav="${v}">${t(k)}</button>`;
   }
@@ -1452,6 +1463,95 @@ const zipGoBtn = document.getElementById("zip-go");
 if (zipGoBtn) zipGoBtn.addEventListener("click", applyZip);
 const zipInputEl = document.getElementById("zip-input");
 if (zipInputEl) zipInputEl.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); applyZip(); } });
+
+/* ---------- Store map: Leaflet + OpenStreetMap, lazy-loaded ----------
+   Pins for every store in the current city; popup + list row show how
+   many items that store is cheapest on (best per unit, all items,
+   filters ignored — the map is about the city, not the current filter).
+   Leaflet loads from CDN only when the map view first opens, so the
+   main page stays light. The store list under the map works even if
+   the tiles/CDN fail. */
+let storeMap = null, storeMapKey = "", storeMarkers = {}, leafletLoading = false;
+
+function cheapestCounts() {
+  const counts = {};
+  for (const item of GPW.items) {
+    const best = cheapestStore(item);
+    if (best) counts[best.store.id] = (counts[best.store.id] || 0) + 1;
+  }
+  return counts;
+}
+
+function mapDirectionsURL(s) {
+  return "https://www.google.com/maps/dir/?api=1&destination=" + s.lat + "," + s.lng;
+}
+
+function mapStoreRowHTML(s, counts) {
+  const n = counts[s.id] || 0;
+  return '<div class="map-store-row" data-map-store="' + s.id + '">' +
+    '<div class="map-store-main"><strong>' + s.name + '</strong>' +
+    '<span class="map-store-addr">' + s.address + '</span>' +
+    (n ? '<span class="map-store-wins">' + tf("mapCheapest", { n }) + '</span>' : "") +
+    '</div><a class="map-dir-btn" href="' + mapDirectionsURL(s) +
+    '" target="_blank" rel="noopener">' + t("mapDirections") + '</a></div>';
+}
+
+function renderStoreMap() {
+  if (typeof document === "undefined") return;
+  const el = document.getElementById("store-map");
+  const list = document.getElementById("map-store-list");
+  if (!el || !list) return;
+  const counts = cheapestCounts();
+  const stores = GPW.stores.filter(s => s.lat != null && s.lng != null);
+  list.innerHTML = stores.slice()
+    .sort((a, b) => (counts[b.id] || 0) - (counts[a.id] || 0))
+    .map(s => mapStoreRowHTML(s, counts)).join("");
+  if (typeof L === "undefined") { loadLeaflet(); return; }
+  const key = CITY + "|" + GPW_LANG;
+  if (storeMap && storeMapKey === key) { storeMap.invalidateSize(); return; }
+  if (storeMap) { storeMap.remove(); storeMap = null; }
+  storeMapKey = key;
+  storeMarkers = {};
+  storeMap = L.map(el, { scrollWheelZoom: false });
+  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+    maxZoom: 19,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  }).addTo(storeMap);
+  const bounds = [];
+  for (const s of stores) {
+    const n = counts[s.id] || 0;
+    const icon = L.divIcon({
+      className: "map-pin-wrap",
+      html: '<div class="map-pin' + (n ? " map-pin-win" : "") + '">' + s.name.charAt(0) + '</div>',
+      iconSize: [30, 30], iconAnchor: [15, 15]
+    });
+    const marker = L.marker([s.lat, s.lng], { icon }).addTo(storeMap)
+      .bindPopup("<strong>" + s.name + "</strong><br>" + s.address +
+        (n ? "<br>" + tf("mapCheapest", { n }) : "") +
+        '<br><a href="' + mapDirectionsURL(s) + '" target="_blank" rel="noopener">' +
+        t("mapDirections") + " \u2192</a>");
+    storeMarkers[s.id] = marker;
+    bounds.push([s.lat, s.lng]);
+  }
+  if (bounds.length === 1) storeMap.setView(bounds[0], 13);
+  else if (bounds.length) storeMap.fitBounds(bounds, { padding: [30, 30] });
+  setTimeout(() => { if (storeMap) storeMap.invalidateSize(); }, 50);
+}
+
+function loadLeaflet() {
+  if (leafletLoading || typeof document === "undefined") return;
+  leafletLoading = true;
+  const css = document.createElement("link");
+  css.rel = "stylesheet";
+  css.href = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";
+  document.head.appendChild(css);
+  const js = document.createElement("script");
+  js.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+  js.onload = () => { leafletLoading = false; if (currentView === "map") renderStoreMap(); };
+  js.onerror = () => { leafletLoading = false; };
+  document.head.appendChild(js);
+}
+
 const langBtn = document.getElementById("lang-toggle");
 if (langBtn) langBtn.addEventListener("click", () => setLang(GPW_LANG === "es" ? "en" : "es"));
 /* Search applies here (not inline in the listener) so the view switch is

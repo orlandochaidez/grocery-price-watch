@@ -26,7 +26,7 @@ const GPW_CA_FRESNO = {
   },
 
   stores: [
-    { id: "vonsfresno", name: "Vons", address: "5638 E Kings Canyon Rd, Fresno", source: "vons.com/weeklyad", cycle: "Wed–Tue", member: false },
+    { id: "vonsfresno", name: "Vons", address: "5638 E Kings Canyon Rd, Fresno", lat: 36.73445, lng: -119.69843, source: "vons.com/weeklyad", cycle: "Wed–Tue", member: false },
   ],
 
   // Same 151 items as Bakersfield — shared by reference, not duplicated.
@@ -1348,7 +1348,7 @@ const GPW_CA_SF = {
   },
 
   stores: [
-    { id: "safewaysf", name: "Safeway", address: "3350 Mission St, San Francisco", source: "safeway.com/weeklyad", cycle: "Wed–Tue", member: false },
+    { id: "safewaysf", name: "Safeway", address: "3350 Mission St, San Francisco", lat: 37.74322, lng: -122.42247, source: "safeway.com/weeklyad", cycle: "Wed–Tue", member: false },
   ],
 
   // Same 151 items as Bakersfield — shared by reference, not duplicated.
@@ -2673,7 +2673,7 @@ const GPW_CA_SACRAMENTO = {
   },
 
   stores: [
-    { id: "safewaysac", name: "Safeway", address: "1814 19th St, Sacramento", source: "safeway.com/weeklyad", cycle: "Wed–Tue", member: false },
+    { id: "safewaysac", name: "Safeway", address: "1814 19th St, Sacramento", lat: 38.56794, lng: -121.48622, source: "safeway.com/weeklyad", cycle: "Wed–Tue", member: false },
   ],
 
   // Same 151 items as Bakersfield — shared by reference, not duplicated.
@@ -3989,7 +3989,7 @@ const GPW_CA_STOCKTON = {
   },
 
   stores: [
-    { id: "safewaystockton", name: "Safeway", address: "2808 Country Club Blvd, Stockton", source: "safeway.com/weeklyad", cycle: "Wed–Tue", member: false },
+    { id: "safewaystockton", name: "Safeway", address: "2808 Country Club Blvd, Stockton", lat: 37.96232, lng: -121.33754, source: "safeway.com/weeklyad", cycle: "Wed–Tue", member: false },
   ],
 
   // Same 151 items as Bakersfield — shared by reference, not duplicated.

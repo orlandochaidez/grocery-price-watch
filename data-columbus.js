@@ -33,21 +33,21 @@ const GPW_COLUMBUS = {
   },
 
   stores: [
-    { id: "kroger",     name: "Kroger",      address: "3675 E Broad St, Whitehall",    source: "Kroger API",         cycle: "Wed–Tue",             member: false },
-    { id: "krogerpolaris", name: "Kroger (Polaris)", address: "1177 Polaris Pkwy", source: "kroger.com", cycle: "Wed–Tue", member: false },
-    { id: "gianteagle", name: "Giant Eagle", address: "2900 Stelzer Rd",    source: "gianteagle.com",     cycle: "Thu–Wed",             member: false },
-    { id: "gewesterville", name: "Giant Eagle (Westerville)", address: "650 N State St, Westerville", source: "gianteagle.com", cycle: "Thu–Wed", member: false },
-    { id: "meijer",     name: "Meijer",      address: "5050 Hamilton Rd",   source: "meijer.com",         cycle: "Sun–Sat",             member: false },
-    { id: "meijerlewis", name: "Meijer (Lewis Center)", address: "8870 Columbus Pike, Lewis Center", source: "meijer.com", cycle: "Sun–Sat", member: false },
-    { id: "walmart",    name: "Walmart",     address: "3900 Morse Rd",      source: "walmart.com pickup", cycle: "No weekly ad — rollbacks just end", member: false },
-    { id: "walmartlewis", name: "Walmart (Lewis Center)", address: "8659 Columbus Pike, Lewis Center", source: "walmart.com pickup", cycle: "No weekly ad — rollbacks just end", member: false },
-    { id: "target",     name: "Target",      address: "4199 Morse Crossing", source: "target.com pickup", cycle: "Sun–Sat",             member: false },
-    { id: "targetpolaris", name: "Target (Polaris)", address: "1485 Polaris Pkwy", source: "target.com pickup", cycle: "Sun–Sat", member: false },
-    { id: "costco",     name: "Costco",      address: "3888 Stelzer Rd",    source: "costco.com online",  cycle: "Monthly coupon book", member: true },
-    { id: "sams",       name: "Sam's Club",  address: "3950 Morse Rd",      source: "samsclub.com",       cycle: "Monthly",             member: true },
-    { id: "wholefoods", name: "Whole Foods", address: "4100 Easton Gateway Dr", source: "wholefoodsmarket.com", cycle: "No weekly ad — Prime deals", member: false },
-    { id: "aldi",       name: "Aldi",        address: "5531 N Hamilton Rd", source: "aldi.us",            cycle: "Wed–Tue",             member: false },
-    { id: "marcs",      name: "Marc's",       address: "1828 W Henderson Rd, Columbus",   source: "marcs.com",         cycle: "Wed–Tue",           member: false }
+    { id: "kroger",     name: "Kroger",      address: "3675 E Broad St, Whitehall", lat: 39.97294, lng: -82.90401,    source: "Kroger API",         cycle: "Wed–Tue",             member: false },
+    { id: "krogerpolaris", name: "Kroger (Polaris)", address: "1177 Polaris Pkwy", lat: 40.14026, lng: -82.99065, source: "kroger.com", cycle: "Wed–Tue", member: false },
+    { id: "gianteagle", name: "Giant Eagle", address: "2900 Stelzer Rd", lat: 40.03208, lng: -82.90814,    source: "gianteagle.com",     cycle: "Thu–Wed",             member: false },
+    { id: "gewesterville", name: "Giant Eagle (Westerville)", address: "650 N State St, Westerville", lat: 40.14291, lng: -82.92398, source: "gianteagle.com", cycle: "Thu–Wed", member: false },
+    { id: "meijer",     name: "Meijer",      address: "5050 Hamilton Rd", lat: 40.06085, lng: -82.86012,   source: "meijer.com",         cycle: "Sun–Sat",             member: false },
+    { id: "meijerlewis", name: "Meijer (Lewis Center)", address: "8870 Columbus Pike, Lewis Center", lat: 40.16099, lng: -83.02279, source: "meijer.com", cycle: "Sun–Sat", member: false },
+    { id: "walmart",    name: "Walmart",     address: "3900 Morse Rd", lat: 40.06052, lng: -82.91315,      source: "walmart.com pickup", cycle: "No weekly ad — rollbacks just end", member: false },
+    { id: "walmartlewis", name: "Walmart (Lewis Center)", address: "8659 Columbus Pike, Lewis Center", lat: 40.16501, lng: -83.01586, source: "walmart.com pickup", cycle: "No weekly ad — rollbacks just end", member: false },
+    { id: "target",     name: "Target",      address: "4199 Morse Crossing", lat: 40.05665, lng: -82.92138, source: "target.com pickup", cycle: "Sun–Sat",             member: false },
+    { id: "targetpolaris", name: "Target (Polaris)", address: "1485 Polaris Pkwy", lat: 40.13828, lng: -82.97899, source: "target.com pickup", cycle: "Sun–Sat", member: false },
+    { id: "costco",     name: "Costco",      address: "3888 Stelzer Rd", lat: 40.05350, lng: -82.90828,    source: "costco.com online",  cycle: "Monthly coupon book", member: true },
+    { id: "sams",       name: "Sam's Club",  address: "3950 Morse Rd", lat: 40.06051, lng: -82.91138,      source: "samsclub.com",       cycle: "Monthly",             member: true },
+    { id: "wholefoods", name: "Whole Foods", address: "4100 Easton Gateway Dr", lat: 40.05701, lng: -82.90957, source: "wholefoodsmarket.com", cycle: "No weekly ad — Prime deals", member: false },
+    { id: "aldi",       name: "Aldi",        address: "5531 N Hamilton Rd", lat: 40.06949, lng: -82.86401, source: "aldi.us",            cycle: "Wed–Tue",             member: false },
+    { id: "marcs",      name: "Marc's",       address: "1828 W Henderson Rd, Columbus", lat: 40.05421, lng: -83.06816,   source: "marcs.com",         cycle: "Wed–Tue",           member: false }
   ],
 
   // size = the ONE locked standard size per item. unit = what the unit price divides by.

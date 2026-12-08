@@ -14,8 +14,8 @@ const GPW_YOUNGSTOWN = {
     city: "Youngstown, OH",
     kicker: "YOUNGSTOWN, OHIO",
     updated: "2026-12-06",
-    updatedLabel: "All 8 stores checked — 63 of 64 items verified Nov 30, 2026; ALDI now priced (shelf prices); whole Sparkle Nov 27–Dec 2 ad added Dec 1 (68 deals incl. non-food, ends Dec 2); Marc's Austintown ad Dec 2–8 added Dec 1 (food deals only); 87 more items added Dec 2 (151 total — new items unpriced until Hank's monthly sweep lands); whole Sparkle Dec 3–9 ad added Dec 2 (73 deals incl. non-food, ends Dec 9); Giant Eagle prices refreshed Dec 6 (74 items checked, 13 newly priced there) + Giant Eagle Dec 3–9 ad deals",
-    updatedLabelEs: "Las 8 tiendas revisadas — 63 de 64 artículos verificados el 30 de nov. de 2026; ALDI ya tiene precio (precios en tienda); todo el anuncio de Sparkle del 27 de nov.–2 de dic. añadido el 1 de dic. (68 ofertas incl. no comestibles, termina el 2 de dic.); anuncio de Marc's Austintown del 2–8 de dic. añadido el 1 de dic. (solo comida); 87 artículos más añadidos el 2 de dic. (151 en total — los artículos nuevos no tienen precio hasta el próximo chequeo mensual); todo el anuncio de Sparkle del 3–9 de dic. añadido el 2 de dic. (73 ofertas incl. no comestibles, termina el 9 de dic.); precios de Giant Eagle actualizados el 6 de dic. (74 artículos revisados, 13 con precio nuevo ahí) + ofertas del anuncio de Giant Eagle del 3–9 de dic.",
+    updatedLabel: "All 8 stores checked — 63 of 64 items verified Nov 30, 2026; ALDI now priced (shelf prices); whole Sparkle Nov 27–Dec 2 ad added Dec 1 (68 deals incl. non-food, ends Dec 2); Marc's Austintown ad Dec 2–8 added Dec 1 (food deals only); 87 more items added Dec 2 (152 total — new items unpriced until Hank's monthly sweep lands); whole Sparkle Dec 3–9 ad added Dec 2 (73 deals incl. non-food, ends Dec 9); Giant Eagle prices refreshed Dec 6 (74 items checked, 13 newly priced there) + Giant Eagle Dec 3–9 ad deals",
+    updatedLabelEs: "Las 8 tiendas revisadas — 63 de 64 artículos verificados el 30 de nov. de 2026; ALDI ya tiene precio (precios en tienda); todo el anuncio de Sparkle del 27 de nov.–2 de dic. añadido el 1 de dic. (68 ofertas incl. no comestibles, termina el 2 de dic.); anuncio de Marc's Austintown del 2–8 de dic. añadido el 1 de dic. (solo comida); 87 artículos más añadidos el 2 de dic. (152 en total — los artículos nuevos no tienen precio hasta el próximo chequeo mensual); todo el anuncio de Sparkle del 3–9 de dic. añadido el 2 de dic. (73 ofertas incl. no comestibles, termina el 9 de dic.); precios de Giant Eagle actualizados el 6 de dic. (74 artículos revisados, 13 con precio nuevo ahí) + ofertas del anuncio de Giant Eagle del 3–9 de dic.",
     // Giant Eagle ads run Thu–Wed, so the rollover is Wed 11:59pm ET.
     adRollover: "2026-12-09T23:59:00-05:00",
     adRolloverLabel: "⏰ DEAL CLOCK — GIANT EAGLE AD ENDS",
@@ -29,14 +29,14 @@ const GPW_YOUNGSTOWN = {
   },
 
   stores: [
-    { id: "gianteagle", name: "Giant Eagle", address: "5220 Mahoning Ave, Austintown", source: "gianteagle.com",     cycle: "Thu–Wed",             member: false },
-    { id: "walmart",    name: "Walmart",     address: "6001 Mahoning Ave, Austintown", source: "walmart.com pickup", cycle: "No weekly ad — rollbacks just end", member: false },
-    { id: "meijer",     name: "Meijer",      address: "5800 Mahoning Ave, Austintown", source: "meijer.com",         cycle: "Sun–Sat",             member: false },
-    { id: "aldi",       name: "Aldi",        address: "5863 Mahoning Ave, Austintown", source: "aldi.us",            cycle: "Wed–Tue",             member: false },
-    { id: "sparkle",    name: "Sparkle",     address: "3623 S Meridian Rd, Youngstown", source: "sparklemarkets.com", cycle: "Weekly ad",           member: false },
-    { id: "sams",       name: "Sam's Club",  address: "6361 South Ave, Boardman",      source: "samsclub.com",       cycle: "Monthly",             member: true },
-    { id: "target",     name: "Target",      address: "417 Boardman Poland Rd, Boardman", source: "target.com pickup", cycle: "Sun–Sat",           member: false },
-    { id: "marcs",      name: "Marc's",       address: "4755 Mahoning Ave, Austintown",   source: "marcs.com",         cycle: "Wed–Tue",           member: false }
+    { id: "gianteagle", name: "Giant Eagle", address: "5220 Mahoning Ave, Austintown", lat: 41.10104, lng: -80.75695, source: "gianteagle.com",     cycle: "Thu–Wed",             member: false },
+    { id: "walmart",    name: "Walmart",     address: "6001 Mahoning Ave, Austintown", lat: 41.09764, lng: -80.77403, source: "walmart.com pickup", cycle: "No weekly ad — rollbacks just end", member: false },
+    { id: "meijer",     name: "Meijer",      address: "5800 Mahoning Ave, Austintown", lat: 41.10137, lng: -80.76966, source: "meijer.com",         cycle: "Sun–Sat",             member: false },
+    { id: "aldi",       name: "Aldi",        address: "5863 Mahoning Ave, Austintown", lat: 41.09875, lng: -80.77223, source: "aldi.us",            cycle: "Wed–Tue",             member: false },
+    { id: "sparkle",    name: "Sparkle",     address: "3623 S Meridian Rd, Youngstown", lat: 41.06463, lng: -80.71095, source: "sparklemarkets.com", cycle: "Weekly ad",           member: false },
+    { id: "sams",       name: "Sam's Club",  address: "6361 South Ave, Boardman", lat: 41.03458, lng: -80.63360,      source: "samsclub.com",       cycle: "Monthly",             member: true },
+    { id: "target",     name: "Target",      address: "417 Boardman Poland Rd, Boardman", lat: 41.02059, lng: -80.64626, source: "target.com pickup", cycle: "Sun–Sat",           member: false },
+    { id: "marcs",      name: "Marc's",       address: "4755 Mahoning Ave, Austintown", lat: 41.09962, lng: -80.74267,   source: "marcs.com",         cycle: "Wed–Tue",           member: false }
   ],
 
   items: [

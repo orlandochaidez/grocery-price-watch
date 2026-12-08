@@ -29,20 +29,20 @@ const GPW_BAKERSFIELD = {
   },
 
   stores: [
-    { id: "walmart",    name: "Walmart",        address: "8400 Rosedale Hwy",  source: "walmart.com pickup",   cycle: "No weekly ad — rollbacks just end", member: false },
-    { id: "albertsons", name: "Albertsons",     address: "1520 Brundage Ln",  source: "albertsons.com pickup", cycle: "Wed–Tue",                  member: false },
-    { id: "vons",        name: "Vons",           address: "5700 Stockdale Hwy", source: "vons.com",             cycle: "Wed–Tue",                  member: false },
-    { id: "target",     name: "Target",         address: "9100 Rosedale Hwy",  source: "target.com pickup",    cycle: "Sun–Sat",                  member: false },
-    { id: "costco",     name: "Costco",         address: "3800 Rosedale Hwy",  source: "costco.com online",    cycle: "Monthly coupon book",      member: true },
-    { id: "groceryoutlet", name: "Grocery Outlet", address: "11200 Brimhall Rd", source: "shop.groceryoutlet.com", cycle: "Weekly ad",                member: false },
-    { id: "sams",       name: "Sam's Club",     address: "5625 Gosford Rd",    source: "samsclub.com",             cycle: "Monthly",                  member: true },
-    { id: "aldi",       name: "Aldi",           address: "5190 Stockdale Hwy", source: "aldi.us",              cycle: "Weekly ad",                member: false },
-    { id: "foodmaxx",    name: "FoodMaxx",       address: "4400 Ming Ave",      source: "shop.foodmaxx.com",        cycle: "Wed–Tue",                  member: false },
-    { id: "smartfinal",  name: "Smart & Final",  address: "2749 Calloway Dr",   source: "smartandfinal.com",        cycle: "Wed–Tue",                  member: false },
-    { id: "foodsco",    name: "Foods Co",       address: "1801 White Ln",      source: "kroger.com (Foods Co)",     cycle: "Wed–Tue",                  member: false },
-    { id: "winco",       name: "WinCo",          address: "6801 Panama Ln",     source: "wincofoods.com",           cycle: "No weekly ad — specials in store", member: false, dealsOnly: true },
-    { id: "superior", name: "Superior Grocers", address: "1115 Union Ave, Bakersfield", source: "superiorgrocers.com", cycle: "Wed–Tue", member: false },
-    { id: "vallarta", name: "Vallarta Supermarkets", address: "2705 S H St, Bakersfield", source: "vallartasupermarkets.com", cycle: "Wed\u2013Tue", member: false }
+    { id: "walmart",    name: "Walmart",        address: "8400 Rosedale Hwy", lat: 35.38592, lng: -119.09584,  source: "walmart.com pickup",   cycle: "No weekly ad — rollbacks just end", member: false },
+    { id: "albertsons", name: "Albertsons",     address: "1520 Brundage Ln", lat: 35.35548, lng: -119.01959,  source: "albertsons.com pickup", cycle: "Wed–Tue",                  member: false },
+    { id: "vons",        name: "Vons",           address: "5700 Stockdale Hwy", lat: 35.35547, lng: -119.06500, source: "vons.com",             cycle: "Wed–Tue",                  member: false },
+    { id: "target",     name: "Target",         address: "9100 Rosedale Hwy", lat: 35.38557, lng: -119.10339,  source: "target.com pickup",    cycle: "Sun–Sat",                  member: false },
+    { id: "costco",     name: "Costco",         address: "3800 Rosedale Hwy", lat: 35.38454, lng: -119.04917,  source: "costco.com online",    cycle: "Monthly coupon book",      member: true },
+    { id: "groceryoutlet", name: "Grocery Outlet", address: "11200 Brimhall Rd", lat: 35.36901, lng: -119.12715, source: "shop.groceryoutlet.com", cycle: "Weekly ad",                member: false },
+    { id: "sams",       name: "Sam's Club",     address: "5625 Gosford Rd", lat: 35.30410, lng: -119.09548,    source: "samsclub.com",             cycle: "Monthly",                  member: true },
+    { id: "aldi",       name: "Aldi",           address: "5190 Stockdale Hwy", lat: 35.35577, lng: -119.05942, source: "aldi.us",              cycle: "Weekly ad",                member: false },
+    { id: "foodmaxx",    name: "FoodMaxx",       address: "4400 Ming Ave", lat: 35.33965, lng: -119.05087,      source: "shop.foodmaxx.com",        cycle: "Wed–Tue",                  member: false },
+    { id: "smartfinal",  name: "Smart & Final",  address: "2749 Calloway Dr", lat: 35.38619, lng: -119.11212,   source: "smartandfinal.com",        cycle: "Wed–Tue",                  member: false },
+    { id: "foodsco",    name: "Foods Co",       address: "1801 White Ln", lat: 35.31757, lng: -119.02137,      source: "kroger.com (Foods Co)",     cycle: "Wed–Tue",                  member: false },
+    { id: "winco",       name: "WinCo",          address: "6801 Panama Ln", lat: 35.29596, lng: -119.07634,     source: "wincofoods.com",           cycle: "No weekly ad — specials in store", member: false, dealsOnly: true },
+    { id: "superior", name: "Superior Grocers", address: "1115 Union Ave, Bakersfield", lat: 35.36689, lng: -119.00359, source: "superiorgrocers.com", cycle: "Wed–Tue", member: false },
+    { id: "vallarta", name: "Vallarta Supermarkets", address: "2705 S H St, Bakersfield", lat: 35.33045, lng: -119.02130, source: "vallartasupermarkets.com", cycle: "Wed\u2013Tue", member: false }
   ],
 
   // size = the ONE locked standard size per item. unit = what the unit price divides by.

@@ -484,3 +484,41 @@ a.deal-src { color: var(--green); text-decoration: underline; }
 }
 .cart-checkout:disabled { background: #93a4c4; cursor: default; }
 .cart-sticky-note { text-align: center; font-size: 0.8rem; color: var(--muted); margin: 6px 0 0; }
+
+/* Store map (Leaflet). Container z-index 0 keeps drawers/modals above
+   Leaflet's internal panes. */
+#store-map {
+  height: min(70vh, 520px);
+  min-height: 340px;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  z-index: 0;
+  margin: 4px 0 14px;
+  background: var(--green-bg);
+}
+.map-pin-wrap { background: none; border: none; }
+.map-pin {
+  width: 30px; height: 30px; border-radius: 50%;
+  background: var(--green); color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 14px;
+  border: 2px solid #fff;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.4);
+}
+.map-pin-win { background: var(--masthead-dark); border-color: var(--orange); }
+.map-store-row {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 4px;
+  border-top: 1px solid var(--border);
+  cursor: pointer;
+}
+.map-store-main { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.map-store-addr { color: var(--muted); font-size: 0.88rem; }
+.map-store-wins { font-size: 0.88rem; font-weight: 600; }
+.map-dir-btn {
+  flex: none;
+  background: var(--green); color: #fff; text-decoration: none;
+  font-weight: 700; font-size: 0.9rem;
+  padding: 8px 14px; border-radius: 999px;
+}
+.leaflet-popup-content { font-size: 0.95rem; line-height: 1.45; }
