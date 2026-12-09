@@ -13,9 +13,9 @@ const GPW_YOUNGSTOWN = {
   meta: {
     city: "Youngstown, OH",
     kicker: "YOUNGSTOWN, OHIO",
-    updated: "2026-12-06",
-    updatedLabel: "All 8 stores checked — 63 of 64 items verified Nov 30, 2026; ALDI now priced (shelf prices); whole Sparkle Nov 27–Dec 2 ad added Dec 1 (68 deals incl. non-food, ends Dec 2); Marc's Austintown ad Dec 2–8 added Dec 1 (food deals only); 87 more items added Dec 2 (152 total — new items unpriced until Hank's monthly sweep lands); whole Sparkle Dec 3–9 ad added Dec 2 (73 deals incl. non-food, ends Dec 9); Giant Eagle prices refreshed Dec 6 (74 items checked, 13 newly priced there) + Giant Eagle Dec 3–9 ad deals",
-    updatedLabelEs: "Las 8 tiendas revisadas — 63 de 64 artículos verificados el 30 de nov. de 2026; ALDI ya tiene precio (precios en tienda); todo el anuncio de Sparkle del 27 de nov.–2 de dic. añadido el 1 de dic. (68 ofertas incl. no comestibles, termina el 2 de dic.); anuncio de Marc's Austintown del 2–8 de dic. añadido el 1 de dic. (solo comida); 87 artículos más añadidos el 2 de dic. (152 en total — los artículos nuevos no tienen precio hasta el próximo chequeo mensual); todo el anuncio de Sparkle del 3–9 de dic. añadido el 2 de dic. (73 ofertas incl. no comestibles, termina el 9 de dic.); precios de Giant Eagle actualizados el 6 de dic. (74 artículos revisados, 13 con precio nuevo ahí) + ofertas del anuncio de Giant Eagle del 3–9 de dic.",
+    updated: "2026-12-09",
+    updatedLabel: "All 8 stores checked — 63 of 64 items verified Nov 30, 2026; ALDI now priced (shelf prices); whole Sparkle Nov 27–Dec 2 ad added Dec 1 (68 deals incl. non-food, ends Dec 2); Marc's Austintown ad Dec 2–8 added Dec 1 (food deals only); 87 more items added Dec 2 (152 total — new items unpriced until Hank's monthly sweep lands); whole Sparkle Dec 3–9 ad added Dec 2 (73 deals incl. non-food, ends Dec 9); Giant Eagle prices refreshed Dec 6 (74 items checked, 13 newly priced there) + Giant Eagle Dec 3–9 ad deals; Marc's Austintown ad Dec 9–15 added Dec 9 (food + alcohol deals)",
+    updatedLabelEs: "Las 8 tiendas revisadas — 63 de 64 artículos verificados el 30 de nov. de 2026; ALDI ya tiene precio (precios en tienda); todo el anuncio de Sparkle del 27 de nov.–2 de dic. añadido el 1 de dic. (68 ofertas incl. no comestibles, termina el 2 de dic.); anuncio de Marc's Austintown del 2–8 de dic. añadido el 1 de dic. (solo comida); 87 artículos más añadidos el 2 de dic. (152 en total — los artículos nuevos no tienen precio hasta el próximo chequeo mensual); todo el anuncio de Sparkle del 3–9 de dic. añadido el 2 de dic. (73 ofertas incl. no comestibles, termina el 9 de dic.); precios de Giant Eagle actualizados el 6 de dic. (74 artículos revisados, 13 con precio nuevo ahí) + ofertas del anuncio de Giant Eagle del 3–9 de dic.; anuncio de Marc's Austintown del 9–15 de dic. añadido el 9 de dic. (ofertas de comida y alcohol)",
     // Giant Eagle ads run Thu–Wed, so the rollover is Wed 11:59pm ET.
     adRollover: "2026-12-09T23:59:00-05:00",
     adRolloverLabel: "⏰ DEAL CLOCK — GIANT EAGLE AD ENDS",
@@ -204,7 +204,7 @@ const GPW_YOUNGSTOWN = {
   ],
 
   prices: {
-    eggs12: { gianteagle: { p: 1.99, t: "online", v: "2026-12-06", note: "Crystal Spring" }, walmart: { p: 1.67, t: "shelf", v: "2026-11-29", note: "Great Value Large White Eggs, 12 Count, 12 ct" }, meijer: { p: 1.69, t: "shelf", v: "2026-11-29", size: "12 ct (Dozen)", note: "Penny Smart Grade A Large Eggs, Dozen, 12 ct (Dozen)" }, aldi: { p: 1.66, t: "shelf", v: "2026-11-30", note: "Goldhen Large Grade A Eggs, 12 ct — Aldi (API.SH)" }, sparkle: { p: 0.99, t: "shelf", v: "2026-11-29", note: "Hillandale Farms Large Eggs, 1 dozen — weekly ad, ends Dec 2" }, target: { p: 1.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Grade A Large Eggs - 12ct/1dz (Packaging May Vary), 12 ct — When purchased online" }, marcs: { p: 2.5, t: "shelf", v: "2026-12-01", note: "Cage Free Omega 3 Eggs, 1 dozen, 2/$5 — weekly ad, Dec 2–8" } },
+    eggs12: { gianteagle: { p: 1.99, t: "online", v: "2026-12-06", note: "Crystal Spring" }, walmart: { p: 1.67, t: "shelf", v: "2026-11-29", note: "Great Value Large White Eggs, 12 Count, 12 ct" }, meijer: { p: 1.69, t: "shelf", v: "2026-11-29", size: "12 ct (Dozen)", note: "Penny Smart Grade A Large Eggs, Dozen, 12 ct (Dozen)" }, aldi: { p: 1.66, t: "shelf", v: "2026-11-30", note: "Goldhen Large Grade A Eggs, 12 ct — Aldi (API.SH)" }, sparkle: { p: 0.99, t: "shelf", v: "2026-11-29", note: "Hillandale Farms Large Eggs, 1 dozen — weekly ad, ends Dec 2" }, target: { p: 1.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Grade A Large Eggs - 12ct/1dz (Packaging May Vary), 12 ct — When purchased online" }, marcs: { p: 1.25, t: "shelf", v: "2026-12-09", note: "Hillandale Farms Extra Large Eggs 1 dozen, 4/$5 — weekly ad, Dec 9–15" } },
     eggs18: { gianteagle: { p: 2.69, t: "online", v: "2026-12-06", note: "Crystal Spring" }, walmart: { p: 2.47, t: "shelf", v: "2026-11-29", note: "Great Value Large White Eggs 18 Count, 18 ct" }, meijer: { p: 3.19, t: "shelf", v: "2026-11-29", note: "Meijer Cage Free Grade A Large Eggs, 18 Count, 18 ct" }, sams: { p: 6.42, t: "member", v: "2026-11-29", size: "18 ct (1.5 doz)", note: "Member's Mark Pasture Raised Grade A Large Brown Eggs, 1.5 dozen, 18 ct (1.5 doz)" }, target: { p: 2.49, t: "shelf", v: "2026-11-29", note: "Good & Gather Cage-Free Large White Grade A Eggs (CA SEFS Compliant) - 1.5dz/18ct, 18 ct — Bestseller" } },
     milkhalf: { gianteagle: { p: 1.89, t: "online", v: "2026-12-06", note: "Giant Eagle whole milk" }, walmart: { p: 1.82, t: "shelf", v: "2026-11-29", size: "1/2 gal (64 fl oz)", note: "Great Value Milk Whole Vitamin D, Half Gallon, 64 fl oz, 1/2 gal (64 fl oz)" }, meijer: { p: 2.09, t: "shelf", v: "2026-11-29", note: "Meijer Whole Milk, 1/2 Gallon, 1/2 gal" }, aldi: { p: 1.81, t: "shelf", v: "2026-11-30", note: "Friendly Farms Vitamin D Whole Milk, 0.5 gal — Aldi (API.SH)" }, target: { p: 3.99, t: "shelf", v: "2026-11-29", size: "64 fl oz", note: "Good & Gather Organic Whole Milk, 64 fl oz" } },
     musclemilk: { walmart: { p: 6.98, t: "shelf", v: "2026-11-29", size: "4-pack (11 fl oz)", note: "Muscle Milk 26g High Protein Shake, Chocolate, Ultra-Filtered Milk 11 fl oz, 4 pack, 4-pack (11 fl oz) — Rollback" }, meijer: { p: 9.99, t: "shelf", v: "2026-11-29", size: "4-pack (4 x 11 oz)", note: "Muscle Milk UF Pro Chocolate 11oz 4pk, 4-pack (4 x 11 oz)" } },
@@ -222,7 +222,7 @@ const GPW_YOUNGSTOWN = {
     funyuns: { gianteagle: { p: 7.29, t: "online", v: "2026-12-06", note: "Party size, 8.25 oz — Buy 2 for $8" }, walmart: { p: 5.94, t: "shelf", v: "2026-11-29", size: "8.25 oz Bag", note: "Funyuns Onion Flavored Rings Original Snacks, Party Size, 8.25 oz Bag" }, meijer: { p: 6.39, t: "shelf", v: "2026-11-29", note: "Funyuns Onion Flavored Rings Original, 8.25 Oz, 8.25 oz" }, target: { p: 6.69, t: "shelf", v: "2026-11-29", note: "Funyuns Onion Flavored Rings Regular Party Size Chips, 8.25 oz" } },
     bananas: { gianteagle: { p: 0.59, t: "online", v: "2026-12-06", note: "Per lb" }, walmart: { p: 0.5, t: "shelf", v: "2026-11-29", note: "Fresh Banana, Each, Each (priced by weight)" }, meijer: { p: 0.56, t: "shelf", v: "2026-11-29", note: "Bananas, per lb (Approx. 0.5 lb)" }, aldi: { p: 0.49, t: "shelf", v: "2026-11-30", note: "Bananas, per lb — Aldi (API.SH)" }, sparkle: { p: 0.49, t: "shelf", v: "2026-11-29", note: "Fresh Bananas, per lb — weekly ad, ends Dec 2" }, sams: { p: 0.52, t: "member", v: "2026-11-29", note: "Bananas, 3 lbs. (fresh), 3 lb" }, marcs: { p: 0.49, t: "shelf", v: "2026-12-01", note: "Dole Fresh Bananas — weekly ad, Dec 2–8" } },
     tomatoes: { gianteagle: { p: 2.99, t: "online", v: "2026-12-06", note: "Stem tomatoes, per lb" }, walmart: { p: 1.25, t: "shelf", v: "2026-11-29", note: "Fresh Roma Tomato, Each, Each (priced by weight)" }, meijer: { p: 2.28, t: "shelf", v: "2026-11-29", note: "Roma Tomato Extra Large, per lb (Approx. 0.25 lb)" }, aldi: { p: 1.93, t: "shelf", v: "2026-11-30", size: "24 oz", note: "Tomatoes On the Vine, 24 oz $2.89 ($1.93/lb) — Aldi (API.SH)" }, sams: { p: 1.84, t: "member", v: "2026-11-29", note: "Tomatoes on the Vine, 3 lbs. (fresh), 3 lb" }, target: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Fresh Organic Roma Tomatoes - 1lb, 1 lb" } },
-    onions: { sparkle: { p: 0.76, t: "shelf", v: "2026-12-02", note: "3 lb bag $2.29 — Sparkle weekly ad, Dec 3–9" }, gianteagle: { p: 1.2, t: "online", v: "2026-12-06", note: "Yellow onions, 5 lb bag $5.99 ($1.20/lb); loose organic jumbo $2.99/lb" }, walmart: { p: 0.77, t: "shelf", v: "2026-11-29", note: "Fresh Yellow Onions, Bag, 3 lb Bag" }, meijer: { p: 1.13, t: "shelf", v: "2026-11-29", note: "Yellow Onions, 3 lb, 3 lb bag" }, aldi: { p: 2.39, t: "shelf", v: "2026-11-30", size: "3 lb", note: "Fresh Yellow Onions, 3 lb $2.39 — Aldi (API.SH)" }, sams: { p: 0.83, t: "member", v: "2026-11-29", note: "Yellow Onions, 10 lbs., 10 lb" }, target: { p: 2, t: "shelf", v: "2026-11-29", note: "Organic Yellow Onions - 2lb, 2 lb" } },
+    onions: { sparkle: { p: 0.76, t: "shelf", v: "2026-12-02", note: "3 lb bag $2.29 — Sparkle weekly ad, Dec 3–9" }, gianteagle: { p: 1.2, t: "online", v: "2026-12-06", note: "Yellow onions, 5 lb bag $5.99 ($1.20/lb); loose organic jumbo $2.99/lb" }, walmart: { p: 0.77, t: "shelf", v: "2026-11-29", note: "Fresh Yellow Onions, Bag, 3 lb Bag" }, meijer: { p: 1.13, t: "shelf", v: "2026-11-29", note: "Yellow Onions, 3 lb, 3 lb bag" }, aldi: { p: 2.39, t: "shelf", v: "2026-11-30", size: "3 lb", note: "Fresh Yellow Onions, 3 lb $2.39 — Aldi (API.SH)" }, sams: { p: 0.83, t: "member", v: "2026-11-29", note: "Yellow Onions, 10 lbs., 10 lb" }, target: { p: 2, t: "shelf", v: "2026-11-29", note: "Organic Yellow Onions - 2lb, 2 lb" }, marcs: { p: 0.6, t: "shelf", v: "2026-12-09", note: "Yellow Onion 2 lb $1.19 — 60¢/lb — weekly ad, Dec 9–15" } },
     potatoes: { gianteagle: { p: 0.8, t: "online", v: "2026-12-06", note: "Russet 5 lb bag $3.99 (80¢/lb); loose baker $1.99/lb" }, walmart: { p: 0.45, t: "shelf", v: "2026-11-29", note: "Fresh Whole Russet Potatoes, Bag, 10 lb Bag — Rollback" }, meijer: { p: 1, t: "shelf", v: "2026-11-29", note: "Russet Potato, per lb (Approx. 0.5 lb)" }, aldi: { p: 3.99, t: "shelf", v: "2026-11-30", size: "10 lb", note: "Russet Potatoes, 10 lb $3.99 — Aldi (API.SH)" }, sparkle: { p: 0.6, t: "shelf", v: "2026-12-02", note: "5 lb bag $2.99 — Sparkle weekly ad, Dec 3–9" }, sams: { p: 0.65, t: "member", v: "2026-11-29", note: "Russet Potatoes, 10 lbs., 10 lb" }, target: { p: 0.6, t: "shelf", v: "2026-11-29", note: "Good & Gather Fresh Idaho Russet Potatoes - 5lbs (Brand May Vary), 5 lb" } },
     lettuce: { gianteagle: { p: 2.99, t: "online", v: "2026-12-06", note: "Iceberg head" }, walmart: { p: 2.49, t: "shelf", v: "2026-11-29", size: "1 Each (head)", note: "Fresh Iceberg Lettuce, Each, 1 Each (head)" }, meijer: { p: 2.89, t: "shelf", v: "2026-11-29", note: "Iceberg Head Lettuce, 1 head" }, aldi: { p: 2.49, t: "shelf", v: "2026-11-30", note: "Iceberg Lettuce, each — Aldi (API.SH)" }, sparkle: { p: 1.99, t: "shelf", v: "2026-12-02", note: "Iceberg Head Lettuce — Sparkle weekly ad, Dec 3–9" }, target: { p: 2.79, t: "shelf", v: "2026-11-29", size: "1 head (each)", note: "Fresh Iceberg Lettuce Head - each, 1 head (each)" } },
     carrots: { gianteagle: { p: 1.79, t: "online", v: "2026-12-06", note: "Giant Eagle baby cut, 1 lb" }, walmart: { p: 0.93, t: "shelf", v: "2026-11-29", note: "Fresh Produce, Baby Peeled Carrots, Bag, 1 lb Bag — Rollback" }, meijer: { p: 1.19, t: "shelf", v: "2026-11-29", size: "1 lb pkg", note: "Fresh from Meijer Baby-Cut Carrots, 1 lb, 1 lb pkg — Save $0.20" }, aldi: { p: 0.89, t: "shelf", v: "2026-11-30", note: "Baby Peeled Carrots, 16 oz — Aldi (API.SH)" }, sparkle: { p: 1.5, t: "shelf", v: "2026-12-02", note: "Shortcuts Baby-Cut Carrots, 1 lb bag, 2/$3 — Sparkle weekly ad, Dec 3–9" }, target: { p: 1.39, t: "shelf", v: "2026-11-29", size: "1 lb", note: "Good & Gather™ Fresh Baby-Cut Carrots, 1 lb — New lower price" } },
@@ -236,7 +236,7 @@ const GPW_YOUNGSTOWN = {
     thighs: { gianteagle: { p: 1.49, t: "member", v: "2026-12-06", note: "Bone-in thighs / drumsticks, per lb — weekly ad Dec 3–9" }, walmart: { p: 1.77, t: "shelf", v: "2026-11-29", note: "Perdue, No Antibiotics Ever, Fresh Chicken Thighs, Tray, 3.6-7.1 lb Tray" }, meijer: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Meijer 100% All Natural Bone-In Chicken Thighs, Family Pack, Approx. 4.5 lb pkg" }, aldi: { p: 1.55, t: "shelf", v: "2026-11-30", note: "Family Pack Bone-In Skin-On Chicken Thighs, $1.55/lb — Aldi (API.SH); leg quarters $1.19/lb" }, sparkle: { p: 1.29, t: "shelf", v: "2026-11-29", note: "Chicken Drumsticks Or Thighs, Family Pack, per lb — weekly ad, ends Dec 2" }, sams: { p: 1.38, t: "member", v: "2026-11-29", note: "Member's Mark Bone-In Chicken Thighs, priced per pound, per lb" }, target: { p: 4.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ No Antibiotics Ever Air Chilled Boneless Skinless Chicken Thighs - 0.75-1.90lbs - price per lb, 0.75–1.90 lb (priced per lb)" } },
     porkchops: { gianteagle: { p: 5.39, t: "online", v: "2026-12-06", note: "Bone-in center cut rib chops, sale $5.39/lb; boneless $7.49/lb" }, walmart: { p: 2.97, t: "shelf", v: "2026-11-29", note: "Pork Assorted Loin Chops, Bone-In, 4 count, Tray, 2.07 - 2.79 lb Tray" }, meijer: { p: 1.79, t: "shelf", v: "2026-11-29", note: "Fresh from Meijer Bone-In Pork Sirloin Chops, Approx. 1.75 lb pkg — Save $1.70/lb" }, aldi: { p: 2.79, t: "shelf", v: "2026-11-30", note: "Assorted Pork Chops, $2.79/lb — Aldi (API.SH); boneless center cut $3.99/lb" }, sams: { p: 2.12, t: "member", v: "2026-11-29", note: "Member's Mark Bone-In Pork Chops, priced per pound, per lb" }, target: { p: 4.29, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Bone-in Thin Cut Center Cut Pork Chops - 1.20-2.00 lbs - price per lb, 1.20–2.00 lb (priced per lb)" }, marcs: { p: 3.99, t: "shelf", v: "2026-12-01", note: "Bone-In Center Cut Pork Chops — weekly ad, Dec 2–8" } },
     steak: { gianteagle: { p: 16.49, t: "online", v: "2026-12-06", note: "Market District Certified Angus semi-boneless strip, per lb" }, walmart: { p: 14.87, t: "shelf", v: "2026-11-29", note: "New York Strip Steak, Choice Angus Beef, 1 per Package, Fresh, 0.6 - 1.5 lb" }, meijer: { p: 18.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Boneless New York Strip Steak, Approx. 1 lb pkg" }, aldi: { p: 11.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Boneless New York Strip Steak, $11.99/lb — Aldi (API.SH); Choice Black Angus strip $14.79/lb" }, sams: { p: 13.97, t: "member", v: "2026-11-29", note: "Member's Mark USDA Choice Angus Beef Boneless NY Strip Steak, priced per pound, per lb" }, target: { p: 17.49, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh USDA Choice Angus Beef New York Strip Steak - 0.63-1.50 lbs - price per lb, 0.63–1.50 lb (priced per lb)" } },
-    bacon: { gianteagle: { p: 5.99, t: "online", v: "2026-12-06", note: "Giant Eagle original sliced, 16 oz; Smithfield 16 oz BOGO in weekly ad" }, walmart: { p: 4.24, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Great Value Naturally Hickory Smoked Sliced Bacon, 16 oz" }, meijer: { p: 4.49, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Meijer Hardwood Smoked Bacon, 16 oz, 16 oz" }, aldi: { p: 3.95, t: "shelf", v: "2026-11-30", note: "Appleton Farms Premium Sliced Bacon, 16 oz — Aldi (API.SH)" }, target: { p: 4.39, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Market Pantry™ Hardwood Smoked Thick Cut Bacon - 16oz, 16 oz — Bestseller" }, marcs: { p: 3.99, t: "shelf", v: "2026-12-01", size: "16 oz pack", note: "Smithfield Original Bacon 12 oz $2.99 — $3.99 per 16 oz; Hillandale Farms 12 oz also $2.99 — weekly ad, Dec 2–8" } },
+    bacon: { gianteagle: { p: 5.99, t: "online", v: "2026-12-06", note: "Giant Eagle original sliced, 16 oz; Smithfield 16 oz BOGO in weekly ad" }, walmart: { p: 4.24, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Great Value Naturally Hickory Smoked Sliced Bacon, 16 oz" }, meijer: { p: 4.49, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Meijer Hardwood Smoked Bacon, 16 oz, 16 oz" }, aldi: { p: 3.95, t: "shelf", v: "2026-11-30", note: "Appleton Farms Premium Sliced Bacon, 16 oz — Aldi (API.SH)" }, target: { p: 4.39, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Market Pantry™ Hardwood Smoked Thick Cut Bacon - 16oz, 16 oz — Bestseller" }, marcs: { p: 2.65, t: "shelf", v: "2026-12-09", note: "Sugardale Bacon 12 oz $1.99 — $2.65 per 16 oz — weekly ad, Dec 9–15" } },
     turkey: { gianteagle: { p: 6.49, t: "online", v: "2026-12-06", note: "Giant Eagle ground turkey 93% lean, 16 oz ($6.49/lb)" }, walmart: { p: 1.98, t: "shelf", v: "2026-11-29", note: "FESTIVE Ground Turkey, Frozen, Roll, 1 lb Roll" }, meijer: { p: 3.99, t: "shelf", v: "2026-11-29", note: "Meijer 85/15 Ground Turkey Roll, 16 oz Frozen, 16 oz" }, aldi: { p: 2.19, t: "shelf", v: "2026-11-30", note: "Kirkwood Ground Turkey, 16 oz — Aldi (API.SH)" }, sams: { p: 4.55, t: "member", v: "2026-11-29", note: "Jennie-O 93/7 Ground Turkey, 2.5 lbs., 2 pk., 2 × 2.5 lb" }, target: { p: 5.29, t: "shelf", v: "2026-11-29", note: "Good & Gather 93/7 All Ground Turkey - 16oz: Lean, High Protein, Gluten-Free, 16 oz (1 lb) — Bestseller" } },
     ribeye: { gianteagle: { p: 21.99, t: "online", v: "2026-12-06", note: "Market District Certified Angus Delmonico (ribeye), per lb" }, walmart: { p: 15.87, t: "shelf", v: "2026-11-29", note: "Ribeye Steak, Choice Angus Beef, 1 per Package, Fresh, 0.9 - 1.6 lb" }, meijer: { p: 21.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Boneless Ribeye Steak, Approx. 0.75 lb pkg" }, aldi: { p: 12.99, t: "shelf", v: "2026-11-30", note: "USDA Grass Fed Ribeye Steak, $12.99/lb — Aldi (API.SH); Choice Black Angus ribeye $15.79/lb" }, sparkle: { p: 8.99, t: "shelf", v: "2026-12-02", note: "Ribeye Steak, USDA Inspected, per lb — Sparkle weekly ad, Dec 3–9" }, sams: { p: 16.47, t: "member", v: "2026-11-29", note: "Member's Mark USDA Choice Angus Beef Bone In Cowboy Ribeye Steak, priced per pound, per lb" }, target: { p: 19.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh USDA Choice Angus Beef Ribeye Steak - 0.62-1.13 lbs - price per lb, 0.62–1.13 lb (priced per lb)" } },
     sirloin: { gianteagle: { p: 14.99, t: "online", v: "2026-12-06", note: "Market District Certified Angus top sirloin, per lb" }, walmart: { p: 11.94, t: "shelf", v: "2026-11-29", note: "Top Sirloin Steak, Choice Angus Beef, 4 or 6 per Tray, Family Pack, Fresh, Family Pack" }, meijer: { p: 14.99, t: "shelf", v: "2026-11-29", note: "Certified Angus Beef Top Sirloin Strip Steak, per lb — cheapest true top sirloin; the $13.99/lb best row is sirloin tip thin sliced" }, aldi: { p: 9.99, t: "shelf", v: "2026-11-30", note: "USDA Choice Black Angus Top Sirloin Steak, $9.99/lb — Aldi (API.SH)" }, sams: { p: 9.97, t: "member", v: "2026-11-29", note: "Member's Mark USDA Choice Angus Beef Boneless Top Sirloin Steaks, priced per lb — cheapest true top sirloin; the $8.34/lb best row is bottom sirloin ball tip" }, target: { p: 12.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Fresh USDA Choice Angus Petite Sirloin Steak - price per lb, 0.60-1.06 lb, sold per lb — New lower price; final price based on weight (was $14.99)" } },
@@ -247,7 +247,7 @@ const GPW_YOUNGSTOWN = {
     deliham: { gianteagle: { p: 4.99, t: "online", v: "2026-12-06", note: "Isaly's chopped ham, per lb" }, sparkle: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Glen Rock Ham, assorted varieties, per lb — Sparkle weekly ad, Dec 3–9" } },
     milkgal: { gianteagle: { p: 2.99, t: "online", v: "2026-12-06", note: "Giant Eagle whole milk, 1 gal" }, walmart: { p: 3.04, t: "shelf", v: "2026-11-29", size: "1 gal (128 fl oz)", note: "Great Value Whole Vitamin D Milk, Gallon, 1 gal (128 fl oz)" }, meijer: { p: 3.04, t: "shelf", v: "2026-11-29", note: "Meijer Whole Milk, Gallon, 1 gal" }, aldi: { p: 3.03, t: "shelf", v: "2026-11-30", note: "Friendly Farms Whole Milk, 1 gal — Aldi (API.SH)" }, sams: { p: 3.84, t: "member", v: "2026-11-29", size: "1 gal.", note: "Member's Mark Vitamin D Whole Milk, 1 gal., 1 gal." }, target: { p: 2.99, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Vitamin D Whole Milk - 1gal, 1 gal" } },
     butter: { gianteagle: { p: 2.99, t: "online", v: "2026-12-06", note: "Giant Eagle salted, 4 sticks, 16 oz" }, walmart: { p: 2.96, t: "shelf", v: "2026-11-29", size: "1 lb / 4 sticks", note: "Great Value Sweet Cream Salted Butter, 16 oz Box, 4 Sticks, Refrigerated, 1 lb / 4 sticks" }, meijer: { p: 3.49, t: "shelf", v: "2026-11-29", size: "4 sticks (1 lb)", note: "Meijer Salted Butter Sticks, 4 Count, 4 sticks (1 lb)" }, aldi: { p: 1.99, t: "shelf", v: "2026-11-30", note: "Countryside Creamery Salted Butter Quarters, 16 oz — was $2.89 — Aldi (API.SH)" }, sparkle: { p: 2.49, t: "shelf", v: "2026-12-02", note: "Hillandale Farms Butter, 1 lb quarters — Sparkle weekly ad, Dec 3–9" }, sams: { p: 2.44, t: "member", v: "2026-11-29", note: "Member's Mark Salted Sweet Cream Butter, 1 lb., 4 ct., 1 lb., 4 ct. — 4-pack $9.74" }, target: { p: 3.19, t: "shelf", v: "2026-11-29", size: "1 lb / 4 sticks", note: "Good & Gather™ Salted Stick Butter - 1lb, 1 lb / 4 sticks" }, marcs: { p: 1.0, t: "shelf", v: "2026-12-01", note: "Essential Everyday Butter Quarters 16 oz — 5/$5 mix & match (also 2/$5) — weekly ad, Dec 2–8" } },
-    slicedcheese: { gianteagle: { p: 2.69, t: "online", v: "2026-12-06", note: "Giant Eagle sliced sharp cheddar, 8 oz" }, walmart: { p: 1.78, t: "shelf", v: "2026-11-29", size: "8 oz", note: "Great Value Colby Jack Deli Style Sliced Cheese, 8 oz, 12 Slices, 8 oz" }, meijer: { p: 2.19, t: "shelf", v: "2026-11-29", size: "8 oz", note: "Meijer Sliced Colby Jack Cheese, 8 oz, 8 oz" }, aldi: { p: 1.59, t: "shelf", v: "2026-11-30", note: "Happy Farms Deli Sliced Sharp Cheddar, 8 oz — Aldi (API.SH)" }, sparkle: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Sargento Sliced Cheese, 6-8 oz — weekly ad, ends Dec 2" }, target: { p: 1.79, t: "shelf", v: "2026-11-29", size: "8 oz", note: "Good & Gather™ Colby Jack Deli Sliced Cheese - 8oz/12 slices, 8 oz" }, marcs: { p: 1.0, t: "shelf", v: "2026-12-01", note: "Essential Everyday Sliced Cheese 7–8 oz — 5/$5 mix & match (also 2/$5) — weekly ad, Dec 2–8" } },
+    slicedcheese: { gianteagle: { p: 2.69, t: "online", v: "2026-12-06", note: "Giant Eagle sliced sharp cheddar, 8 oz" }, walmart: { p: 1.78, t: "shelf", v: "2026-11-29", size: "8 oz", note: "Great Value Colby Jack Deli Style Sliced Cheese, 8 oz, 12 Slices, 8 oz" }, meijer: { p: 2.19, t: "shelf", v: "2026-11-29", size: "8 oz", note: "Meijer Sliced Colby Jack Cheese, 8 oz, 8 oz" }, aldi: { p: 1.59, t: "shelf", v: "2026-11-30", note: "Happy Farms Deli Sliced Sharp Cheddar, 8 oz — Aldi (API.SH)" }, sparkle: { p: 3.79, t: "shelf", v: "2026-11-29", note: "Sargento Sliced Cheese, 6-8 oz — weekly ad, ends Dec 2" }, target: { p: 1.79, t: "shelf", v: "2026-11-29", size: "8 oz", note: "Good & Gather™ Colby Jack Deli Sliced Cheese - 8oz/12 slices, 8 oz" }, marcs: { p: 1.99, t: "shelf", v: "2026-12-09", note: "Hillandale Farms Sliced Cheese 8 oz — weekly ad, Dec 9–15" } },
     mozzshred: { gianteagle: { p: 2.49, t: "online", v: "2026-12-06", note: "Giant Eagle shredded mozzarella, 8 oz" }, sparkle: { p: 1.79, t: "shelf", v: "2026-12-02", note: "Hillandale Farms Shredded Mozzarella, 8 oz — Sparkle weekly ad, Dec 3–9" } },
     whitebread: { gianteagle: { p: 3.19, t: "online", v: "2026-12-06", note: "Nickles giant white, 20 oz loaf — sale, Buy 2 for $5" }, walmart: { p: 1.52, t: "shelf", v: "2026-11-29", size: "1 loaf, 20 oz", note: "Great Value White Sandwich Bread, 20 oz, 1 loaf, 20 oz" }, meijer: { p: 1.69, t: "shelf", v: "2026-11-29", size: "1 loaf (20 oz)", note: "Meijer Round Top White Bread, 20 oz, 1 loaf (20 oz)" }, aldi: { p: 1.45, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Classic White Bread, 20 oz — Aldi (API.SH)" }, target: { p: 1.69, t: "shelf", v: "2026-11-29", size: "1 loaf / 20 oz", note: "Market Pantry™ White Sandwich Bread - 20oz, 1 loaf / 20 oz — Sponsored" }, marcs: { p: 1.79, t: "shelf", v: "2026-12-01", size: "1 loaf, 20 oz", note: "Heiner’s Old Fashioned Bread 20 oz $1.79; Giant White Bread 24 oz also $1.99 (2/$3.98) — weekly ad, Dec 2–8" } },
     buns: { gianteagle: { p: 1.79, t: "online", v: "2026-12-06", note: "Old Home buns, 8 ct" }, walmart: { p: 1.97, t: "shelf", v: "2026-11-29", size: "8 ct", note: "Bimbo Bimbollos Hamburger Buns, 8 Count, 15 oz, 8 ct" }, meijer: { p: 1.59, t: "shelf", v: "2026-11-29", size: "8 ct", note: "Meijer Hamburger Buns, 14 oz, 8 ct, 8 ct" }, aldi: { p: 2.99, t: "shelf", v: "2026-11-30", note: "L'oven Fresh Artisanal Hamburger Buns, 8 count, 18 oz — Aldi (API.SH)" }, sparkle: { p: 1.99, t: "shelf", v: "2026-11-29", note: "Hamburger Rolls or Hot Dog Buns, 8 ct — weekly ad, ends Dec 2" }, target: { p: 1.69, t: "shelf", v: "2026-11-29", size: "8 ct / 11 oz", note: "Market Pantry™ Hamburger Buns - 11oz/8ct, 8 ct / 11 oz" } },
@@ -258,12 +258,12 @@ const GPW_YOUNGSTOWN = {
     tuna: { gianteagle: { p: 1.09, t: "online", v: "2026-12-06", note: "Giant Eagle chunk light in water, 5 oz" }, walmart: { p: 0.96, t: "shelf", v: "2026-11-29", note: "Great Value Chunk Light Tuna in Water, 5 oz, 5 oz can" }, meijer: { p: 0.99, t: "shelf", v: "2026-11-29", note: "Meijer Chunk Light Tuna In Water Low Sodium, 5 oz, 5 oz can" }, aldi: { p: 0.95, t: "shelf", v: "2026-11-30", note: "Northern Catch Chunk Light Tuna in Water, 5 oz — Aldi (API.SH)" }, sparkle: { p: 0.99, t: "shelf", v: "2026-12-02", note: "StarKist Chunk Light Tuna, 5 oz — Sparkle weekly ad, Dec 3–9" }, sams: { p: 0.92, t: "member", v: "2026-11-29", note: "StarKist Chunk Light Tuna in Water, 5 oz., 12 pk., 5 oz. cans, 12 pk. — 12-pack $10.98" }, target: { p: 1.19, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Chunk Light Tuna in Water - 5oz, 5 oz can" } },
     peanutbutter: { gianteagle: { p: 2.19, t: "online", v: "2026-12-06", note: "Giant Eagle creamy, 16 oz" }, walmart: { p: 2.24, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Great Value Creamy Peanut Butter 16oz (sponsored), 16 oz" }, meijer: { p: 2.29, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Meijer Creamy Peanut Butter, 16 oz, 16 oz" }, aldi: { p: 1.49, t: "shelf", v: "2026-11-30", note: "Peanut Delight No-Stir Creamy Peanut Butter, 16 oz — Aldi (API.SH); 18 oz $1.59" }, target: { p: 2.29, t: "shelf", v: "2026-11-29", size: "16 oz", note: "Good & Gather™ Creamy Peanut Butter - 16oz, 16 oz — Sponsored" } },
     cheerios: { sparkle: { p: 2.5, t: "shelf", v: "2026-12-02", note: "General Mills Cereal incl. Cheerios 10.8 oz, 2/$5 — Sparkle weekly ad, Dec 3–9" } },
-    sugar: { gianteagle: { p: 3.49, t: "online", v: "2026-12-06", note: "Giant Eagle granulated, 4 lb — sale (reg $3.99)" }, walmart: { p: 2.97, t: "shelf", v: "2026-11-29", size: "4 lb", note: "Great Value Pure Granulated Sugar, 4 lbs, 4 lb" }, meijer: { p: 2.89, t: "shelf", v: "2026-11-29", size: "4 lb", note: "Meijer Granulated Sugar, 4 lbs, 4 lb — Save $0.30" }, aldi: { p: 2.79, t: "shelf", v: "2026-11-30", note: "Baker's Corner Granulated Sugar, 4 lb — Aldi (API.SH)" }, target: { p: 3.19, t: "shelf", v: "2026-11-29", size: "4 lb", note: "Good & Gather™ Granulated Sugar - 4lbs, 4 lb" }, marcs: { p: 2.5, t: "shelf", v: "2026-12-01", note: "Pioneer Sugar 4 lb, 2/$5 — weekly ad, Dec 2–8" } },
+    sugar: { gianteagle: { p: 3.49, t: "online", v: "2026-12-06", note: "Giant Eagle granulated, 4 lb — sale (reg $3.99)" }, walmart: { p: 2.97, t: "shelf", v: "2026-11-29", size: "4 lb", note: "Great Value Pure Granulated Sugar, 4 lbs, 4 lb" }, meijer: { p: 2.89, t: "shelf", v: "2026-11-29", size: "4 lb", note: "Meijer Granulated Sugar, 4 lbs, 4 lb — Save $0.30" }, aldi: { p: 2.79, t: "shelf", v: "2026-11-30", note: "Baker's Corner Granulated Sugar, 4 lb — Aldi (API.SH)" }, target: { p: 3.19, t: "shelf", v: "2026-11-29", size: "4 lb", note: "Good & Gather™ Granulated Sugar - 4lbs, 4 lb" }, marcs: { p: 3.0, t: "shelf", v: "2026-12-09", note: "Domino Sugar 4 lb, 2/$6 — weekly ad, Dec 9–15" } },
     flour: { gianteagle: { p: 2.69, t: "online", v: "2026-12-06", note: "Giant Eagle all-purpose, 5 lb — sale (reg $2.99)" }, walmart: { p: 1.97, t: "shelf", v: "2026-11-29", size: "5 lb", note: "Great Value All-Purpose Enriched Bleached Wheat Flour, 5 lb Bag (sponsored), 5 lb — Rollback" }, meijer: { p: 1.99, t: "shelf", v: "2026-11-29", size: "5 lb", note: "Meijer All-Purpose Bleached Flour, 5 lbs, 5 lb — Save $0.60" }, aldi: { p: 1.85, t: "shelf", v: "2026-11-30", note: "Baker's Corner All Purpose Flour, 5 lb — was $1.95 — Aldi (API.SH)" }, target: { p: 2.69, t: "shelf", v: "2026-11-29", size: "5 lb", note: "Good & Gather™ Unbleached All Purpose Flour - 5lbs, 5 lb — Sponsored" }, marcs: { p: 2.0, t: "shelf", v: "2026-12-01", note: "Gold Medal All Purpose Flour 5 lb, 2/$4 — 4-day deal Dec 3–6 — weekly ad, Dec 2–8" } },
     dicedtomatoes: { gianteagle: { p: 1.09, t: "online", v: "2026-12-06", note: "Giant Eagle diced tomatoes, 14.5 oz — 5 for $5" }, sparkle: { p: 0.99, t: "shelf", v: "2026-12-02", note: "Dei Fratelli Petite Diced Tomatoes, 14.5 oz — Sparkle weekly ad, Dec 3–9" } },
-    pastasauce: { gianteagle: { p: 1.79, t: "online", v: "2026-12-06", note: "Giant Eagle marinara, 24 oz" }, sparkle: { p: 0.99, t: "shelf", v: "2026-12-02", note: "Del Grosso Marinara Pasta Sauce, 24 oz — Sparkle weekly ad, Dec 3–9" } },
-    ketchup: { gianteagle: { p: 2.09, t: "online", v: "2026-12-06", note: "Giant Eagle ketchup, 20 oz; Heinz 20 oz $4.49 sale" }, sparkle: { p: 3.15, t: "shelf", v: "2026-12-02", note: "Heinz Ketchup, 38 oz $5.99 — Sparkle weekly ad, Dec 3–9" } },
-    frozenpizza: { gianteagle: { p: 4.99, t: "member", v: "2026-12-06", note: "DiGiorno Rising Crust, 1 pizza — weekly ad Dec 3–9" }, walmart: { p: 2.96, t: "shelf", v: "2026-11-29", size: "18.56 oz (1 pizza)", note: "Tony's Pepperoni Pizzeria Style Crust Frozen Pizza, 18.56 oz (1 pizza)" }, meijer: { p: 1.99, t: "shelf", v: "2026-11-29", size: "10.2 oz", note: "Totino's Party Pizza, Pepperoni, Frozen Pizza, Game Day Football Snacks, 10.2 oz" }, aldi: { p: 2.99, t: "shelf", v: "2026-11-30", note: "Mama Cozzi's Original Thin Crust Pepperoni Pizza — Aldi (API.SH)" }, sparkle: { p: 4.99, t: "shelf", v: "2026-11-29", note: "DiGiorno Pizza, assorted, 14.1-29.3 oz — weekly ad, ends Dec 2" }, target: { p: 3.89, t: "shelf", v: "2026-11-29", size: "1 pizza / 14.3 oz", note: "Jack's Original Thin Crust Pepperoni Frozen Pizza - 14.3oz, 1 pizza / 14.3 oz" }, marcs: { p: 4.49, t: "shelf", v: "2026-12-01", note: "DiGiorno Classic Crust Pizza 16.9–19.1 oz — weekly ad, Dec 2–8" } },
+    pastasauce: { gianteagle: { p: 1.79, t: "online", v: "2026-12-06", note: "Giant Eagle marinara, 24 oz" }, sparkle: { p: 0.99, t: "shelf", v: "2026-12-02", note: "Del Grosso Marinara Pasta Sauce, 24 oz — Sparkle weekly ad, Dec 3–9" }, marcs: { p: 1.67, t: "shelf", v: "2026-12-09", note: "Del Grosso Pasta Sauce 24 oz, 3/$5 — weekly ad, Dec 9–15" } },
+    ketchup: { gianteagle: { p: 2.09, t: "online", v: "2026-12-06", note: "Giant Eagle ketchup, 20 oz; Heinz 20 oz $4.49 sale" }, sparkle: { p: 3.15, t: "shelf", v: "2026-12-02", note: "Heinz Ketchup, 38 oz $5.99 — Sparkle weekly ad, Dec 3–9" }, marcs: { p: 1.5, t: "shelf", v: "2026-12-09", note: "Hunt's Ketchup 20 oz, 2/$3 — weekly ad, Dec 9–15" } },
+    frozenpizza: { gianteagle: { p: 4.99, t: "member", v: "2026-12-06", note: "DiGiorno Rising Crust, 1 pizza — weekly ad Dec 3–9" }, walmart: { p: 2.96, t: "shelf", v: "2026-11-29", size: "18.56 oz (1 pizza)", note: "Tony's Pepperoni Pizzeria Style Crust Frozen Pizza, 18.56 oz (1 pizza)" }, meijer: { p: 1.99, t: "shelf", v: "2026-11-29", size: "10.2 oz", note: "Totino's Party Pizza, Pepperoni, Frozen Pizza, Game Day Football Snacks, 10.2 oz" }, aldi: { p: 2.99, t: "shelf", v: "2026-11-30", note: "Mama Cozzi's Original Thin Crust Pepperoni Pizza — Aldi (API.SH)" }, sparkle: { p: 4.99, t: "shelf", v: "2026-11-29", note: "DiGiorno Pizza, assorted, 14.1-29.3 oz — weekly ad, ends Dec 2" }, target: { p: 3.89, t: "shelf", v: "2026-11-29", size: "1 pizza / 14.3 oz", note: "Jack's Original Thin Crust Pepperoni Frozen Pizza - 14.3oz, 1 pizza / 14.3 oz" }, marcs: { p: 3.99, t: "shelf", v: "2026-12-09", note: "DiGiorno Frozen Pizza 15.3–29.3 oz — weekly ad, Dec 9–15" } },
     icecream: { gianteagle: { p: 3.79, t: "online", v: "2026-12-06", note: "Giant Eagle vanilla, 48 oz" }, sparkle: { p: 4.99, t: "shelf", v: "2026-12-02", note: "Breyers Homemade Vanilla Ice Cream, 48 oz — Sparkle weekly ad, Dec 3–9" } },
     water24: { gianteagle: { p: 2.86, t: "member", v: "2026-12-06", note: "Giant Eagle purified water 24-pack $4.29 — Buy 2 Get 1 Free, weekly ad Dec 3–9" }, walmart: { p: 3.97, t: "shelf", v: "2026-11-29", size: "24 x 16.9 fl oz", note: "Great Value Purified Drinking Water, 16.9 fl oz, 24 Count, 24 x 16.9 fl oz" }, meijer: { p: 3.49, t: "shelf", v: "2026-11-29", size: "24 x 16.9 oz", note: "Meijer Purified Drinking Water Bottles 24-Pack, 16.9 oz, 24 x 16.9 oz — Save $0.50" }, aldi: { p: 3.19, t: "shelf", v: "2026-11-30", note: "Puraqua Purified Water, 24 pack — Aldi (API.SH)" }, target: { p: 4.19, t: "shelf", v: "2026-11-29", size: "24 × 16.9 fl oz", note: "Good & Gather™ Purified Drinking Water - 24pk/16.9 fl oz Bottles, 24 × 16.9 fl oz" }, marcs: { p: 3.5, t: "shelf", v: "2026-12-01", note: "Niagara Purified Drinking Water .5L 24 pk, 2/$7 — weekly ad, Dec 2–8" } },
     watergal: { gianteagle: { p: 1.79, t: "online", v: "2026-12-06", note: "Giant Eagle spring water, 1 gal" }, walmart: { p: 1.47, t: "shelf", v: "2026-11-29", note: "Great Value Purified Drinking Water, PET 1 Gallon bottle, 1 gal" }, meijer: { p: 1.49, t: "shelf", v: "2026-11-29", size: "128 oz (1 gal)", note: "Meijer Purified Drinking Water Gallon, 128 oz, 128 oz (1 gal)" }, aldi: { p: 1.35, t: "shelf", v: "2026-11-30", note: "Puraqua Purified Gallon Water, 1 gal — Aldi (API.SH)" }, sams: { p: 0.98, t: "member", v: "2026-11-29", note: "Member's Mark Purified Water, 1 gal., 6 pk., 1 gal., 6 pk. — 6-pack $5.88" }, target: { p: 1.49, t: "shelf", v: "2026-11-29", note: "Good & Gather™ Purified Water - 128 fl oz (1 gal), 1 gal" } },
@@ -279,6 +279,18 @@ const GPW_YOUNGSTOWN = {
     ruffles: { walmart: { p: 3.47, t: "shelf", v: "2026-11-29", note: "Simply Ruffles Sea Salt Potato Chips, 6 oz, 6 oz" } },
     bricecream: { meijer: { p: 2.49, t: "shelf", v: "2026-11-29", note: "Baskin Robbins Ice Cream, Vanilla, 14 oz, 14 oz" } },
     apples: { gianteagle: { p: 1, t: "member", v: "2026-12-06", note: "Gala apples, per lb — weekly ad Dec 3–9" } },
+    gatorade: { marcs: { p: 1.0, t: "shelf", v: "2026-12-09", note: "Gatorade Thirst Quencher 28 oz, 5/$5, limit 10 — weekly ad, Dec 9–15" } },
+    oats: { marcs: { p: 4.99, t: "shelf", v: "2026-12-09", note: "Quaker Oats 42 oz — weekly ad, Dec 9–15" } },
+    maccheese: { marcs: { p: 1.49, t: "shelf", v: "2026-12-09", note: "Kraft Mac & Cheese 7.25 oz — weekly ad, Dec 9–15" } },
+    popcorn: { marcs: { p: 3.49, t: "shelf", v: "2026-12-09", note: "Act II Microwave Popcorn 6 ct — weekly ad, Dec 9–15" } },
+    mayo: { marcs: { p: 4.99, t: "shelf", v: "2026-12-09", note: "Duke's Mayonnaise 30 oz — weekly ad, Dec 9–15" } },
+    ramen: { marcs: { p: 0.33, t: "shelf", v: "2026-12-09", note: "Maruchan Ramen 3 oz, 3/$1 — weekly ad, Dec 9–15" } },
+    soysauce: { marcs: { p: 2.99, t: "shelf", v: "2026-12-09", note: "Kikkoman Soy Sauce 15 oz — weekly ad, Dec 9–15" } },
+    ranch: { marcs: { p: 3.99, t: "shelf", v: "2026-12-09", note: "Hidden Valley Ranch Dressing 16 oz — weekly ad, Dec 9–15" } },
+    cookspray: { marcs: { p: 3.0, t: "shelf", v: "2026-12-09", note: "Pam No-Stick Spray 6 oz, 2/$6 — weekly ad, Dec 9–15" } },
+    oranges: { marcs: { p: 1.0, t: "shelf", v: "2026-12-09", note: "Oranges 4 lb bag $3.99 — $1.00/lb — weekly ad, Dec 9–15" } },
+    creamcheese: { marcs: { p: 1.99, t: "shelf", v: "2026-12-09", note: "Essential Everyday Cream Cheese 8 oz block — weekly ad, Dec 9–15" } },
+    haagendazs: { marcs: { p: 3.95, t: "shelf", v: "2026-12-09", note: "Häagen-Dazs Ice Cream 14 oz — weekly ad, Dec 9–15" } },
   },
 
   deals: [
@@ -3170,6 +3182,1590 @@ const GPW_YOUNGSTOWN = {
       terms: "Giant Eagle weekly ad, Dec 3–9. Gala Apples or Bosc Pears, $1.00/lb. myPerks card. Ends Dec 9.",
       termsEs: "Anuncio semanal de Giant Eagle, 3–9 de dic. Manzanas Gala o peras Bosc, $1.00/lb. Tarjeta myPerks. Termina el 9 de dic.",
       qty: "No limit shown", expires: "2026-12-09T23:59:00-05:00", verified: "2026-12-06", src: "https://www.gianteagle.com/4078/weekly-flyer"
+    },
+    {
+      itemId: "progressosoup", storeId: "marcs", price: 1.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Progresso Soup, 18.5–19 oz — $1.00 each (5/$5)",
+      titleEs: "Sopa Progresso, 18.5–19 oz — $1.00 c/u (5/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Progresso soups, assorted types, 18.5–19 oz. Limit 10. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Sopas Progresso, tipos surtidos, 18.5–19 oz. Límite de 10. Termina el 15 de dic.",
+      qty: "Buy 5 for $5, limit 10", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "nicklesitalian", storeId: "marcs", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Nickles Italian Bread, 20 oz — 99¢",
+      titleEs: "Pan italiano Nickles, 20 oz — 99¢",
+      terms: "Marc's weekly ad, Dec 9–15. Nickles Italian bread, 20 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pan italiano Nickles, 20 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bacon", storeId: "marcs", price: 2.65, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bacon, 16 oz pack — $2.65 (Sugardale 12 oz $1.99)",
+      titleEs: "Tocino, paquete de 16 oz — $2.65 (Sugardale 12 oz $1.99)",
+      terms: "Marc's weekly ad, Dec 9–15. Sugardale bacon, assorted types, 12 oz $1.99 — $2.65 per 16 oz pack. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Tocino Sugardale, tipos surtidos, 12 oz $1.99 — $2.65 por paquete de 16 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "pillsburyrolls", storeId: "marcs", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pillsbury Crescent Rolls 8 oz or Grands! Biscuits 16.3 oz — $1.99",
+      titleEs: "Rollos crescent Pillsbury 8 oz o biscuits Grands! 16.3 oz — $1.99",
+      terms: "Marc's weekly ad, Dec 9–15. Pillsbury crescent rolls, 8 oz, or Grands! biscuits, 16.3 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Rollos crescent Pillsbury, 8 oz, o biscuits Grands!, 16.3 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hillandaleshred2lb", storeId: "marcs", price: 4.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hillandale Farms Shredded Cheese, 2 lb — $4.49",
+      titleEs: "Queso rallado Hillandale Farms, 2 lb — $4.49",
+      terms: "Marc's weekly ad, Dec 9–15. Hillandale Farms shredded cheese, assorted types, 2 lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso rallado Hillandale Farms, tipos surtidos, 2 lb. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "sugar", storeId: "marcs", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sugar, 4 lb bag — $3.00 each (2/$6)",
+      titleEs: "Azúcar, bolsa de 4 lb — $3.00 c/u (2/$6)",
+      terms: "Marc's weekly ad, Dec 9–15. Domino sugar, 4 lb bag. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Azúcar Domino, bolsa de 4 lb. Termina el 15 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "pioneersugar2lb", storeId: "marcs", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pioneer Brown or Powdered Sugar, 2 lb — $1.50 each (2/$3)",
+      titleEs: "Azúcar morena o en polvo Pioneer, 2 lb — $1.50 c/u (2/$3)",
+      terms: "Marc's weekly ad, Dec 9–15. Pioneer brown or powdered sugar, 2 lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Azúcar morena o en polvo Pioneer, 2 lb. Termina el 15 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "philadelphiacreamcheese", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Philadelphia Cream Cheese, 8 oz bricks — $2.50 each (2/$5)",
+      titleEs: "Queso crema Philadelphia, bloques de 8 oz — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Philadelphia cream cheese, assorted types, 8 oz bricks. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso crema Philadelphia, tipos surtidos, bloques de 8 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "broccolibunch", storeId: "marcs", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fresh Broccoli, bunch — $1.99",
+      titleEs: "Brócoli fresco, manojo — $1.99",
+      terms: "Marc's weekly ad, Dec 9–15. Fresh broccoli, per bunch. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Brócoli fresco, por manojo. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "walnuts", storeId: "marcs", price: 2.97, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "California Walnut Halves & Pieces, 16 oz — $2.97",
+      titleEs: "Mitades y trozos de nuez de California, 16 oz — $2.97",
+      terms: "Marc's weekly ad, Dec 9–15. California walnut halves & pieces, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mitades y trozos de nuez de California, 16 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "raspberries", storeId: "marcs", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Driscoll's Fresh Raspberries, 6 oz — $1.99",
+      titleEs: "Frambuesas frescas Driscoll's, 6 oz — $1.99",
+      terms: "Marc's weekly ad, Dec 9–15. Driscoll's fresh raspberries, 6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Frambuesas frescas Driscoll's, 6 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "sugardaleham", storeId: "marcs", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sugardale Spiral Sliced Ham — $1.99/lb",
+      titleEs: "Jamón en espiral Sugardale — $1.99/lb",
+      terms: "Marc's weekly ad, Dec 9–15. Sugardale spiral sliced ham, per lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Jamón en espiral Sugardale, por libra. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "groundbeef73", storeId: "marcs", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ground Beef 73% lean — $3.49/lb",
+      titleEs: "Carne molida 73% magra — $3.49/lb",
+      terms: "Marc's weekly ad, Dec 9–15. Ground beef, 73% lean, per lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Carne molida, 73% magra, por libra. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eggs12", storeId: "marcs", price: 1.25, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Eggs, 12 ct extra large — $1.25 each (4/$5)",
+      titleEs: "Huevos extra grandes, 12 uds. — $1.25 c/u (4/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Hillandale Farms extra large eggs, 1 dozen. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Huevos extra grandes Hillandale Farms, 1 docena. Termina el 15 de dic.",
+      qty: "Buy 4 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "pepsi24", storeId: "marcs", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pepsi, 24-pack cans — $9.99",
+      titleEs: "Pepsi, paquete de 24 latas — $9.99",
+      terms: "Marc's weekly ad, Dec 9–15. Pepsi, 24 pack cans. Limit 4, additional at $15.99. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pepsi, paquete de 24 latas. Límite de 4, adicionales a $15.99. Termina el 15 de dic.",
+      qty: "Limit 4", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "gatorade", storeId: "marcs", price: 1.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Gatorade, 28 oz — $1.00 each (5/$5)",
+      titleEs: "Gatorade, 28 oz — $1.00 c/u (5/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Gatorade Thirst Quencher, 28 oz bottles. Limit 10, additional at $2.29. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Gatorade Thirst Quencher, botellas de 28 oz. Límite de 10, adicionales a $2.29. Termina el 15 de dic.",
+      qty: "Buy 5 for $5, limit 10", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "frozenpizza", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "DiGiorno Frozen Pizza, 15.3–29.3 oz — $3.99",
+      titleEs: "Pizza congelada DiGiorno, 15.3–29.3 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. DiGiorno frozen pizza, 15.3–29.3 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pizza congelada DiGiorno, 15.3–29.3 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "fritovariety", storeId: "marcs", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Frito Lay Single Serve Variety Packs, 15–18 ct — $7.99",
+      titleEs: "Paquetes surtidos individuales Frito Lay, 15–18 uds. — $7.99",
+      terms: "Marc's weekly ad, Dec 9–15. Frito Lay single serve variety packs, 15–18 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Paquetes surtidos individuales Frito Lay, 15–18 uds. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "maxwellcoffee", storeId: "marcs", price: 16.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Maxwell House Wake Up Roast Coffee, 28.4 oz — $16.49",
+      titleEs: "Café molido Maxwell House Wake Up Roast, 28.4 oz — $16.49",
+      terms: "Marc's weekly ad, Dec 9–15. Maxwell House Wake Up Roast ground coffee, 28.4 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Café molido Maxwell House Wake Up Roast, 28.4 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "armhammerbakingsoda", storeId: "marcs", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Arm & Hammer Baking Soda, 14–16 oz — 99¢",
+      titleEs: "Bicarbonato de sodio Arm & Hammer, 14–16 oz — 99¢",
+      terms: "Marc's weekly ad, Dec 9–15. Arm & Hammer baking soda, 14–16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Bicarbonato de sodio Arm & Hammer, 14–16 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "nestlemorsels", storeId: "marcs", price: 4.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Nestlé Toll House Baking Morsels, 10–12 oz — $4.50 each (2/$9)",
+      titleEs: "Chispas para hornear Nestlé Toll House, 10–12 oz — $4.50 c/u (2/$9)",
+      terms: "Marc's weekly ad, Dec 9–15. Nestlé Toll House baking morsels, 10–12 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Chispas para hornear Nestlé Toll House, 10–12 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $9", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "pepsi6pack24", storeId: "marcs", price: 5.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pepsi, 24 oz 6-pack bottles — $5.00 each (2/$10)",
+      titleEs: "Pepsi, paquete de 6 botellas de 24 oz — $5.00 c/u (2/$10)",
+      terms: "Marc's weekly ad, Dec 9–15. Pepsi, 24 oz 6 pack bottles. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pepsi, paquete de 6 botellas de 24 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $10", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "coke2liter", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Coca-Cola, 2 liter — $2.50 each (2/$5)",
+      titleEs: "Coca-Cola, 2 litros — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Coca-Cola, 2 liter. Limit 8. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Coca-Cola, 2 litros. Límite de 8. Termina el 15 de dic.",
+      qty: "Buy 2 for $5, limit 8", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "sevenup2liter", storeId: "marcs", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "7Up, 2 liter — $1.67 each (3/$5)",
+      titleEs: "7Up, 2 litros — $1.67 c/u (3/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. 7Up, 2 liters. Limit 9, additional at $3.49. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. 7Up, 2 litros. Límite de 9, adicionales a $3.49. Termina el 15 de dic.",
+      qty: "Buy 3 for $5, limit 9", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "carnationmilk", storeId: "marcs", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Carnation Evaporated or Condensed Milk, 12–14 oz — $1.50 each (2/$3)",
+      titleEs: "Leche evaporada o condensada Carnation, 12–14 oz — $1.50 c/u (2/$3)",
+      terms: "Marc's weekly ad, Dec 9–15. Carnation evaporated or condensed milk, 12–14 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Leche evaporada o condensada Carnation, 12–14 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "libbypumpkin29", storeId: "marcs", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Libby's Pumpkin 29 oz or Pumpkin Pie Mix 30 oz — $3.50 each (2/$7)",
+      titleEs: "Calabaza Libby's 29 oz o mezcla para pay de calabaza 30 oz — $3.50 c/u (2/$7)",
+      terms: "Marc's weekly ad, Dec 9–15. Libby's 100% pure pumpkin, 29 oz, or pumpkin pie mix, 30 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Calabaza 100% pura Libby's, 29 oz, o mezcla para pay de calabaza, 30 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "libbypumpkin15", storeId: "marcs", price: 2.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Libby's 100% Pure Pumpkin, 15 oz — $2.00 each (2/$4)",
+      titleEs: "Calabaza 100% pura Libby's, 15 oz — $2.00 c/u (2/$4)",
+      terms: "Marc's weekly ad, Dec 9–15. Libby's 100% pure pumpkin, 15 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Calabaza 100% pura Libby's, 15 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $4", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "michelobultra24", storeId: "marcs", price: 19.99, was: 25.99,
+      type: "shelf", dealType: "weekly",
+      title: "Michelob Ultra, 24-pack or larger — $19.99",
+      titleEs: "Michelob Ultra, paquete de 24 o más — $19.99",
+      terms: "Marc's weekly ad, Dec 9–15. Michelob Ultra, 24 pack or larger, $25.99 minus $6 rebate = $19.99 final retail. Rebate offer expires Jan 6, 2027. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Michelob Ultra, paquete de 24 o más, $25.99 menos $6 de reembolso = $19.99 precio final. La oferta de reembolso vence el 6 de ene. de 2027. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd", alc: true
+    },
+    {
+      itemId: "botaboxwine", storeId: "marcs", price: 19.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bota Box Wine, 3 liter — $19.99",
+      titleEs: "Vino Bota Box, 3 litros — $19.99",
+      terms: "Marc's weekly ad, Dec 9–15. Bota Box wine, 3 liter. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Vino Bota Box, 3 litros. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd", alc: true
+    },
+    {
+      itemId: "joshcellarswine", storeId: "marcs", price: 12.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Josh Cellars Wine, 750 ml — $12.99",
+      titleEs: "Vino Josh Cellars, 750 ml — $12.99",
+      terms: "Marc's weekly ad, Dec 9–15. Josh Cellars wine, 750 ml. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Vino Josh Cellars, 750 ml. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd", alc: true
+    },
+    {
+      itemId: "darkhorsewine", storeId: "marcs", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dark Horse California Wine, 750 ml — $7.99",
+      titleEs: "Vino Dark Horse de California, 750 ml — $7.99",
+      terms: "Marc's weekly ad, Dec 9–15. Dark Horse California wine, 750 ml. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Vino Dark Horse de California, 750 ml. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd", alc: true
+    },
+    {
+      itemId: "highnoon12", storeId: "marcs", price: 24.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "High Noon Vodka Cocktails, 12-pack — $24.99",
+      titleEs: "Cócteles de vodka High Noon, paquete de 12 — $24.99",
+      terms: "Marc's weekly ad, Dec 9–15. High Noon Sun Sips vodka cocktails, 12 pack. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Cócteles de vodka High Noon Sun Sips, paquete de 12. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd", alc: true
+    },
+    {
+      itemId: "luckyleafcherry", storeId: "marcs", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lucky Leaf Cherry Fruit Filling, 21 oz — $4.99",
+      titleEs: "Relleno de cereza Lucky Leaf, 21 oz — $4.99",
+      terms: "Marc's weekly ad, Dec 9–15. Lucky Leaf fruit filling or topping, cherry, 21 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Relleno o cobertura de fruta Lucky Leaf, cereza, 21 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eaglebrandpet", storeId: "marcs", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Eagle Brand Pet Evaporated Milk, 12 oz — $1.67 each (3/$5)",
+      titleEs: "Leche evaporada Eagle Brand Pet, 12 oz — $1.67 c/u (3/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Eagle Brand Pet evaporated milk, 12 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Leche evaporada Eagle Brand Pet, 12 oz. Termina el 15 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eaglebrandcondensed", storeId: "marcs", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Eagle Brand Condensed Milk, 14 oz — $1.50 each (2/$3)",
+      titleEs: "Leche condensada Eagle Brand, 14 oz — $1.50 c/u (2/$3)",
+      terms: "Marc's weekly ad, Dec 9–15. Eagle Brand condensed milk, sweetened or fat free, 14 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Leche condensada Eagle Brand, endulzada o sin grasa, 14 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "luckyleaffruit", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lucky Leaf Fruit Filling, 21 oz — $3.99",
+      titleEs: "Relleno de fruta Lucky Leaf, 21 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Lucky Leaf fruit filling or topping, peach, blueberry or strawberry, 21 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Relleno o cobertura de fruta Lucky Leaf, durazno, arándano o fresa, 21 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "luckyleaflemonapple", storeId: "marcs", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lucky Leaf Fruit Filling, 21–22 oz — $2.99",
+      titleEs: "Relleno de fruta Lucky Leaf, 21–22 oz — $2.99",
+      terms: "Marc's weekly ad, Dec 9–15. Lucky Leaf fruit filling or topping, lemon or apple, 21–22 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Relleno o cobertura de fruta Lucky Leaf, limón o manzana, 21–22 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bettycrockercookiemix", storeId: "marcs", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Betty Crocker Cookie Mix, 17.5 oz — $3.00 each (2/$6)",
+      titleEs: "Mezcla para galletas Betty Crocker, 17.5 oz — $3.00 c/u (2/$6)",
+      terms: "Marc's weekly ad, Dec 9–15. Betty Crocker cookie mix, 17.5 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mezcla para galletas Betty Crocker, 17.5 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "oldorchardjuice", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Old Orchard Juice, 64 oz — $2.50 each (2/$5)",
+      titleEs: "Jugo Old Orchard, 64 oz — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Old Orchard cocktail juice or Healthy Balance, 64 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Jugo Old Orchard o Healthy Balance, 64 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "purelifewater28", storeId: "marcs", price: 4.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pure Life Purified Water, 28-pack — $4.00 each (2/$8)",
+      titleEs: "Agua purificada Pure Life, paquete de 28 — $4.00 c/u (2/$8)",
+      terms: "Marc's weekly ad, Dec 9–15. Pure Life purified water, 0.5 liter 28 pack. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Agua purificada Pure Life, paquete de 28 de 0.5 litros. Termina el 15 de dic.",
+      qty: "Buy 2 for $8", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "caprisun", storeId: "marcs", price: 4.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Capri Sun Juice Drink, 10 ct — $4.79",
+      titleEs: "Jugo Capri Sun, 10 uds. — $4.79",
+      terms: "Marc's weekly ad, Dec 9–15. Capri Sun juice drink, 10 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Jugo Capri Sun, 10 uds. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bobsalmondflour", storeId: "marcs", price: 10.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bob's Red Mill Almond Flour or Meal, 16 oz — $10.50",
+      titleEs: "Harina o meal de almendra Bob's Red Mill, 16 oz — $10.50",
+      terms: "Marc's weekly ad, Dec 9–15. Bob's Red Mill almond flour or almond meal, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Harina o meal de almendra Bob's Red Mill, 16 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bobsgfpotato", storeId: "marcs", price: 7.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bob's Red Mill Gluten Free Potato, 24 oz — $7.69",
+      titleEs: "Papa sin gluten Bob's Red Mill, 24 oz — $7.69",
+      terms: "Marc's weekly ad, Dec 9–15. Bob's Red Mill gluten free potato, 24 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Papa sin gluten Bob's Red Mill, 24 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bobsgfbaking", storeId: "marcs", price: 7.85, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bob's Red Mill GF Baking or 1-to-1, 44 oz — $7.85",
+      titleEs: "Mezcla sin gluten Bob's Red Mill, 44 oz — $7.85",
+      terms: "Marc's weekly ad, Dec 9–15. Bob's Red Mill gluten free baking or 1-to-1, 44 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mezcla para hornear sin gluten o 1-to-1 Bob's Red Mill, 44 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bobssorghum", storeId: "marcs", price: 4.35, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bob's Red Mill GF Sweet Sorghum, 22 oz — $4.35",
+      titleEs: "Sorgo dulce sin gluten Bob's Red Mill, 22 oz — $4.35",
+      terms: "Marc's weekly ad, Dec 9–15. Bob's Red Mill gluten free sweet sorghum, 22 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Sorgo dulce sin gluten Bob's Red Mill, 22 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bobsriceflour", storeId: "marcs", price: 3.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bob's Red Mill White Rice or Semolina, 24 oz — $3.79",
+      titleEs: "Arroz blanco o sémola Bob's Red Mill, 24 oz — $3.79",
+      terms: "Marc's weekly ad, Dec 9–15. Bob's Red Mill white rice or semolina, 24 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Arroz blanco o sémola Bob's Red Mill, 24 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bobspolenta", storeId: "marcs", price: 3.39, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bob's Red Mill Yellow Corn Polenta, 24 oz — $3.39",
+      titleEs: "Polenta de maíz amarillo Bob's Red Mill, 24 oz — $3.39",
+      terms: "Marc's weekly ad, Dec 9–15. Bob's Red Mill yellow corn polenta, 24 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Polenta de maíz amarillo Bob's Red Mill, 24 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "coffeepods32", storeId: "marcs", price: 16.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chock Full O' Nuts or Kauai Coffee Pods, 32 ct — $16.99",
+      titleEs: "Cápsulas de café Chock Full O' Nuts o Kauai, 32 uds. — $16.99",
+      terms: "Marc's weekly ad, Dec 9–15. Chock Full O' Nuts Original Roast or Kauai Garden Isle Medium coffee pods, 32 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Cápsulas de café Chock Full O' Nuts Original Roast o Kauai Garden Isle Medium, 32 uds. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "groundcoffee305", storeId: "marcs", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Chase & Sanborn, Special Roast or Hills Bros. Coffee, 23–30.5 oz — $9.99",
+      titleEs: "Café Chase & Sanborn, Special Roast o Hills Bros., 23–30.5 oz — $9.99",
+      terms: "Marc's weekly ad, Dec 9–15. Chase & Sanborn decaf 23 oz, Special Roast, or Hills Bros. High Yield coffee 30.5 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Chase & Sanborn descafeinado 23 oz, Special Roast, o café Hills Bros. High Yield 30.5 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "paneracoffee", storeId: "marcs", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Panera Bread K-Cup 10 ct or Ground Coffee 12 oz — $5.99",
+      titleEs: "K-Cup Panera Bread 10 uds. o café molido 12 oz — $5.99",
+      terms: "Marc's weekly ad, Dec 9–15. Panera Bread K-Cup, 10 ct, or ground coffee, 12 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. K-Cup Panera Bread, 10 uds., o café molido, 12 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "butterballturkeysausage", storeId: "marcs", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Butterball Turkey Sausage, 16 oz — $4.99",
+      titleEs: "Salchicha de pavo Butterball, 16 oz — $4.99",
+      terms: "Marc's weekly ad, Dec 9–15. Butterball turkey sausage, sweet or Italian, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salchicha de pavo Butterball, dulce o italiana, 16 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "carandomeatballs", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Carando Fresh Meatballs, 16 oz — $3.99",
+      titleEs: "Albóndigas frescas Carando, 16 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Carando fresh meatballs, assorted types, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Albóndigas frescas Carando, tipos surtidos, 16 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hormelbeefentree", storeId: "marcs", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hormel Beef Tips & Gravy or Italian Beef Roast, 15 oz — $7.99",
+      titleEs: "Puntas de res con gravy o asado italiano Hormel, 15 oz — $7.99",
+      terms: "Marc's weekly ad, Dec 9–15. Hormel beef tips & gravy or Italian beef roast, 15 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Puntas de res con gravy o asado de res italiano Hormel, 15 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "countryribs", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Boneless Country Style Ribs — $3.99/lb",
+      titleEs: "Costillas estilo country sin hueso — $3.99/lb",
+      terms: "Marc's weekly ad, Dec 9–15. Boneless country style ribs, per lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Costillas estilo country sin hueso, por libra. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "kingsfordentrees", storeId: "marcs", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kingsford Barbecue Entrees, 16 oz — $4.99",
+      titleEs: "Platillos a la barbacoa Kingsford, 16 oz — $4.99",
+      terms: "Marc's weekly ad, Dec 9–15. Kingsford barbecue entrees, assorted types, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Platillos a la barbacoa Kingsford, tipos surtidos, 16 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hormeldinnerentrees", storeId: "marcs", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hormel Dinner Entrees, 15 oz — $6.99",
+      titleEs: "Platillos Hormel, 15 oz — $6.99",
+      terms: "Marc's weekly ad, Dec 9–15. Hormel dinner entrees, select types, 15 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Platillos Hormel, tipos selectos, 15 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "chucktendersteak", storeId: "marcs", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Choice Beef Chuck Tender Steak — $7.99/lb",
+      titleEs: "Filete chuck tender de res Choice — $7.99/lb",
+      terms: "Marc's weekly ad, Dec 9–15. Choice beef chuck tender steak, per lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Filete chuck tender de res Choice, por libra. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "cascadeice", storeId: "marcs", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cascade Ice Sparkling Water, 17.2 oz — 99¢",
+      titleEs: "Agua con gas Cascade Ice, 17.2 oz — 99¢",
+      terms: "Marc's weekly ad, Dec 9–15. Cascade Ice natural flavored sparkling water, 17.2 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Agua con gas de sabores naturales Cascade Ice, 17.2 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "tastykake", storeId: "marcs", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Tastykake Single Serve Snacks, 2.75–6 oz — $1.99 each (2/$3.98)",
+      titleEs: "Snacks individuales Tastykake, 2.75–6 oz — $1.99 c/u (2/$3.98)",
+      terms: "Marc's weekly ad, Dec 9–15. Tastykake single serve snacks, 2.75–6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Snacks individuales Tastykake, 2.75–6 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $3.98", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "oats", storeId: "marcs", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Oats, 42 oz — $4.99",
+      titleEs: "Avena, 42 oz — $4.99",
+      terms: "Marc's weekly ad, Dec 9–15. Quaker oats, regular, quick or 1-minute, 42 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Avena Quaker, regular, rápida o de 1 minuto, 42 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "poptarts", storeId: "marcs", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kellogg's Pop-Tarts, 12 ct — $3.50 each (2/$7)",
+      titleEs: "Pop-Tarts de Kellogg's, 12 uds. — $3.50 c/u (2/$7)",
+      terms: "Marc's weekly ad, Dec 9–15. Kellogg's Pop-Tarts, 12 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pop-Tarts de Kellogg's, 12 uds. Termina el 15 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "andycapps", storeId: "marcs", price: 0.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Andy Capp's Fries 3 oz or Fire Tots Puffcorn 1.5 oz — 99¢",
+      titleEs: "Andy Capp's Fries 3 oz o Fire Tots Puffcorn 1.5 oz — 99¢",
+      terms: "Marc's weekly ad, Dec 9–15. Andy Capp's fries, 3 oz, or Fire Tots puffcorn, 1.5 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Andy Capp's fries, 3 oz, o Fire Tots puffcorn, 1.5 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "jetpuffed", storeId: "marcs", price: 1.89, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Jet-Puffed Marshmallows, 12 oz — $1.89",
+      titleEs: "Malvaviscos Jet-Puffed, 12 oz — $1.89",
+      terms: "Marc's weekly ad, Dec 9–15. Jet-Puffed marshmallows, 12 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Malvaviscos Jet-Puffed, 12 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "marianinuts", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mariani Cranberries, Nuts & Yogurt Raisins, 3.5–7 oz — $2.50 each (2/$5)",
+      titleEs: "Arándanos, nueces y pasas con yogur Mariani, 3.5–7 oz — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Mariani cranberries, nuts, toppers & yogurt raisins, 3.5–7 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Arándanos, nueces, toppers y pasas con yogur Mariani, 3.5–7 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "marianibananachips", storeId: "marcs", price: 2.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mariani Banana Chips, 6 oz — $2.00 each (2/$4)",
+      titleEs: "Chips de plátano Mariani, 6 oz — $2.00 c/u (2/$4)",
+      terms: "Marc's weekly ad, Dec 9–15. Mariani banana chips, 6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Chips de plátano Mariani, 6 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $4", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "marianimangoprunes", storeId: "marcs", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mariani Mangos 4 oz or Prunes 7 oz — $2.99",
+      titleEs: "Mangos Mariani 4 oz o ciruelas pasas 7 oz — $2.99",
+      terms: "Marc's weekly ad, Dec 9–15. Mariani mangos, 4 oz, or prunes, 7 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mangos Mariani, 4 oz, o ciruelas pasas, 7 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "marianiprunesprobiotic", storeId: "marcs", price: 3.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mariani Probiotic Prunes, 7 oz — $3.29",
+      titleEs: "Ciruelas pasas probióticas Mariani, 7 oz — $3.29",
+      terms: "Marc's weekly ad, Dec 9–15. Mariani probiotic prunes, 7 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Ciruelas pasas probióticas Mariani, 7 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "marianiprunes32", storeId: "marcs", price: 9.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mariani Prunes, 32 oz — $9.99",
+      titleEs: "Ciruelas pasas Mariani, 32 oz — $9.99",
+      terms: "Marc's weekly ad, Dec 9–15. Mariani prunes, 32 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Ciruelas pasas Mariani, 32 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "cheezit", storeId: "marcs", price: 4.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cheez-It Crackers, 21 oz or 12 ct caddy — $4.49",
+      titleEs: "Galletas Cheez-It, 21 oz o paquete de 12 — $4.49",
+      terms: "Marc's weekly ad, Dec 9–15. Cheez-It crackers, family size 21 oz or caddy pack 12 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Galletas Cheez-It, tamaño familiar 21 oz o paquete de 12. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "scoobygraham", storeId: "marcs", price: 4.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Scooby Graham Caddy Pack, 12 ct — $4.49",
+      titleEs: "Paquete Scooby Graham, 12 uds. — $4.49",
+      terms: "Marc's weekly ad, Dec 9–15. Scooby Graham caddy pack, 12 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Paquete Scooby Graham, 12 uds. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "ricekrispiestreats", storeId: "marcs", price: 4.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Rice Krispies Treats Original, 16 ct — $4.49",
+      titleEs: "Rice Krispies Treats Original, 16 uds. — $4.49",
+      terms: "Marc's weekly ad, Dec 9–15. Rice Krispies Treats original, 16 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Rice Krispies Treats original, 16 uds. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "nutrigrain", storeId: "marcs", price: 4.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Nutri-Grain Bars, 16 ct — $4.49",
+      titleEs: "Barras Nutri-Grain, 16 uds. — $4.49",
+      terms: "Marc's weekly ad, Dec 9–15. Nutri-Grain bars, 16 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Barras Nutri-Grain, 16 uds. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "maccheese", storeId: "marcs", price: 1.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mac & cheese, 7.25 oz — $1.49",
+      titleEs: "Macarrones con queso, 7.25 oz — $1.49",
+      terms: "Marc's weekly ad, Dec 9–15. Kraft mac & cheese, 7.25 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Macarrones con queso Kraft, 7.25 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "velveetaloaf", storeId: "marcs", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Velveeta Loaf, 32 oz — $7.99",
+      titleEs: "Queso Velveeta en barra, 32 oz — $7.99",
+      terms: "Marc's weekly ad, Dec 9–15. Velveeta loaf, 32 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso Velveeta en barra, 32 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "velveetaskillets", storeId: "marcs", price: 3.59, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Velveeta Skillets, 11.5–13.6 oz — $3.59",
+      titleEs: "Velveeta Skillets, 11.5–13.6 oz — $3.59",
+      terms: "Marc's weekly ad, Dec 9–15. Velveeta Skillets, 11.5–13.6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Velveeta Skillets, 11.5–13.6 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "racinekringle", storeId: "marcs", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Racine Kringle Ring, 14 oz — $6.99",
+      titleEs: "Kringle Racine, 14 oz — $6.99",
+      terms: "Marc's weekly ad, Dec 9–15. Racine Kringle ring, 14 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Kringle Racine, 14 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "cafevalleycakes", storeId: "marcs", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Café Valley Ring Cakes, 20 oz — $2.99",
+      titleEs: "Pasteles Café Valley, 20 oz — $2.99",
+      terms: "Marc's weekly ad, Dec 9–15. Café Valley ring cakes, 20 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pasteles Café Valley, 20 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "tabletalkpies", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Table Talk 8\" Pies, 22–24 oz — $3.99",
+      titleEs: "Pays Table Talk de 8\", 22–24 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Table Talk 8 inch pies, apple or pumpkin, 22–24 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pays Table Talk de 8 pulgadas, manzana o calabaza, 22–24 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "englishbaycookies", storeId: "marcs", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "English Bay Cookies, 24 oz — $5.99",
+      titleEs: "Galletas English Bay, 24 oz — $5.99",
+      terms: "Marc's weekly ad, Dec 9–15. English Bay cookies, 24 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Galletas English Bay, 24 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "tabletalkpecan", storeId: "marcs", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Table Talk 8\" Pecan Pies, 22 oz — $6.99",
+      titleEs: "Pays de nuez Table Talk de 8\", 22 oz — $6.99",
+      terms: "Marc's weekly ad, Dec 9–15. Table Talk 8 inch pecan pies, 22 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pays de nuez Table Talk de 8 pulgadas, 22 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "izziosourdough", storeId: "marcs", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Izzio Sourdough Take and Bake Bread, 14 oz — $1.99",
+      titleEs: "Pan de masa madre Izzio para hornear, 14 oz — $1.99",
+      terms: "Marc's weekly ad, Dec 9–15. Izzio sourdough take and bake bread, 14 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pan de masa madre Izzio para hornear en casa, 14 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "popcorn", storeId: "marcs", price: 3.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Microwave popcorn, 6 ct — $3.49",
+      titleEs: "Palomitas para microondas, 6 uds. — $3.49",
+      terms: "Marc's weekly ad, Dec 9–15. Act II microwave popcorn, 6 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Palomitas para microondas Act II, 6 uds. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "boomchickapop", storeId: "marcs", price: 3.19, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Boom Chicka Pop Popcorn, 6 oz — $3.19",
+      titleEs: "Palomitas Boom Chicka Pop, 6 oz — $3.19",
+      terms: "Marc's weekly ad, Dec 9–15. Boom Chicka Pop popcorn, 6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Palomitas Boom Chicka Pop, 6 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hostesssnacks", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hostess Snacks, 11.6–12.7 oz — $2.50 each (2/$5)",
+      titleEs: "Snacks Hostess, 11.6–12.7 oz — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Hostess snacks, 11.6–12.7 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Snacks Hostess, 11.6–12.7 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hostessdonettes", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hostess Mini Donettes, 9.5–10.75 oz — $2.50 each (2/$5)",
+      titleEs: "Mini Donettes Hostess, 9.5–10.75 oz — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Hostess mini Donettes, 9.5–10.75 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mini Donettes Hostess, 9.5–10.75 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "postcereal", storeId: "marcs", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Post Cereal, 10–14.75 oz — $3.00 each (2/$6)",
+      titleEs: "Cereal Post, 10–14.75 oz — $3.00 c/u (2/$6)",
+      terms: "Marc's weekly ad, Dec 9–15. Post cereal, 10–14.75 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Cereal Post, 10–14.75 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "postfamilycereal", storeId: "marcs", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Post Family Size Cereal, 18–25 oz — $4.99",
+      titleEs: "Cereal Post tamaño familiar, 18–25 oz — $4.99",
+      terms: "Marc's weekly ad, Dec 9–15. Post family size cereal, 18–25 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Cereal Post tamaño familiar, 18–25 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "maltomealcereal", storeId: "marcs", price: 4.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Malt-O-Meal Family Size Cereal, 22–36 oz — $4.50 each (2/$9)",
+      titleEs: "Cereal Malt-O-Meal tamaño familiar, 22–36 oz — $4.50 c/u (2/$9)",
+      terms: "Marc's weekly ad, Dec 9–15. Malt-O-Meal family size cereal, 22–36 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Cereal Malt-O-Meal tamaño familiar, 22–36 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $9", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "fastshakepancake", storeId: "marcs", price: 1.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Fast Shake Pancake Mix, 5–5.3 oz — $1.00 each (5/$5)",
+      titleEs: "Mezcla para panqueques Fast Shake, 5–5.3 oz — $1.00 c/u (5/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Fast Shake pancake mix, 5–5.3 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mezcla para panqueques Fast Shake, 5–5.3 oz. Termina el 15 de dic.",
+      qty: "Buy 5 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "grandmassalads", storeId: "marcs", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Grandma's Kitchen Classic Salads, 1 lb — $2.99",
+      titleEs: "Ensaladas clásicas Grandma's Kitchen, 1 lb — $2.99",
+      terms: "Marc's weekly ad, Dec 9–15. Grandma's Kitchen classic salads, 1 lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Ensaladas clásicas Grandma's Kitchen, 1 lb. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "belgioiosocups", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "BelGioioso Cheese Cups, 5 oz — $2.50 each (2/$5)",
+      titleEs: "Tazas de queso BelGioioso, 5 oz — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. BelGioioso cheese cups, 5 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Tazas de queso BelGioioso, 5 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "daisysourcream", storeId: "marcs", price: 2.69, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Daisy Sour Cream, 14 oz squeeze — $2.69",
+      titleEs: "Crema agria Daisy, 14 oz exprimible — $2.69",
+      terms: "Marc's weekly ad, Dec 9–15. Daisy Brand sour cream, 14 oz squeeze. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Crema agria Daisy, 14 oz exprimible. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "micelishredded", storeId: "marcs", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Miceli's Shredded Cheese, 8 oz — $1.50 each (2/$3)",
+      titleEs: "Queso rallado Miceli's, 8 oz — $1.50 c/u (2/$3)",
+      terms: "Marc's weekly ad, Dec 9–15. Miceli's shredded cheese, 8 oz, original or fancy. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso rallado Miceli's, 8 oz, original o fancy. Termina el 15 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "slicedcheese", storeId: "marcs", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sliced cheese, 8 oz — $1.99",
+      titleEs: "Queso en rebanadas, 8 oz — $1.99",
+      terms: "Marc's weekly ad, Dec 9–15. Hillandale Farms sliced cheese, 8 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso en rebanadas Hillandale Farms, 8 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "drumstick", storeId: "marcs", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Nestlé Drumstick, 8 ct or Mini 20 ct — $6.99",
+      titleEs: "Nestlé Drumstick, 8 uds. o mini 20 uds. — $6.99",
+      terms: "Marc's weekly ad, Dec 9–15. Nestlé Drumstick original, 8 ct, or mini, 20 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Nestlé Drumstick original, 8 uds., o mini, 20 uds. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "miceliricotta", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Miceli's Ricotta Cheese, 30 oz — $3.99",
+      titleEs: "Queso ricotta Miceli's, 30 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Miceli's ricotta cheese, 30 oz, traditional or lite. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso ricotta Miceli's, 30 oz, tradicional o lite. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eebiscuits", storeId: "marcs", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Jumbo Biscuits 8 ct or Crescent Rolls 8 oz — $1.99",
+      titleEs: "Biscuits jumbo Essential Everyday 8 uds. o rollos crescent 8 oz — $1.99",
+      terms: "Marc's weekly ad, Dec 9–15. Essential Everyday jumbo biscuits, 8 ct, or crescent rolls, 8 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Biscuits jumbo Essential Everyday, 8 uds., o rollos crescent, 8 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "philadelphiafrosting", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Philadelphia Frosting 16 oz or Cream Cheese Cup 7.5–8 oz — $3.99",
+      titleEs: "Betún Philadelphia 16 oz o taza de queso crema 7.5–8 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Philadelphia cream cheese frosting, 16 oz, or cream cheese cup, 7.5–8 oz, original or lite. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Betún de queso crema Philadelphia, 16 oz, o taza de queso crema, 7.5–8 oz, original o lite. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bluebonnetspread", storeId: "marcs", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Blue Bonnet Spread, 45.5 oz — $4.99",
+      titleEs: "Untable Blue Bonnet, 45.5 oz — $4.99",
+      terms: "Marc's weekly ad, Dec 9–15. Blue Bonnet spread, 45.5 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Untable Blue Bonnet, 45.5 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bluebonnetmargarine", storeId: "marcs", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Blue Bonnet Margarine Quarters, 16 oz — $1.50 each (2/$3)",
+      titleEs: "Cuartos de margarina Blue Bonnet, 16 oz — $1.50 c/u (2/$3)",
+      terms: "Marc's weekly ad, Dec 9–15. Blue Bonnet margarine quarters, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Cuartos de margarina Blue Bonnet, 16 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hillandalecottage", storeId: "marcs", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hillandale Farms Cottage Cheese, 24 oz — $3.50 each (2/$7)",
+      titleEs: "Queso cottage Hillandale Farms, 24 oz — $3.50 c/u (2/$7)",
+      terms: "Marc's weekly ad, Dec 9–15. Hillandale Farms cottage cheese, 24 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso cottage Hillandale Farms, 24 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hillandalebacon", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hillandale Farms Hickory Sliced Bacon, 16 oz — $3.99",
+      titleEs: "Tocino ahumado en rebanadas Hillandale Farms, 16 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Hillandale Farms hickory sliced bacon, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Tocino ahumado en rebanadas Hillandale Farms, 16 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "kensdressing", storeId: "marcs", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ken's Dressing, 16 oz — $3.00 each (2/$6)",
+      titleEs: "Aderezo Ken's, 16 oz — $3.00 c/u (2/$6)",
+      terms: "Marc's weekly ad, Dec 9–15. Ken's dressing, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Aderezo Ken's, 16 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "mayo", storeId: "marcs", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mayonnaise, 30 oz — $4.99",
+      titleEs: "Mayonesa, 30 oz — $4.99",
+      terms: "Marc's weekly ad, Dec 9–15. Duke's mayonnaise, 30 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mayonesa Duke's, 30 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "dukesqueeze", storeId: "marcs", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Duke's Squeeze Mayonnaise, 11.5 oz — $2.99",
+      titleEs: "Mayonesa Duke's en botella exprimible, 11.5 oz — $2.99",
+      terms: "Marc's weekly ad, Dec 9–15. Duke's squeeze mayonnaise, 11.5 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mayonesa Duke's exprimible, 11.5 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "frenchonions", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "French's French Fried Onions, 6 oz — $3.99",
+      titleEs: "Cebollas fritas French's, 6 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. French's French fried onions, 6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Cebollas fritas French's, 6 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "cranberrysauce", storeId: "marcs", price: 2.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ocean Spray Cranberry Sauce, 14 oz — $2.00 each (2/$4)",
+      titleEs: "Salsa de arándano Ocean Spray, 14 oz — $2.00 c/u (2/$4)",
+      terms: "Marc's weekly ad, Dec 9–15. Ocean Spray cranberry sauce, 14 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salsa de arándano Ocean Spray, 14 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $4", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "campbellsoup1075", storeId: "marcs", price: 1.25, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Campbell's Soup, 10.75 oz — $1.25 each (4/$5)",
+      titleEs: "Sopa Campbell's, 10.75 oz — $1.25 c/u (4/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Campbell's chicken noodle or tomato soup, 10.75 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Sopa Campbell's de pollo con fideos o tomate, 10.75 oz. Termina el 15 de dic.",
+      qty: "Buy 4 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "campbellsoup186", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Campbell's Soup, 18.6–18.8 oz — $2.50 each (2/$5)",
+      titleEs: "Sopa Campbell's, 18.6–18.8 oz — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Campbell's soup, 18.6–18.8 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Sopa Campbell's, 18.6–18.8 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "ramen", storeId: "marcs", price: 0.33, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ramen noodles, 3 oz — 33¢ each (3/$1)",
+      titleEs: "Fideos ramen, 3 oz — 33¢ c/u (3/$1)",
+      terms: "Marc's weekly ad, Dec 9–15. Maruchan ramen, 3 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Ramen Maruchan, 3 oz. Termina el 15 de dic.",
+      qty: "Buy 3 for $1", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "collegeinnbroth145", storeId: "marcs", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "College Inn Broth, 14.5 oz — $1.50",
+      titleEs: "Caldo College Inn, 14.5 oz — $1.50",
+      terms: "Marc's weekly ad, Dec 9–15. College Inn broth, 14.5 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Caldo College Inn, 14.5 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "collegeinnbonebroth", storeId: "marcs", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "College Inn Bone Broth, 32 oz — $3.50 each (2/$7)",
+      titleEs: "Caldo de huesos College Inn, 32 oz — $3.50 c/u (2/$7)",
+      terms: "Marc's weekly ad, Dec 9–15. College Inn bone broth, 32 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Caldo de huesos College Inn, 32 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "collegeinnbroth32", storeId: "marcs", price: 2.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "College Inn Broth, 32 oz — $2.00 each (2/$4)",
+      titleEs: "Caldo College Inn, 32 oz — $2.00 c/u (2/$4)",
+      terms: "Marc's weekly ad, Dec 9–15. College Inn broth, 32 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Caldo College Inn, 32 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $4", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "soysauce", storeId: "marcs", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Soy sauce, 15 oz — $2.99",
+      titleEs: "Salsa de soya, 15 oz — $2.99",
+      terms: "Marc's weekly ad, Dec 9–15. Kikkoman soy sauce, 15 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salsa de soya Kikkoman, 15 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "teriyaki", storeId: "marcs", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kikkoman Teriyaki Sauce, 20.5–21.1 oz — $3.50 each (2/$7)",
+      titleEs: "Salsa teriyaki Kikkoman, 20.5–21.1 oz — $3.50 c/u (2/$7)",
+      terms: "Marc's weekly ad, Dec 9–15. Kikkoman teriyaki sauce, 20.5–21.1 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salsa teriyaki Kikkoman, 20.5–21.1 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "frankshotsauce", storeId: "marcs", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Frank's Original RedHot Sauce, 23 oz — $4.99",
+      titleEs: "Salsa picante Frank's Original RedHot, 23 oz — $4.99",
+      terms: "Marc's weekly ad, Dec 9–15. Frank's Original RedHot sauce, 23 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salsa picante Frank's Original RedHot, 23 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "violioil", storeId: "marcs", price: 4.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Violi Extra Virgin Olive & Sunflower Oil, 33.8 oz — $4.99",
+      titleEs: "Aceite de oliva extra virgen y girasol Violi, 33.8 oz — $4.99",
+      terms: "Marc's weekly ad, Dec 9–15. Violi extra virgin olive & sunflower oil, 33.8 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Aceite de oliva extra virgen y girasol Violi, 33.8 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bassooliveoil", storeId: "marcs", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Basso Extra Virgin Olive Oil, 16.9 oz — $6.99",
+      titleEs: "Aceite de oliva extra virgen Basso, 16.9 oz — $6.99",
+      terms: "Marc's weekly ad, Dec 9–15. Basso extra virgin olive oil, 16.9 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Aceite de oliva extra virgen Basso, 16.9 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "barillasauce", storeId: "marcs", price: 1.33, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Barilla Pasta Sauce, 7–16 oz — $1.33 each (3/$4)",
+      titleEs: "Salsa para pasta Barilla, 7–16 oz — $1.33 c/u (3/$4)",
+      terms: "Marc's weekly ad, Dec 9–15. Barilla pasta sauce, assorted types, 7–16 oz as printed. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salsa para pasta Barilla, tipos surtidos, 7–16 oz como impreso. Termina el 15 de dic.",
+      qty: "Buy 3 for $4", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "ranch", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ranch dressing, 16 oz — $3.99",
+      titleEs: "Aderezo ranch, 16 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Hidden Valley Ranch dressing, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Aderezo ranch Hidden Valley, 16 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "beavermustard", storeId: "marcs", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Beaver Mustard or Sauce, 12–13 oz — $2.99",
+      titleEs: "Mostaza o salsa Beaver, 12–13 oz — $2.99",
+      terms: "Marc's weekly ad, Dec 9–15. Beaver mustard or sauce, 12–13 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mostaza o salsa Beaver, 12–13 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "cookspray", storeId: "marcs", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cooking spray, 6 oz — $3.00 each (2/$6)",
+      titleEs: "Aceite en aerosol para cocinar, 6 oz — $3.00 c/u (2/$6)",
+      terms: "Marc's weekly ad, Dec 9–15. Pam no-stick spray, 6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Aceite en aerosol Pam antiadherente, 6 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "pastasauce", storeId: "marcs", price: 1.67, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Pasta sauce, 24 oz — $1.67 each (3/$5)",
+      titleEs: "Salsa para pasta, 24 oz — $1.67 c/u (3/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Del Grosso pasta sauce, assorted types, 24 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salsa para pasta Del Grosso, tipos surtidos, 24 oz. Termina el 15 de dic.",
+      qty: "Buy 3 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "bertollisauce", storeId: "marcs", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Bertolli Pasta Sauce, 15–24 oz — $3.00 each (2/$6)",
+      titleEs: "Salsa para pasta Bertolli, 15–24 oz — $3.00 c/u (2/$6)",
+      terms: "Marc's weekly ad, Dec 9–15. Bertolli pasta sauce, 15–24 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salsa para pasta Bertolli, 15–24 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "lindsayblackolives", storeId: "marcs", price: 2.27, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lindsay Organic Black Olives, 6 oz — $2.27",
+      titleEs: "Aceitunas negras orgánicas Lindsay, 6 oz — $2.27",
+      terms: "Marc's weekly ad, Dec 9–15. Lindsay organic black olives, 6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Aceitunas negras orgánicas Lindsay, 6 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "lindsaygreenolives", storeId: "marcs", price: 3.75, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lindsay Organic Green or Kalamata Olives, 6 oz — $3.75",
+      titleEs: "Aceitunas verdes o kalamata orgánicas Lindsay, 6 oz — $3.75",
+      terms: "Marc's weekly ad, Dec 9–15. Lindsay organic green or Kalamata olives, 6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Aceitunas verdes o kalamata orgánicas Lindsay, 6 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "lindsayslicedolives", storeId: "marcs", price: 1.65, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lindsay Organic Sliced Black Olives, 2.25 oz — $1.65",
+      titleEs: "Aceitunas negras orgánicas en rebanadas Lindsay, 2.25 oz — $1.65",
+      terms: "Marc's weekly ad, Dec 9–15. Lindsay organic sliced black olives, 2.25 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Aceitunas negras orgánicas en rebanadas Lindsay, 2.25 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "litehouseherbs", storeId: "marcs", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Litehouse Freeze Dried Herbs, 0.28–1.58 oz — $3.50 each (2/$7)",
+      titleEs: "Hierbas liofilizadas Litehouse, 0.28–1.58 oz — $3.50 c/u (2/$7)",
+      terms: "Marc's weekly ad, Dec 9–15. Litehouse freeze dried herbs, 0.28–1.58 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Hierbas liofilizadas Litehouse, 0.28–1.58 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hunttomatosauce", storeId: "marcs", price: 1.25, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hunt's Tomato Sauce, 15 oz — $1.25 each (4/$5)",
+      titleEs: "Salsa de tomate Hunt's, 15 oz — $1.25 c/u (4/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Hunt's tomato sauce, 15 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salsa de tomate Hunt's, 15 oz. Termina el 15 de dic.",
+      qty: "Buy 4 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "ketchup", storeId: "marcs", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ketchup, 20 oz — $1.50 each (2/$3)",
+      titleEs: "Kétchup, 20 oz — $1.50 c/u (2/$3)",
+      terms: "Marc's weekly ad, Dec 9–15. Hunt's ketchup, 20 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Kétchup Hunt's, 20 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "delmontetomatoes", storeId: "marcs", price: 1.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Del Monte Tomatoes, 14.5 oz — $1.49",
+      titleEs: "Tomates Del Monte, 14.5 oz — $1.49",
+      terms: "Marc's weekly ad, Dec 9–15. Del Monte tomatoes, assorted varieties, 14.5 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Tomates Del Monte, variedades surtidas, 14.5 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "oranges", storeId: "marcs", price: 1.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Oranges — $1.00/lb (4 lb bag $3.99)",
+      titleEs: "Naranjas — $1.00/lb (bolsa de 4 lb $3.99)",
+      terms: "Marc's weekly ad, Dec 9–15. Oranges, 4 lb bag $3.99 — $1.00/lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Naranjas, bolsa de 4 lb $3.99 — $1.00/lb. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "redgoldpotatoes", storeId: "marcs", price: 3.0, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Red or Gold Potatoes, 5 lb — $3.00 each (2/$6)",
+      titleEs: "Papas rojas o doradas, 5 lb — $3.00 c/u (2/$6)",
+      terms: "Marc's weekly ad, Dec 9–15. Red or gold potatoes, 5 lb bag. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Papas rojas o doradas, bolsa de 5 lb. Termina el 15 de dic.",
+      qty: "Buy 2 for $6", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "onions", storeId: "marcs", price: 0.6, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Yellow onions — 60¢/lb (2 lb $1.19)",
+      titleEs: "Cebollas amarillas — 60¢/lb (2 lb $1.19)",
+      terms: "Marc's weekly ad, Dec 9–15. Yellow onions, 2 lb $1.19 — 60¢/lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Cebollas amarillas, 2 lb $1.19 — 60¢/lb. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "lemons2lb", storeId: "marcs", price: 2.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Lemons, 2 lb — $2.79",
+      titleEs: "Limones, 2 lb — $2.79",
+      terms: "Marc's weekly ad, Dec 9–15. Lemons, 2 lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Limones, 2 lb. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "mango", storeId: "marcs", price: 1.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Mango, each — $1.79",
+      titleEs: "Mango, c/u — $1.79",
+      terms: "Marc's weekly ad, Dec 9–15. Mango, each. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mango, cada uno. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "arboriorice", storeId: "marcs", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Casbah Arborio Rice, 32 oz — $5.99",
+      titleEs: "Arroz arborio Casbah, 32 oz — $5.99",
+      terms: "Marc's weekly ad, Dec 9–15. Casbah arborio rice, 32 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Arroz arborio Casbah, 32 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "minuterice", storeId: "marcs", price: 5.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Minute White Rice, 24 oz — $5.29",
+      titleEs: "Arroz blanco Minute, 24 oz — $5.29",
+      terms: "Marc's weekly ad, Dec 9–15. Minute white rice, 24 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Arroz blanco Minute, 24 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "waterchestnuts", storeId: "marcs", price: 1.19, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "La Choy Water Chestnuts, 6 oz — $1.19",
+      titleEs: "Castañas de agua La Choy, 6 oz — $1.19",
+      terms: "Marc's weekly ad, Dec 9–15. La Choy water chestnuts, 6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Castañas de agua La Choy, 6 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "thomasbagels", storeId: "marcs", price: 2.75, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Thomas' Bagels, 17–20 oz — $2.75 each (BOGO, 2/$5.49)",
+      titleEs: "Bagels Thomas', 17–20 oz — $2.75 c/u (compra 1 y lleva 1 gratis, 2/$5.49)",
+      terms: "Marc's weekly ad, Dec 9–15. Thomas' bagels, original or protein, 17–20 oz. Buy 1 get 1 free, 2 for $5.49. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Bagels Thomas', original o proteína, 17–20 oz. Compra 1 y lleva 1 gratis, 2 por $5.49. Termina el 15 de dic.",
+      qty: "Buy 1 get 1 free (2 for $5.49)", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hurstbeans", storeId: "marcs", price: 1.49, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hurst's Dried Lentils & Garbanzo Beans, 1 lb — $1.49",
+      titleEs: "Lentejas y garbanzos secos Hurst's, 1 lb — $1.49",
+      terms: "Marc's weekly ad, Dec 9–15. Hurst's dried lentils & garbanzo beans, 1 lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Lentejas y garbanzos secos Hurst's, 1 lb. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hurstsplitspea", storeId: "marcs", price: 2.55, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hurst's Split Pea Soup Mix or Lentils, 15.5 oz — $2.55",
+      titleEs: "Mezcla de sopa de guisantes o lentejas Hurst's, 15.5 oz — $2.55",
+      terms: "Marc's weekly ad, Dec 9–15. Hurst's split pea soup mix or garlic & herb lentils, 15.5 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mezcla de sopa de guisantes partidos o lentejas con ajo y hierbas Hurst's, 15.5 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "hurstdriedsoup", storeId: "marcs", price: 2.95, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Hurst's Dried Soup, 15.5–20 oz — $2.95",
+      titleEs: "Sopa seca Hurst's, 15.5–20 oz — $2.95",
+      terms: "Marc's weekly ad, Dec 9–15. Hurst's dried soup, 15.5–20 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Sopa seca Hurst's, 15.5–20 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "panko", storeId: "marcs", price: 2.09, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "4C Panko & Bread Crumbs, 8–15 oz — $2.09",
+      titleEs: "Panko y pan rallado 4C, 8–15 oz — $2.09",
+      terms: "Marc's weekly ad, Dec 9–15. 4C panko & bread crumbs, 8–15 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Panko y pan rallado 4C, 8–15 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "gratedcheese4c", storeId: "marcs", price: 4.29, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "4C Grated Cheese, 6 oz — $4.29",
+      titleEs: "Queso rallado 4C, 6 oz — $4.29",
+      terms: "Marc's weekly ad, Dec 9–15. 4C grated cheese, 6 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso rallado 4C, 6 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "drinkmix4c", storeId: "marcs", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "4C Drinking Mix, 20–29 qt — $6.99",
+      titleEs: "Mezcla para bebida 4C, 20–29 qt — $6.99",
+      terms: "Marc's weekly ad, Dec 9–15. 4C drinking mix, 20–29 qt. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mezcla para bebida 4C, 20–29 qt. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eecheese", storeId: "marcs", price: 2.33, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Cheese, 6–8 oz — $2.33 each (3/$7)",
+      titleEs: "Queso Essential Everyday, 6–8 oz — $2.33 c/u (3/$7)",
+      terms: "Marc's weekly ad, Dec 9–15. Essential Everyday cheese, shredded or bars, 6–8 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso Essential Everyday, rallado o en barra, 6–8 oz. Termina el 15 de dic.",
+      qty: "Buy 3 for $7", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eepieshells", storeId: "marcs", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Deep Dish Pie Shells, 2 ct — $2.99",
+      titleEs: "Bases para pay hondo Essential Everyday, 2 uds. — $2.99",
+      terms: "Marc's weekly ad, Dec 9–15. Essential Everyday deep dish frozen pie shells, 2 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Bases congeladas para pay hondo Essential Everyday, 2 uds. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eepiecrust", storeId: "marcs", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Pie Crust, 2 ct — $2.99",
+      titleEs: "Masa para pay Essential Everyday, 2 uds. — $2.99",
+      terms: "Marc's weekly ad, Dec 9–15. Essential Everyday pie crust, 2 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Masa para pay Essential Everyday, 2 uds. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eewhippedtopping", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Whipped Topping, 8 oz — $2.50 each (2/$5)",
+      titleEs: "Cobertura batida Essential Everyday, 8 oz — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Essential Everyday whipped topping, 8 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Cobertura batida Essential Everyday, 8 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eegravy", storeId: "marcs", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Gravy, 12 oz — $1.99",
+      titleEs: "Salsa gravy Essential Everyday, 12 oz — $1.99",
+      terms: "Marc's weekly ad, Dec 9–15. Essential Everyday gravy, 12 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salsa gravy Essential Everyday, 12 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "creamcheese", storeId: "marcs", price: 1.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Cream cheese, 8 oz block — $1.99",
+      titleEs: "Queso crema, bloque de 8 oz — $1.99",
+      terms: "Marc's weekly ad, Dec 9–15. Essential Everyday cream cheese, 8 oz block. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso crema Essential Everyday, bloque de 8 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eefrozenveg32", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Frozen Vegetables, 32 oz — $3.99",
+      titleEs: "Vegetales congelados Essential Everyday, 32 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Essential Everyday frozen vegetables, 32 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Vegetales congelados Essential Everyday, 32 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "deliturkey", storeId: "marcs", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Kretschmar Turkey Breast — $7.99/lb",
+      titleEs: "Pechuga de pavo Kretschmar — $7.99/lb",
+      terms: "Marc's weekly ad, Dec 9–15. Kretschmar off-the-bone or honey roasted turkey breast, per lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pechuga de pavo Kretschmar sin hueso o asada con miel, por libra. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "dolefruitbowls", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dole Fruit Bowls, 4-pack — $2.50 each (2/$5)",
+      titleEs: "Tazones de fruta Dole, paquete de 4 — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Dole fruit bowls, assorted varieties, 4 pack. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Tazones de fruta Dole, variedades surtidas, paquete de 4. Termina el 15 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "dolemandarins", storeId: "marcs", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dole Mandarin Oranges, 11 oz — $1.50 each (2/$3)",
+      titleEs: "Mandarinas Dole, 11 oz — $1.50 c/u (2/$3)",
+      terms: "Marc's weekly ad, Dec 9–15. Dole mandarin oranges, 11 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mandarinas Dole, 11 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "dolepineapplejuice", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dole Pineapple Juice, 6-pack — $3.99",
+      titleEs: "Jugo de piña Dole, paquete de 6 — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Dole pineapple juice, assorted types, 6 pack. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Jugo de piña Dole, tipos surtidos, paquete de 6. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "welchsjelly", storeId: "marcs", price: 2.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Welch's Grape Jelly, 20 oz squeeze — $2.50 each (2/$5)",
+      titleEs: "Mermelada de uva Welch's, 20 oz exprimible — $2.50 c/u (2/$5)",
+      terms: "Marc's weekly ad, Dec 9–15. Welch's grape jelly, 20 oz squeeze bottle. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Mermelada de uva Welch's, botella exprimible de 20 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $5", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "dutchgrated8", storeId: "marcs", price: 2.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dutch Farms Grated Cheese, 8 oz — $2.99",
+      titleEs: "Queso rallado Dutch Farms, 8 oz — $2.99",
+      terms: "Marc's weekly ad, Dec 9–15. Dutch Farms grated cheese, 8 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso rallado Dutch Farms, 8 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "dutchgrated16", storeId: "marcs", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dutch Farms Grated Cheese, 16 oz — $5.99",
+      titleEs: "Queso rallado Dutch Farms, 16 oz — $5.99",
+      terms: "Marc's weekly ad, Dec 9–15. Dutch Farms grated cheese, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso rallado Dutch Farms, 16 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "dolepineapple", storeId: "marcs", price: 1.33, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dole Pineapple, 8 oz — $1.33 each (3/$4)",
+      titleEs: "Piña Dole, 8 oz — $1.33 c/u (3/$4)",
+      terms: "Marc's weekly ad, Dec 9–15. Dole pineapple, assorted types, 8 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Piña Dole, tipos surtidos, 8 oz. Termina el 15 de dic.",
+      qty: "Buy 3 for $4", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "dutchcheesemelt", storeId: "marcs", price: 6.79, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Dutch Farms Cheese Melt, 2 lb — $6.79",
+      titleEs: "Queso fundido Dutch Farms, 2 lb — $6.79",
+      terms: "Marc's weekly ad, Dec 9–15. Dutch Farms cheese melt, 2 lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso fundido Dutch Farms, 2 lb. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "swisscheese", storeId: "marcs", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Guggisberg Swiss Cheese — $5.99/lb",
+      titleEs: "Queso suizo Guggisberg — $5.99/lb",
+      terms: "Marc's weekly ad, Dec 9–15. Guggisberg baby or smoked Swiss cheese, per lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Queso suizo Guggisberg baby o ahumado, por libra. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "spinachdip", storeId: "marcs", price: 6.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Leon's Spinach Dip — $6.99/lb",
+      titleEs: "Dip de espinaca Leon's — $6.99/lb",
+      terms: "Marc's weekly ad, Dec 9–15. Leon's spinach dip, per lb. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Dip de espinaca Leon's, por libra. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "redbull4", storeId: "marcs", price: 7.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Red Bull Energy Drinks, 4-pack 8.4 oz — $7.99",
+      titleEs: "Bebidas energéticas Red Bull, paquete de 4 de 8.4 oz — $7.99",
+      terms: "Marc's weekly ad, Dec 9–15. Red Bull energy drinks, 4 pack, 8.4 oz cans. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Bebidas energéticas Red Bull, paquete de 4 latas de 8.4 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "haagendazs", storeId: "marcs", price: 3.95, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Häagen-Dazs ice cream, 14 oz — $3.95",
+      titleEs: "Helado Häagen-Dazs, 14 oz — $3.95",
+      terms: "Marc's weekly ad, Dec 9–15. Häagen-Dazs ice cream, 14 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Helado Häagen-Dazs, 14 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "saraleebread", storeId: "marcs", price: 2.97, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Sara Lee Bread, 20 oz — $2.97",
+      titleEs: "Pan Sara Lee, 20 oz — $2.97",
+      terms: "Marc's weekly ad, Dec 9–15. Sara Lee bread, 20 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pan Sara Lee, 20 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "coffeedream", storeId: "marcs", price: 1.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Coffee Dream Coffee Creamer, 16 oz — $1.50 each (2/$3)",
+      titleEs: "Crema para café Coffee Dream, 16 oz — $1.50 c/u (2/$3)",
+      terms: "Marc's weekly ad, Dec 9–15. Coffee Dream coffee creamer, 16 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Crema para café Coffee Dream, 16 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $3", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eckrichsausage", storeId: "marcs", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Eckrich Smoked Sausage, 12–14 oz — $3.50 each (2/$7)",
+      titleEs: "Salchicha ahumada Eckrich, 12–14 oz — $3.50 c/u (2/$7)",
+      terms: "Marc's weekly ad, Dec 9–15. Eckrich smoked sausage, kielbasa polska or sausage links, 12–14 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salchicha ahumada Eckrich, kielbasa polska o salchichas, 12–14 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "corndogs", storeId: "marcs", price: 3.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Foster Farms Corn Dogs, 6 ct or Mini's 20 ct — $3.50 each (2/$7)",
+      titleEs: "Corn dogs Foster Farms, 6 uds. o mini 20 uds. — $3.50 c/u (2/$7)",
+      terms: "Marc's weekly ad, Dec 9–15. Foster Farms corn dogs, original 6 ct or mini's 20 ct. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Corn dogs Foster Farms, original 6 uds. o mini 20 uds. Termina el 15 de dic.",
+      qty: "Buy 2 for $7", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "eewhippedtub", storeId: "marcs", price: 1.33, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Essential Everyday Whipped Topping Tub, 8 oz — $1.33 each (3/$4)",
+      titleEs: "Cobertura batida Essential Everyday en tina, 8 oz — $1.33 c/u (3/$4)",
+      terms: "Marc's weekly ad, Dec 9–15. Essential Everyday whipped topping, 8 oz tub. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Cobertura batida Essential Everyday, tina de 8 oz. Termina el 15 de dic.",
+      qty: "Buy 3 for $4", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "totinopartypizza", storeId: "marcs", price: 1.75, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Totino's Party Pizza, 9.8–10.9 oz — $1.75 each (4/$7)",
+      titleEs: "Pizza Totino's Party, 9.8–10.9 oz — $1.75 c/u (4/$7)",
+      terms: "Marc's weekly ad, Dec 9–15. Totino's party pizza, 9.8–10.9 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Pizza Totino's Party, 9.8–10.9 oz. Termina el 15 de dic.",
+      qty: "Buy 4 for $7", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "ballparkfranks", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Ball Park Meat Franks, 15 oz — $3.99",
+      titleEs: "Salchichas Ball Park, 15 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Ball Park meat franks, 15 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Salchichas Ball Park, 15 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "johnsonvillesummer", storeId: "marcs", price: 3.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Johnsonville Summer Sausage Slices, 10 oz — $3.99",
+      titleEs: "Rebanadas de salchicha de verano Johnsonville, 10 oz — $3.99",
+      terms: "Marc's weekly ad, Dec 9–15. Johnsonville summer sausage slices, 10 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Rebanadas de salchicha de verano Johnsonville, 10 oz. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "stouffers", storeId: "marcs", price: 4.5, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Stouffer's Frozen Meals, 16–20 oz — $4.50 each (2/$9)",
+      titleEs: "Comidas congeladas Stouffer's, 16–20 oz — $4.50 c/u (2/$9)",
+      terms: "Marc's weekly ad, Dec 9–15. Stouffer's frozen meals, 16–20 oz. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Comidas congeladas Stouffer's, 16–20 oz. Termina el 15 de dic.",
+      qty: "Buy 2 for $9", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
+    },
+    {
+      itemId: "jimmydean", storeId: "marcs", price: 5.99, was: null,
+      type: "shelf", dealType: "weekly",
+      title: "Jimmy Dean Breakfast Sandwiches, 4-pack — $5.99",
+      titleEs: "Sándwiches de desayuno Jimmy Dean, paquete de 4 — $5.99",
+      terms: "Marc's weekly ad, Dec 9–15. Jimmy Dean breakfast sandwiches, 4 pack. Ends Dec 15.",
+      termsEs: "Anuncio semanal de Marc's, 9–15 de dic. Sándwiches de desayuno Jimmy Dean, paquete de 4. Termina el 15 de dic.",
+      qty: "No limit shown", expires: "2026-12-15T23:59:00-05:00", verified: "2026-12-09", src: "https://www.marcs.com/WeeklyAd"
     },
   ]
 };
