@@ -522,3 +522,11 @@ a.deal-src { color: var(--green); text-decoration: underline; }
   padding: 8px 14px; border-radius: 999px;
 }
 .leaflet-popup-content { font-size: 0.95rem; line-height: 1.45; }
+
+/* Price history block in the item modal */
+.hist-block { margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--border, #dbe7ef); }
+.hist-block h4 { margin: 0 0 8px; font-size: 1rem; }
+.hist-toggle { display: flex; gap: 8px; margin-bottom: 6px; }
+#hist-chart { width: 100%; height: auto; display: block; }
+.hist-stats { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 4px; font-size: .95rem; }
+.hist-since { color: #5a6b7a; font-size: .85rem; margin: 6px 0 0; }

@@ -1047,6 +1047,98 @@ function openItemDetail(itemId) {
   document.body.style.overflow = "hidden";
 }
 
+/* ---------- Price history (roadmap #1, Dec 8): cheapest-in-town over time ----------
+   GPW_HISTORY[city][itemId][storeId] = [[date, price, type, size?], ...].
+   A store's price holds until its next verification (carry-forward), so the
+   line is the cheapest known price on each day. Stats + chart use a 30-day
+   window (90 toggle); sparse items fall back to their full tracked range. */
+let histDays = 30;
+function historySeries(itemId) {
+  const byStore = (typeof GPW_HISTORY !== "undefined" && GPW_HISTORY[CITY] && GPW_HISTORY[CITY][itemId]) || null;
+  if (!byStore) return null;
+  const dates = new Set();
+  for (const pts of Object.values(byStore)) for (const pt of pts) dates.add(pt[0]);
+  const sorted = [...dates].sort();
+  if (!sorted.length) return null;
+  const today = new Date().toISOString().slice(0, 10);
+  if (sorted[sorted.length - 1] < today) sorted.push(today);
+  const rawDates = sorted.length;
+  const series = sorted.map(date => {
+    let best = null;
+    for (const pts of Object.values(byStore)) {
+      let cur = null;
+      for (const pt of pts) { if (pt[0] <= date) cur = pt[1]; else break; }
+      if (cur != null && (best == null || cur < best)) best = cur;
+    }
+    return { date, price: best };
+  }).filter(p => p.price != null);
+  if (!series.length) return null;
+  series.rawDates = rawDates;
+  return series;
+}
+function historyHTML(item) {
+  const series = historySeries(item.id);
+  if (!series) return "";
+  const first = series[0].date;
+  if (series.rawDates < 2) {
+    return `<div class="hist-block"><h4>${t("histH")}</h4>` +
+      `<p class="hist-since">${tf("histSince", { d: fmtDateShort(first) })}</p></div>`;
+  }
+  const cutoff = new Date(Date.now() - histDays * 864e5).toISOString().slice(0, 10);
+  let win = series.filter(p => p.date >= cutoff);
+  if (win.length < 2) win = series;
+  const prices = win.map(p => p.price);
+  const low = Math.min(...prices), high = Math.max(...prices);
+  const avg = prices.reduce((a, b) => a + b, 0) / prices.length;
+  const per = item.unit === 1 ? "/" + unitLabelFor(item.unitLabel) : "";
+  return `<div class="hist-block"><h4>${t("histH")}</h4>` +
+    `<div class="hist-toggle">` +
+    `<button class="sort-btn${histDays === 30 ? " on" : ""}" data-hist-days="30">${tf("histDays", { n: 30 })}</button>` +
+    `<button class="sort-btn${histDays === 90 ? " on" : ""}" data-hist-days="90">${tf("histDays", { n: 90 })}</button></div>` +
+    `<canvas id="hist-chart" width="640" height="180"></canvas>` +
+    `<div class="hist-stats">` +
+    `<span>${t("histLow")} <strong>${money(low)}${per}</strong></span>` +
+    `<span>${t("histAvg")} <strong>${money(avg)}${per}</strong></span>` +
+    `<span>${t("histHigh")} <strong>${money(high)}${per}</strong></span></div>` +
+    `<p class="hist-since">${tf("histSince", { d: fmtDateShort(first) })}</p></div>`;
+}
+function drawHistoryChart(item) {
+  const cv = document.getElementById("hist-chart");
+  if (!cv) return;
+  const series = historySeries(item.id);
+  if (!series || series.length < 2) return;
+  const cutoff = new Date(Date.now() - histDays * 864e5).toISOString().slice(0, 10);
+  let win = series.filter(p => p.date >= cutoff);
+  if (win.length < 2) win = series;
+  const ctx = cv.getContext("2d");
+  const W = cv.width, H = cv.height, padL = 8, padR = 8, padT = 14, padB = 22;
+  const t0 = Date.parse(win[0].date), t1 = Math.max(Date.parse(win[win.length - 1].date), t0 + 864e5);
+  const prices = win.map(p => p.price);
+  let lo = Math.min(...prices), hi = Math.max(...prices);
+  if (hi === lo) { hi += 0.5; lo = Math.max(0, lo - 0.5); }
+  const span = hi - lo; lo -= span * 0.12; hi += span * 0.12;
+  const X = d => padL + (Date.parse(d) - t0) / (t1 - t0) * (W - padL - padR);
+  const Y = p => padT + (1 - (p - lo) / (hi - lo)) * (H - padT - padB);
+  ctx.clearRect(0, 0, W, H);
+  ctx.strokeStyle = "#017eb3"; ctx.lineWidth = 3; ctx.lineJoin = "round";
+  ctx.beginPath();
+  win.forEach((p, i) => {
+    const x = X(p.date), y = Y(p.price);
+    if (i === 0) ctx.moveTo(x, y);
+    else { ctx.lineTo(x, Y(win[i - 1].price)); ctx.lineTo(x, y); }
+  });
+  ctx.stroke();
+  ctx.fillStyle = "#017eb3";
+  for (const p of win) { ctx.beginPath(); ctx.arc(X(p.date), Y(p.price), 4, 0, 7); ctx.fill(); }
+  ctx.fillStyle = "#5a6b7a"; ctx.font = "20px system-ui, sans-serif";
+  ctx.textAlign = "left"; ctx.fillText(fmtDateShort(win[0].date), padL, H - 4);
+  ctx.textAlign = "right"; ctx.fillText(t("histNow"), W - padR, H - 4);
+  const last = win[win.length - 1];
+  ctx.fillStyle = "#0b3b54"; ctx.font = "bold 22px system-ui, sans-serif";
+  ctx.textAlign = "right";
+  ctx.fillText(money(last.price), Math.min(W - padR, X(last.date) + 4), Math.max(20, Y(last.price) - 10));
+}
+
 function renderItemDetail() {
   const item = itemById(modalItemId);
   if (!item) return;
@@ -1119,9 +1211,14 @@ function renderItemDetail() {
       `<div class="modal-store">${s.name}<span class="addr">${s.address}${s.member ? t("memberOnly") : ""}</span></div>` +
       `<div class="modal-price">—</div></div>`;
   }
+  html += historyHTML(item);
   document.getElementById("item-modal-body").innerHTML = html;
-  document.querySelectorAll("#item-modal-body .sort-btn").forEach(btn => {
+  drawHistoryChart(item);
+  document.querySelectorAll("#item-modal-body .sort-btn[data-sort]").forEach(btn => {
     btn.addEventListener("click", () => { modalSort = btn.getAttribute("data-sort"); renderItemDetail(); });
+  });
+  document.querySelectorAll("#item-modal-body [data-hist-days]").forEach(btn => {
+    btn.addEventListener("click", () => { histDays = parseInt(btn.getAttribute("data-hist-days"), 10); renderItemDetail(); });
   });
 }
 
