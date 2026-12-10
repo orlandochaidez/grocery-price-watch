@@ -300,7 +300,7 @@ function updateSearchCount() {
    group. Persisted in localStorage; a store drops on city switch if the new
    city doesn't carry it. Composes with matchesSearch everywhere it
    matters, so search + filters narrow the same list together. */
-let filters = { stores: [], categories: [], sort: "savings" }; // sort: "savings" | "price" | "az"
+let filters = { stores: [], categories: [], sort: "popularity" }; // sort: "popularity" | "savings" | "price" | "az"
 
 function loadFilters() {
   try {
@@ -314,7 +314,16 @@ function loadFilters() {
         else if (typeof p.store === "string") filters.stores = [p.store];
         if (Array.isArray(p.categories)) filters.categories = p.categories.filter(c => typeof c === "string");
         else if (typeof p.category === "string") filters.categories = [p.category];
-        if (p.sort === "savings" || p.sort === "price" || p.sort === "az") filters.sort = p.sort;
+        if (p.sort === "popularity" || p.sort === "savings" || p.sort === "price" || p.sort === "az") filters.sort = p.sort;
+        // Dec 10: popularity replaced savings as the default. A stored
+        // "savings" from before the switch was the old default, not a
+        // choice — migrate it once; picking savings after still sticks.
+        try {
+          if (!localStorage.getItem("gpw-sort-v2")) {
+            if (filters.sort === "savings") filters.sort = "popularity";
+            localStorage.setItem("gpw-sort-v2", "1");
+          }
+        } catch (e2) {}
       }
     }
   } catch (e) {}
@@ -336,7 +345,7 @@ function validateFilters() {
 }
 
 function filtersActive() {
-  return !!(filters.stores.length || filters.categories.length || filters.sort !== "savings");
+  return !!(filters.stores.length || filters.categories.length || filters.sort !== "popularity");
 }
 
 function matchesFilters(item) {
@@ -364,7 +373,7 @@ function gridPrice(item) {
   return cheapestStore(item);
 }
 
-/* ---------- Ranked list: the main page, best savings first ----------
+/* ---------- Ranked list: the main page, staples (popularity) first ----------
    Savings spread for one item: cheapest unit price vs most expensive —
    the EXACT math the Hot Deals scorer uses (min/max unit price, pct =
    round((1 - lo/hi) * 100)). Under 2 priced stores there is no spread,
@@ -395,6 +404,15 @@ function rankedItems() {
   if (filters.sort === "az") {
     list.sort((a, b) => itemName(a).localeCompare(itemName(b)));
     return list;
+  }
+  if (filters.sort === "popularity") {
+    // Default (Orlando, Dec 10): staples people buy most first, NOT
+    // biggest % spread — rice/tomato spreads mix brands and types and
+    // headline fake deals. Unlisted items follow in data order.
+    return list
+      .map((item, i) => ({ item, i, r: POP_RANK.has(item.id) ? POP_RANK.get(item.id) : Infinity }))
+      .sort((a, b) => (a.r - b.r) || (a.i - b.i))
+      .map(s => s.item);
   }
   // "savings": the spread ranking — flat, no category groups.
   const scored = list.map((item, i) => ({ item, ...spreadScore(item), i }));
@@ -469,7 +487,7 @@ function clearFilterGroup(key) {
 }
 
 function clearFilters() {
-  filters = { stores: [], categories: [], sort: "savings" };
+  filters = { stores: [], categories: [], sort: "popularity" };
   listExpanded = false;
   saveFilters();
   renderFilterDrawer();
@@ -478,8 +496,9 @@ function clearFilters() {
 
 /* ---------- Page views: main / best / timed / basket, in the hamburger nav ----------
    Same page, sections shown/hidden — no new page. Best Prices, Timed
-   Deals and Basket Builder live in the drawer nav; main is Hot Deals +
-   the ranked best-prices list. The search bar and Deal Clock stay
+   Deals and Basket Builder live in the drawer nav; main is the
+   Best Prices list, staples first. Hot Deals section is retired
+   from main (renderHotDeals kept, unrendered). The search bar and Deal Clock stay
    visible in every view, and the About section too. */
 let currentView = "main"; // "main" | "best" | "timed" | "basket" | "map"
 
@@ -492,7 +511,7 @@ function loadPageView() {
 
 function applyPageView() {
   const show = (id, on) => { const el = document.getElementById(id); if (el) el.hidden = !on; };
-  show("hot-deals-section", currentView === "main");
+  show("hot-deals-section", false); // Dec 10: Hot Deals off the main page; Best Prices leads
   show("prices-section", currentView === "main");
   show("best-prices-section", currentView === "best");
   show("timed-deals-section", currentView === "timed");
@@ -541,7 +560,6 @@ function changeCartQty(itemId, delta) {
   refreshAddControls();
 }
 function refreshAddControls() {
-  renderHotDeals();
   renderTimedDeals();
   renderAdGrid();
   renderBestPrices();
@@ -552,7 +570,6 @@ function refreshAddControls() {
 
 
 function renderAll() {
-  renderHotDeals();
   renderTimedDeals();
   renderAdGrid();
   renderBestPrices();
@@ -897,7 +914,7 @@ function renderTimedDeals() {
 }
 
 /* ---------- Ad view: weekly-ad grid, big photo + giant cheapest price ----------
-   The main list is ONE ranked list, best savings first (spread % desc) —
+   The main list is ONE ranked list, staples first (popularity) —
    flat, no category headings. With store filters on, each card shows the
    cheapest price among the SELECTED stores and the SAVE badge goes away —
    a filtered spread isn't a saving. Sort "price" / "az" reorder the same
@@ -970,27 +987,29 @@ function renderAdGrid() {
    An explicit sort (price/A–Z) or a search keeps its own order.
    Unpriced items sink to the very bottom, after Show all. */
 const POPULARITY = [
-  "eggs12", "eggs18",                 // eggs, every size
-  "milkgal", "milkhalf",               // milk
-  "chicken",                           // chicken breast
-  "water24", "watergal",               // water, every size
-  "steak", "ribeye", "sirloin",        // steak cuts
-  "groundbeef", "bananas", "whitebread", "butter", "bacon",
-  "tortflour", "tortcorn", "rice", "blackbeans", "slicedcheese",
-  "cheddar", "cheerios", "bustelo", "groundcoffee", "coke", "soda12",
+  "eggs12", "milkgal", "chicken", "groundbeef", "ribeye", "steak",
+  "bananas", "eggs18", "milkhalf", "butter", "bacon", "avocados",
+  "potatoes", "onions", "tomatoes", "vinetomatoes", "beefsteaktomatoes",
+  "whitebread", "cheddar", "slicedcheese", "tortflour", "tortcorn",
+  "coke", "soda12", "water24", "bustelo", "groundcoffee", "sugar",
+  "flour", "rice",
+  "sirloin", "sirlointip", "watergal", "blackbeans", "cheerios",
   "thighs", "wings", "wholechicken", "rotisserie", "porkchops",
-  "chuckroast", "turkey", "salmon", "shrimp", "sausage", "deliham",
-  "potatoes", "onions", "tomatoes", "lettuce", "carrots", "avocados",
-  "peppers", "oranges", "apples", "grapes", "strawberries", "lemons",
-  "limes", "broccoli", "cucumbers", "cabbage", "zucchini", "celery",
-  "mushrooms", "sweetpotatoes", "garlic", "saladkits",
+  "chuckroast", "tritip", "spiralham", "halfham", "turkey", "salmon",
+  "shrimp", "cookedshrimp", "sausage", "deliham", "groundbeef73",
+  "lettuce", "carrots", "peppers", "oranges", "apples", "grapes",
+  "strawberries", "lemons", "limes", "broccoli", "broccolicrowns",
+  "cucumbers", "cabbage", "zucchini", "celery", "mushrooms",
+  "sweetpotatoes", "garlic", "saladkits",
   "creamcheese", "yogurt", "sourcream", "almondmilk", "oj",
   "buns", "wheatbread", "bagels", "englishmuffins", "dinnerrolls",
-  "spaghetti", "tuna", "peanutbutter", "sugar", "flour", "oil",
-  "oliveoil", "mayo", "ketchup", "mustard", "ranch", "hotsauce",
+  "spaghetti", "tuna", "peanutbutter", "oil", "oliveoil", "mayo",
+  "ketchup", "mustard", "ranch", "hotsauce", "sriracha",
   "doritos", "tostitos", "cheetos", "lays", "ruffles", "funyuns",
   "frozenpizza", "icecream", "benjerrys", "haagendazs", "bricecream",
-  "uncrust4", "uncrust8", "gatorade", "energydrink", "coffeecreamer",
+  "reddiwip", "uncrust4", "uncrust8", "gatorade", "energydrink",
+  "coffeecreamer", "beer12pk", "beer30pk", "spirits175", "soda2l",
+  "masapreparada", "tamales",
 ];
 const POP_RANK = new Map(POPULARITY.map((id, i) => [id, i]));
 const BEST_CAP = 10;
@@ -1001,7 +1020,7 @@ function renderBestPrices() {
   const matched = rankedItems();
   let shown = matched.filter(item => gridPrice(item));
   const unpriced = matched.filter(item => !gridPrice(item));
-  if (!searchQuery && filters.sort === "savings") {
+  if (!searchQuery && filters.sort === "popularity") {
     shown = shown
       .map((item, i) => ({ item, i, r: POP_RANK.has(item.id) ? POP_RANK.get(item.id) : Infinity }))
       .sort((a, b) => (a.r - b.r) || (a.i - b.i))
@@ -1566,7 +1585,7 @@ function renderFilterDrawer() {
   }
   html += `</div></div>`;
   html += `<div class="filter-group"><h4 class="filter-h">${t("filterSortH")}</h4><div class="filter-pills">`;
-  const sorts = [["savings", "filterSortSavings"], ["price", "filterSortPrice"], ["az", "filterSortAZ"]];
+  const sorts = [["popularity", "filterSortPopularity"], ["savings", "filterSortSavings"], ["price", "filterSortPrice"], ["az", "filterSortAZ"]];
   for (const [v, k] of sorts) {
     html += `<button class="filter-pill${filters.sort === v ? " on" : ""}" data-fsort="${v}">${t(k)}</button>`;
   }
@@ -1584,7 +1603,7 @@ function renderFilterDrawer() {
 function renderFilterDot() {
   const dot = document.getElementById("filter-dot");
   if (dot) dot.hidden = !filtersActive();
-  const n = filters.stores.length + filters.categories.length + (filters.sort !== "savings" ? 1 : 0);
+  const n = filters.stores.length + filters.categories.length + (filters.sort !== "popularity" ? 1 : 0);
   const label = document.getElementById("filter-btn-label");
   if (label) label.textContent = n ? t("filterBtn") + " · " + n : t("filterBtn");
 }
