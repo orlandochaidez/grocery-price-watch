@@ -571,6 +571,7 @@ a.deal-src { color: var(--green); text-decoration: underline; }
 .footer-more { background: none; border: 0; color: var(--green); font-weight: 700; font-size: 0.85rem; cursor: pointer; padding: 4px 8px; text-decoration: underline; }
 .filter-done { margin-left: 8px; }
 .clock-label { margin-right: 2px; }
-.deal-was-store { color: var(--muted); font-size: 0.95rem; }
+.deal-was-wrap { color: var(--muted); font-size: 0.85rem; }
+.deal-was-store { color: var(--muted); font-size: 0.85rem; }
 .basket-line { gap: 12px; }
 .basket-line > span:last-child { white-space: nowrap; text-align: right; }

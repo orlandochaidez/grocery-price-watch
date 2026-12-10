@@ -792,8 +792,8 @@ function renderHotDeals() {
     `<div class="deal-store">${d.lo.store.name} · ${d.lo.store.address}</div>` +
     `<div class="deal-item">${itemName(d.item)}</div>` +
     `<div class="deal-price-row"><span class="deal-price">${money(d.lo.entry.p)}</span>` +
-    `<span class="deal-was">${money(d.hi.entry.p)}</span><span class="deal-was-store">${tf("atStore", { store: d.hi.store.name })}</span>` +
-    `<span class="deal-save">${tf("savePct", { n: d.savePct })}</span></div>` +
+    `<span class="deal-save">${tf("savePct", { n: d.savePct })}</span>` +
+    `<span class="deal-was-wrap"><span class="deal-was">${money(d.hi.entry.p)}</span> <span class="deal-was-store">${tf("atStore", { store: d.hi.store.name })}</span></span></div>` +
     `<p class="deal-terms">${sizeText(d.lo.entry.size || d.item.size)} · ${money(d.lo.up)}/${unitLabelFor(d.item.unitLabel)} vs ${money(d.hi.up)}/${unitLabelFor(d.item.unitLabel)} ${tf("atStore", { store: d.hi.store.name })}. ${tf("lastVerified", { d: fmtDateShort(d.lo.entry.v) })}.</p>` +
     (srcLink ? `<p class="deal-src-line">${srcLink}</p>` : "") +
     addControlHTML(d.item.id, d.lo.store.id, "grid") +
