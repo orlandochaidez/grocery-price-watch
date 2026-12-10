@@ -111,6 +111,21 @@ function applyRegionUI() {
 
 /* ZIP entry — same as app.js: resolve to a zone and switch; an
    unplaceable ZIP never guesses. */
+function updateZipClearBtn() {
+  const b = document.getElementById("zip-clear");
+  if (b) { b.hidden = !GPW_ZIP; b.textContent = t("zipClear") + (GPW_ZIP ? " (" + GPW_ZIP + ")" : ""); }
+  const input = document.getElementById("zip-input");
+  if (input && GPW_ZIP && !input.value) input.value = GPW_ZIP;
+}
+function clearZip() {
+  setGpwZip(null);
+  const input = document.getElementById("zip-input");
+  if (input) input.value = "";
+  const status = document.getElementById("zip-status");
+  if (status) { status.textContent = ""; status.hidden = true; }
+  updateZipClearBtn();
+  switchCity(CITY);
+}
 function applyZip() {
   const input = document.getElementById("zip-input");
   const status = document.getElementById("zip-status");
@@ -125,9 +140,21 @@ function applyZip() {
     if (status) { status.hidden = false; status.textContent = t("zipNotCovered"); }
     return;
   }
+  // Known Bakersfield ZIP5: persist it — store lists sort closest-first
+  // with distances. Unknown 933xx / other zones: city only, no distances.
+  const known = city === "bakersfield" && !!zipCentroid(digits);
+  setGpwZip(known ? digits : null);
   // switchCity clears the note (stale-zone fix); set it fresh after.
   switchCity(city);
-  if (status) { status.hidden = false; status.textContent = tf("zipFound", { zone: GPW.meta.city }); }
+  updateZipClearBtn();
+  if (status) {
+    status.hidden = false;
+    status.textContent = known
+      ? tf("zipNear", { zone: GPW.meta.city, zip: digits })
+      : (digits.startsWith("933")
+        ? tf("zipNoDist", { zone: GPW.meta.city, zip: digits })
+        : tf("zipFound", { zone: GPW.meta.city }));
+  }
 }
 
 /* ---------- Basket comparison: coverage honesty + two-stop plan ----------
@@ -229,19 +256,20 @@ function wireOfferToggles(root, onChange) {
 function basketPlanHTML(ct, ids) {
   let html = "";
   const sorted = ct.storeTotals.filter(x => x.count > 0)
-    .sort((a, b) => (b.full - a.full) || (b.count - a.count) || (a.total - b.total));
+    .sort((a, b) => (b.full - a.full) || (b.count - a.count) || (a.total - b.total) ||
+      ((storeDistanceMi(a.store) ?? 1e9) - (storeDistanceMi(b.store) ?? 1e9)));
   for (const st of sorted) {
     const isBest = ct.bestSingle && st.store.id === ct.bestSingle.store.id;
     const missing = st.missing.length
       ? ` · ${tf("basketMissing", { items: st.missing.map(id => itemName(itemById(id))).join(", ") })}` : "";
-    html += `<div class="basket-line${isBest ? " best" : ""}${st.full ? "" : " partial"}"><span>${st.store.name} ` +
+    html += `<div class="basket-line${isBest ? " best" : ""}${st.full ? "" : " partial"}"><span>${st.store.name}${distText(st.store) ? " · " + distText(st.store) : ""} ` +
       `<span class="count">${tf("basketPriced", { n: st.count, m: ids.length })}${missing}</span></span>` +
       `<span>${money(st.total)}${st.full ? "" : t("basketPartial")}${isBest ? t("basketCheapestStop") : ""}</span></div>`;
   }
   const splitGroups = () => [ct.bestSplit.a, ct.bestSplit.b].map(s => {
     const lines = ct.bestSplit.groups[s.id].map(l =>
       `<div class="split-line"><span>${itemName(itemById(l.id))} ×${l.qty}</span><span>${money(l.price * l.qty)}</span></div>`).join("");
-    return `<div class="split-store"><strong>${s.name}</strong> <span class="split-addr">${s.address || ""}</span>${lines}` +
+    return `<div class="split-store"><strong>${s.name}</strong> <span class="split-addr">${s.address || ""}${distText(s) ? " · " + distText(s) : ""}</span>${lines}` +
       `<div class="split-line split-sub"><span>${t("basketSubtotal")}</span><span>${money(ct.bestSplit.subtotals[s.id])}</span></div></div>`;
   }).join("");
   if (ct.bestSingle && ct.bestSplit) {
@@ -534,6 +562,9 @@ const regionOhBtn = document.getElementById("region-ohio");
 if (regionOhBtn) regionOhBtn.addEventListener("click", () => { if (regionFor(CITY) !== "ohio") switchCity("columbus"); });
 const zipGoBtn = document.getElementById("zip-go");
 if (zipGoBtn) zipGoBtn.addEventListener("click", applyZip);
+const zipClearBtn = document.getElementById("zip-clear");
+if (zipClearBtn) zipClearBtn.addEventListener("click", clearZip);
+updateZipClearBtn();
 const zipInputEl = document.getElementById("zip-input");
 if (zipInputEl) zipInputEl.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); applyZip(); } });
 const langBtn = document.getElementById("lang-toggle");

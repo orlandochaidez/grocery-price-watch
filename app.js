@@ -224,6 +224,21 @@ function applyRegionUI() {
 
 /* ZIP entry: resolve to a zone and switch; an unplaceable ZIP never
    guesses — it says not covered yet and lists the covered areas. */
+function updateZipClearBtn() {
+  const b = document.getElementById("zip-clear");
+  if (b) { b.hidden = !GPW_ZIP; b.textContent = t("zipClear") + (GPW_ZIP ? " (" + GPW_ZIP + ")" : ""); }
+  const input = document.getElementById("zip-input");
+  if (input && GPW_ZIP && !input.value) input.value = GPW_ZIP;
+}
+function clearZip() {
+  setGpwZip(null);
+  const input = document.getElementById("zip-input");
+  if (input) input.value = "";
+  const status = document.getElementById("zip-status");
+  if (status) { status.textContent = ""; status.hidden = true; }
+  updateZipClearBtn();
+  switchCity(CITY);
+}
 function applyZip() {
   const input = document.getElementById("zip-input");
   const status = document.getElementById("zip-status");
@@ -238,9 +253,21 @@ function applyZip() {
     if (status) { status.hidden = false; status.textContent = t("zipNotCovered"); }
     return;
   }
+  // Known Bakersfield ZIP5: persist it — store lists sort closest-first
+  // with distances. Unknown 933xx / other zones: city only, no distances.
+  const known = city === "bakersfield" && !!zipCentroid(digits);
+  setGpwZip(known ? digits : null);
   // switchCity clears the note (stale-zone fix); set it fresh after.
   switchCity(city);
-  if (status) { status.hidden = false; status.textContent = tf("zipFound", { zone: GPW.meta.city }); }
+  updateZipClearBtn();
+  if (status) {
+    status.hidden = false;
+    status.textContent = known
+      ? tf("zipNear", { zone: GPW.meta.city, zip: digits })
+      : (digits.startsWith("933")
+        ? tf("zipNoDist", { zone: GPW.meta.city, zip: digits })
+        : tf("zipFound", { zone: GPW.meta.city }));
+  }
 }
 
 /* ---------- Search: filter the catalog by item name ---------- */
@@ -381,13 +408,18 @@ const LIST_CAP = 64;
 let listExpanded = false;
 
 function visibleItems() {
-  const list = rankedItems();
+  let list = rankedItems();
+  // Unpriced items (no verified price in this city) stay out of the
+  // default grid/table — they only surface on an intentional search,
+  // where the card shows "Not priced yet".
+  if (!searchQuery) list = list.filter(item => gridPrice(item));
   if (searchQuery) return list;
   return listExpanded ? list : list.slice(0, LIST_CAP);
 }
 
 function showMoreState() {
-  const total = rankedItems().length;
+  const total = searchQuery ? rankedItems().length
+    : rankedItems().filter(item => gridPrice(item)).length;
   if (searchQuery || total <= LIST_CAP) return null;
   return { expanded: listExpanded, more: total - LIST_CAP, total };
 }
@@ -931,25 +963,68 @@ function renderAdGrid() {
    The whole catalog, no 64 cap, each card headlined at the cheapest
    verified price (among the selected stores when a store filter is
    on, same as the main grid). Tap a card to compare every store.
-   Unpriced items don't belong here — no best price to show. */
+   Default order is POPULARITY (Orlando, Dec 9): the staples people
+   actually buy first — eggs, milk, chicken breast, water, steak —
+   then the rest in savings-spread order. Edit POPULARITY to retune;
+   unlisted items keep their ranked order after the listed ones.
+   An explicit sort (price/A–Z) or a search keeps its own order.
+   Unpriced items sink to the very bottom, after Show all. */
+const POPULARITY = [
+  "eggs12", "eggs18",                 // eggs, every size
+  "milkgal", "milkhalf",               // milk
+  "chicken",                           // chicken breast
+  "water24", "watergal",               // water, every size
+  "steak", "ribeye", "sirloin",        // steak cuts
+  "groundbeef", "bananas", "whitebread", "butter", "bacon",
+  "tortflour", "tortcorn", "rice", "blackbeans", "slicedcheese",
+  "cheddar", "cheerios", "bustelo", "groundcoffee", "coke", "soda12",
+  "thighs", "wings", "wholechicken", "rotisserie", "porkchops",
+  "chuckroast", "turkey", "salmon", "shrimp", "sausage", "deliham",
+  "potatoes", "onions", "tomatoes", "lettuce", "carrots", "avocados",
+  "peppers", "oranges", "apples", "grapes", "strawberries", "lemons",
+  "limes", "broccoli", "cucumbers", "cabbage", "zucchini", "celery",
+  "mushrooms", "sweetpotatoes", "garlic", "saladkits",
+  "creamcheese", "yogurt", "sourcream", "almondmilk", "oj",
+  "buns", "wheatbread", "bagels", "englishmuffins", "dinnerrolls",
+  "spaghetti", "tuna", "peanutbutter", "sugar", "flour", "oil",
+  "oliveoil", "mayo", "ketchup", "mustard", "ranch", "hotsauce",
+  "doritos", "tostitos", "cheetos", "lays", "ruffles", "funyuns",
+  "frozenpizza", "icecream", "benjerrys", "haagendazs", "bricecream",
+  "uncrust4", "uncrust8", "gatorade", "energydrink", "coffeecreamer",
+];
+const POP_RANK = new Map(POPULARITY.map((id, i) => [id, i]));
 const BEST_CAP = 10;
 let bestExpanded = false;
 function renderBestPrices() {
   const el = document.getElementById("best-prices");
   if (!el) return;
-  const shown = rankedItems().filter(item => gridPrice(item));
-  if (!shown.length) {
+  const matched = rankedItems();
+  let shown = matched.filter(item => gridPrice(item));
+  const unpriced = matched.filter(item => !gridPrice(item));
+  if (!searchQuery && filters.sort === "savings") {
+    shown = shown
+      .map((item, i) => ({ item, i, r: POP_RANK.has(item.id) ? POP_RANK.get(item.id) : Infinity }))
+      .sort((a, b) => (a.r - b.r) || (a.i - b.i))
+      .map(s => s.item);
+  }
+  if (!shown.length && !unpriced.length) {
     el.innerHTML = "<p class='section-sub'>" +
       ((filters.stores.length || filters.categories.length) ? t("noItemsFiltered") : t("noMatchGeneric")) + "</p>";
     return;
   }
-  // Top 10 first; a search is intentional and shows every match.
-  const capped = !searchQuery && !bestExpanded && shown.length > BEST_CAP;
+  // Top 10 priced first; a search is intentional and shows every match.
+  // Unpriced items only appear once expanded (or in search), at the bottom.
+  const total = shown.length + unpriced.length;
+  const capped = !searchQuery && !bestExpanded && total > BEST_CAP;
   const visible = capped ? shown.slice(0, BEST_CAP) : shown;
   let html = `<div class="item-grid">` + visible.map(adCardHTML).join("") + `</div>`;
-  if (!searchQuery && shown.length > BEST_CAP) {
+  if (!capped && unpriced.length) {
+    html += `<h3 class="best-unpriced-h">${t("bestUnpricedH")}</h3>` +
+      `<div class="item-grid">` + unpriced.map(adCardHTML).join("") + `</div>`;
+  }
+  if (!searchQuery && total > BEST_CAP) {
     html += `<div class="show-more-wrap"><button class="view-btn" id="best-show-all" type="button">` +
-      (bestExpanded ? t("bestShowLess") : tf("bestShowAll", { n: shown.length - BEST_CAP })) + `</button></div>`;
+      (bestExpanded ? t("bestShowLess") : tf("bestShowAll", { n: total - BEST_CAP })) + `</button></div>`;
   }
   el.innerHTML = html;
   const btn = document.getElementById("best-show-all");
@@ -977,7 +1052,10 @@ function renderTable() {
       `<th>${s.name}${s.member ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : ""}</th>`
     ).join("");
 
-  const items = visibleItems();
+  // Drop fully-empty rows: an item no shown store prices is just noise
+  // in the table (it still lives in search + Best Prices' bottom).
+  const items = visibleItems().filter(item =>
+    stores.some(s => priceEntry(item.id, s.id)));
   const all = rankedItems();
   const pricedAll = all.filter(i => cheapestStore(i)).length;
   let html = "";
@@ -992,9 +1070,9 @@ function renderTable() {
         : e.t === "online" ? ' <span class="tag tag-online">' + t("tagOnline") + '</span>'
         : e.t === "member" ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "";
       const sizeNote = e.size ? `<span class="verified">${sizeText(e.size)}</span>` : "";
-      const note = e.note ? `<span class="verified">${e.note}</span>` : "";
+      const note = e.note ? `<span class="verified cell-note" title="${e.note.replace(/"/g, "&quot;")}">${e.note}</span>` : "";
       const ul = unitLine(item, e);
-      return `<td${isBest ? ' class="best"' : ""}>${money(e.p)}${tag}` +
+      return `<td${isBest ? ' class="best"' : ""}><span class="cell-price">${money(e.p)}</span>${tag}` +
         (ul ? `<span class="unit-price">${ul}</span>` : "") +
         `<span class="verified${freshClass(e.v)}">${tf("verifiedShort", { d: fmtDateShort(e.v) })}</span>${sizeNote}${note}</td>`;
     }).join("");
@@ -1115,19 +1193,20 @@ function wireOfferToggles(root, onChange) {
 function basketPlanHTML(ct, ids) {
   let html = "";
   const sorted = ct.storeTotals.filter(x => x.count > 0)
-    .sort((a, b) => (b.full - a.full) || (b.count - a.count) || (a.total - b.total));
+    .sort((a, b) => (b.full - a.full) || (b.count - a.count) || (a.total - b.total) ||
+      ((storeDistanceMi(a.store) ?? 1e9) - (storeDistanceMi(b.store) ?? 1e9)));
   for (const st of sorted) {
     const isBest = ct.bestSingle && st.store.id === ct.bestSingle.store.id;
     const missing = st.missing.length
       ? ` · ${tf("basketMissing", { items: st.missing.map(id => itemName(itemById(id))).join(", ") })}` : "";
-    html += `<div class="basket-line${isBest ? " best" : ""}${st.full ? "" : " partial"}"><span>${st.store.name} ` +
+    html += `<div class="basket-line${isBest ? " best" : ""}${st.full ? "" : " partial"}"><span>${st.store.name}${distText(st.store) ? " · " + distText(st.store) : ""} ` +
       `<span class="count">${tf("basketPriced", { n: st.count, m: ids.length })}${missing}</span></span>` +
       `<span>${money(st.total)}${st.full ? "" : t("basketPartial")}${isBest ? t("basketCheapestStop") : ""}</span></div>`;
   }
   const splitGroups = () => [ct.bestSplit.a, ct.bestSplit.b].map(s => {
     const lines = ct.bestSplit.groups[s.id].map(l =>
       `<div class="split-line"><span>${itemName(itemById(l.id))} ×${l.qty}</span><span>${money(l.price * l.qty)}</span></div>`).join("");
-    return `<div class="split-store"><strong>${s.name}</strong> <span class="split-addr">${s.address || ""}</span>${lines}` +
+    return `<div class="split-store"><strong>${s.name}</strong> <span class="split-addr">${s.address || ""}${distText(s) ? " · " + distText(s) : ""}</span>${lines}` +
       `<div class="split-line split-sub"><span>${t("basketSubtotal")}</span><span>${money(ct.bestSplit.subtotals[s.id])}</span></div></div>`;
   }).join("");
   if (ct.bestSingle && ct.bestSplit) {
@@ -1359,7 +1438,7 @@ function renderItemDetail() {
       `<div class="modal-store">${r.store.name}` +
       (isBestUp ? ' <span class="modal-best-tag">' + tf("modalCheapestPer", { u: unitLabelFor(item.unitLabel) }) + '</span>' : "") +
       (isBestTotal ? ' <span class="modal-best-tag">' + t("modalLowestTag") + '</span>' : "") + `${tag}${packBadge}` +
-      `<span class="addr">${r.store.address}${r.store.member ? t("memberOnly") : ""}</span></div>` +
+      `<span class="addr">${r.store.address}${distText(r.store) ? " · " + distText(r.store) : ""}${r.store.member ? t("memberOnly") : ""}</span></div>` +
       `<div class="modal-price">${money(r.entry.p)}` +
       (rul ? `<span class="unit-price">${rul}</span>` : "") +
       `<span class="modal-note${freshClass(r.entry.v)}">${tf("verifiedShort", { d: fmtDateShort(r.entry.v) })}</span>${sizeNote}${note}` +
@@ -1370,7 +1449,7 @@ function renderItemDetail() {
   for (const s of pricedStores()) {
     if (pricedIds.has(s.id)) continue;
     html += `<div class="modal-row unpriced">` +
-      `<div class="modal-store">${s.name}<span class="addr">${s.address}${s.member ? t("memberOnly") : ""}</span></div>` +
+      `<div class="modal-store">${s.name}<span class="addr">${s.address}${distText(s) ? " · " + distText(s) : ""}${s.member ? t("memberOnly") : ""}</span></div>` +
       `<div class="modal-price">—</div></div>`;
   }
   html += historyHTML(item);
@@ -1475,8 +1554,8 @@ function renderFilterDrawer() {
   html += `</div></div>`;
   html += `<div class="filter-group"><h4 class="filter-h">${t("filterStoresH")}</h4><div class="filter-pills">` +
     `<button class="filter-pill${!filters.stores.length ? " on" : ""}" data-fstore="">${t("filterAllStores")}</button>`;
-  for (const s of pricedStores()) {
-    html += `<button class="filter-pill${filters.stores.includes(s.id) ? " on" : ""}" data-fstore="${s.id}">${s.name}` +
+  for (const s of sortByDistance(pricedStores())) {
+    html += `<button class="filter-pill${filters.stores.includes(s.id) ? " on" : ""}" data-fstore="${s.id}">${s.name}${distText(s) ? " · " + distText(s) : ""}` +
       (s.member ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "") + `</button>`;
   }
   html += `</div></div>`;
@@ -1697,6 +1776,9 @@ const regionOhBtn = document.getElementById("region-ohio");
 if (regionOhBtn) regionOhBtn.addEventListener("click", () => { if (regionFor(CITY) !== "ohio") switchCity("columbus"); });
 const zipGoBtn = document.getElementById("zip-go");
 if (zipGoBtn) zipGoBtn.addEventListener("click", applyZip);
+const zipClearBtn = document.getElementById("zip-clear");
+if (zipClearBtn) zipClearBtn.addEventListener("click", clearZip);
+updateZipClearBtn();
 const zipInputEl = document.getElementById("zip-input");
 if (zipInputEl) zipInputEl.addEventListener("keydown", (e) => { if (e.key === "Enter") { e.preventDefault(); applyZip(); } });
 
@@ -1726,7 +1808,7 @@ function mapStoreRowHTML(s, counts) {
   const n = counts[s.id] || 0;
   return '<div class="map-store-row" data-map-store="' + s.id + '">' +
     '<div class="map-store-main"><strong>' + s.name + '</strong>' +
-    '<span class="map-store-addr">' + s.address + '</span>' +
+    '<span class="map-store-addr">' + s.address + (distText(s) ? ' · ' + distText(s) : '') + '</span>' +
     (n ? '<span class="map-store-wins">' + tf("mapCheapest", { n }) + '</span>' : "") +
     '</div><a class="map-dir-btn" href="' + mapDirectionsURL(s) +
     '" target="_blank" rel="noopener">' + t("mapDirections") + '</a></div>';
@@ -1739,11 +1821,11 @@ function renderStoreMap() {
   if (!el || !list) return;
   const counts = cheapestCounts();
   const stores = GPW.stores.filter(s => s.lat != null && s.lng != null);
-  list.innerHTML = stores.slice()
-    .sort((a, b) => (counts[b.id] || 0) - (counts[a.id] || 0))
+  list.innerHTML = (GPW_ZIP ? sortByDistance(stores) : stores.slice()
+    .sort((a, b) => (counts[b.id] || 0) - (counts[a.id] || 0)))
     .map(s => mapStoreRowHTML(s, counts)).join("");
   if (typeof L === "undefined") { loadLeaflet(); return; }
-  const key = CITY + "|" + GPW_LANG;
+  const key = CITY + "|" + GPW_LANG + "|" + (GPW_ZIP || "");
   if (storeMap && storeMapKey === key) { storeMap.invalidateSize(); return; }
   if (storeMap) { storeMap.remove(); storeMap = null; }
   storeMapKey = key;
@@ -1762,7 +1844,7 @@ function renderStoreMap() {
       iconSize: [30, 30], iconAnchor: [15, 15]
     });
     const marker = L.marker([s.lat, s.lng], { icon }).addTo(storeMap)
-      .bindPopup("<strong>" + s.name + "</strong><br>" + s.address +
+      .bindPopup("<strong>" + s.name + "</strong><br>" + s.address + (distText(s) ? " · " + distText(s) : "") +
         (n ? "<br>" + tf("mapCheapest", { n }) : "") +
         '<br><a href="' + mapDirectionsURL(s) + '" target="_blank" rel="noopener">' +
         t("mapDirections") + " \u2192</a>");

@@ -30,7 +30,7 @@ var GPW_I18N = {
     timedDealsH: "⏳ Timed Deals — They Die When The Clock Does",
     timedDealsSub: "Every deal below has a real end date. When the timer hits zero, the deal is gone — no extensions, no \"while supplies last\" games.",
     bestPricesH: "🏆 Best Prices — Every Item at Its Cheapest",
-    bestPricesSub: "Every item we track, at the cheapest verified price in town. Tap any card to compare every store.",
+    bestPricesSub: "The staples people buy most, first — eggs, milk, chicken, water, steak — each at the cheapest verified price in town. Tap any card to compare every store.",
     pricesH: "💰 Best Prices — Every Item, Cheapest Store",
     searchPlaceholder: "Search items — try eggs, chicken, Coke…",
     searchAria: "Search items",
@@ -45,7 +45,7 @@ var GPW_I18N = {
     uploadP2: "What to include: <strong>1)</strong> photo of the shelf tag or receipt &nbsp; <strong>2)</strong> store name + address &nbsp; <strong>3)</strong> date + time you saw it.",
     uploadP3: "How it gets on the site: we approve it — or it goes up automatically once <strong>3 different people</strong> report the same deal within 48 hours. A deal expires unless somebody re-confirms it, so stale prices die on their own.",
     footerP1: "<strong>Grocery Price Watch</strong> — now covering California and Ohio.",
-    footerP2: "Prices are verified one store at a time, a few times a week. If a price is wrong, it's because a store changed it — tell us and we'll fix it. Checked store by store, never Instacart prices.",
+    footerP2: "Prices are checked store by store, a few times a week — weekly ads flip the morning they go live. If a price is wrong, it's because a store changed it — tell us and we'll fix it.",
     footerP3: "Membership stores (Costco, Sam's Club) need a membership. Online prices can differ from in-store prices. Always check the shelf tag.",
     searchCountOne: "{n} item matches “{q}”",
     searchCountMany: "{n} items match “{q}”",
@@ -183,6 +183,7 @@ var GPW_I18N = {
     modalLockedSize: "Locked size: {size}",
     modalPackSize: "{size} pack",
     bestShowAll: "Show all ({n} more)",
+    bestUnpricedH: "Not priced yet in this city",
     bestShowLess: "Show less",
     basketSearchPlaceholder: "Search items to add…",
     basketSearchAria: "Search basket items",
@@ -192,7 +193,12 @@ var GPW_I18N = {
     footerShort: "Checked store by store, never Instacart prices.",
     moreInfo: "More info",
     lessInfo: "Less info",
-    zipInvalid: "Enter a 5-digit ZIP code."
+    zipInvalid: "Enter a 5-digit ZIP code.",
+    zipNear: "Showing {zone} prices, closest stores to {zip} first.",
+    zipNoDist: "Showing {zone} prices. We don't have distances for {zip} yet, so stores are in the usual order.",
+    zipClear: "Clear ZIP",
+    distMi: "{d} mi",
+    distFromZip: "{d} mi from {zip}"
   },
   es: {
     langToggle: "English",
@@ -208,7 +214,7 @@ var GPW_I18N = {
     timedDealsH: "⏳ Ofertas por tiempo limitado — Se acaban cuando se acaba el reloj",
     timedDealsSub: "Cada oferta de abajo tiene una fecha real de vencimiento. Cuando el temporizador llega a cero, la oferta se acabó — sin extensiones, sin juegos de \"hasta agotar existencias\".",
     bestPricesH: "🏆 Mejores precios — Cada producto a su precio más bajo",
-    bestPricesSub: "Cada producto que seguimos, al precio verificado más barato de la ciudad. Toca cualquier tarjeta para comparar todas las tiendas.",
+    bestPricesSub: "Primero lo que más compra la gente — huevos, leche, pollo, agua, bistec — cada uno al precio verificado más barato de la ciudad. Toca cualquier tarjeta para comparar todas las tiendas.",
     pricesH: "💰 Mejores precios — cada artículo, su tienda más barata",
     searchPlaceholder: "Buscar artículos — prueba huevos, pollo, Coca-Cola…",
     searchAria: "Buscar artículos",
@@ -223,7 +229,7 @@ var GPW_I18N = {
     uploadP2: "Qué incluir: <strong>1)</strong> foto de la etiqueta del estante o del recibo &nbsp; <strong>2)</strong> nombre de la tienda + dirección &nbsp; <strong>3)</strong> fecha + hora en que lo viste.",
     uploadP3: "Cómo llega al sitio: lo aprobamos nosotros — o se publica automáticamente cuando <strong>3 personas diferentes</strong> reportan la misma oferta dentro de 48 horas. Una oferta vence a menos que alguien la vuelva a confirmar, así los precios viejos mueren solos.",
     footerP1: "<strong>Grocery Price Watch</strong> — ahora en California y Ohio.",
-    footerP2: "Los precios se verifican tienda por tienda, varias veces por semana. Si un precio está mal, es porque la tienda lo cambió — avísanos y lo corregimos. Revisados tienda por tienda, nunca precios de Instacart.",
+    footerP2: "Los precios se revisan tienda por tienda, varias veces por semana — los anuncios semanales se actualizan la mañana en que salen. Si un precio está mal, es porque la tienda lo cambió — avísanos y lo corregimos.",
     footerP3: "Las tiendas de membresía (Costco, Sam's Club) requieren membresía. Los precios en línea pueden diferir de los precios en tienda. Siempre revisa la etiqueta del estante.",
     searchCountOne: "{n} artículo coincide con “{q}”",
     searchCountMany: "{n} artículos coinciden con “{q}”",
@@ -361,6 +367,7 @@ var GPW_I18N = {
     modalLockedSize: "Tamaño estándar: {size}",
     modalPackSize: "Paquete de {size}",
     bestShowAll: "Ver todo ({n} más)",
+    bestUnpricedH: "Aún sin precio en esta ciudad",
     bestShowLess: "Ver menos",
     basketSearchPlaceholder: "Buscar artículos para agregar…",
     basketSearchAria: "Buscar artículos de la canasta",
@@ -370,7 +377,12 @@ var GPW_I18N = {
     footerShort: "Revisados tienda por tienda, nunca precios de Instacart.",
     moreInfo: "Más información",
     lessInfo: "Menos información",
-    zipInvalid: "Escribe un código postal de 5 dígitos."
+    zipInvalid: "Escribe un código postal de 5 dígitos.",
+    zipNear: "Mostrando precios de {zone}, tiendas más cercanas a {zip} primero.",
+    zipNoDist: "Mostrando precios de {zone}. Aún no tenemos distancias para {zip}, así que las tiendas están en el orden habitual.",
+    zipClear: "Borrar código postal",
+    distMi: "{d} mi",
+    distFromZip: "{d} mi de {zip}"
   }
 };
 
@@ -573,6 +585,52 @@ function resolveZip(zip) {
   const digits = String(zip || "").replace(/\D/g, "");
   if (digits.length !== 5) return null;
   return GPW_ZIP_PREFIXES[digits.slice(0, 3)] || null;
+}
+
+/* Bakersfield ZIP5 centroids (OpenStreetMap/Nominatim postalcode lookup,
+   Dec 9 2026) — straight-line distance only, never driving distance.
+   Only these ZIPs get distances; any other 933xx shows the city in the
+   usual order with an honest note. */
+var GPW_ZIP_CENTROIDS = {
+  "93301": [35.37884, -119.02602], "93304": [35.34131, -119.03060],
+  "93305": [35.40150, -118.99326], "93306": [35.38655, -118.92916],
+  "93307": [35.32670, -118.96831], "93308": [35.41299, -119.08171],
+  "93309": [35.34555, -119.05873], "93311": [35.32698, -119.11458],
+  "93312": [35.40736, -119.11953], "93313": [35.30102, -119.06939],
+  "93314": [35.35907, -119.15493]
+};
+var GPW_ZIP = null;
+try { GPW_ZIP = localStorage.getItem("gpw-zip") || null; } catch (e) {}
+if (GPW_ZIP && !GPW_ZIP_CENTROIDS[GPW_ZIP]) GPW_ZIP = null;
+function setGpwZip(zip) {
+  GPW_ZIP = (zip && GPW_ZIP_CENTROIDS[zip]) ? zip : null;
+  try {
+    if (GPW_ZIP) localStorage.setItem("gpw-zip", GPW_ZIP);
+    else localStorage.removeItem("gpw-zip");
+  } catch (e) {}
+}
+function zipCentroid(zip) { return GPW_ZIP_CENTROIDS[zip] || null; }
+/* Miles from the saved ZIP centroid to a store, or null when no ZIP is
+   set / the store has no coordinates. */
+function storeDistanceMi(store) {
+  const c = GPW_ZIP && GPW_ZIP_CENTROIDS[GPW_ZIP];
+  if (!c || !store || store.lat == null || store.lng == null) return null;
+  const R = 3958.8, rad = Math.PI / 180;
+  const dLat = (store.lat - c[0]) * rad, dLng = (store.lng - c[1]) * rad;
+  const a = Math.sin(dLat / 2) ** 2 +
+    Math.cos(c[0] * rad) * Math.cos(store.lat * rad) * Math.sin(dLng / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(a));
+}
+function distText(store) {
+  const d = storeDistanceMi(store);
+  return d == null ? "" : tf("distMi", { d: d.toFixed(1) });
+}
+/* Closest-first copy of a store list when a ZIP is set; original order
+   otherwise. Never hides far stores. */
+function sortByDistance(stores) {
+  if (!GPW_ZIP) return stores.slice();
+  return stores.slice().sort((a, b) =>
+    (storeDistanceMi(a) ?? 1e9) - (storeDistanceMi(b) ?? 1e9));
 }
 
 function cycleText(c) {
