@@ -530,3 +530,20 @@ a.deal-src { color: var(--green); text-decoration: underline; }
 #hist-chart { width: 100%; height: auto; display: block; }
 .hist-stats { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 4px; font-size: .95rem; }
 .hist-since { color: #5a6b7a; font-size: .85rem; margin: 6px 0 0; }
+
+/* Compact location picker (Dec 9 cart upgrade): one city button opens
+   the region/city/ZIP panel; Deal Clock + search stay right below. */
+.location-row { display: flex; justify-content: center; margin: 8px 0 0; }
+.location-btn { background: #fff; border-color: #fff; color: var(--masthead-dark); font-weight: 800; }
+.location-panel[hidden] { display: none; }
+
+/* Offer switches + two-stop grouped plan */
+.offer-toggles { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 10px; }
+.offer-switch { display: inline-flex; align-items: center; gap: 7px; font-size: 0.9rem; font-weight: 600; cursor: pointer; }
+.offer-switch input { width: 18px; height: 18px; accent-color: var(--green); }
+.offer-note { flex-basis: 100%; margin: 0; color: var(--muted); font-size: 0.8rem; }
+.split-store { margin-top: 10px; }
+.split-addr { color: var(--muted); font-size: 0.82rem; }
+.split-line { display: flex; justify-content: space-between; gap: 12px; padding: 3px 0 3px 10px; }
+.split-sub { font-weight: 700; border-top: 1px solid var(--border); margin-top: 2px; }
+.split-total { font-weight: 800; border-top: 2px solid var(--border); margin-top: 10px; padding-left: 0; }

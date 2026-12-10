@@ -183,6 +183,34 @@ function regionFor(city) {
 
 /* Region tabs + ZIP row: California shows the 5 zone pills + ZIP entry;
    Ohio shows the 2 city pills. The ZIP row hides outside California. */
+/* Compact location picker: one button with the current city opens the
+   existing region/city/ZIP controls in a panel. */
+function updateLocationBtn() {
+  const btn = document.getElementById("location-btn");
+  if (!btn) return;
+  btn.textContent = tf("locationBtn", { city: GPW.meta.city });
+  btn.setAttribute("aria-label", t("locationChange") + ": " + GPW.meta.city);
+}
+function setLocationPanel(open) {
+  const panel = document.getElementById("location-panel");
+  const btn = document.getElementById("location-btn");
+  if (panel) panel.hidden = !open;
+  if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+}
+function wireLocationPicker() {
+  const btn = document.getElementById("location-btn");
+  if (btn) btn.addEventListener("click", () => {
+    const panel = document.getElementById("location-panel");
+    setLocationPanel(panel ? panel.hidden : true);
+  });
+  // Picking a city closes the panel; region tabs and ZIP stay open so
+  // the sub-choices / status note remain visible.
+  for (const id of CITY_IDS) {
+    const b = document.getElementById("city-" + id.replace(/_/g, "-"));
+    if (b) b.addEventListener("click", () => setLocationPanel(false));
+  }
+}
+
 function applyRegionUI() {
   const region = regionFor(CITY);
   const setOn = (id, on) => { const el = document.getElementById(id); if (el) el.classList.toggle("on", on); };
@@ -527,6 +555,7 @@ function switchCity(city) {
     if (btn) btn.classList.toggle("on", city === id);
   }
   applyRegionUI();
+  updateLocationBtn();
   tickCountdowns();
   renderAll();
   loadCart();
@@ -949,6 +978,142 @@ function renderTable() {
   renderShowMore();
 }
 
+/* ---------- Basket comparison: coverage honesty + two-stop plan ----------
+   Member prices count by default (Orlando, Dec 4); clip-required coupons
+   are opt-in. A switched-off price counts as MISSING at that store — we
+   never derive a regular price from a deal/note, and a missing price is
+   never treated as $0. Partial baskets rank below complete ones and are
+   never called the cheapest complete trip.
+   DATA GAP: entries carry ONE type (shelf|clip|member|online), so an
+   offer requiring BOTH membership and a clipped coupon (e.g. Just for U
+   digital coupons) can't be distinguished from clip-only — it follows
+   the clip switch alone. */
+let offerPrefs = { member: true, clip: false };
+let offerPrefsLoaded = false;
+function loadOfferPrefs() {
+  if (offerPrefsLoaded) return;
+  offerPrefsLoaded = true;
+  try {
+    const p = JSON.parse(localStorage.getItem("gpw-offer-prefs") || "null");
+    if (p && typeof p === "object") {
+      if (typeof p.member === "boolean") offerPrefs.member = p.member;
+      if (typeof p.clip === "boolean") offerPrefs.clip = p.clip;
+    }
+  } catch (e) {}
+}
+function saveOfferPrefs() {
+  try { localStorage.setItem("gpw-offer-prefs", JSON.stringify(offerPrefs)); } catch (e) {}
+}
+function entryAllowed(e) {
+  if (!e) return false;
+  if (e.t === "member") return offerPrefs.member;
+  if (e.t === "clip") return offerPrefs.clip;
+  return true;
+}
+function basketEntry(itemId, storeId) {
+  loadOfferPrefs();
+  const e = priceEntry(itemId, storeId);
+  return entryAllowed(e) ? e : null;
+}
+
+/* ids + qtyOf(id). Store totals carry the missing item ids; the best
+   split assigns every item to the cheaper of the pair (ties to the
+   first store) with per-store lines + subtotals. */
+function computeBasket(ids, qtyOf) {
+  const storeTotals = GPW.stores.map(s => {
+    let total = 0; const missing = [];
+    for (const id of ids) {
+      const e = basketEntry(id, s.id);
+      if (e) total += e.p * qtyOf(id); else missing.push(id);
+    }
+    return { store: s, total, count: ids.length - missing.length, missing, full: missing.length === 0 };
+  });
+  const fullStores = storeTotals.filter(x => x.full).sort((a, b) => a.total - b.total);
+  let bestSplit = null;
+  for (let i = 0; i < GPW.stores.length; i++) {
+    for (let j = i + 1; j < GPW.stores.length; j++) {
+      const a = GPW.stores[i], b = GPW.stores[j];
+      let total = 0, ok = true;
+      const groups = { [a.id]: [], [b.id]: [] };
+      for (const id of ids) {
+        const ea = basketEntry(id, a.id), eb = basketEntry(id, b.id);
+        if (!ea && !eb) { ok = false; break; }
+        const q = qtyOf(id);
+        if (ea && (!eb || ea.p <= eb.p)) { total += ea.p * q; groups[a.id].push({ id, qty: q, price: ea.p }); }
+        else { total += eb.p * q; groups[b.id].push({ id, qty: q, price: eb.p }); }
+      }
+      if (ok && (!bestSplit || total < bestSplit.total)) {
+        const sub = sid => groups[sid].reduce((n, l) => n + l.price * l.qty, 0);
+        bestSplit = { a, b, total, groups, subtotals: { [a.id]: sub(a.id), [b.id]: sub(b.id) } };
+      }
+    }
+  }
+  return { storeTotals, bestSingle: fullStores[0] || null, bestSplit };
+}
+
+function offerTogglesHTML() {
+  loadOfferPrefs();
+  const sw = (key, label) =>
+    `<label class="offer-switch"><input type="checkbox" data-offer="${key}"${offerPrefs[key] ? " checked" : ""}>` +
+    `<span>${label}</span></label>`;
+  return `<div class="offer-toggles">${sw("member", t("offerMember"))}${sw("clip", t("offerClip"))}` +
+    `<p class="offer-note">${t("offerNote")}</p></div>`;
+}
+function wireOfferToggles(root, onChange) {
+  if (!root || !root.querySelectorAll) return;
+  root.querySelectorAll("[data-offer]").forEach(box => {
+    box.addEventListener("change", () => {
+      offerPrefs[box.getAttribute("data-offer")] = box.checked;
+      saveOfferPrefs();
+      onChange();
+    });
+  });
+}
+
+/* Store lines (complete first, then partial by coverage) + the
+   recommendation: exact two-stop savings vs the cheapest COMPLETE
+   one-store basket; a tie recommends one stop; when only the split
+   covers the list, no dollar-savings claim is made. */
+function basketPlanHTML(ct, ids) {
+  let html = "";
+  const sorted = ct.storeTotals.filter(x => x.count > 0)
+    .sort((a, b) => (b.full - a.full) || (b.count - a.count) || (a.total - b.total));
+  for (const st of sorted) {
+    const isBest = ct.bestSingle && st.store.id === ct.bestSingle.store.id;
+    const missing = st.missing.length
+      ? ` · ${tf("basketMissing", { items: st.missing.map(id => itemName(itemById(id))).join(", ") })}` : "";
+    html += `<div class="basket-line${isBest ? " best" : ""}"><span>${st.store.name} ` +
+      `<span class="count">${tf("basketPriced", { n: st.count, m: ids.length })}${missing}</span></span>` +
+      `<span>${money(st.total)}${isBest ? t("basketCheapestStop") : ""}</span></div>`;
+  }
+  const splitGroups = () => [ct.bestSplit.a, ct.bestSplit.b].map(s => {
+    const lines = ct.bestSplit.groups[s.id].map(l =>
+      `<div class="split-line"><span>${itemName(itemById(l.id))} ×${l.qty}</span><span>${money(l.price * l.qty)}</span></div>`).join("");
+    return `<div class="split-store"><strong>${s.name}</strong> <span class="split-addr">${s.address || ""}</span>${lines}` +
+      `<div class="split-line split-sub"><span>${t("basketSubtotal")}</span><span>${money(ct.bestSplit.subtotals[s.id])}</span></div></div>`;
+  }).join("");
+  if (ct.bestSingle && ct.bestSplit) {
+    const save = ct.bestSingle.total - ct.bestSplit.total;
+    if (save >= 0.01) {
+      html += `<div class="basket-split">🪓 <strong>${tf("basketTwoStopsSave", { s: money(save) })}</strong>` +
+        splitGroups() +
+        `<div class="split-line split-total"><span>${t("basketCombined")}</span><span>${money(ct.bestSplit.total)}</span></div></div>`;
+    } else {
+      html += `<p class="basket-total-line">${t("basketOneStopPrefix")}<strong>${ct.bestSingle.store.name} ${tf("basketAt", { total: money(ct.bestSingle.total) })}</strong>. ${t("basketTie")}</p>`;
+    }
+  } else if (ct.bestSplit) {
+    html += `<p class="basket-total-line">${t("basketNoSingle")}</p>` +
+      `<div class="basket-split">🪓 <strong>${t("basketTwoStopsCover")}</strong>` +
+      splitGroups() +
+      `<div class="split-line split-total"><span>${t("basketCombined")}</span><span>${money(ct.bestSplit.total)}</span></div></div>`;
+  } else if (ct.bestSingle) {
+    html += `<p class="basket-total-line">${t("basketOneStopPrefix")}<strong>${ct.bestSingle.store.name} ${tf("basketAt", { total: money(ct.bestSingle.total) })}</strong>.</p>`;
+  } else {
+    html += `<p class="basket-total-line">${t("basketNoCover")}</p>`;
+  }
+  return html;
+}
+
 /* ---------- Basket builder ---------- */
 const basket = new Set();
 
@@ -977,60 +1142,11 @@ function renderBasketResults() {
     return;
   }
   const ids = [...basket];
-  // Per-store totals (only over items that store carries)
-  const storeTotals = GPW.stores.map(s => {
-    let total = 0, count = 0;
-    for (const id of ids) {
-      const e = priceEntry(id, s.id);
-      if (e) { total += e.p; count++; }
-    }
-    return { store: s, total, count, full: count === ids.length };
-  });
-  const fullStores = storeTotals.filter(t => t.full).sort((a, b) => a.total - b.total);
-  const bestSingle = fullStores[0] || null;
-
-  // Best 2-store split: every item must be carried by at least one of the pair
-  let bestSplit = null;
-  for (let i = 0; i < GPW.stores.length; i++) {
-    for (let j = i + 1; j < GPW.stores.length; j++) {
-      const a = GPW.stores[i], b = GPW.stores[j];
-      let total = 0; const assign = {};
-      let ok = true;
-      for (const id of ids) {
-        const ea = priceEntry(id, a.id), eb = priceEntry(id, b.id);
-        if (!ea && !eb) { ok = false; break; }
-        if (ea && (!eb || ea.p <= eb.p)) { total += ea.p; (assign[a.id] = assign[a.id] || []).push(id); }
-        else { total += eb.p; (assign[b.id] = assign[b.id] || []).push(id); }
-      }
-      if (ok && (!bestSplit || total < bestSplit.total)) bestSplit = { a, b, total, assign };
-    }
-  }
-
-  let html = "<p><strong>" + tf(ids.length === 1 ? "basketOne" : "basketMany", { n: ids.length }) + "</strong> · " + t("basketUnit") + "</p>";
-  storeTotals.sort((x, y) => (y.full - x.full) || (x.total - y.total));
-  for (const tot of storeTotals) {
-    if (tot.count === 0) continue;
-    const cls = bestSingle && tot.store.id === bestSingle.store.id ? " best" : "";
-    html += `<div class="basket-line${cls}"><span>${tot.store.name} ` +
-      `<span class="count">${tot.count}/${ids.length} ${t("basketItemsWord")}${tot.full ? "" : t("basketPartial")}</span></span>` +
-      `<span>${money(tot.total)}${bestSingle && tot.store.id === bestSingle.store.id ? t("basketCheapestStop") : ""}</span></div>`;
-  }
-  if (!bestSingle) {
-    html += `<p class="basket-total-line">${t("basketNoSingle")}</p>`;
-  }
-  // Only pitch a split when it saves real money (>= 50c) — a 1-cent split is noise.
-  if (bestSplit && (!bestSingle || bestSplit.total < bestSingle.total - 0.50)) {
-    const save = bestSingle ? bestSingle.total - bestSplit.total : null;
-    const parts = [bestSplit.a, bestSplit.b].map(s => {
-      const names = (bestSplit.assign[s.id] || []).map(id => itemName(itemById(id))).join(", ");
-      return `<strong>${s.name}</strong>: ${names}`;
-    }).join("<br>");
-    html += `<div class="basket-split">🪓 <strong>${t("basketSplit")}</strong> ${money(bestSplit.total)} ${t("basketSplitAcross")}` +
-      (save != null ? ` ${tf("basketSaves", { s: money(save) })}` : "") + `<br>${parts}</div>`;
-  } else if (bestSingle) {
-    html += `<p class="basket-total-line">${t("basketOneStopPrefix")}<strong>${bestSingle.store.name} ${tf("basketAt", { total: money(bestSingle.total) })}</strong>.</p>`;
-  }
-  el.innerHTML = html;
+  const ct = computeBasket(ids, () => 1);
+  el.innerHTML = offerTogglesHTML() +
+    "<p><strong>" + tf(ids.length === 1 ? "basketOne" : "basketMany", { n: ids.length }) + "</strong> · " + t("basketUnit") + "</p>" +
+    basketPlanHTML(ct, ids);
+  wireOfferToggles(el, renderBasketResults);
 }
 
 /* ---------- Item detail modal: tap any item, compare every store ----------
@@ -1407,30 +1523,8 @@ function cartTotals() {
   const ids = Object.keys(cart);
   let mix = 0;
   for (const id of ids) mix += cartLinePrice(id) || 0;
-  const storeTotals = GPW.stores.map(s => {
-    let total = 0, count = 0;
-    for (const id of ids) {
-      const e = priceEntry(id, s.id);
-      if (e) { total += e.p * cart[id].qty; count++; }
-    }
-    return { store: s, total, count, full: count === ids.length };
-  });
-  const fullStores = storeTotals.filter(t => t.full).sort((a, b) => a.total - b.total);
-  let bestSplit = null;
-  for (let i = 0; i < GPW.stores.length; i++) {
-    for (let j = i + 1; j < GPW.stores.length; j++) {
-      const a = GPW.stores[i], b = GPW.stores[j];
-      let total = 0, ok = true;
-      for (const id of ids) {
-        const ea = priceEntry(id, a.id), eb = priceEntry(id, b.id);
-        if (!ea && !eb) { ok = false; break; }
-        if (ea && (!eb || ea.p <= eb.p)) total += ea.p * cart[id].qty;
-        else total += eb.p * cart[id].qty;
-      }
-      if (ok && (!bestSplit || total < bestSplit.total)) bestSplit = { a, b, total };
-    }
-  }
-  return { ids, mix, storeTotals, bestSingle: fullStores[0] || null, bestSplit };
+  const ct = computeBasket(ids, id => cart[id].qty);
+  return { ids, mix, storeTotals: ct.storeTotals, bestSingle: ct.bestSingle, bestSplit: ct.bestSplit };
 }
 
 function renderCartButton() {
@@ -1506,26 +1600,14 @@ function renderCartDrawer() {
   });
 
   const ct = cartTotals();
-  let html = `<div class="cart-total-row"><span>${t("cartMixTotal")}</span><strong>${money(ct.mix)}</strong></div>`;
+  let html = offerTogglesHTML();
+  html += `<div class="cart-total-row"><span>${t("cartMixTotal")}</span><strong>${money(ct.mix)}</strong></div>`;
   html += `<p class="cart-note">${t("cartMixNote")}</p>`;
-  const sorted = ct.storeTotals.filter(x => x.count > 0).sort((a, b) => (b.full - a.full) || (a.total - b.total));
-  for (const st of sorted) {
-    const isBest = ct.bestSingle && st.store.id === ct.bestSingle.store.id;
-    html += `<div class="basket-line${isBest ? " best" : ""}"><span>${st.store.name} ` +
-      `<span class="count">${st.count}/${ct.ids.length} ${t("basketItemsWord")}${st.full ? "" : t("basketPartial")}</span></span>` +
-      `<span>${money(st.total)}${isBest ? t("basketCheapestStop") : ""}</span></div>`;
-  }
-  if (!ct.bestSingle) html += `<p class="cart-note">${t("cartNoSingle")}</p>`;
-  if (ct.bestSplit && (!ct.bestSingle || ct.bestSplit.total < ct.bestSingle.total - 0.50)) {
-    const save = ct.bestSingle ? ct.bestSingle.total - ct.bestSplit.total : null;
-    html += `<div class="basket-split">🪓 <strong>${t("basketSplit")}</strong> ${money(ct.bestSplit.total)} ${tf("cartSplitAcross", { a: ct.bestSplit.a.name, b: ct.bestSplit.b.name })}` +
-      (save != null ? ` ${tf("basketSaves", { s: money(save) })}` : "") + `</div>`;
-  } else if (ct.bestSingle) {
-    html += `<p class="basket-total-line">${t("basketOneStopPrefix")}<strong>${ct.bestSingle.store.name} ${tf("basketAt", { total: money(ct.bestSingle.total) })}</strong>.</p>`;
-  }
+  html += basketPlanHTML(ct, ct.ids);
   html += `<p class="cart-note">${t("cartTotalsOnly")}</p>`;
   html += `<p class="cart-note"><a href="cart.html">${t("cartViewFull")}</a></p>`;
   totalsEl.innerHTML = html;
+  wireOfferToggles(totalsEl, renderCartDrawer);
 }
 
 function openCart() {
@@ -1718,6 +1800,7 @@ if (filterDrawer) filterDrawer.addEventListener("click", (e) => {
 loadFilters();
 loadPageView();
 setView("ad");
+wireLocationPicker();
 switchCity(savedCity);
 renderBasketResults();
 tickCountdowns();
