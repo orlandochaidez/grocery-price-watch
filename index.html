@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Grocery Price Watch — Bakersfield</title>
 <meta name="description" content="Every grocery price in Bakersfield, verified. Cheapest store per item, timed deals with real countdowns, and a basket that tells you where to shop.">
-<link rel="stylesheet" href="styles.css?v=25">
+<link rel="stylesheet" href="styles.css?v=26">
 </head>
 <body>
 
@@ -108,6 +108,10 @@
   <section class="ad-page" id="basket-section">
     <h2 id="basket-h">🧺 Basket Builder — Where Should You Actually Shop?</h2>
     <p class="section-sub" id="basket-sub">Tap the items on your list. We total them at every store, show you the cheapest single stop — and the cheapest split across two stores, if splitting saves real money.</p>
+    <div class="basket-search-row">
+      <input id="basket-search" type="search" placeholder="Search items to add…" aria-label="Search basket items" autocomplete="off">
+      <p class="basket-grey-note" id="basket-grey-note">Greyed-out items have no verified price in this city yet.</p>
+    </div>
     <div class="basket-layout">
       <div class="basket-items" id="basket-items"></div>
       <div class="basket-results" id="basket-results">
@@ -124,7 +128,7 @@
   </section>
 
   <section class="ad-page about-page" id="about-section">
-    <p class="about-lead" id="tagline">Every price verified. No bots, no Instacart markups, no fake urgency — if a deal has a countdown, it has a real end date.</p>
+    <p class="about-lead" id="tagline">Every price verified. Checked store by store, no Instacart markups, no fake urgency — if a deal has a countdown, it has a real end date.</p>
     <p class="about-updated" id="updated-label"></p>
     <p class="about-note" id="clock-sub">Current ad: Nov 27 – Dec 1, 2026 (short Black Friday ad). New ad drops Wednesday. Prices in your cart can go UP Tuesday at midnight — check out before then.</p>
   </section>
@@ -133,8 +137,12 @@
 
 <footer>
   <p id="footer-p1"><strong>Grocery Price Watch</strong> — now covering California and Ohio.</p>
-  <p id="footer-p2">Prices are verified one store at a time, a few times a week. If a price is wrong, it's because a store changed it — tell us and we'll fix it. Never scraped by bots, never Instacart prices.</p>
-  <p class="fineprint" id="footer-p3">Membership stores (Costco, Sam's Club) need a membership. Online prices can differ from in-store prices. Always check the shelf tag.</p>
+  <p id="footer-short">Checked store by store, never Instacart prices.</p>
+  <button class="footer-more" id="footer-more" type="button">More info</button>
+  <div id="footer-extra" hidden>
+    <p id="footer-p2">Prices are verified one store at a time, a few times a week. If a price is wrong, it's because a store changed it — tell us and we'll fix it. Checked store by store, never Instacart prices.</p>
+    <p class="fineprint" id="footer-p3">Membership stores (Costco, Sam's Club) need a membership. Online prices can differ from in-store prices. Always check the shelf tag.</p>
+  </div>
 </footer>
 
 <!-- Item detail: tap any item to compare every store's price for it -->
@@ -164,6 +172,7 @@
     <p class="modal-sub" id="filter-sub">Narrow the list by store or category, or change the order.</p>
     <div id="filter-body"></div>
     <button class="view-btn" id="filter-clear" type="button">Clear all</button>
+    <button class="view-btn filter-done" id="filter-done" type="button">Done</button>
   </div>
 </div>
 
@@ -171,11 +180,11 @@
      time, and getElementById returns null for elements that haven't parsed
      yet — that is how Clear all lost its listener. -->
 <script src="data.js?v=41"></script>
-<script src="data-columbus.js?v=33"></script>
+<script src="data-columbus.js?v=34"></script>
 <script src="data-youngstown.js?v=20"></script>
 <script src="data-california.js?v=4"></script>
 <script src="data-history.js?v=5"></script>
-<script src="i18n.js?v=15"></script>
-<script src="app.js?v=35"></script>
+<script src="i18n.js?v=16"></script>
+<script src="app.js?v=36"></script>
 </body>
 </html>

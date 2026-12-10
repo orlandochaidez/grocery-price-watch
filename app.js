@@ -547,6 +547,7 @@ function switchCity(city) {
   document.getElementById("prices-sub").innerHTML = metaText(GPW.meta, "pricesSub");
   validateFilters();
   listExpanded = false;
+  bestExpanded = false;
   saveFilters();
   applyStaticStrings();
   renderFilterDrawer();
@@ -582,11 +583,29 @@ function applyStaticStrings() {
   const cartBtn = document.getElementById("cart-btn");
   if (cartBtn) cartBtn.setAttribute("aria-label", t("cartBtnAria"));
   set("filter-btn-label", t("filterBtn"));
-  const filterBtn = document.getElementById("filter-btn");
+  const basketSearchInput = document.getElementById("basket-search");
+if (basketSearchInput) basketSearchInput.addEventListener("input", () => {
+  basketQuery = basketSearchInput.value.trim().toLowerCase();
+  renderBasketChips();
+});
+const filterBtn = document.getElementById("filter-btn");
   if (filterBtn) filterBtn.setAttribute("aria-label", t("filterAria"));
   set("filter-drawer-title", t("filterTitle"));
   set("filter-sub", t("filterSub"));
   set("filter-clear", t("filterClearAll"));
+  set("filter-done", t("filterDone"));
+  set("basket-grey-note", t("basketGreyNote"));
+  const basketSearch = document.getElementById("basket-search");
+  if (basketSearch) {
+    basketSearch.placeholder = t("basketSearchPlaceholder");
+    basketSearch.setAttribute("aria-label", t("basketSearchAria"));
+  }
+  set("footer-short", t("footerShort"));
+  const footerMore = document.getElementById("footer-more");
+  if (footerMore) {
+    const open = !document.getElementById("footer-extra").hidden;
+    footerMore.textContent = open ? t("lessInfo") : t("moreInfo");
+  }
   const filterDrawer = document.getElementById("filter-drawer");
   if (filterDrawer) filterDrawer.setAttribute("aria-label", t("filterDrawerAria"));
   const filterClose = document.getElementById("filter-close");
@@ -670,6 +689,13 @@ function tickCountdowns() {
 }
 
 /* ---------- Hot deals: biggest real savings, computed from verified prices ---------- */
+
+/* "Tap to compare" only makes sense with 2+ priced stores — one-store
+   zones (Fresno/SF/Sacramento/Stockton) hide it. */
+function tapHintHTML() {
+  return pricedStores().length > 1 ? `<span class="tap-hint">${t("tapHint")}</span>` : "";
+}
+
 function renderHotDeals() {
   const scored = [];
   for (const item of GPW.items) {
@@ -709,7 +735,7 @@ function renderHotDeals() {
           `<p class="deal-terms">${dealTitle(d)} · ${tf("lastVerified", { d: fmtDateShort(d.verified) })}.</p>` +
           (srcLink ? `<p class="deal-src-line">${srcLink}</p>` : "") +
           addControlHTML(item.id, s.id, "grid") +
-          `<span class="tap-hint">${t("tapHint")}</span>` +
+          `${tapHintHTML()}` +
           `</div>`;
         }).join("");
         return;
@@ -734,12 +760,12 @@ function renderHotDeals() {
     `<div class="deal-store">${d.lo.store.name} · ${d.lo.store.address}</div>` +
     `<div class="deal-item">${itemName(d.item)}</div>` +
     `<div class="deal-price-row"><span class="deal-price">${money(d.lo.entry.p)}</span>` +
-    `<span class="deal-was">${money(d.hi.entry.p)} ${tf("atStore", { store: d.hi.store.name })}</span>` +
+    `<span class="deal-was">${money(d.hi.entry.p)}</span><span class="deal-was-store">${tf("atStore", { store: d.hi.store.name })}</span>` +
     `<span class="deal-save">${tf("savePct", { n: d.savePct })}</span></div>` +
-    `<p class="deal-terms">${sizeText(d.item.size)} · ${money(d.lo.up)}/${unitLabelFor(d.item.unitLabel)} vs ${money(d.hi.up)}/${unitLabelFor(d.item.unitLabel)} ${tf("atStore", { store: d.hi.store.name })}. ${tf("lastVerified", { d: fmtDateShort(d.lo.entry.v) })}.</p>` +
+    `<p class="deal-terms">${sizeText(d.lo.entry.size || d.item.size)} · ${money(d.lo.up)}/${unitLabelFor(d.item.unitLabel)} vs ${money(d.hi.up)}/${unitLabelFor(d.item.unitLabel)} ${tf("atStore", { store: d.hi.store.name })}. ${tf("lastVerified", { d: fmtDateShort(d.lo.entry.v) })}.</p>` +
     (srcLink ? `<p class="deal-src-line">${srcLink}</p>` : "") +
     addControlHTML(d.item.id, d.lo.store.id, "grid") +
-    `<span class="tap-hint">${t("tapHint")}</span>` +
+    `${tapHintHTML()}` +
     `</div>`;
   }).join("");
 }
@@ -833,7 +859,7 @@ function renderTimedDeals() {
       `<p class="deal-terms">${tf("verifiedOn", { d: fmtDateShort(d.verified) })}</p>` +
       (srcLink ? `<p class="deal-src-line">${srcLink}</p>` : "") +
       (known ? addControlHTML(d.itemId, d.storeId, "grid") : "") +
-      (known ? `<span class="tap-hint">${t("tapHint")}</span>` : "") +
+      (known ? `${tapHintHTML()}` : "") +
       `</div>`;
   }).join("");
 }
@@ -865,7 +891,7 @@ function adCardHTML(item) {
     return `<div class="item-card" data-item="${item.id}">${img}` +
       `<div class="ad-name">${itemName(item)}</div><div class="ad-size">${sizeText(item.size)}</div>` +
       `<div class="ad-unpriced">${t("notPricedYet")}</div>` +
-      `<span class="tap-hint">${t("tapHint")}</span></div>`;
+      `${tapHintHTML()}</div>`;
   }
   const tag = shown.entry.t === "clip" ? ' <span class="tag tag-clip">' + t("tagClip") + '</span>'
     : shown.entry.t === "online" ? ' <span class="tag tag-online">' + t("tagOnline") + '</span>'
@@ -883,7 +909,7 @@ function adCardHTML(item) {
     dealLine +
     `<div class="ad-verified${freshClass(shown.entry.v)}">${tf("verifiedShort", { d: fmtDateShort(shown.entry.v) })}</div>` +
     addControlHTML(item.id, null, "grid") +
-    `<span class="tap-hint">${t("tapHint")}</span></div>`;
+    `${tapHintHTML()}</div>`;
 }
 
 function renderAdGrid() {
@@ -906,6 +932,8 @@ function renderAdGrid() {
    verified price (among the selected stores when a store filter is
    on, same as the main grid). Tap a card to compare every store.
    Unpriced items don't belong here — no best price to show. */
+const BEST_CAP = 10;
+let bestExpanded = false;
 function renderBestPrices() {
   const el = document.getElementById("best-prices");
   if (!el) return;
@@ -915,7 +943,17 @@ function renderBestPrices() {
       ((filters.stores.length || filters.categories.length) ? t("noItemsFiltered") : t("noMatchGeneric")) + "</p>";
     return;
   }
-  el.innerHTML = `<div class="item-grid">` + shown.map(adCardHTML).join("") + `</div>`;
+  // Top 10 first; a search is intentional and shows every match.
+  const capped = !searchQuery && !bestExpanded && shown.length > BEST_CAP;
+  const visible = capped ? shown.slice(0, BEST_CAP) : shown;
+  let html = `<div class="item-grid">` + visible.map(adCardHTML).join("") + `</div>`;
+  if (!searchQuery && shown.length > BEST_CAP) {
+    html += `<div class="show-more-wrap"><button class="view-btn" id="best-show-all" type="button">` +
+      (bestExpanded ? t("bestShowLess") : tf("bestShowAll", { n: shown.length - BEST_CAP })) + `</button></div>`;
+  }
+  el.innerHTML = html;
+  const btn = document.getElementById("best-show-all");
+  if (btn) btn.addEventListener("click", () => { bestExpanded = !bestExpanded; renderBestPrices(); });
 }
 
 function setView(view) {
@@ -1082,9 +1120,9 @@ function basketPlanHTML(ct, ids) {
     const isBest = ct.bestSingle && st.store.id === ct.bestSingle.store.id;
     const missing = st.missing.length
       ? ` · ${tf("basketMissing", { items: st.missing.map(id => itemName(itemById(id))).join(", ") })}` : "";
-    html += `<div class="basket-line${isBest ? " best" : ""}"><span>${st.store.name} ` +
+    html += `<div class="basket-line${isBest ? " best" : ""}${st.full ? "" : " partial"}"><span>${st.store.name} ` +
       `<span class="count">${tf("basketPriced", { n: st.count, m: ids.length })}${missing}</span></span>` +
-      `<span>${money(st.total)}${isBest ? t("basketCheapestStop") : ""}</span></div>`;
+      `<span>${money(st.total)}${st.full ? "" : t("basketPartial")}${isBest ? t("basketCheapestStop") : ""}</span></div>`;
   }
   const splitGroups = () => [ct.bestSplit.a, ct.bestSplit.b].map(s => {
     const lines = ct.bestSplit.groups[s.id].map(l =>
@@ -1117,13 +1155,19 @@ function basketPlanHTML(ct, ids) {
 /* ---------- Basket builder ---------- */
 const basket = new Set();
 
+let basketQuery = "";
 function renderBasketChips() {
   const el = document.getElementById("basket-items");
-  el.innerHTML = GPW.items.map(item => {
+  const q = basketQuery;
+  const items = GPW.items.filter(item => !q || basket.has(item.id)
+    || item.name.toLowerCase().includes(q) || itemName(item).toLowerCase().includes(q)
+    || item.cat.toLowerCase().includes(q) || catName(item.cat).toLowerCase().includes(q)
+    || (item.aka || "").toLowerCase().includes(q) || itemAkaEs(item).toLowerCase().includes(q));
+  el.innerHTML = items.length ? items.map(item => {
     const hasPrice = cheapestStore(item) != null;
     return `<button class="basket-chip${basket.has(item.id) ? " on" : ""}" ` +
       `data-item="${item.id}" ${hasPrice ? "" : "disabled"}>${itemName(item)}</button>`;
-  }).join("");
+  }).join("") : `<p class="section-sub">${t("basketNoMatch")}</p>`;
   el.querySelectorAll(".basket-chip").forEach(btn => {
     btn.addEventListener("click", (e) => {
       e.stopPropagation();
@@ -1271,7 +1315,7 @@ function renderItemDetail() {
   const bestTotalRow = rows.find(r => r.entry.p === bestTotal);
   let html = `<h3 class="modal-title">${itemName(item)}</h3>` +
     (item.img ? `<img class="modal-img" src="${item.img}" alt="${itemName(item)}">` : "") +
-    `<p class="modal-sub">${sizeText(item.size)} · ${tf(rows.length === 1 ? "modalStoreOne" : "modalStoresMany", { n: rows.length })}</p>`;
+    `<p class="modal-sub">${tf("modalLockedSize", { size: sizeText(item.size) })} · ${tf(rows.length === 1 ? "modalStoreOne" : "modalStoresMany", { n: rows.length })}</p>`;
   if (bestUpRow) {
     html += addControlHTML(item.id, bestUpRow.store.id, "modal");
   }
@@ -1306,13 +1350,15 @@ function renderItemDetail() {
     const tag = r.entry.t === "clip" ? ' <span class="tag tag-clip">' + t("tagClip") + '</span>'
       : r.entry.t === "online" ? ' <span class="tag tag-online">' + t("tagOnline") + '</span>'
       : r.entry.t === "member" ? ' <span class="tag tag-member">' + t("tagMember") + '</span>' : "";
-    const sizeNote = r.entry.size ? `<span class="modal-note">${sizeText(r.entry.size)}</span>` : "";
+    const sizeDiff = r.entry.size && sizeText(r.entry.size) !== sizeText(item.size);
+    const sizeNote = r.entry.size && !sizeDiff ? `<span class="modal-note">${sizeText(r.entry.size)}</span>` : "";
+    const packBadge = sizeDiff ? ` <span class="modal-pack">${tf("modalPackSize", { size: sizeText(r.entry.size) })}</span>` : "";
     const note = r.entry.note ? `<span class="modal-note">${r.entry.note}</span>` : "";
     const rul = unitLine(item, r.entry);
     html += `<div class="modal-row${isFirst ? " best" : ""}">` +
       `<div class="modal-store">${r.store.name}` +
       (isBestUp ? ' <span class="modal-best-tag">' + tf("modalCheapestPer", { u: unitLabelFor(item.unitLabel) }) + '</span>' : "") +
-      (isBestTotal ? ' <span class="modal-best-tag">' + t("modalLowestTag") + '</span>' : "") + `${tag}` +
+      (isBestTotal ? ' <span class="modal-best-tag">' + t("modalLowestTag") + '</span>' : "") + `${tag}${packBadge}` +
       `<span class="addr">${r.store.address}${r.store.member ? t("memberOnly") : ""}</span></div>` +
       `<div class="modal-price">${money(r.entry.p)}` +
       (rul ? `<span class="unit-price">${rul}</span>` : "") +
@@ -1395,7 +1441,15 @@ document.addEventListener("click", (e) => {
   // the drawer's own listeners did not fire in the live browser across
   // three checks, so the document handler is the reliable close path.
   if (e.target.id === "cart-drawer" || e.target.closest("#cart-close")) closeCart();
-  if (e.target.id === "filter-drawer" || e.target.closest("#filter-close")) closeFilter();
+  if (e.target.id === "filter-drawer" || e.target.closest("#filter-close") || e.target.closest("#filter-done")) closeFilter();
+  if (e.target.closest("#footer-more")) {
+    const extra = document.getElementById("footer-extra");
+    if (extra) {
+      extra.hidden = !extra.hidden;
+      e.target.closest("#footer-more").textContent = extra.hidden ? t("moreInfo") : t("lessInfo");
+    }
+    return;
+  }
 });
 document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") { closeItemDetail(); closeCart(); closeFilter(); }
@@ -1451,6 +1505,9 @@ function renderFilterDrawer() {
 function renderFilterDot() {
   const dot = document.getElementById("filter-dot");
   if (dot) dot.hidden = !filtersActive();
+  const n = filters.stores.length + filters.categories.length + (filters.sort !== "savings" ? 1 : 0);
+  const label = document.getElementById("filter-btn-label");
+  if (label) label.textContent = n ? t("filterBtn") + " · " + n : t("filterBtn");
 }
 
 function openFilter() {

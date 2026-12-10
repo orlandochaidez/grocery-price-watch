@@ -234,9 +234,9 @@ function basketPlanHTML(ct, ids) {
     const isBest = ct.bestSingle && st.store.id === ct.bestSingle.store.id;
     const missing = st.missing.length
       ? ` · ${tf("basketMissing", { items: st.missing.map(id => itemName(itemById(id))).join(", ") })}` : "";
-    html += `<div class="basket-line${isBest ? " best" : ""}"><span>${st.store.name} ` +
+    html += `<div class="basket-line${isBest ? " best" : ""}${st.full ? "" : " partial"}"><span>${st.store.name} ` +
       `<span class="count">${tf("basketPriced", { n: st.count, m: ids.length })}${missing}</span></span>` +
-      `<span>${money(st.total)}${isBest ? t("basketCheapestStop") : ""}</span></div>`;
+      `<span>${money(st.total)}${st.full ? "" : t("basketPartial")}${isBest ? t("basketCheapestStop") : ""}</span></div>`;
   }
   const splitGroups = () => [ct.bestSplit.a, ct.bestSplit.b].map(s => {
     const lines = ct.bestSplit.groups[s.id].map(l =>
