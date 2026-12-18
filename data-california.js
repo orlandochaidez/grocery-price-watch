@@ -27,18 +27,18 @@ const GPW_CA_FRESNO = {
   meta: {
     "city": "Fresno, CA",
     "kicker": "FRESNO, CALIFORNIA",
-    "updated": "2026-12-16",
-    "updatedLabel": "Holiday ads verified Dec 16: Vons Dec 16–25, Save Mart + El Super Dec 16–22, Vallarta Dec 16–24, Foods Co Dec 16–29, Sprouts Dec 16–25, Whole Foods Dec 16–24, FoodMaxx Dec 16–25 — 37 stores, alcohol deals included. Trader Joe's everyday alcohol prices re-verified Dec 16. Save Mart, FoodMaxx, Foods Co, Dollar General, Sprouts, Whole Foods + Trader Joe's shelf prices are online pickup prices.",
-    "updatedLabelEs": "Anuncios navideños verificados el 16 de dic.: Vons 16–25 de dic., Save Mart y El Super 16–22 de dic., Vallarta 16–24 de dic., Foods Co 16–29 de dic., Sprouts 16–25 de dic., Whole Foods 16–24 de dic., FoodMaxx 16–25 de dic. — 37 tiendas, ofertas de alcohol incluidas. Precios diarios de alcohol de Trader Joe's reverificados el 16 de dic. Los precios de estante de Save Mart, FoodMaxx, Foods Co, Dollar General, Sprouts, Whole Foods y Trader Joe's son precios de recogida en línea.",
+    "updated": "2026-12-17",
+    "updatedLabel": "Holiday ads verified Dec 16: Vons Dec 16–25, Save Mart + El Super Dec 16–22, Vallarta Dec 16–24, Foods Co Dec 16–29, Sprouts Dec 16–25, Whole Foods Dec 16–24, FoodMaxx Dec 16–25 — 41 stores, alcohol deals included. Trader Joe's everyday alcohol prices re-verified Dec 16. Costco (W Shaw, N Abby + Clovis) and Trader Joe's Clovis online prices added Dec 17. Save Mart, FoodMaxx, Foods Co, Dollar General, Sprouts, Whole Foods + Trader Joe's shelf prices are online pickup prices.",
+    "updatedLabelEs": "Anuncios navideños verificados el 16 de dic.: Vons 16–25 de dic., Save Mart y El Super 16–22 de dic., Vallarta 16–24 de dic., Foods Co 16–29 de dic., Sprouts 16–25 de dic., Whole Foods 16–24 de dic., FoodMaxx 16–25 de dic. — 41 tiendas, ofertas de alcohol incluidas. Precios diarios de alcohol de Trader Joe's reverificados el 16 de dic. Precios en línea de Costco (W Shaw, N Abby y Clovis) y Trader Joe's Clovis agregados el 17 de dic. Los precios de estante de Save Mart, FoodMaxx, Foods Co, Dollar General, Sprouts, Whole Foods y Trader Joe's son precios de recogida en línea.",
     "adRollover": "2026-12-22T23:59:00-08:00",
     "adRolloverLabel": "⏰ DEAL CLOCK — SAVE MART + EL SUPER ADS END",
     "adRolloverLabelEs": "⏰ RELOJ DE OFERTAS — TERMINAN LOS ANUNCIOS DE SAVE MART Y EL SUPER",
     "clockSub": "Save Mart + El Super ads run Dec 16–22. Vallarta + Whole Foods end Dec 24; Vons, Sprouts + FoodMaxx end Dec 25; Foods Co ends Dec 29.",
     "clockSubEs": "Los anuncios de Save Mart y El Super son del 16–22 de dic. Vallarta y Whole Foods terminan el 24 de dic.; Vons, Sprouts y FoodMaxx el 25 de dic.; Foods Co el 29 de dic.",
-    "pricesSub": "Ad view shows every item like a weekly ad — photo, giant price, tap any card for details. Table view has all 37 stores. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. Verified dates turn orange after 2 weeks and red after 4 weeks, so you can see how fresh a price is.",
-    "pricesSubEs": "La vista de anuncio muestra cada artículo como un anuncio semanal — foto, precio en grande, toca cualquier tarjeta para ver los detalles. La vista de tabla tiene las 37 tiendas. Los precios se comparan por precio unitario ($/lb, $/oz, $/huevo) con un solo tamaño fijo por artículo. <span class=\"tag tag-clip\">CUPÓN</span> significa que primero hay que recortar un cupón. Las fechas de verificación se vuelven naranjas después de 2 semanas y rojas después de 4 semanas, para que veas qué tan fresco es un precio.",
-    "tableNote": "Vons Fresno is 5638 E Kings Canyon Rd, Fresno — its weekly ad (Dec 9–15) is the source for its prices, alcohol deals included. Save Mart prices come from the 4120 N West Ave store (weekly ad Dec 9–15 + online pickup prices) and apply to all 12 Fresno/Clovis Save Marts — same weekly ad, spot-checked. FoodMaxx prices are online pickup prices from 5422 N Blackstone Ave. Smart & Final is 5700 N Blackstone Ave (weekly ad Dec 9–15 + shelf prices). Vallarta (Clinton Ave, Cedar Ave + Clovis), El Super (Blackstone Ave + Tulare St) and Foods Co (Kings Canyon Rd + Shields Ave) prices come from their weekly ads Dec 9–15 — same ad at each chain’s Fresno stores; Foods Co shelf prices are online prices. El Super has extra Thu/Fri and Dec 10–13 specials. Aldi Clovis (1725 Herndon Ave) prices are in-store shelf prices. Dollar General Clovis (80 W Bullard Ave, fresh produce) and Sprouts (7477 N Blackstone Ave) prices are online prices; Sprouts deals come from its weekly ad Dec 9–15. Aldi W Shaw Ave (2072 W Shaw Ave) prices are in-store shelf prices. Whole Foods Fig Garden (650 W Shaw Ave) prices are online non-Prime prices; its deals come from the sales flyer Dec 9–15 (Prime members get an extra 10% off sale items). Vons Cedar Ave, Fowler Ave + Herndon Ave (Clovis) share the Kings Canyon Vons weekly ad — Cedar spot-checked same. FoodMaxx Fresno St, W Shaw Ave + Shaw Ave Clovis share the Blackstone FoodMaxx online prices — Shaw Clovis spot-checked same. Smart & Final N First St + Clovis share the Blackstone Smart & Final ad and prices — Clovis spot-checked same. Trader Joe's (8478 N Friant Rd) prices are online prices; alcohol shown at everyday prices.",
-    "tableNoteEs": "Vons Fresno está en 5638 E Kings Canyon Rd, Fresno — su anuncio semanal (9–15 de dic.) es la fuente de sus precios, ofertas de alcohol incluidas. Los precios de Save Mart vienen de la tienda de 4120 N West Ave (anuncio semanal 9–15 de dic. + precios de recogida en línea) y aplican a las 12 tiendas Save Mart de Fresno/Clovis — mismo anuncio semanal, verificado. Los precios de FoodMaxx son precios de recogida en línea de 5422 N Blackstone Ave. Smart & Final está en 5700 N Blackstone Ave (anuncio semanal 9–15 de dic. + precios de estante). Los precios de Vallarta (Clinton Ave, Cedar Ave y Clovis), El Super (Blackstone Ave y Tulare St) y Foods Co (Kings Canyon Rd y Shields Ave) vienen de sus anuncios semanales 9–15 de dic. — mismo anuncio en cada cadena; los precios de estante de Foods Co son precios en línea. El Super tiene especiales extra jueves/viernes y 10–13 de dic. Los precios de Aldi Clovis (1725 Herndon Ave) son precios de estante en tienda. Los precios de Dollar General Clovis (80 W Bullard Ave, productos frescos) y Sprouts (7477 N Blackstone Ave) son precios en línea; las ofertas de Sprouts vienen de su anuncio semanal 9–15 de dic. Los precios de Aldi W Shaw Ave (2072 W Shaw Ave) son precios de estante en tienda. Los precios de Whole Foods Fig Garden (650 W Shaw Ave) son precios en línea sin Prime; sus ofertas vienen del folleto 9–15 de dic. (miembros Prime: 10% extra en ofertas). Vons Cedar Ave, Fowler Ave y Herndon Ave (Clovis) comparten el anuncio semanal del Vons de Kings Canyon — Cedar verificado. FoodMaxx Fresno St, W Shaw Ave y Shaw Ave Clovis comparten los precios en línea del FoodMaxx de Blackstone — Shaw Clovis verificado. Smart & Final N First St y Clovis comparten el anuncio y precios del Smart & Final de Blackstone — Clovis verificado. Los precios de Trader Joe's (8478 N Friant Rd) son precios en línea; el alcohol se muestra a precios de todos los días."
+    "pricesSub": "Ad view shows every item like a weekly ad — photo, giant price, tap any card for details. Table view has all 41 stores. Prices compare on unit price ($/lb, $/oz, $/egg) at one locked size per item. <span class=\"tag tag-clip\">CLIP</span> means clip a coupon first. Verified dates turn orange after 2 weeks and red after 4 weeks, so you can see how fresh a price is.",
+    "pricesSubEs": "La vista de anuncio muestra cada artículo como un anuncio semanal — foto, precio en grande, toca cualquier tarjeta para ver los detalles. La vista de tabla tiene las 41 tiendas. Los precios se comparan por precio unitario ($/lb, $/oz, $/huevo) con un solo tamaño fijo por artículo. <span class=\"tag tag-clip\">CUPÓN</span> significa que primero hay que recortar un cupón. Las fechas de verificación se vuelven naranjas después de 2 semanas y rojas después de 4 semanas, para que veas qué tan fresco es un precio.",
+    "tableNote": "Vons Fresno is 5638 E Kings Canyon Rd, Fresno — its weekly ad (Dec 9–15) is the source for its prices, alcohol deals included. Save Mart prices come from the 4120 N West Ave store (weekly ad Dec 9–15 + online pickup prices) and apply to all 12 Fresno/Clovis Save Marts — same weekly ad, spot-checked. FoodMaxx prices are online pickup prices from 5422 N Blackstone Ave. Smart & Final is 5700 N Blackstone Ave (weekly ad Dec 9–15 + shelf prices). Vallarta (Clinton Ave, Cedar Ave + Clovis), El Super (Blackstone Ave + Tulare St) and Foods Co (Kings Canyon Rd + Shields Ave) prices come from their weekly ads Dec 9–15 — same ad at each chain’s Fresno stores; Foods Co shelf prices are online prices. El Super has extra Thu/Fri and Dec 10–13 specials. Aldi Clovis (1725 Herndon Ave) prices are in-store shelf prices. Dollar General Clovis (80 W Bullard Ave, fresh produce) and Sprouts (7477 N Blackstone Ave) prices are online prices; Sprouts deals come from its weekly ad Dec 9–15. Aldi W Shaw Ave (2072 W Shaw Ave) prices are in-store shelf prices. Whole Foods Fig Garden (650 W Shaw Ave) prices are online non-Prime prices; its deals come from the sales flyer Dec 9–15 (Prime members get an extra 10% off sale items). Vons Cedar Ave, Fowler Ave + Herndon Ave (Clovis) share the Kings Canyon Vons weekly ad — Cedar spot-checked same. FoodMaxx Fresno St, W Shaw Ave + Shaw Ave Clovis share the Blackstone FoodMaxx online prices — Shaw Clovis spot-checked same. Smart & Final N First St + Clovis share the Blackstone Smart & Final ad and prices — Clovis spot-checked same. Trader Joe's (8478 N Friant Rd) prices are online prices; alcohol shown at everyday prices. Costco prices are online warehouse prices (W Shaw Ave, N Abby St + Clovis Ave); bulk packs normalized to the locked size, real pack price in the note. Trader Joe's Clovis (1077 N Willow Ave) prices are online prices.",
+    "tableNoteEs": "Vons Fresno está en 5638 E Kings Canyon Rd, Fresno — su anuncio semanal (9–15 de dic.) es la fuente de sus precios, ofertas de alcohol incluidas. Los precios de Save Mart vienen de la tienda de 4120 N West Ave (anuncio semanal 9–15 de dic. + precios de recogida en línea) y aplican a las 12 tiendas Save Mart de Fresno/Clovis — mismo anuncio semanal, verificado. Los precios de FoodMaxx son precios de recogida en línea de 5422 N Blackstone Ave. Smart & Final está en 5700 N Blackstone Ave (anuncio semanal 9–15 de dic. + precios de estante). Los precios de Vallarta (Clinton Ave, Cedar Ave y Clovis), El Super (Blackstone Ave y Tulare St) y Foods Co (Kings Canyon Rd y Shields Ave) vienen de sus anuncios semanales 9–15 de dic. — mismo anuncio en cada cadena; los precios de estante de Foods Co son precios en línea. El Super tiene especiales extra jueves/viernes y 10–13 de dic. Los precios de Aldi Clovis (1725 Herndon Ave) son precios de estante en tienda. Los precios de Dollar General Clovis (80 W Bullard Ave, productos frescos) y Sprouts (7477 N Blackstone Ave) son precios en línea; las ofertas de Sprouts vienen de su anuncio semanal 9–15 de dic. Los precios de Aldi W Shaw Ave (2072 W Shaw Ave) son precios de estante en tienda. Los precios de Whole Foods Fig Garden (650 W Shaw Ave) son precios en línea sin Prime; sus ofertas vienen del folleto 9–15 de dic. (miembros Prime: 10% extra en ofertas). Vons Cedar Ave, Fowler Ave y Herndon Ave (Clovis) comparten el anuncio semanal del Vons de Kings Canyon — Cedar verificado. FoodMaxx Fresno St, W Shaw Ave y Shaw Ave Clovis comparten los precios en línea del FoodMaxx de Blackstone — Shaw Clovis verificado. Smart & Final N First St y Clovis comparten el anuncio y precios del Smart & Final de Blackstone — Clovis verificado. Los precios de Trader Joe's (8478 N Friant Rd) son precios en línea; el alcohol se muestra a precios de todos los días. Los precios de Costco son precios en línea de almacén (W Shaw Ave, N Abby St y Clovis Ave); paquetes grandes normalizados al tamaño fijo, precio real del paquete en la nota. Los precios de Trader Joe's Clovis (1077 N Willow Ave) son precios en línea."
   },
   stores: [
     {"id":"vonsfresno","name":"Vons","address":"5638 E Kings Canyon Rd, Fresno","lat":36.73445,"lng":-119.69843,"source":"vons.com/weeklyad","cycle":"Wed–Tue","member":false},
@@ -77,7 +77,11 @@ const GPW_CA_FRESNO = {
     {"id":"foodmaxxshawclovis","name":"FoodMaxx (Shaw Ave, Clovis)","address":"1355 Shaw Ave, Clovis","lat":36.8086584,"lng":-119.6916215,"source":"shop.foodmaxx.com","cycle":"Wed–Tue","member":false},
     {"id":"smartfinalfirst","name":"Smart & Final (N First St)","address":"7733 N First St, Fresno","lat":36.8507746,"lng":-119.7734045,"source":"smartandfinal.com","cycle":"Wed–Tue","member":false},
     {"id":"smartfinalclovis","name":"Smart & Final (Clovis)","address":"790 W Shaw Ave, Clovis","lat":36.8084098,"lng":-119.7269235,"source":"smartandfinal.com","cycle":"Wed–Tue","member":false},
-    {"id":"traderjoesfresno","name":"Trader Joe's (N Friant Rd)","address":"8478 N Friant Rd, Fresno","lat":36.8580652,"lng":-119.7826005,"source":"traderjoes.com","cycle":"Wed–Tue","member":false}
+    {"id":"traderjoesfresno","name":"Trader Joe's (N Friant Rd)","address":"8478 N Friant Rd, Fresno","lat":36.8580652,"lng":-119.7826005,"source":"traderjoes.com","cycle":"Wed–Tue","member":false},
+    {"id":"traderjoesclovis","name":"Trader Joe's (N Willow Ave, Clovis)","address":"1077 N Willow Ave, Clovis","lat":36.84933,"lng":-119.72804,"source":"traderjoes.com","cycle":"Wed–Tue","member":false},
+    {"id":"costcoshaw","name":"Costco (W Shaw Ave)","address":"4500 W Shaw Ave, Fresno","lat":36.80961,"lng":-119.87392,"source":"costco.com online","cycle":"Monthly coupon book","member":true},
+    {"id":"costconfresno","name":"Costco (N Abby St)","address":"7100 N Abby St, Fresno","lat":36.8394,"lng":-119.78814,"source":"costco.com online","cycle":"Monthly coupon book","member":true},
+    {"id":"costcoclovis","name":"Costco (Clovis Ave, Clovis)","address":"2270 Clovis Ave, Clovis","lat":36.80641,"lng":-119.70328,"source":"costco.com online","cycle":"Monthly coupon book","member":true}
   ],
   items: [
     {"id":"eggs12","name":"Eggs, 12 ct","es":"Huevos, 12 uds.","akaEs":"huevos","img":"https://i5.walmartimages.com/seo/Great-Value-Cage-Free-Large-White-Eggs-12-Count_22b4f531-750e-41ed-9057-079dc022c618.62b239344db5102e607637e1048a53b9.jpeg","cat":"Staples","size":"12 ct","unit":12,"unitLabel":"egg","staple":true},
@@ -288,7 +292,8 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":1.99,"t":"online","v":"2026-12-09"},
       "smartfinalfirst": {"p":1.99,"t":"shelf","v":"2026-12-09"},
       "smartfinalclovis": {"p":1.99,"t":"shelf","v":"2026-12-09"},
-      "traderjoesfresno": {"p":5.99,"t":"online","v":"2026-12-10","note":"Eggs, 12 ct — Trader Joe's online"}
+      "traderjoesfresno": {"p":5.99,"t":"online","v":"2026-12-10","note":"Eggs, 12 ct — Trader Joe's online"},
+      "traderjoesclovis": {"p":5.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Pasture Raised Large Brown Eggs, 1 Doz (12 ct) — Trader Joe's online, Clovis"}
     },
     "eggs18": {
       "vonsfresno": {"p":2.69,"t":"shelf","v":"2026-12-02","note":"Lucerne Cage Free Eggs, 18-ct. Large, Grade AA — Vons weekly ad, Dec 2–8"},
@@ -359,7 +364,10 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":3.19,"t":"online","v":"2026-12-09"},
       "smartfinalfirst": {"p":3.99,"t":"shelf","v":"2026-12-09"},
       "smartfinalclovis": {"p":3.99,"t":"shelf","v":"2026-12-09"},
-      "traderjoesfresno": {"p":5.69,"t":"online","v":"2026-12-10","note":"Whole milk, 1/2 gal — Trader Joe's online"}
+      "traderjoesfresno": {"p":5.69,"t":"online","v":"2026-12-10","note":"Whole milk, 1/2 gal — Trader Joe's online"},
+      "traderjoesclovis": {"p":5.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Organic Milk A2/A2, 64 Fl Oz (1/2 gal) — Trader Joe's online, Clovis"},
+      "costconfresno": {"p":4.8,"t":"online","v":"2026-12-17","note":"Kirkland Signature Organic A2 Whole Milk, Half Gallon, 3 × 1/2 gal $14.39 — costco.com, N Fresno warehouse — Warehouse Only","size":"bulk pack"},
+      "costcoclovis": {"p":4.8,"t":"online","v":"2026-12-17","note":"Kirkland Signature Organic A2 Whole Milk, Half Gallon, 3-count, 1/2 gal x 3 $14.39 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "musclemilk": {
       "vonsfresno": {"p":11.99,"t":"member","v":"2026-12-02","note":"Muscle Milk 26g Chocolate Protein Shake, 4-11 fl oz; shelf $12.99"},
@@ -421,7 +429,10 @@ const GPW_CA_FRESNO = {
       "smartfinalfirst": {"p":4.99,"t":"shelf","v":"2026-12-09","note":"48 oz"},
       "smartfinalclovis": {"p":4.99,"t":"shelf","v":"2026-12-09","note":"48 oz"},
       "elsuperblackstone": {"p":3.97,"t":"shelf","v":"2026-12-16","note":"Vegetable oil 48 oz (ad)"},
-      "elsupertulare": {"p":3.97,"t":"shelf","v":"2026-12-16","note":"Vegetable oil 48 oz (ad)"}
+      "elsupertulare": {"p":3.97,"t":"shelf","v":"2026-12-16","note":"Vegetable oil 48 oz (ad)"},
+      "costcoshaw": {"p":3.87,"t":"online","v":"2026-12-17","note":"Kirkland Signature, Vegetable Oil, 3 qt (96 fl oz), 2-count $15.49 — costco.com, Fresno Shaw warehouse — 2-Day Delivery","size":"bulk pack"},
+      "costconfresno": {"p":3.87,"t":"online","v":"2026-12-17","note":"Kirkland Signature, Vegetable Oil, 3 qt (96 fl oz), 2-count $15.49 — costco.com, N Fresno warehouse — 2-Day Delivery","size":"bulk pack"},
+      "costcoclovis": {"p":3.87,"t":"online","v":"2026-12-17","note":"Kirkland Signature, Vegetable Oil, 3 qt, 2-Count, 3 qt (96 oz) x 2 = 192 oz $15.49 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "bustelo": {
       "vonsfresno": {"p":4.99,"t":"member","v":"2026-12-02","note":"Cafe Bustelo Espresso Style Dark Roast Ground Coffee, 10 oz brick; shelf $8.99"},
@@ -466,7 +477,8 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":2.49,"t":"online","v":"2026-12-09"},
       "smartfinalfirst": {"p":1.99,"t":"shelf","v":"2026-12-09","note":"8 oz, was $2.49, offer ends Dec 11"},
       "smartfinalclovis": {"p":1.99,"t":"shelf","v":"2026-12-09","note":"8 oz, was $2.49, offer ends Dec 11"},
-      "traderjoesfresno": {"p":2.66,"t":"online","v":"2026-12-10","size":"12 oz","note":"Shredded cheese, 12 oz $3.99; 8 oz shown — Trader Joe's online"}
+      "traderjoesfresno": {"p":2.66,"t":"online","v":"2026-12-10","size":"12 oz","note":"Shredded cheese, 12 oz $3.99; 8 oz shown — Trader Joe's online"},
+      "traderjoesclovis": {"p":4.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Shredded Unexpected Cheddar Cheese, 8 Oz — Trader Joe's online, Clovis"}
     },
     "tortflour": {
       "vonsfresno": {"p":2.99,"t":"member","v":"2026-12-09","size":"Guerrero 8-10 ct","note":"Guerrero Sonora Style 8-10 ct, member (ad Dec 9–15)"},
@@ -500,7 +512,10 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":0.23,"t":"online","v":"2026-12-09","size":"10 ct","note":"10 ct $2.29, was $3.29 online"},
       "foodmaxxshawclovis": {"p":0.23,"t":"online","v":"2026-12-09","size":"10 ct","note":"10 ct $2.29, was $3.29 online"},
       "smartfinalfirst": {"p":0.2,"t":"shelf","v":"2026-12-09","size":"10 ct","note":"10 ct $1.99"},
-      "smartfinalclovis": {"p":0.2,"t":"shelf","v":"2026-12-09","size":"10 ct","note":"10 ct $1.99"}
+      "smartfinalclovis": {"p":0.2,"t":"shelf","v":"2026-12-09","size":"10 ct","note":"10 ct $1.99"},
+      "costcoshaw": {"p":5.99,"t":"online","v":"2026-12-17","note":"Guerrero 8\" Flour Tortillas, 40-count $5.99 — costco.com, Fresno Shaw warehouse — 2-Day Delivery","size":"40 ct"},
+      "costconfresno": {"p":5.99,"t":"online","v":"2026-12-17","note":"Guerrero 8\" Flour Tortillas, 40-count $5.99 — costco.com, N Fresno warehouse — 2-Day Delivery","size":"40 ct"},
+      "costcoclovis": {"p":5.99,"t":"online","v":"2026-12-17","note":"Guerrero 8\" Flour Tortillas, 40-count, 40-ct $5.99 — costco.com, Clovis warehouse","size":"40 ct"}
     },
     "tortcorn": {
       "vonsfresno": {"p":2.49,"t":"shelf","v":"2026-12-02","size":"La Banderita 18 ct","note":"La Banderita Corn Tortillas, 18 ct"},
@@ -537,7 +552,10 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":0.09,"t":"online","v":"2026-12-09","size":"30 ct","note":"30 ct $2.79 online"},
       "foodmaxxshawclovis": {"p":0.09,"t":"online","v":"2026-12-09","size":"30 ct","note":"30 ct $2.79 online"},
       "smartfinalfirst": {"p":0.09,"t":"shelf","v":"2026-12-09","size":"30 ct","note":"30 ct $2.59"},
-      "smartfinalclovis": {"p":0.09,"t":"shelf","v":"2026-12-09","size":"30 ct","note":"30 ct $2.59"}
+      "smartfinalclovis": {"p":0.09,"t":"shelf","v":"2026-12-09","size":"30 ct","note":"30 ct $2.59"},
+      "costcoshaw": {"p":5.99,"t":"online","v":"2026-12-17","note":"Guerrero 6\" Corn Tortillas, 100-count $5.99 — costco.com, Fresno Shaw warehouse — 2-Day Delivery","size":"100 ct"},
+      "costconfresno": {"p":5.99,"t":"online","v":"2026-12-17","note":"Guerrero 6\" Corn Tortillas, 100-count $5.99 — costco.com, N Fresno warehouse — 2-Day Delivery","size":"100 ct"},
+      "costcoclovis": {"p":5.99,"t":"online","v":"2026-12-17","note":"Guerrero 6\" Corn Tortillas, 100-count, 100-ct $5.99 — costco.com, Clovis warehouse","size":"100 ct"}
     },
     "doritos": {
       "vonsfresno": {"p":5.99,"t":"member","v":"2026-12-02","note":"Doritos Nacho Cheese Party Size, 14.5 oz; shelf $7.29"},
@@ -608,7 +626,10 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":0.55,"t":"clip","v":"2026-12-16","note":"digital coupon, ad Dec 16–25"},
       "foodmaxxshawclovis": {"p":0.55,"t":"clip","v":"2026-12-16","note":"digital coupon, ad Dec 16–25"},
       "smartfinalfirst": {"p":0.59,"t":"shelf","v":"2026-12-09","note":"limit 20 lb, weekly ad Dec 9–15"},
-      "smartfinalclovis": {"p":0.59,"t":"shelf","v":"2026-12-09","note":"limit 20 lb, weekly ad Dec 9–15"}
+      "smartfinalclovis": {"p":0.59,"t":"shelf","v":"2026-12-09","note":"limit 20 lb, weekly ad Dec 9–15"},
+      "costcoshaw": {"p":0.99,"t":"online","v":"2026-12-17","note":"Bananas, 3 lbs $0.99 — costco.com, Fresno Shaw warehouse — Warehouse Only","size":"3 lb"},
+      "costconfresno": {"p":1.49,"t":"online","v":"2026-12-17","note":"Bananas, 3 lbs $1.49 — costco.com, N Fresno warehouse — Warehouse Only; other: Organic Bananas 3 lbs $2.19 ($0.73/lb)","size":"3 lb"},
+      "costcoclovis": {"p":1.49,"t":"online","v":"2026-12-17","note":"Bananas, 3 lbs, 3 lb bag $1.49 — costco.com, Clovis warehouse — Organic Bananas 3 lbs $2.19 ($0.73/lb) also fits; conventional is best per-unit","size":"3 lb"}
     },
     "onions": {
       "vonsfresno": {"p":1.99,"t":"shelf","v":"2026-12-02","note":"Yellow Onion, per lb; approx $1.49 each"},
@@ -680,7 +701,9 @@ const GPW_CA_FRESNO = {
       "savemartherndon": {"p":0.4,"t":"clip","v":"2026-12-16","note":"Idaho Russet Potatoes, 10 lb, 10 lb bag $3.99 (ad)"},
       "savemartwillow": {"p":0.4,"t":"clip","v":"2026-12-16","note":"Idaho Russet Potatoes, 10 lb, 10 lb bag $3.99 (ad)"},
       "elsuperblackstone": {"p":0.4,"t":"shelf","v":"2026-12-16","note":"Potatoes 10 lb bag — 10 lb bag $3.99 (ad)"},
-      "elsupertulare": {"p":0.4,"t":"shelf","v":"2026-12-16","note":"Potatoes 10 lb bag — 10 lb bag $3.99 (ad)"}
+      "elsupertulare": {"p":0.4,"t":"shelf","v":"2026-12-16","note":"Potatoes 10 lb bag — 10 lb bag $3.99 (ad)"},
+      "costconfresno": {"p":4.99,"t":"online","v":"2026-12-17","note":"Baking Potatoes, 10 lbs $4.99 — costco.com, N Fresno warehouse — Warehouse Only","size":"10 lb"},
+      "costcoclovis": {"p":4.99,"t":"online","v":"2026-12-17","note":"Baking Potatoes, 10 lbs, 10 lb bag $4.99 — costco.com, Clovis warehouse — Gold Potatoes 10 lbs $5.79 ($0.58/lb) also a baking-potato row; Baking Potatoes best per-unit","size":"10 lb"}
     },
     "lettuce": {
       "vonsfresno": {"p":2.49,"t":"shelf","v":"2026-12-02","note":"Iceberg Lettuce, 1 head"},
@@ -714,7 +737,8 @@ const GPW_CA_FRESNO = {
       "smartfinalfirst": {"p":1.19,"t":"shelf","v":"2026-12-09","note":"was $2.99, offer ends Dec 11"},
       "smartfinalclovis": {"p":1.19,"t":"shelf","v":"2026-12-09","note":"was $2.99, offer ends Dec 11"},
       "elsuperblackstone": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Lettuce (ad)"},
-      "elsupertulare": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Lettuce (ad)"}
+      "elsupertulare": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Lettuce (ad)"},
+      "traderjoesclovis": {"p":2.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Ice Cube Baby Iceberg Lettuce, 1 Each — Trader Joe's online, Clovis"}
     },
     "avocados": {
       "vonsfresno": {"p":2.5,"t":"member","v":"2026-12-16","note":"Hass Avocado (ad)"},
@@ -787,7 +811,9 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":0.99,"t":"online","v":"2026-12-09"},
       "foodmaxxshawclovis": {"p":0.99,"t":"online","v":"2026-12-09"},
       "smartfinalfirst": {"p":0.99,"t":"shelf","v":"2026-12-09"},
-      "smartfinalclovis": {"p":0.99,"t":"shelf","v":"2026-12-09"}
+      "smartfinalclovis": {"p":0.99,"t":"shelf","v":"2026-12-09"},
+      "costcoshaw": {"p":0.95,"t":"online","v":"2026-12-17","note":"Mixed Bell Peppers, 6-count $5.69 — costco.com, Fresno Shaw warehouse — Warehouse Only"},
+      "costconfresno": {"p":1,"t":"online","v":"2026-12-17","note":"Mixed Bell Peppers, 6-count $5.99 — costco.com, N Fresno warehouse — Warehouse Only"}
     },
     "garlic": {
       "vonsfresno": {"p":0.5,"t":"member","v":"2026-12-02","note":"Garlic or Shallot — Vons weekly ad, Dec 2–8"},
@@ -921,7 +947,8 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":1.49,"t":"online","v":"2026-12-09"},
       "foodmaxxshawclovis": {"p":1.49,"t":"online","v":"2026-12-09"},
       "smartfinalfirst": {"p":1.49,"t":"shelf","v":"2026-12-09"},
-      "smartfinalclovis": {"p":1.49,"t":"shelf","v":"2026-12-09"}
+      "smartfinalclovis": {"p":1.49,"t":"shelf","v":"2026-12-09"},
+      "costconfresno": {"p":1.8,"t":"online","v":"2026-12-17","note":"Organic Squash, 3.5 lbs $6.29 — costco.com, N Fresno warehouse — Warehouse Only"}
     },
     "mushrooms": {
       "vonsfresno": {"p":4.49,"t":"shelf","v":"2026-12-02","note":"Signature Select White Whole Mushrooms, 8 oz; sliced same price"},
@@ -991,7 +1018,9 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":0.5,"t":"online","v":"2026-12-09","note":"was $0.99 online"},
       "smartfinalfirst": {"p":0.69,"t":"shelf","v":"2026-12-09","note":"was $0.99"},
       "smartfinalclovis": {"p":0.69,"t":"shelf","v":"2026-12-09","note":"was $0.99"},
-      "traderjoesfresno": {"p":2.49,"t":"online","v":"2026-12-10","note":"Cucumber, each — Trader Joe's online"}
+      "traderjoesfresno": {"p":2.49,"t":"online","v":"2026-12-10","note":"Cucumber, each — Trader Joe's online"},
+      "costconfresno": {"p":2.26,"t":"online","v":"2026-12-17","note":"Organic English Cucumbers, Greenhouse Grown, 3-count $6.79 — costco.com, N Fresno warehouse — Warehouse Only"},
+      "costcoclovis": {"p":2.26,"t":"online","v":"2026-12-17","note":"Organic English Cucumbers, Greenhouse Grown, 3-count, 3-ct $6.79 — costco.com, Clovis warehouse — Best per-unit per-each row; Cocktail Cucumber row sold by weight"}
     },
     "oranges": {
       "vonsfresno": {"p":0.99,"t":"member","v":"2026-12-09","note":"Honeycrisp apples or navel oranges, member (ad Dec 9–15)"},
@@ -1030,7 +1059,8 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":1.29,"t":"online","v":"2026-12-09"},
       "smartfinalfirst": {"p":1.79,"t":"shelf","v":"2026-12-09"},
       "smartfinalclovis": {"p":1.79,"t":"shelf","v":"2026-12-09"},
-      "traderjoesfresno": {"p":2,"t":"online","v":"2026-12-10","size":"3 lb bag","note":"Navel oranges, 3 lb bag $5.99; per lb shown — Trader Joe's online"}
+      "traderjoesfresno": {"p":2,"t":"online","v":"2026-12-10","size":"3 lb bag","note":"Navel oranges, 3 lb bag $5.99; per lb shown — Trader Joe's online"},
+      "costconfresno": {"p":0.79,"t":"online","v":"2026-12-17","note":"Navel Oranges, 8 lbs $6.29 — costco.com, N Fresno warehouse — Warehouse Only"}
     },
     "apples": {
       "vonsfresno": {"p":0.99,"t":"member","v":"2026-12-02","note":"Fuji or Gala Apples — Vons weekly ad, Dec 2–8"},
@@ -1063,7 +1093,9 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":1.99,"t":"online","v":"2026-12-09","note":"Gala online"},
       "foodmaxxshawclovis": {"p":1.99,"t":"online","v":"2026-12-09","note":"Gala online"},
       "smartfinalfirst": {"p":1.29,"t":"shelf","v":"2026-12-09","note":"Gala"},
-      "smartfinalclovis": {"p":1.29,"t":"shelf","v":"2026-12-09","note":"Gala"}
+      "smartfinalclovis": {"p":1.29,"t":"shelf","v":"2026-12-09","note":"Gala"},
+      "costconfresno": {"p":3.49,"t":"online","v":"2026-12-17","note":"Organic Gala Apples, 3 lbs $3.49 — costco.com, N Fresno warehouse — Warehouse Only","size":"3 lb"},
+      "costcoclovis": {"p":3.49,"t":"online","v":"2026-12-17","note":"Organic Gala Apples, 3 lbs, 3 lb bag $3.49 — costco.com, Clovis warehouse — Only gala apple row","size":"3 lb"}
     },
     "grapes": {
       "vonsfresno": {"p":1.99,"t":"member","v":"2026-12-16","note":"Autumn Crisp Green/Red/Black Seedless Grapes (ad)"},
@@ -1085,7 +1117,9 @@ const GPW_CA_FRESNO = {
       "elsuperblackstone": {"p":1.99,"t":"shelf","v":"2026-12-16","note":"Grapes (ad)"},
       "elsupertulare": {"p":1.99,"t":"shelf","v":"2026-12-16","note":"Grapes (ad)"},
       "foodscokingscanyon": {"p":2.33,"t":"shelf","v":"2026-12-16","note":"Grapes 3 lb clamshell — $6.99 for 3 lb, verified Dec 16 (ad)"},
-      "foodscoshields": {"p":2.33,"t":"shelf","v":"2026-12-16","note":"Grapes 3 lb clamshell — $6.99 for 3 lb, verified Dec 16 (ad)"}
+      "foodscoshields": {"p":2.33,"t":"shelf","v":"2026-12-16","note":"Grapes 3 lb clamshell — $6.99 for 3 lb, verified Dec 16 (ad)"},
+      "costconfresno": {"p":6.99,"t":"online","v":"2026-12-17","note":"Red Seedless Grapes, 3 lbs $6.99 — costco.com, N Fresno warehouse — Warehouse Only; other: Green Seedless Grapes 3 lbs $7.99 ($2.66/lb)","size":"3 lb"},
+      "costcoclovis": {"p":6.99,"t":"online","v":"2026-12-17","note":"Red Seedless Grapes, 3 lbs, 3 lb $6.99 — costco.com, Clovis warehouse — Green Seedless Grapes 3 lbs $7.99 ($2.66/lb) also fits; Red best per-unit","size":"3 lb"}
     },
     "chicken": {
       "vonsfresno": {"p":1.99,"t":"member","v":"2026-12-16","note":"Boneless Skinless Chicken Breasts (ad)"},
@@ -1124,7 +1158,10 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":1.99,"t":"online","v":"2026-12-09"},
       "smartfinalfirst": {"p":2.99,"t":"shelf","v":"2026-12-09","note":"weekly ad Dec 9–15"},
       "smartfinalclovis": {"p":2.99,"t":"shelf","v":"2026-12-09","note":"weekly ad Dec 9–15"},
-      "traderjoesfresno": {"p":7.99,"t":"online","v":"2026-12-10","note":"Chicken breast, $7.99/lb — Trader Joe's online"}
+      "traderjoesfresno": {"p":7.99,"t":"online","v":"2026-12-10","note":"Chicken breast, $7.99/lb — Trader Joe's online"},
+      "costcoshaw": {"p":5.5,"t":"online","v":"2026-12-17","note":"Kirkland Signature Thin Sliced Chicken Breasts, Boneless Skinless, 10 lbs $54.99 — costco.com, Fresno Shaw warehouse — Warehouse Only"},
+      "costconfresno": {"p":2.5,"t":"online","v":"2026-12-17","note":"Kirkland Signature Thin Sliced Chicken Breasts, Boneless Skinless, 10 lbs $24.99 — costco.com, N Fresno warehouse — Warehouse Only; other: Kirkland Signature Chicken Breasts, Bone 6.5 lbs $19.99 ($3.08/lb); Kirkland Signature, Chicken Breast 12.5 oz, 6-count $16.99 ($3.62/lb)"},
+      "costcoclovis": {"p":2.5,"t":"online","v":"2026-12-17","note":"Kirkland Signature Thin Sliced Chicken Breasts, Boneless Skinless, 10 lbs, 10 lb $24.99 — costco.com, Clovis warehouse — KS Fresh Boneless Skinless Chicken Breasts 8.96 lb avg wt shows $2.99 with no /lb unit and a \"Price Update\" flag (implausible pack total), so not marked; Thin Sliced best verified per-unit"}
     },
     "groundbeef": {
       "vonsfresno": {"p":5.99,"t":"member","v":"2026-12-09","note":"Signature SELECT 90% lean value pack, member (ad Dec 9–15)"},
@@ -1155,7 +1192,8 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":6.79,"t":"online","v":"2026-12-09","note":"Maxx Pack online"},
       "smartfinalfirst": {"p":6.99,"t":"shelf","v":"2026-12-09"},
       "smartfinalclovis": {"p":6.99,"t":"shelf","v":"2026-12-09"},
-      "traderjoesfresno": {"p":6.49,"t":"online","v":"2026-12-10","note":"Ground beef, $6.49/lb — Trader Joe's online"}
+      "traderjoesfresno": {"p":6.49,"t":"online","v":"2026-12-10","note":"Ground beef, $6.49/lb — Trader Joe's online"},
+      "traderjoesclovis": {"p":6.49,"t":"online","v":"2026-12-17","note":"Trader Joe's Ground Beef 80% lean /20% fat, 1 Lb — Trader Joe's online, Clovis"}
     },
     "thighs": {
       "vonsfresno": {"p":2.99,"t":"member","v":"2026-12-02","note":"Signature SELECT Boneless Skinless Chicken Breasts or Thighs — Vons weekly ad, Dec 2–8"},
@@ -1192,7 +1230,8 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":0.99,"t":"online","v":"2026-12-09","note":"drumsticks online; thighs $1.59/lb online"},
       "foodmaxxshawclovis": {"p":0.99,"t":"online","v":"2026-12-09","note":"drumsticks online; thighs $1.59/lb online"},
       "smartfinalfirst": {"p":1.79,"t":"shelf","v":"2026-12-09","note":"drumsticks; thighs $2.00/lb"},
-      "smartfinalclovis": {"p":1.79,"t":"shelf","v":"2026-12-09","note":"drumsticks; thighs $2.00/lb"}
+      "smartfinalclovis": {"p":1.79,"t":"shelf","v":"2026-12-09","note":"drumsticks; thighs $2.00/lb"},
+      "traderjoesclovis": {"p":1.99,"t":"online","v":"2026-12-17","note":"All Natural Chicken Drumsticks, 1 Lb — Trader Joe's online, Clovis"}
     },
     "porkchops": {
       "vonsfresno": {"p":9.99,"t":"member","v":"2026-12-09","note":"Niman Ranch bone-in loin chops, member (ad Dec 9–15)"},
@@ -1303,7 +1342,10 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":1.99,"t":"online","v":"2026-12-09"},
       "foodmaxxshawclovis": {"p":1.99,"t":"online","v":"2026-12-09"},
       "smartfinalfirst": {"p":3.99,"t":"shelf","v":"2026-12-09"},
-      "smartfinalclovis": {"p":3.99,"t":"shelf","v":"2026-12-09"}
+      "smartfinalclovis": {"p":3.99,"t":"shelf","v":"2026-12-09"},
+      "costcoshaw": {"p":64.99,"t":"online","v":"2026-12-17","note":"Kirkland Signature Chicken Wings, First and Second Sections, 10 lbs $64.99 — costco.com, Fresno Shaw warehouse — Warehouse Only","size":"10 lb"},
+      "costconfresno": {"p":24.99,"t":"online","v":"2026-12-17","note":"Kirkland Signature Chicken Wings, First and Second Sections, 10 lbs $24.99 — costco.com, N Fresno warehouse — Warehouse Only (pricing may vary)","size":"10 lb"},
+      "costcoclovis": {"p":24.99,"t":"online","v":"2026-12-17","note":"Kirkland Signature Chicken Wings, First and Second Sections, 10 lbs, 10 lb $24.99 — costco.com, Clovis warehouse — Only raw whole wings row; crispy/cooked wing rows excluded","size":"10 lb"}
     },
     "wholechicken": {
       "vonsfresno": {"p":2.49,"t":"shelf","v":"2026-12-02","note":"Foster Farms Fresh & Natural Whole Chicken, per lb; pack approx $14.94"},
@@ -1319,7 +1361,8 @@ const GPW_CA_FRESNO = {
       "elsupertulare": {"p":1.59,"t":"shelf","v":"2026-12-16","note":"Foster Farms whole chicken (ad)"},
       "foodscokingscanyon": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Whole Fryer Chicken Twin Bag — Verified Dec 16 (first transcription mislabeled as leg quarters) (ad)"},
       "foodscoshields": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Whole Fryer Chicken Twin Bag — Verified Dec 16 (first transcription mislabeled as leg quarters) (ad)"},
-      "sproutsfresno": {"p":3.99,"t":"shelf","v":"2026-12-16","note":"Pasturebird Whole Chicken (ad)"}
+      "sproutsfresno": {"p":3.99,"t":"shelf","v":"2026-12-16","note":"Pasturebird Whole Chicken (ad)"},
+      "traderjoesclovis": {"p":3.99,"t":"online","v":"2026-12-17","note":"All Natural Pasture Raised Heirloom Whole Chicken, 1 Lb — Trader Joe's online, Clovis"}
     },
     "rotisserie": {
       "vonsfresno": {"p":9.99,"t":"shelf","v":"2026-12-02","note":"Signature CAFE Traditional Whole Rotisserie Chicken; $5 off Pepsi & rotisserie bundle coupon available"},
@@ -1366,7 +1409,10 @@ const GPW_CA_FRESNO = {
       "elsuperblackstone": {"p":4.79,"t":"shelf","v":"2026-12-16","note":"FUD cooked ham (ad)"},
       "elsupertulare": {"p":4.79,"t":"shelf","v":"2026-12-16","note":"FUD cooked ham (ad)"},
       "foodscokingscanyon": {"p":5.99,"t":"shelf","v":"2026-12-16","note":"Deli ham (ad)"},
-      "foodscoshields": {"p":5.99,"t":"shelf","v":"2026-12-16","note":"Deli ham (ad)"}
+      "foodscoshields": {"p":5.99,"t":"shelf","v":"2026-12-16","note":"Deli ham (ad)"},
+      "traderjoesclovis": {"p":6.49,"t":"online","v":"2026-12-17","note":"Frick's Uncured Carver Ham, 1 Lb — Trader Joe's online, Clovis"},
+      "costconfresno": {"p":5.14,"t":"online","v":"2026-12-17","note":"Kirkland Signature Uncured Black Forest Ham, 28 oz (1.75 lb) $8.99 — costco.com, N Fresno warehouse — Warehouse Only (pricing may vary)"},
+      "costcoclovis": {"p":5.14,"t":"online","v":"2026-12-17","note":"Kirkland Signature Uncured Black Forest Ham, 28 oz, 28 oz (1.75 lb) $8.99 — costco.com, Clovis warehouse — Only sliced-delivery-ham row (product page: \"Sliced from Premium Whole Smoked Uncured Hams\", Deli > Deli Meat, Warehouse Only, $8.99 at Clovis). Labeled uncured (no nitrites/nitrates added)"}
     },
     "groundpork": {
       "vonsfresno": {"p":4.99,"t":"shelf","v":"2026-12-02","note":"Signature SELECT 90% Lean Ground Pork, 16 oz"},
@@ -1390,7 +1436,10 @@ const GPW_CA_FRESNO = {
       "savemartchamplain": {"p":3.2,"t":"member","v":"2026-12-16","note":"Foster Farms Chicken Breast, Wings, Tenders or Thighs, frozen, 40 oz — Frozen 40 oz bag $7.99 ea = $3.20/lb; breast/wings/tenders/thighs grouped (ad)"},
       "savemartshaw": {"p":3.2,"t":"member","v":"2026-12-16","note":"Foster Farms Chicken Breast, Wings, Tenders or Thighs, frozen, 40 oz — Frozen 40 oz bag $7.99 ea = $3.20/lb; breast/wings/tenders/thighs grouped (ad)"},
       "savemartherndon": {"p":3.2,"t":"member","v":"2026-12-16","note":"Foster Farms Chicken Breast, Wings, Tenders or Thighs, frozen, 40 oz — Frozen 40 oz bag $7.99 ea = $3.20/lb; breast/wings/tenders/thighs grouped (ad)"},
-      "savemartwillow": {"p":3.2,"t":"member","v":"2026-12-16","note":"Foster Farms Chicken Breast, Wings, Tenders or Thighs, frozen, 40 oz — Frozen 40 oz bag $7.99 ea = $3.20/lb; breast/wings/tenders/thighs grouped (ad)"}
+      "savemartwillow": {"p":3.2,"t":"member","v":"2026-12-16","note":"Foster Farms Chicken Breast, Wings, Tenders or Thighs, frozen, 40 oz — Frozen 40 oz bag $7.99 ea = $3.20/lb; breast/wings/tenders/thighs grouped (ad)"},
+      "costcoshaw": {"p":3.67,"t":"online","v":"2026-12-17","note":"Kirkland Signature Chicken Tenderloins, Boneless Skinless, 6 lbs $21.99 — costco.com, Fresno Shaw warehouse — Warehouse Only"},
+      "costconfresno": {"p":3,"t":"online","v":"2026-12-17","note":"Kirkland Signature Chicken Tenderloins, Boneless Skinless, 6 lbs $17.99 — costco.com, N Fresno warehouse — Warehouse Only (pricing may vary)"},
+      "costcoclovis": {"p":3,"t":"online","v":"2026-12-17","note":"Kirkland Signature Chicken Tenderloins, Boneless Skinless, 6 lbs, 6 lbs $17.99 — costco.com, Clovis warehouse — Only raw tenderloin/tender row (all other rows breaded, cooked, strips or nuggets)"}
     },
     "milkgal": {
       "vonsfresno": {"p":3.79,"t":"shelf","v":"2026-12-02","note":"Lucerne Whole Milk — Vons weekly ad, Dec 2–8"},
@@ -1457,7 +1506,11 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":3.49,"t":"online","v":"2026-12-09"},
       "smartfinalfirst": {"p":2.99,"t":"clip","v":"2026-12-09","note":"digital clip, limit 4; shelf $4.39"},
       "smartfinalclovis": {"p":2.99,"t":"clip","v":"2026-12-09","note":"digital clip, limit 4; shelf $4.39"},
-      "traderjoesfresno": {"p":2.99,"t":"online","v":"2026-12-10","note":"Butter, 16 oz — Trader Joe's online"}
+      "traderjoesfresno": {"p":2.99,"t":"online","v":"2026-12-10","note":"Butter, 16 oz — Trader Joe's online"},
+      "traderjoesclovis": {"p":2.99,"t":"online","v":"2026-12-17","note":"Butter Quarters, Unsalted, 16 Oz — Trader Joe's online, Clovis"},
+      "costcoshaw": {"p":9,"t":"online","v":"2026-12-17","note":"Kerrygold Pure Irish Butter, Salted, 8 oz, 4-count, 4 × 8 oz (2 lbs, 8 sticks) $17.99 — costco.com, Fresno Shaw warehouse — Warehouse Only (4-stick/1-lb multiples shown)","size":"bulk pack"},
+      "costconfresno": {"p":4.5,"t":"online","v":"2026-12-17","note":"Kirkland Signature Grass-Fed Butter, 8 oz, 4-count (2 lbs) $8.99 — costco.com, N Fresno warehouse — Warehouse Only (pricing may vary); other: Kerrygold Pure Irish Butter, Salted 8 oz, 4-count (2 lbs $14.99 ($7.50/lb ($0.47/oz)); Kerrygold Pure Unsalted Irish Butter 8 oz, 4-count (2 lbs $14.99 ($7.50/lb)","size":"bulk pack"},
+      "costcoclovis": {"p":4.5,"t":"online","v":"2026-12-17","note":"Kirkland Signature Grass-Fed Butter, 8 oz, 4-count, 4 × 8 oz = 2 lbs $8.99 — costco.com, Clovis warehouse — Exact whole-number multiple (2 × 1 lb) of locked size, 4-count; best per-unit butter row. Others: Kerrygold Pure Irish Butter Salted 8 oz 4-ct $14.99 and Kerrygold Pure Unsalted 8 oz 4-ct $14.99 (both also 2 lbs, higher per-unit)","size":"bulk pack"}
     },
     "slicedcheese": {
       "vonsfresno": {"p":1.99,"t":"clip","v":"2026-12-16","note":"Lucerne Shredded/Sliced/Chunk Cheese; Philadelphia Cream Cheese 6-8 oz — Lucerne sliced 6-8 oz; grouped with shredded/chunk cheese and Philadelphia cream cheese (ad)"},
@@ -1490,7 +1543,10 @@ const GPW_CA_FRESNO = {
       "traderjoesfresno": {"p":3.19,"t":"online","v":"2026-12-10","size":"12 oz","note":"Sliced cheese, 12 oz $4.79; 8 oz shown — Trader Joe's online"},
       "vallartaclinton": {"p":2.5,"t":"shelf","v":"2026-12-16","note":"Borden Natural Slices 5-6 oz — 5-6 oz; mix & match (ad)"},
       "vallartacedar": {"p":2.5,"t":"shelf","v":"2026-12-16","note":"Borden Natural Slices 5-6 oz — 5-6 oz; mix & match (ad)"},
-      "vallartaclovis": {"p":2.5,"t":"shelf","v":"2026-12-16","note":"Borden Natural Slices 5-6 oz — 5-6 oz; mix & match (ad)"}
+      "vallartaclovis": {"p":2.5,"t":"shelf","v":"2026-12-16","note":"Borden Natural Slices 5-6 oz — 5-6 oz; mix & match (ad)"},
+      "costcoshaw": {"p":1.87,"t":"online","v":"2026-12-17","note":"Kraft Singles American Cheese, 96 Slices, 4 lbs, 4 lbs (8 × 8 oz) $14.99 — costco.com, Fresno Shaw warehouse — Warehouse Only","size":"bulk pack"},
+      "costconfresno": {"p":1.56,"t":"online","v":"2026-12-17","note":"Kraft Singles American Cheese, 96 slices, 4 lbs (64 oz = 8 × 8 oz) $12.49 — costco.com, N Fresno warehouse — Warehouse Only (pricing may vary)","size":"bulk pack"},
+      "costcoclovis": {"p":2.25,"t":"online","v":"2026-12-17","note":"Finlandia Premium Cheese Slices, 2 lbs, 2 lbs (32 oz) $8.99 — costco.com, Clovis warehouse — Sliced cheese rows all come in 2 lb / 4 lb packs; 2 lbs = exact 4 × 8 oz multiple, best per-unit. Others: Cello Variety Pack Cracker Cut Sliced Cheeses 2 lbs $12.99, Kraft Singles American Cheese 96 Slices 4 lbs $12.49","size":"bulk pack"}
     },
     "creamcheese": {
       "vonsfresno": {"p":1.99,"t":"clip","v":"2026-12-16","note":"Lucerne Shredded/Sliced/Chunk Cheese; Philadelphia Cream Cheese 6-8 oz — Philadelphia cream cheese 6-8 oz; grouped with Lucerne shredded/sliced/chunk cheese (ad)"},
@@ -1515,7 +1571,10 @@ const GPW_CA_FRESNO = {
       "savemartherndon": {"p":2.5,"t":"shelf","v":"2026-12-16","note":"Philadelphia Cream Cheese 8 oz or Daisy Sour Cream 16 oz — Philadelphia cream cheese 8 oz grouped with Daisy sour cream (ad)"},
       "savemartwillow": {"p":2.5,"t":"shelf","v":"2026-12-16","note":"Philadelphia Cream Cheese 8 oz or Daisy Sour Cream 16 oz — Philadelphia cream cheese 8 oz grouped with Daisy sour cream (ad)"},
       "foodscokingscanyon": {"p":1.99,"t":"clip","v":"2026-12-16","note":"Philadelphia cream cheese 8 oz (ad)"},
-      "foodscoshields": {"p":1.99,"t":"clip","v":"2026-12-16","note":"Philadelphia cream cheese 8 oz (ad)"}
+      "foodscoshields": {"p":1.99,"t":"clip","v":"2026-12-16","note":"Philadelphia cream cheese 8 oz (ad)"},
+      "traderjoesclovis": {"p":1.99,"t":"online","v":"2026-12-17","note":"Cream Cheese, 8 Oz — Trader Joe's online, Clovis"},
+      "costconfresno": {"p":1.67,"t":"online","v":"2026-12-17","note":"Philadelphia Cream Cheese, 8 oz, 6-count $9.99 — costco.com, N Fresno warehouse — Warehouse Only (pricing may vary)","size":"bulk pack"},
+      "costcoclovis": {"p":1.67,"t":"online","v":"2026-12-17","note":"Philadelphia Cream Cheese, 8 oz, 6 count, 6 × 8 oz $9.99 — costco.com, Clovis warehouse — Locked 8 oz size in a 6-count (exact whole-number multiple); only brick cream cheese row. Others: Philadelphia Original Cream Cheese Spread 48 oz $8.99 (spread, different product)","size":"bulk pack"}
     },
     "sourcream": {
       "vonsfresno": {"p":3.49,"t":"member","v":"2026-12-02","note":"Daisy Sour Cream Squeeze or Dip, 14 to 16-oz. Selected varieties — Vons weekly ad, Dec 2–8"},
@@ -1545,7 +1604,8 @@ const GPW_CA_FRESNO = {
       "foodmaxxkingscanyon": {"p":2.69,"t":"shelf","v":"2026-12-16","note":"Knudsen 16 oz, ad Dec 16–25"},
       "foodmaxxfresnost": {"p":2.69,"t":"shelf","v":"2026-12-16","note":"Knudsen 16 oz, ad Dec 16–25"},
       "foodmaxxwshaw": {"p":2.69,"t":"shelf","v":"2026-12-16","note":"Knudsen 16 oz, ad Dec 16–25"},
-      "foodmaxxshawclovis": {"p":2.69,"t":"shelf","v":"2026-12-16","note":"Knudsen 16 oz, ad Dec 16–25"}
+      "foodmaxxshawclovis": {"p":2.69,"t":"shelf","v":"2026-12-16","note":"Knudsen 16 oz, ad Dec 16–25"},
+      "traderjoesclovis": {"p":2.49,"t":"online","v":"2026-12-17","note":"Sour Cream, 16 Oz — Trader Joe's online, Clovis"}
     },
     "cottagecheese": {
       "vonsfresno": {"p":4.49,"t":"shelf","v":"2026-12-02","note":"Knudsen Cottage Cheese Fat Free, 16 oz"},
@@ -1553,7 +1613,8 @@ const GPW_CA_FRESNO = {
       "vonsfowler": {"p":4.49,"t":"shelf","v":"2026-12-02","note":"Knudsen Cottage Cheese Fat Free, 16 oz"},
       "vonsherndon": {"p":4.49,"t":"shelf","v":"2026-12-02","note":"Knudsen Cottage Cheese Fat Free, 16 oz"},
       "foodscokingscanyon": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Cottage cheese 24 oz — 24 oz; locked cottage cheese 16 oz (ad)"},
-      "foodscoshields": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Cottage cheese 24 oz — 24 oz; locked cottage cheese 16 oz (ad)"}
+      "foodscoshields": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Cottage cheese 24 oz — 24 oz; locked cottage cheese 16 oz (ad)"},
+      "traderjoesclovis": {"p":2.99,"t":"online","v":"2026-12-17","note":"Small Curd Cottage Cheese, 16 Oz — Trader Joe's online, Clovis"}
     },
     "yogurt": {
       "vonsfresno": {"p":8.49,"t":"member","v":"2026-12-16","note":"Clover Organic Greek Yogurt 32 oz; Pasture Raised Eggs Large AA 12-ct; Organic Butter 16 oz — Clover Organic Greek Yogurt 32 oz; grouped with eggs 12-ct and organic butter 16 oz (ad)"},
@@ -1563,7 +1624,8 @@ const GPW_CA_FRESNO = {
       "vonsfowler": {"p":8.49,"t":"member","v":"2026-12-16","note":"Clover Organic Greek Yogurt 32 oz; Pasture Raised Eggs Large AA 12-ct; Organic Butter 16 oz — Clover Organic Greek Yogurt 32 oz; grouped with eggs 12-ct and organic butter 16 oz (ad)"},
       "vonsherndon": {"p":8.49,"t":"member","v":"2026-12-16","note":"Clover Organic Greek Yogurt 32 oz; Pasture Raised Eggs Large AA 12-ct; Organic Butter 16 oz — Clover Organic Greek Yogurt 32 oz; grouped with eggs 12-ct and organic butter 16 oz (ad)"},
       "foodscokingscanyon": {"p":2.49,"t":"shelf","v":"2026-12-16","note":"Yogurt 32 oz (ad)"},
-      "foodscoshields": {"p":2.49,"t":"shelf","v":"2026-12-16","note":"Yogurt 32 oz (ad)"}
+      "foodscoshields": {"p":2.49,"t":"shelf","v":"2026-12-16","note":"Yogurt 32 oz (ad)"},
+      "traderjoesclovis": {"p":5.49,"t":"online","v":"2026-12-17","note":"Greek Nonfat Yogurt Plain, 32 Oz — Trader Joe's online, Clovis"}
     },
     "halfhalf": {
       "vonsfresno": {"p":7.49,"t":"member","v":"2026-12-02","note":"Horizon Organic Half & Half, 1 qt; shelf $7.99"},
@@ -1602,7 +1664,9 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":4.99,"t":"online","v":"2026-12-09","note":"was $5.49 online"},
       "smartfinalfirst": {"p":6.49,"t":"shelf","v":"2026-12-09","note":"was $7.29, offer ends Dec 10"},
       "smartfinalclovis": {"p":6.49,"t":"shelf","v":"2026-12-09","note":"was $7.29, offer ends Dec 10"},
-      "traderjoesfresno": {"p":4.99,"t":"online","v":"2026-12-10","note":"Frozen pizza — Trader Joe's online"}
+      "traderjoesfresno": {"p":4.99,"t":"online","v":"2026-12-10","note":"Frozen pizza — Trader Joe's online"},
+      "traderjoesclovis": {"p":5.49,"t":"online","v":"2026-12-17","note":"Trader Joe's Pizza Parlanno, 18.2 Oz — Trader Joe's online, Clovis"},
+      "costcoclovis": {"p":2.75,"t":"online","v":"2026-12-17","note":"Kirkland Signature Cheese Pizza, 18.25 oz, 4-count, 18.25 oz, 4 pizzas $10.99 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "salmon": {
       "vonsfresno": {"p":3.56,"t":"clip","v":"2026-12-09","size":"7 oz portion","note":"Fresh Atlantic salmon portion 7 oz $4.99 digital = $3.56/5 oz equiv, limit 4 (ad Dec 9–15)"},
@@ -1671,7 +1735,10 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":5.99,"t":"online","v":"2026-12-09","size":"16 oz bag","note":"16 oz bag $5.99, was $8.49 online"},
       "foodmaxxshawclovis": {"p":5.99,"t":"online","v":"2026-12-09","size":"16 oz bag","note":"16 oz bag $5.99, was $8.49 online"},
       "smartfinalfirst": {"p":5.99,"t":"shelf","v":"2026-12-09","size":"2 lb bag","note":"2 lb bag, weekly ad Dec 9–15"},
-      "smartfinalclovis": {"p":5.99,"t":"shelf","v":"2026-12-09","size":"2 lb bag","note":"2 lb bag, weekly ad Dec 9–15"}
+      "smartfinalclovis": {"p":5.99,"t":"shelf","v":"2026-12-09","size":"2 lb bag","note":"2 lb bag, weekly ad Dec 9–15"},
+      "costcoshaw": {"p":18.99,"t":"online","v":"2026-12-17","note":"Kirkland Signature Farm-Raised Raw Shrimp, Tail-On, 21-25-count per Pound, 2 lbs, 2 lbs $18.99 — costco.com, Fresno Shaw warehouse","size":"2 lb"},
+      "costconfresno": {"p":17.59,"t":"online","v":"2026-12-17","note":"Kirkland Signature Farm-Raised Raw Shrimp, Tail-On, 21-25-count per Pound, 2 lbs, 2 lbs $17.59 — costco.com, N Fresno warehouse","size":"2 lb"},
+      "costcoclovis": {"p":17.59,"t":"online","v":"2026-12-17","note":"Kirkland Signature Farm-Raised Raw Shrimp, Tail-On, 21-25-count per Pound, 2 lbs, 2 lbs $17.59 — costco.com, Clovis warehouse","size":"2 lb"}
     },
     "saladkits": {
       "vonsfresno": {"p":2.99,"t":"member","v":"2026-12-16","note":"Taylor Farms Chopped Salad Kit (ad)"},
@@ -1689,7 +1756,9 @@ const GPW_CA_FRESNO = {
       "savemartchamplain": {"p":2.5,"t":"member","v":"2026-12-16","note":"Taylor Farms or Fresh Express Salad Kits, 8-13.5 oz — Mix & match (ad)"},
       "savemartshaw": {"p":2.5,"t":"member","v":"2026-12-16","note":"Taylor Farms or Fresh Express Salad Kits, 8-13.5 oz — Mix & match (ad)"},
       "savemartherndon": {"p":2.5,"t":"member","v":"2026-12-16","note":"Taylor Farms or Fresh Express Salad Kits, 8-13.5 oz — Mix & match (ad)"},
-      "savemartwillow": {"p":2.5,"t":"member","v":"2026-12-16","note":"Taylor Farms or Fresh Express Salad Kits, 8-13.5 oz — Mix & match (ad)"}
+      "savemartwillow": {"p":2.5,"t":"member","v":"2026-12-16","note":"Taylor Farms or Fresh Express Salad Kits, 8-13.5 oz — Mix & match (ad)"},
+      "costconfresno": {"p":4.5,"t":"online","v":"2026-12-17","note":"Taylor Farms Organic Mediterranean Bagged Chopped Salad Kit, 2-count, 12 oz $8.99 — costco.com, N Fresno warehouse","size":"bulk pack"},
+      "costcoclovis": {"p":4.5,"t":"online","v":"2026-12-17","note":"Taylor Farms Organic Mediterranean Bagged Chopped Salad Kit, 12 oz, 2-count, 12 oz × 2 kits $8.99 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "oj": {
       "vonsfresno": {"p":2.99,"t":"clip","v":"2026-12-16","note":"Simply Orange 46 oz; Coffee mate Creamer 28-32 oz; Challenge/Danish Creamery Butter 16 oz — Simply Orange 46 oz (locked 64 oz); grouped with Coffee mate creamer and butter; +CRV (ad)"},
@@ -1716,7 +1785,8 @@ const GPW_CA_FRESNO = {
       "vonsfresno": {"p":10.99,"t":"member","v":"2026-12-09","note":"Fresh ling cod fillet, member (ad Dec 9–15)"},
       "vonscedar": {"p":10.99,"t":"member","v":"2026-12-09","note":"Fresh ling cod fillet, member (ad Dec 9–15)"},
       "vonsfowler": {"p":10.99,"t":"member","v":"2026-12-09","note":"Fresh ling cod fillet, member (ad Dec 9–15)"},
-      "vonsherndon": {"p":10.99,"t":"member","v":"2026-12-09","note":"Fresh ling cod fillet, member (ad Dec 9–15)"}
+      "vonsherndon": {"p":10.99,"t":"member","v":"2026-12-09","note":"Fresh ling cod fillet, member (ad Dec 9–15)"},
+      "traderjoesclovis": {"p":11.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Wild Caught Cod Fillets, 1 Lb — Trader Joe's online, Clovis"}
     },
     "whitebread": {
       "savemartwest": {"p":3.49,"t":"member","v":"2026-12-16","note":"Artesano Bread 20 oz or Rolls 18 oz — Bread 20 oz grouped with rolls 18 oz (ad)"},
@@ -1751,7 +1821,8 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":1.99,"t":"online","v":"2026-12-09","note":"16 oz loaf online"},
       "smartfinalfirst": {"p":1.99,"t":"shelf","v":"2026-12-09","note":"24 oz loaf, was $2.29"},
       "smartfinalclovis": {"p":1.99,"t":"shelf","v":"2026-12-09","note":"24 oz loaf, was $2.29"},
-      "traderjoesfresno": {"p":2.29,"t":"online","v":"2026-12-10","note":"White bread, 22 oz loaf — Trader Joe's online"}
+      "traderjoesfresno": {"p":2.29,"t":"online","v":"2026-12-10","note":"White bread, 22 oz loaf — Trader Joe's online"},
+      "traderjoesclovis": {"p":2.29,"t":"online","v":"2026-12-17","note":"White Sliced Bread, 22 Oz (1 loaf) — Trader Joe's online, Clovis"}
     },
     "peanutbutter": {
       "savemartwest": {"p":3.49,"t":"online","v":"2026-12-09"},
@@ -1783,7 +1854,10 @@ const GPW_CA_FRESNO = {
       "smartfinalclovis": {"p":2.89,"t":"shelf","v":"2026-12-09","note":"was $3.49"},
       "traderjoesfresno": {"p":2.49,"t":"online","v":"2026-12-10","note":"Peanut butter, 16 oz — Trader Joe's online"},
       "elsuperblackstone": {"p":2.47,"t":"shelf","v":"2026-12-16","note":"Peanut butter 16 oz (ad)"},
-      "elsupertulare": {"p":2.47,"t":"shelf","v":"2026-12-16","note":"Peanut butter 16 oz (ad)"}
+      "elsupertulare": {"p":2.47,"t":"shelf","v":"2026-12-16","note":"Peanut butter 16 oz (ad)"},
+      "costcoshaw": {"p":2.17,"t":"online","v":"2026-12-17","note":"Skippy Peanut Butter, Creamy, 48 oz, 2-count, 2 × 48 oz (6× 16 oz) $12.99 — costco.com, Fresno Shaw warehouse — 2-Day Delivery","size":"bulk pack"},
+      "costconfresno": {"p":2.17,"t":"online","v":"2026-12-17","note":"Skippy Peanut Butter, Creamy, 48 oz, 2-count, 2 × 48 oz (96 oz = 6 × 16 oz) $12.99 — costco.com, N Fresno warehouse — 2-Day Delivery; Super Chunk 48 oz ×2 $12.99 also fits; other: Skippy Peanut Butter, Super Chunk, 48 oz 2 × 48 oz (96 oz = 6 $12.99 ($0.14/oz)","size":"bulk pack"},
+      "costcoclovis": {"p":2.17,"t":"online","v":"2026-12-17","note":"Skippy Peanut Butter, Creamy, 48 oz, 2-count, 2 × 48 oz (96 oz) $12.99 — costco.com, Clovis warehouse — Tied per-unit with Skippy Super Chunk 48 oz 2-ct $12.99 (same size/price); KS Organic PB 28 oz 2-ct $11.69 is a different size (28 oz)","size":"bulk pack"}
     },
     "ribeye": {
       "savemartwest": {"p":7.88,"t":"member","v":"2026-12-16","note":"Beef Standing Rib Roast Bone-In, cut/tied — While supplies last, with additional qualifying purchase $50+ (excl. roast); standing rib roast (ad)"},
@@ -1818,7 +1892,8 @@ const GPW_CA_FRESNO = {
       "vonsherndon": {"p":7.99,"t":"member","v":"2026-12-16","note":"USDA Choice Beef Ribeye Roast — Ribeye roast (ad)"},
       "vallartaclinton": {"p":8.99,"t":"shelf","v":"2026-12-16","note":"Beef Rib Roast or Rib Eye Steak (ad)"},
       "vallartacedar": {"p":8.99,"t":"shelf","v":"2026-12-16","note":"Beef Rib Roast or Rib Eye Steak (ad)"},
-      "vallartaclovis": {"p":8.99,"t":"shelf","v":"2026-12-16","note":"Beef Rib Roast or Rib Eye Steak (ad)"}
+      "vallartaclovis": {"p":8.99,"t":"shelf","v":"2026-12-16","note":"Beef Rib Roast or Rib Eye Steak (ad)"},
+      "traderjoesclovis": {"p":18.99,"t":"online","v":"2026-12-17","note":"Beef Rib Eye Steak, 1 Lb — Trader Joe's online, Clovis"}
     },
     "steak": {
       "savemartwest": {"p":11.99,"t":"online","v":"2026-12-09","note":"NY strip online"},
@@ -1846,7 +1921,8 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":11.99,"t":"online","v":"2026-12-09","note":"NY strip online"},
       "foodmaxxshawclovis": {"p":11.99,"t":"online","v":"2026-12-09","note":"NY strip online"},
       "smartfinalfirst": {"p":18.99,"t":"shelf","v":"2026-12-09","note":"boneless"},
-      "smartfinalclovis": {"p":18.99,"t":"shelf","v":"2026-12-09","note":"boneless"}
+      "smartfinalclovis": {"p":18.99,"t":"shelf","v":"2026-12-09","note":"boneless"},
+      "traderjoesclovis": {"p":17.99,"t":"online","v":"2026-12-17","note":"Beef New York Strip Steak, 1 Lb — Trader Joe's online, Clovis"}
     },
     "tomatoes": {
       "savemartwest": {"p":3.99,"t":"online","v":"2026-12-09"},
@@ -1911,7 +1987,9 @@ const GPW_CA_FRESNO = {
       "smartfinalfirst": {"p":4.29,"t":"shelf","v":"2026-12-09"},
       "smartfinalclovis": {"p":4.29,"t":"shelf","v":"2026-12-09"},
       "elsuperblackstone": {"p":2.97,"t":"shelf","v":"2026-12-16","note":"El Super rice 4 lb — 4 lb bag; locked rice 5 lb (ad)"},
-      "elsupertulare": {"p":2.97,"t":"shelf","v":"2026-12-16","note":"El Super rice 4 lb — 4 lb bag; locked rice 5 lb (ad)"}
+      "elsupertulare": {"p":2.97,"t":"shelf","v":"2026-12-16","note":"El Super rice 4 lb — 4 lb bag; locked rice 5 lb (ad)"},
+      "costcoshaw": {"p":3.6,"t":"online","v":"2026-12-17","note":"Homai California Calrose Rice, 25 lbs, 25 lbs $17.99 — costco.com, Fresno Shaw warehouse — 2-Day Delivery","size":"bulk pack"},
+      "costconfresno": {"p":3.6,"t":"online","v":"2026-12-17","note":"Homai California Calrose Rice, 25 lbs (= 5 × 5 lb) $17.99 — costco.com, N Fresno warehouse — 2-Day Delivery; other: Kirkland Signature, Thai Hom Mali Jasmin 25 lbs (= 5 × 5 lb) $27.99 ($1.12/lb ($5.60 per ); Royal, Basmati Rice 20 lbs (= 4 × 5 lb) $24.99 ($1.25/lb ($6.25 per )","size":"bulk pack"}
     },
     "cheerios": {
       "savemartwest": {"p":4.99,"t":"online","v":"2026-12-09","note":"Honey Nut 10.8 oz; BOGO ad, no base price shown"},
@@ -2000,7 +2078,11 @@ const GPW_CA_FRESNO = {
       "vonsfresno": {"p":2.99,"t":"member","v":"2026-12-16","note":"Gold Medal Flour 5-lb; C&H Granulated Sugar 4-lb — Gold Medal Flour 5-lb; grouped with C&H sugar 4-lb (ad)"},
       "vonscedar": {"p":2.99,"t":"member","v":"2026-12-16","note":"Gold Medal Flour 5-lb; C&H Granulated Sugar 4-lb — Gold Medal Flour 5-lb; grouped with C&H sugar 4-lb (ad)"},
       "vonsfowler": {"p":2.99,"t":"member","v":"2026-12-16","note":"Gold Medal Flour 5-lb; C&H Granulated Sugar 4-lb — Gold Medal Flour 5-lb; grouped with C&H sugar 4-lb (ad)"},
-      "vonsherndon": {"p":2.99,"t":"member","v":"2026-12-16","note":"Gold Medal Flour 5-lb; C&H Granulated Sugar 4-lb — Gold Medal Flour 5-lb; grouped with C&H sugar 4-lb (ad)"}
+      "vonsherndon": {"p":2.99,"t":"member","v":"2026-12-16","note":"Gold Medal Flour 5-lb; C&H Granulated Sugar 4-lb — Gold Medal Flour 5-lb; grouped with C&H sugar 4-lb (ad)"},
+      "traderjoesclovis": {"p":2.99,"t":"online","v":"2026-12-17","note":"Unbleached Enriched All-Purpose Flour, 5 Lb — Trader Joe's online, Clovis"},
+      "costcoshaw": {"p":5,"t":"online","v":"2026-12-17","note":"Kirkland Signature Organic Unbleached All Purpose Flour, 10 lbs, 2-count, 2 × 10 lbs $19.99 — costco.com, Fresno Shaw warehouse — 2-Day Delivery","size":"bulk pack"},
+      "costconfresno": {"p":5,"t":"online","v":"2026-12-17","note":"Kirkland Signature Organic Unbleached All Purpose Flour, 10 lbs, 2-count, 2 × 10 lbs (20 lbs = 4 × 5 lb) $19.99 — costco.com, N Fresno warehouse — 2-Day Delivery","size":"bulk pack"},
+      "costcoclovis": {"p":5,"t":"online","v":"2026-12-17","note":"Kirkland Signature Organic Unbleached All Purpose Flour, 10 lbs, 2-count, 2 × 10 lbs (20 lbs) $19.99 — costco.com, Clovis warehouse — 10 lb bag = exact whole-number multiple (2 × 5 lb); only all-purpose flour row","size":"bulk pack"}
     },
     "spaghetti": {
       "savemartwest": {"p":1.99,"t":"online","v":"2026-12-09","note":"buy 3 for $5 online"},
@@ -2032,7 +2114,10 @@ const GPW_CA_FRESNO = {
       "foodmaxxshawclovis": {"p":1.5,"t":"online","v":"2026-12-09","note":"was $2.29 online"},
       "smartfinalfirst": {"p":0.99,"t":"clip","v":"2026-12-09","note":"digital clip, limit 4; shelf $1.99"},
       "smartfinalclovis": {"p":0.99,"t":"clip","v":"2026-12-09","note":"digital clip, limit 4; shelf $1.99"},
-      "traderjoesfresno": {"p":0.99,"t":"online","v":"2026-12-10","note":"Spaghetti, 16 oz — Trader Joe's online"}
+      "traderjoesfresno": {"p":0.99,"t":"online","v":"2026-12-10","note":"Spaghetti, 16 oz — Trader Joe's online"},
+      "traderjoesclovis": {"p":0.99,"t":"online","v":"2026-12-17","note":"Spaghetti, 1 Lb — Trader Joe's online, Clovis"},
+      "costcoshaw": {"p":1.4,"t":"online","v":"2026-12-17","note":"Santa Maria Spaghetti Pasta, 10 lbs, 10 lbs $13.99 — costco.com, Fresno Shaw warehouse — 2-Day Delivery","size":"bulk pack"},
+      "costconfresno": {"p":1.4,"t":"online","v":"2026-12-17","note":"Santa Maria Spaghetti Pasta, 10 lbs, 10 lbs (= 10 × 1 lb) $13.99 — costco.com, N Fresno warehouse — 2-Day Delivery","size":"bulk pack"}
     },
     "pastasauce": {
       "savemartwest": {"p":2.5,"t":"shelf","v":"2026-12-16","note":"Ragú Pasta Sauce 16-24 oz or Golden Grain Pasta 32 oz — Ragú sauce grouped with Golden Grain pasta (ad)"},
@@ -2064,7 +2149,8 @@ const GPW_CA_FRESNO = {
       "vonscedar": {"p":2.5,"t":"member","v":"2026-12-16","note":"Classico Pasta Sauce 15-24 oz; Barilla Lasagna 8-16 oz; O Organics Broth 32 oz — Classico Pasta Sauce 15-24 oz; grouped with Barilla lasagna and O Organics broth (ad)"},
       "vonsfowler": {"p":2.5,"t":"member","v":"2026-12-16","note":"Classico Pasta Sauce 15-24 oz; Barilla Lasagna 8-16 oz; O Organics Broth 32 oz — Classico Pasta Sauce 15-24 oz; grouped with Barilla lasagna and O Organics broth (ad)"},
       "vonsherndon": {"p":2.5,"t":"member","v":"2026-12-16","note":"Classico Pasta Sauce 15-24 oz; Barilla Lasagna 8-16 oz; O Organics Broth 32 oz — Classico Pasta Sauce 15-24 oz; grouped with Barilla lasagna and O Organics broth (ad)"},
-      "sproutsfresno": {"p":4.5,"t":"shelf","v":"2026-12-16","note":"Muir Glen Pasta Sauce or Canned Tomatoes 23.5 or 28 oz — Grouped pasta sauce or canned tomatoes, 23.5 or 28 oz (ad)"}
+      "sproutsfresno": {"p":4.5,"t":"shelf","v":"2026-12-16","note":"Muir Glen Pasta Sauce or Canned Tomatoes 23.5 or 28 oz — Grouped pasta sauce or canned tomatoes, 23.5 or 28 oz (ad)"},
+      "traderjoesclovis": {"p":1.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Roasted Garlic Marinara Sauce, 24 Oz — Trader Joe's online, Clovis"}
     },
     "tuna": {
       "savemartwest": {"p":1.29,"t":"online","v":"2026-12-09"},
@@ -2095,7 +2181,10 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":1.29,"t":"online","v":"2026-12-09"},
       "foodmaxxshawclovis": {"p":1.29,"t":"online","v":"2026-12-09"},
       "smartfinalfirst": {"p":0.99,"t":"shelf","v":"2026-12-09"},
-      "smartfinalclovis": {"p":0.99,"t":"shelf","v":"2026-12-09"}
+      "smartfinalclovis": {"p":0.99,"t":"shelf","v":"2026-12-09"},
+      "costcoshaw": {"p":3.5,"t":"online","v":"2026-12-17","note":"Wild Planet Albacore Wild Tuna, 5 oz, 6-count, 6 × 5 oz $20.99 — costco.com, Fresno Shaw warehouse — 2-Day Delivery","size":"bulk pack"},
+      "costconfresno": {"p":2.5,"t":"online","v":"2026-12-17","note":"Safe Catch Ahi Wild Yellowfin Tuna Steaks, 5 oz, 6-count, 6 × 5 oz $14.99 — costco.com, N Fresno warehouse — Warehouse Only (pricing may vary); best per-can of the two 5 oz fits; other: Wild Planet Albacore Wild Tuna, 5 oz, 6- 6 × 5 oz $20.99 ($3.50/can ($0.70/oz))","size":"bulk pack"},
+      "costcoclovis": {"p":3.5,"t":"online","v":"2026-12-17","note":"Wild Planet Albacore Wild Tuna, 5 oz, 6-count, 6 × 5 oz $20.99 — costco.com, Clovis warehouse — Only row at the locked 5 oz canned size (6-count = exact whole-number multiple of one can)","size":"bulk pack"}
     },
     "icecream": {
       "savemartwest": {"p":4.99,"t":"member","v":"2026-12-09","note":"Tillamook 1.5 qt, ad Dec 9–15"},
@@ -2192,7 +2281,9 @@ const GPW_CA_FRESNO = {
       "foodmaxxwshaw": {"p":3.78,"t":"online","v":"2026-12-09","note":"was $4.49 online"},
       "foodmaxxshawclovis": {"p":3.78,"t":"online","v":"2026-12-09","note":"was $4.49 online"},
       "smartfinalfirst": {"p":2.74,"t":"shelf","v":"2026-12-09","size":"35-pack","note":"35-pack $3.99 must buy 3, weekly ad Dec 9–15; 24-pack $2.99, was $3.29"},
-      "smartfinalclovis": {"p":2.74,"t":"shelf","v":"2026-12-09","size":"35-pack","note":"35-pack $3.99 must buy 3, weekly ad Dec 9–15; 24-pack $2.99, was $3.29"}
+      "smartfinalclovis": {"p":2.74,"t":"shelf","v":"2026-12-09","size":"35-pack","note":"35-pack $3.99 must buy 3, weekly ad Dec 9–15; 24-pack $2.99, was $3.29"},
+      "costconfresno": {"p":23.69,"t":"online","v":"2026-12-17","note":"FIJI Natural Artesian Water, 24-count, 16.9 fl oz $23.69 — costco.com, N Fresno warehouse"},
+      "costcoclovis": {"p":23.69,"t":"online","v":"2026-12-17","note":"FIJI Natural Artesian Water, 16.9 fl oz, 24-count, 16.9 fl oz (24-ct) $23.69 — costco.com, Clovis warehouse"}
     },
     "carrots": {
       "savemartwest": {"p":1.25,"t":"shelf","v":"2026-12-16","note":"Ocean Spray Cranberries 12 oz or Baby Carrots 2 lb, 2 lb $2.50 (ad)"},
@@ -2243,7 +2334,8 @@ const GPW_CA_FRESNO = {
       "savemartherndon": {"p":8.99,"t":"member","v":"2026-12-16","note":"Beef Boneless Chuck Roast (ad)"},
       "savemartwillow": {"p":8.99,"t":"member","v":"2026-12-16","note":"Beef Boneless Chuck Roast (ad)"},
       "foodscokingscanyon": {"p":5.99,"t":"shelf","v":"2026-12-16","note":"USDA Choice beef chuck roast (ad)"},
-      "foodscoshields": {"p":5.99,"t":"shelf","v":"2026-12-16","note":"USDA Choice beef chuck roast (ad)"}
+      "foodscoshields": {"p":5.99,"t":"shelf","v":"2026-12-16","note":"USDA Choice beef chuck roast (ad)"},
+      "traderjoesclovis": {"p":9.99,"t":"online","v":"2026-12-17","note":"Premium Angus Beef Boneless Chuck Roast, 1 Lb — Trader Joe's online, Clovis"}
     },
     "haagendazs": {
       "vallartaclinton": {"p":3.5,"t":"shelf","v":"2026-12-10","size":"28 oz","note":"28 oz $6.99 buy 2, weekly ad Dec 9–15; 14 oz shown"},
@@ -2261,13 +2353,18 @@ const GPW_CA_FRESNO = {
       "vallartacedar": {"p":4.49,"t":"shelf","v":"2026-12-16","note":"Tilapia Fillet (ad)"},
       "vallartaclovis": {"p":4.49,"t":"shelf","v":"2026-12-16","note":"Tilapia Fillet (ad)"},
       "foodscokingscanyon": {"p":4.99,"t":"shelf","v":"2026-12-16","note":"Tilapia 16 oz — 16 oz pack $4.99 (ad)"},
-      "foodscoshields": {"p":4.99,"t":"shelf","v":"2026-12-16","note":"Tilapia 16 oz — 16 oz pack $4.99 (ad)"}
+      "foodscoshields": {"p":4.99,"t":"shelf","v":"2026-12-16","note":"Tilapia 16 oz — 16 oz pack $4.99 (ad)"},
+      "costcoshaw": {"p":21.99,"t":"online","v":"2026-12-17","note":"Kirkland Signature Tilapia Loins, 3 lbs, 3 lbs $21.99 — costco.com, Fresno Shaw warehouse","size":"3 lb"},
+      "costconfresno": {"p":19.99,"t":"online","v":"2026-12-17","note":"Kirkland Signature Tilapia Loins, 3 lbs, 3 lbs $19.99 — costco.com, N Fresno warehouse","size":"3 lb"},
+      "costcoclovis": {"p":19.99,"t":"online","v":"2026-12-17","note":"Kirkland Signature Tilapia Loins, 3 lbs, 3 lbs $19.99 — costco.com, Clovis warehouse","size":"3 lb"}
     },
     "strawberries": {
       "aldiclovis": {"p":3.95,"t":"shelf","v":"2026-12-10","note":"Strawberries, 1 lb — Aldi Clovis in-store (API.SH)"},
       "aldishaw": {"p":3.95,"t":"shelf","v":"2026-12-10","note":"Strawberries, 1 lb — Aldi W Shaw in-store (API.SH)"},
       "elsuperblackstone": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Strawberries 1 lb (ad)"},
-      "elsupertulare": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Strawberries 1 lb (ad)"}
+      "elsupertulare": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Strawberries 1 lb (ad)"},
+      "traderjoesclovis": {"p":5.49,"t":"online","v":"2026-12-17","note":"Trader Joe's Strawberries 1 Lb, 16 Oz (1 lb) — Trader Joe's online, Clovis"},
+      "costcoclovis": {"p":3,"t":"online","v":"2026-12-17","note":"Kirkland Signature Organic Strawberries, 4 lbs, 4 lb $11.99 — costco.com, Clovis warehouse — Strawberries, 2 lbs $9.99 ($5.00/lb) also fits; KS Organic best per-unit","size":"bulk pack"}
     },
     "sirloin": {
       "aldiclovis": {"p":9.99,"t":"shelf","v":"2026-12-10","note":"USDA Choice Black Angus Petite Sirloin Steak, $9.99/lb — Aldi Clovis in-store (API.SH)"},
@@ -2278,7 +2375,10 @@ const GPW_CA_FRESNO = {
       "aldishaw": {"p":0.85,"t":"shelf","v":"2026-12-10","note":"ALDI Black Beans, 15 oz — Aldi W Shaw in-store (API.SH)"},
       "traderjoesfresno": {"p":0.99,"t":"online","v":"2026-12-10","note":"Canned beans, 15 oz — Trader Joe's online"},
       "elsuperblackstone": {"p":1.97,"t":"shelf","v":"2026-12-16","note":"Goya black beans 15.5 oz — 15.5 oz can (ad)"},
-      "elsupertulare": {"p":1.97,"t":"shelf","v":"2026-12-16","note":"Goya black beans 15.5 oz — 15.5 oz can (ad)"}
+      "elsupertulare": {"p":1.97,"t":"shelf","v":"2026-12-16","note":"Goya black beans 15.5 oz — 15.5 oz can (ad)"},
+      "costcoshaw": {"p":1.31,"t":"online","v":"2026-12-17","note":"S&W Organic Black Beans, 15 oz, 8-Count, 8 × 15 oz $10.49 — costco.com, Fresno Shaw warehouse — 2-Day Delivery","size":"bulk pack"},
+      "costconfresno": {"p":1.31,"t":"online","v":"2026-12-17","note":"S&W, Organic Black Beans, 15 oz, 8-Count, 8 × 15 oz $10.49 — costco.com, N Fresno warehouse — 2-Day Delivery","size":"bulk pack"},
+      "costcoclovis": {"p":1.31,"t":"online","v":"2026-12-17","note":"S&W, Organic Black Beans, 15 oz, 8-Count, 8 × 15 oz $10.49 — costco.com, Clovis warehouse — Only canned black-bean row; locked 15 oz can in an 8-count (exact whole-number multiple)","size":"bulk pack"}
     },
     "watergal": {
       "aldiclovis": {"p":1.35,"t":"shelf","v":"2026-12-10","note":"Puraqua Purified Gallon Water, 1 gal — Aldi Clovis in-store (API.SH)"},
@@ -2352,12 +2452,14 @@ const GPW_CA_FRESNO = {
     "tritip": {
       "vallartaclinton": {"p":4.99,"t":"shelf","v":"2026-12-10","note":"Tri-tip steak or roast"},
       "vallartacedar": {"p":4.99,"t":"shelf","v":"2026-12-10","note":"Tri-tip steak or roast"},
-      "vallartaclovis": {"p":4.99,"t":"shelf","v":"2026-12-10","note":"Tri-tip steak or roast"}
+      "vallartaclovis": {"p":4.99,"t":"shelf","v":"2026-12-10","note":"Tri-tip steak or roast"},
+      "traderjoesclovis": {"p":13.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Santa Maria Tri-Tip Roast, 1 Lb — Trader Joe's online, Clovis"}
     },
     "sriracha": {
       "vallartaclinton": {"p":3.5,"t":"shelf","v":"2026-12-10","note":"Sriracha"},
       "vallartacedar": {"p":3.5,"t":"shelf","v":"2026-12-10","note":"Sriracha"},
-      "vallartaclovis": {"p":3.5,"t":"shelf","v":"2026-12-10","note":"Sriracha"}
+      "vallartaclovis": {"p":3.5,"t":"shelf","v":"2026-12-10","note":"Sriracha"},
+      "traderjoesclovis": {"p":3.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Sriracha Sauce, 18.25 Oz — Trader Joe's online, Clovis"}
     },
     "sirlointip": {
       "vallartaclinton": {"p":6.99,"t":"shelf","v":"2026-12-10","note":"Sirloin tip"},
@@ -2407,7 +2509,9 @@ const GPW_CA_FRESNO = {
       "vonsfresno": {"p":18.99,"t":"member","v":"2026-12-16","note":"Captain Morgan 1.75-ltr; Ketel One 750 ml — Captain Morgan 1.75-ltr; Ketel One 750 ml grouped at same price; buy 2 save $6 (ad)"},
       "vonscedar": {"p":18.99,"t":"member","v":"2026-12-16","note":"Captain Morgan 1.75-ltr; Ketel One 750 ml — Captain Morgan 1.75-ltr; Ketel One 750 ml grouped at same price; buy 2 save $6 (ad)"},
       "vonsfowler": {"p":18.99,"t":"member","v":"2026-12-16","note":"Captain Morgan 1.75-ltr; Ketel One 750 ml — Captain Morgan 1.75-ltr; Ketel One 750 ml grouped at same price; buy 2 save $6 (ad)"},
-      "vonsherndon": {"p":18.99,"t":"member","v":"2026-12-16","note":"Captain Morgan 1.75-ltr; Ketel One 750 ml — Captain Morgan 1.75-ltr; Ketel One 750 ml grouped at same price; buy 2 save $6 (ad)"}
+      "vonsherndon": {"p":18.99,"t":"member","v":"2026-12-16","note":"Captain Morgan 1.75-ltr; Ketel One 750 ml — Captain Morgan 1.75-ltr; Ketel One 750 ml grouped at same price; buy 2 save $6 (ad)"},
+      "costconfresno": {"p":25.09,"t":"online","v":"2026-12-17","note":"Kirkland Signature Straight Bourbon Whiskey, Kentucky, 1.75 L $25.09 — costco.com, N Fresno warehouse"},
+      "costcoclovis": {"p":25.09,"t":"online","v":"2026-12-17","note":"Kirkland Signature Straight Bourbon Whiskey, Kentucky, 1.75 L, 1.75 L $25.09 — costco.com, Clovis warehouse"}
     },
     "soda2l": {
       "vallartaclinton": {"p":1.67,"t":"shelf","v":"2026-12-16","note":"Squirt/Canada Dry/7UP/Cactus Cooler/A&W 2 L — +CRV (ad)"},
@@ -2429,7 +2533,8 @@ const GPW_CA_FRESNO = {
       "vallartaclovis": {"p":17,"t":"shelf","v":"2026-12-16","note":"Tamales dozen, 12 ct $33.99 (ad)"},
       "foodscokingscanyon": {"p":8.99,"t":"shelf","v":"2026-12-16","note":"Del Real tamales 6 ct (ad)"},
       "foodscoshields": {"p":8.99,"t":"shelf","v":"2026-12-16","note":"Del Real tamales 6 ct (ad)"},
-      "sproutsfresno": {"p":4,"t":"shelf","v":"2026-12-16","note":"Texas Tamale Co Frozen Tamales 12 ct — 12 ct $7.99; 6 ct equivalent shown (ad)"}
+      "sproutsfresno": {"p":4,"t":"shelf","v":"2026-12-16","note":"Texas Tamale Co Frozen Tamales 12 ct — 12 ct $7.99; 6 ct equivalent shown (ad)"},
+      "costcoclovis": {"p":7.5,"t":"online","v":"2026-12-17","note":"Texas Tamale Co. Beef Tamales 6pk of 12 Each, 72-count, 72 tamales (6 packs × 12) $89.99 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "broccolicrowns": {
       "vonsfresno": {"p":2.99,"t":"member","v":"2026-12-09","note":"Broccoli Crowns"},
@@ -2476,7 +2581,8 @@ const GPW_CA_FRESNO = {
       "vonsfowler": {"p":2.99,"t":"clip","v":"2026-12-16","note":"Simply Orange 46 oz; Coffee mate Creamer 28-32 oz; Challenge/Danish Creamery Butter 16 oz — Coffee mate Creamer 28-32 oz; grouped with Simply Orange and butter; +CRV on juice (ad)"},
       "vonsherndon": {"p":2.99,"t":"clip","v":"2026-12-16","note":"Simply Orange 46 oz; Coffee mate Creamer 28-32 oz; Challenge/Danish Creamery Butter 16 oz — Coffee mate Creamer 28-32 oz; grouped with Simply Orange and butter; +CRV on juice (ad)"},
       "foodscokingscanyon": {"p":2.99,"t":"clip","v":"2026-12-16","note":"Nestle Coffeemate 32 oz (ad)"},
-      "foodscoshields": {"p":2.99,"t":"clip","v":"2026-12-16","note":"Nestle Coffeemate 32 oz (ad)"}
+      "foodscoshields": {"p":2.99,"t":"clip","v":"2026-12-16","note":"Nestle Coffeemate 32 oz (ad)"},
+      "traderjoesclovis": {"p":3.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Caramel Macchiato Creamer, 32 Fl Oz — Trader Joe's online, Clovis"}
     },
     "ritz": {
       "vonsfresno": {"p":1.88,"t":"clip","v":"2026-12-16","note":"Nabisco Snack Crackers 3.5-9.1 oz; Ritz 8.8-13.7 oz — Ritz 8.8-13.7 oz; grouped with Nabisco snack crackers (ad)"},
@@ -2553,7 +2659,10 @@ const GPW_CA_FRESNO = {
       "savemartshaw": {"p":8,"t":"shelf","v":"2026-12-16","note":"Sunnyside Farms Premium Cocktail Shrimp Ring, 10 oz — 10 oz ring $5 ea when you buy 2 or more = $8.00/lb equiv (ad)"},
       "savemartherndon": {"p":8,"t":"shelf","v":"2026-12-16","note":"Sunnyside Farms Premium Cocktail Shrimp Ring, 10 oz — 10 oz ring $5 ea when you buy 2 or more = $8.00/lb equiv (ad)"},
       "savemartwillow": {"p":8,"t":"shelf","v":"2026-12-16","note":"Sunnyside Farms Premium Cocktail Shrimp Ring, 10 oz — 10 oz ring $5 ea when you buy 2 or more = $8.00/lb equiv (ad)"},
-      "sproutsfresno": {"p":10.99,"t":"shelf","v":"2026-12-16","note":"Colossal Cooked Shrimp (ad)"}
+      "sproutsfresno": {"p":10.99,"t":"shelf","v":"2026-12-16","note":"Colossal Cooked Shrimp (ad)"},
+      "costcoshaw": {"p":17.99,"t":"online","v":"2026-12-17","note":"Kirkland Signature Farm-Raised Cooked Shrimp, Tail-Off, 50-70-count per pound, 2 lbs, 2 lbs $17.99 — costco.com, Fresno Shaw warehouse","size":"2 lb"},
+      "costconfresno": {"p":16.59,"t":"online","v":"2026-12-17","note":"Kirkland Signature Farm-Raised Cooked Shrimp, Tail-Off, 50-70-count per Pound, 2 lbs, 2 lbs $16.59 — costco.com, N Fresno warehouse","size":"2 lb"},
+      "costcoclovis": {"p":16.59,"t":"online","v":"2026-12-17","note":"Kirkland Signature Farm-Raised Cooked Shrimp, Tail-Off, 50-70-count per Pound, 2 lbs, 2 lbs $16.59 — costco.com, Clovis warehouse","size":"2 lb"}
     },
     "sweetpotatoes": {
       "vonsfresno": {"p":1.49,"t":"member","v":"2026-12-16","note":"Sweet Potatoes, Red or Golden Yams (ad)"},
@@ -2645,7 +2754,8 @@ const GPW_CA_FRESNO = {
       "savemartherndon": {"p":6.99,"t":"shelf","v":"2026-12-16","note":"Topo-Chico Sabores, 8 pk 12 oz — Coca-Cola $5-off-$25 offer applies (ad)"},
       "savemartwillow": {"p":6.99,"t":"shelf","v":"2026-12-16","note":"Topo-Chico Sabores, 8 pk 12 oz — Coca-Cola $5-off-$25 offer applies (ad)"},
       "foodscokingscanyon": {"p":2.99,"t":"clip","v":"2026-12-16","note":"LaCroix sparkling water 12-pack — 12-pack; locked sparkling water 8-pack (ad)"},
-      "foodscoshields": {"p":2.99,"t":"clip","v":"2026-12-16","note":"LaCroix sparkling water 12-pack — 12-pack; locked sparkling water 8-pack (ad)"}
+      "foodscoshields": {"p":2.99,"t":"clip","v":"2026-12-16","note":"LaCroix sparkling water 12-pack — 12-pack; locked sparkling water 8-pack (ad)"},
+      "costcoshaw": {"p":4,"t":"online","v":"2026-12-17","note":"LaCroix Sparkling Water, Variety Pack, 12 fl oz, 24-count, 12 fl oz, 24-count $11.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"}
     },
     "oreos": {
       "vonsfresno": {"p":3.99,"t":"clip","v":"2026-12-16","note":"Nabisco Family Size Oreo 10.68-18.71 oz; Honey Maid Grahams 12.2-14.4 oz; Nilla Wafers 11 oz — Family Size Oreo 10.68-18.71 oz; grouped with Honey Maid grahams and Nilla Wafers (ad)"},
@@ -2722,7 +2832,10 @@ const GPW_CA_FRESNO = {
     "applejuice": {
       "vallartaclinton": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Tree Top Apple Juice — +CRV; size n/s (ad)"},
       "vallartacedar": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Tree Top Apple Juice — +CRV; size n/s (ad)"},
-      "vallartaclovis": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Tree Top Apple Juice — +CRV; size n/s (ad)"}
+      "vallartaclovis": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Tree Top Apple Juice — +CRV; size n/s (ad)"},
+      "traderjoesclovis": {"p":3.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Organic Apple Juice, 64 Fl Oz — Trader Joe's online, Clovis"},
+      "costcoshaw": {"p":3,"t":"online","v":"2026-12-17","note":"Tree Top, 100% Apple Juice, 1 Gallon, 2-Count, 1 gal, 2-count $11.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"},
+      "costcoclovis": {"p":3,"t":"online","v":"2026-12-17","note":"Tree Top, 100% Apple Juice, 1 Gallon, 2-Count, 1 gal (128 fl oz) × 2 $11.99 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "pretzels": {
       "savemartwest": {"p":5.97,"t":"clip","v":"2026-12-16","note":"Dot's Homestyle Pretzels Snack Mix 16 oz or Snack Mix 14 oz (ad)"},
@@ -2768,7 +2881,10 @@ const GPW_CA_FRESNO = {
       "savemartherndon": {"p":1.25,"t":"shelf","v":"2026-12-16","note":"Green Giant Vegetables, canned, 14.5-15.25 oz — Canned vegetables group as printed (ad)"},
       "savemartwillow": {"p":1.25,"t":"shelf","v":"2026-12-16","note":"Green Giant Vegetables, canned, 14.5-15.25 oz — Canned vegetables group as printed (ad)"},
       "foodscokingscanyon": {"p":0.79,"t":"shelf","v":"2026-12-16","note":"Canned green beans 14.5 oz (ad)"},
-      "foodscoshields": {"p":0.79,"t":"shelf","v":"2026-12-16","note":"Canned green beans 14.5 oz (ad)"}
+      "foodscoshields": {"p":0.79,"t":"shelf","v":"2026-12-16","note":"Canned green beans 14.5 oz (ad)"},
+      "costcoshaw": {"p":1.17,"t":"online","v":"2026-12-17","note":"Del Monte, Canned Cut Green Beans, 14.5 oz, 12-Count, 14.5 oz × 12 $13.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"},
+      "costconfresno": {"p":1.17,"t":"online","v":"2026-12-17","note":"Del Monte, Canned Cut Green Beans, 12-Count, 14.5 oz (12 × 14.5 oz) $13.99 — costco.com, N Fresno warehouse","size":"bulk pack"},
+      "costcoclovis": {"p":1.17,"t":"online","v":"2026-12-17","note":"Del Monte, Canned Cut Green Beans, 14.5 oz, 12-Count, 14.5 oz (12-ct) $13.99 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "ranch": {
       "savemartwest": {"p":4.99,"t":"shelf","v":"2026-12-16","note":"Hidden Valley Ranch 24 oz or Knorr Premium Flavor Base 11 oz — Hidden Valley Ranch 24 oz grouped with Knorr base (ad)"},
@@ -2782,7 +2898,8 @@ const GPW_CA_FRESNO = {
       "savemartchamplain": {"p":4.99,"t":"shelf","v":"2026-12-16","note":"Hidden Valley Ranch 24 oz or Knorr Premium Flavor Base 11 oz — Hidden Valley Ranch 24 oz grouped with Knorr base (ad)"},
       "savemartshaw": {"p":4.99,"t":"shelf","v":"2026-12-16","note":"Hidden Valley Ranch 24 oz or Knorr Premium Flavor Base 11 oz — Hidden Valley Ranch 24 oz grouped with Knorr base (ad)"},
       "savemartherndon": {"p":4.99,"t":"shelf","v":"2026-12-16","note":"Hidden Valley Ranch 24 oz or Knorr Premium Flavor Base 11 oz — Hidden Valley Ranch 24 oz grouped with Knorr base (ad)"},
-      "savemartwillow": {"p":4.99,"t":"shelf","v":"2026-12-16","note":"Hidden Valley Ranch 24 oz or Knorr Premium Flavor Base 11 oz — Hidden Valley Ranch 24 oz grouped with Knorr base (ad)"}
+      "savemartwillow": {"p":4.99,"t":"shelf","v":"2026-12-16","note":"Hidden Valley Ranch 24 oz or Knorr Premium Flavor Base 11 oz — Hidden Valley Ranch 24 oz grouped with Knorr base (ad)"},
+      "traderjoesclovis": {"p":2.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Organic Ranch Dressing, 16 Fl Oz — Trader Joe's online, Clovis"}
     },
     "heavycream": {
       "savemartwest": {"p":7.99,"t":"shelf","v":"2026-12-16","note":"Sunnyside Farms Heavy Whipping Cream, 32 oz — 32 oz (ad)"},
@@ -2796,7 +2913,8 @@ const GPW_CA_FRESNO = {
       "savemartchamplain": {"p":7.99,"t":"shelf","v":"2026-12-16","note":"Sunnyside Farms Heavy Whipping Cream, 32 oz — 32 oz (ad)"},
       "savemartshaw": {"p":7.99,"t":"shelf","v":"2026-12-16","note":"Sunnyside Farms Heavy Whipping Cream, 32 oz — 32 oz (ad)"},
       "savemartherndon": {"p":7.99,"t":"shelf","v":"2026-12-16","note":"Sunnyside Farms Heavy Whipping Cream, 32 oz — 32 oz (ad)"},
-      "savemartwillow": {"p":7.99,"t":"shelf","v":"2026-12-16","note":"Sunnyside Farms Heavy Whipping Cream, 32 oz — 32 oz (ad)"}
+      "savemartwillow": {"p":7.99,"t":"shelf","v":"2026-12-16","note":"Sunnyside Farms Heavy Whipping Cream, 32 oz — 32 oz (ad)"},
+      "traderjoesclovis": {"p":4.99,"t":"online","v":"2026-12-17","note":"Organic Heavy Whipping Cream, 16 Fl Oz — Trader Joe's online, Clovis"}
     },
     "reddiwip": {
       "savemartwest": {"p":3.99,"t":"shelf","v":"2026-12-16","note":"Pillsbury Pie Crusts 14.1 oz, Cookie Dough 11-16.5 oz or Reddi-wip 6.5 oz — Reddi-wip 6.5 oz grouped with pie crusts/cookie dough (ad)"},
@@ -2849,11 +2967,18 @@ const GPW_CA_FRESNO = {
     },
     "ramen": {
       "elsuperblackstone": {"p":0.39,"t":"shelf","v":"2026-12-16","note":"Maruchan instant noodles 2.25 oz — 2.25 oz; locked ramen 3 oz (ad)"},
-      "elsupertulare": {"p":0.39,"t":"shelf","v":"2026-12-16","note":"Maruchan instant noodles 2.25 oz — 2.25 oz; locked ramen 3 oz (ad)"}
+      "elsupertulare": {"p":0.39,"t":"shelf","v":"2026-12-16","note":"Maruchan instant noodles 2.25 oz — 2.25 oz; locked ramen 3 oz (ad)"},
+      "costcoshaw": {"p":0.35,"t":"online","v":"2026-12-17","note":"Nissin Top Ramen Chicken Flavor Ramen Noodle Soup, 3 oz, 48-count, 3 oz × 48 $16.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"},
+      "costconfresno": {"p":0.35,"t":"online","v":"2026-12-17","note":"Nissin Top Ramen Chicken Flavor Ramen Noodle Soup, 48-count, 3 oz (48 × 3 oz) $16.99 — costco.com, N Fresno warehouse","size":"bulk pack"},
+      "costcoclovis": {"p":0.35,"t":"online","v":"2026-12-17","note":"Nissin Top Ramen Chicken Flavor Ramen Noodle Soup, 3 oz, 48-count, 3 oz (48-ct) $16.99 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "dicedtomatoes": {
       "elsuperblackstone": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Canned tomatoes 14.5 oz — canned tomatoes, style not specified (ad)"},
-      "elsupertulare": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Canned tomatoes 14.5 oz — canned tomatoes, style not specified (ad)"}
+      "elsupertulare": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Canned tomatoes 14.5 oz — canned tomatoes, style not specified (ad)"},
+      "traderjoesclovis": {"p":1.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Organic Diced & Fire Roasted Tomatoes with Green Chiles, 14.5 Oz — Trader Joe's online, Clovis"},
+      "costcoshaw": {"p":1.25,"t":"online","v":"2026-12-17","note":"Kirkland Signature, Organic Diced Tomatoes, 14.5 oz, 8-Count, 14.5 oz × 8 $9.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"},
+      "costconfresno": {"p":1.25,"t":"online","v":"2026-12-17","note":"Kirkland Signature, Organic Diced Tomatoes, 8-Count, 14.5 oz (8 × 14.5 oz) $9.99 — costco.com, N Fresno warehouse","size":"bulk pack"},
+      "costcoclovis": {"p":1.25,"t":"online","v":"2026-12-17","note":"Kirkland Signature, Organic Diced Tomatoes, 14.5 oz, 8-Count, 14.5 oz (8-ct) $9.99 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "mustard": {
       "elsuperblackstone": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Mustard 14 oz (ad)"},
@@ -2865,7 +2990,10 @@ const GPW_CA_FRESNO = {
     },
     "energydrink": {
       "elsuperblackstone": {"p":1.5,"t":"shelf","v":"2026-12-16","note":"Energy drink 16 oz (ad)"},
-      "elsupertulare": {"p":1.5,"t":"shelf","v":"2026-12-16","note":"Energy drink 16 oz (ad)"}
+      "elsupertulare": {"p":1.5,"t":"shelf","v":"2026-12-16","note":"Energy drink 16 oz (ad)"},
+      "costcoshaw": {"p":1.44,"t":"online","v":"2026-12-17","note":"Ghost Energy Drink, Variety Pack, 16 fl oz, 18-count, 16 fl oz, 18-count $25.99 — costco.com, Fresno Shaw warehouse — After $7 OFF","size":"bulk pack"},
+      "costconfresno": {"p":1.44,"t":"online","v":"2026-12-17","note":"Ghost Energy Drink, Variety Pack, 18-count, 16 fl oz $25.99 — costco.com, N Fresno warehouse — savings shown; other: Bucked Up Energy Drink, Variety Pack, 15 16 oz $27.49 ($1.83/can); C4 Energy Drink, Cosmic Rainbow, 12-coun 16 fl oz $23.49 ($1.96/can); C4 Energy Drink, Strawberry Blast, 12-co 16 fl oz $23.49 ($1.96/can)","size":"bulk pack"},
+      "costcoclovis": {"p":1.44,"t":"online","v":"2026-12-17","note":"Ghost Energy Drink, Variety Pack, 16 fl oz, 18-count, 16 fl oz (18-ct) $25.99 — costco.com, Clovis warehouse — After $7 OFF","size":"bulk pack"}
     },
     "salt": {
       "foodscokingscanyon": {"p":1,"t":"shelf","v":"2026-12-16","note":"Morton salt 26 oz (ad)"},
@@ -2886,7 +3014,8 @@ const GPW_CA_FRESNO = {
     },
     "pancakemix": {
       "foodscokingscanyon": {"p":2.49,"t":"shelf","v":"2026-12-16","note":"Pancake mix 32 oz (ad)"},
-      "foodscoshields": {"p":2.49,"t":"shelf","v":"2026-12-16","note":"Pancake mix 32 oz (ad)"}
+      "foodscoshields": {"p":2.49,"t":"shelf","v":"2026-12-16","note":"Pancake mix 32 oz (ad)"},
+      "costcoshaw": {"p":2,"t":"online","v":"2026-12-17","note":"Krusteaz, Complete Buttermilk Pancake Mix, 10 lbs, 10 lbs $9.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"}
     },
     "syrup": {
       "foodscokingscanyon": {"p":2.99,"t":"shelf","v":"2026-12-16","note":"Syrup 24 oz (ad)"},
@@ -2894,18 +3023,26 @@ const GPW_CA_FRESNO = {
     },
     "honey": {
       "foodscokingscanyon": {"p":3.99,"t":"shelf","v":"2026-12-16","note":"Honey 12 oz (ad)"},
-      "foodscoshields": {"p":3.99,"t":"shelf","v":"2026-12-16","note":"Honey 12 oz (ad)"}
+      "foodscoshields": {"p":3.99,"t":"shelf","v":"2026-12-16","note":"Honey 12 oz (ad)"},
+      "traderjoesclovis": {"p":3.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Multi-Floral & Clover Honey, 12 Oz — Trader Joe's online, Clovis"},
+      "costcoclovis": {"p":3.67,"t":"online","v":"2026-12-17","note":"Kirkland Signature Organic Raw Honey, 24 oz, 3-count, 24 oz (3-ct) $21.99 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "maccheese": {
       "foodscokingscanyon": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Mac & cheese 7.25 oz (ad)"},
-      "foodscoshields": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Mac & cheese 7.25 oz (ad)"}
+      "foodscoshields": {"p":0.99,"t":"shelf","v":"2026-12-16","note":"Mac & cheese 7.25 oz (ad)"},
+      "costcoshaw": {"p":1.06,"t":"online","v":"2026-12-17","note":"Kraft, Macaroni & Cheese Dinner, 7.25 oz, 18-Count, 7.25 oz × 18 $18.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"},
+      "costconfresno": {"p":1.06,"t":"online","v":"2026-12-17","note":"Kraft, Macaroni & Cheese Dinner, 18-Count, 7.25 oz (18 × 7.25 oz) $18.99 — costco.com, N Fresno warehouse","size":"bulk pack"},
+      "costcoclovis": {"p":1.06,"t":"online","v":"2026-12-17","note":"Kraft, Macaroni & Cheese Dinner, 7.25 oz, 18-Count, 7.25 oz (18-ct) $18.99 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "cannedcorn": {
       "foodscokingscanyon": {"p":0.79,"t":"shelf","v":"2026-12-16","note":"Canned corn 15 oz (ad)"},
       "foodscoshields": {"p":0.79,"t":"shelf","v":"2026-12-16","note":"Canned corn 15 oz (ad)"}
     },
     "oliveoil": {
-      "sproutsfresno": {"p":15.99,"t":"shelf","v":"2026-12-16","note":"Organic Olive Oil 33.8 fl oz — 33.8 fl oz; tracked size 25.5 oz (ad)"}
+      "sproutsfresno": {"p":15.99,"t":"shelf","v":"2026-12-16","note":"Organic Olive Oil 33.8 fl oz — 33.8 fl oz; tracked size 25.5 oz (ad)"},
+      "costcoshaw": {"p":11.66,"t":"online","v":"2026-12-17","note":"Terra Delyssa First Cold Press Extra Virgin Olive Oil, 25.5 fl oz, 3-pack, 25.5 fl oz × 3 $34.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"},
+      "costconfresno": {"p":11.66,"t":"online","v":"2026-12-17","note":"Terra Delyssa First Cold Press Extra Virgin Olive Oil, 3-pack, 25.5 fl oz (3 × 25.5 fl oz) $34.99 — costco.com, N Fresno warehouse — Online Only","size":"bulk pack"},
+      "costcoclovis": {"p":11.66,"t":"online","v":"2026-12-17","note":"Terra Delyssa, Extra Virgin Olive Oil, First Cold Press, 25.5 fl oz, 3-pack, 25.5 fl oz (3-ct) $34.99 — costco.com, Clovis warehouse","size":"bulk pack"}
     },
     "cheetos": {
       "foodmaxxblackstone": {"p":2.29,"t":"shelf","v":"2026-12-16","note":"Lay's/Cheetos/Fritos 5–10 oz, buy 4, ad Dec 16–25"},
@@ -2913,6 +3050,41 @@ const GPW_CA_FRESNO = {
       "foodmaxxfresnost": {"p":2.29,"t":"shelf","v":"2026-12-16","note":"Lay's/Cheetos/Fritos 5–10 oz, buy 4, ad Dec 16–25"},
       "foodmaxxwshaw": {"p":2.29,"t":"shelf","v":"2026-12-16","note":"Lay's/Cheetos/Fritos 5–10 oz, buy 4, ad Dec 16–25"},
       "foodmaxxshawclovis": {"p":2.29,"t":"shelf","v":"2026-12-16","note":"Lay's/Cheetos/Fritos 5–10 oz, buy 4, ad Dec 16–25"}
+    },
+    "mozzshred": {
+      "traderjoesclovis": {"p":4.99,"t":"online","v":"2026-12-17","note":"Shredded Organic Mozzarella Cheese, 8 Oz — Trader Joe's online, Clovis"},
+      "costconfresno": {"p":1.2,"t":"online","v":"2026-12-17","note":"Kirkland Signature Shredded Mozzarella Cheese, 2.5 lbs, 2-count (80 oz = 10 × 8 oz) $11.99 — costco.com, N Fresno warehouse — Warehouse Only (pricing may vary)","size":"bulk pack"},
+      "costcoclovis": {"p":1.2,"t":"online","v":"2026-12-17","note":"Kirkland Signature Shredded Mozzarella Cheese, 2.5 lbs, 2-count, 2 × 2.5 lbs (40 oz each, 80 oz) $11.99 — costco.com, Clovis warehouse — Only shredded-mozzarella row; 40 oz is an exact whole-number multiple (5 × 8 oz) of the locked size. After $2 OFF shown on tile","size":"bulk pack"}
+    },
+    "wheatbread": {
+      "traderjoesclovis": {"p":2.49,"t":"online","v":"2026-12-17","note":"Whole Wheat Sliced Bread, 22 Oz (1 loaf) — Trader Joe's online, Clovis"}
+    },
+    "refriedbeans": {
+      "traderjoesclovis": {"p":1.19,"t":"online","v":"2026-12-17","note":"Trader Joe's Traditional Style Fat Free Refried Beans, 16 Oz — Trader Joe's online, Clovis"},
+      "costconfresno": {"p":1.56,"t":"online","v":"2026-12-17","note":"Rosarita Organic Refried Beans, 8-count, 16 oz (8 × 16 oz) $12.49 — costco.com, N Fresno warehouse","size":"bulk pack"},
+      "costcoclovis": {"p":1.56,"t":"online","v":"2026-12-17","note":"Rosarita Organic Refried Beans, 16 oz., 8-count, 16 oz (8-ct) $12.49 — costco.com, Clovis warehouse","size":"bulk pack"}
+    },
+    "bbqsauce": {
+      "traderjoesclovis": {"p":2.99,"t":"online","v":"2026-12-17","note":"Trader Joe's Carolina Gold Barbeque Sauce, 18 Oz — Trader Joe's online, Clovis"}
+    },
+    "hotsauce": {
+      "costcoshaw": {"p":6,"t":"online","v":"2026-12-17","note":"Cholula, Hot Sauce Original, 12 fl oz, 2-Count, 12 fl oz × 2 $11.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"},
+      "costconfresno": {"p":6,"t":"online","v":"2026-12-17","note":"Cholula, Hot Sauce Original, 2-Count, 12 fl oz (2 × 12 fl oz) $11.99 — costco.com, N Fresno warehouse","size":"bulk pack"},
+      "costcoclovis": {"p":6,"t":"online","v":"2026-12-17","note":"Cholula, Hot Sauce Original, 12 fl oz, 2-Count, 12 fl oz (2-ct) $11.99 — costco.com, Clovis warehouse","size":"bulk pack"}
+    },
+    "coconutoil": {
+      "costcoshaw": {"p":4.33,"t":"online","v":"2026-12-17","note":"Kirkland Signature, Organic Virgin Coconut Oil, 84 fl oz, 84 fl oz $25.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"}
+    },
+    "saltines": {
+      "costcoshaw": {"p":3,"t":"online","v":"2026-12-17","note":"Premium Saltine Crackers, Original, 48 oz, 12-count, 48 oz, 12-count $8.99 — costco.com, Fresno Shaw warehouse","size":"bulk pack"},
+      "costcoclovis": {"p":3,"t":"online","v":"2026-12-17","note":"Premium Saltine Crackers, Original, 48 oz, 12-count, 48 oz total (12 × 4 sq. packets) $8.99 — costco.com, Clovis warehouse","size":"bulk pack"}
+    },
+    "almondmilk": {
+      "costconfresno": {"p":3.66,"t":"online","v":"2026-12-17","note":"Silk Organic Almond Milk Unsweetened, Half Gallon, 3-count, 3 × 64 fl oz (6 pints) $10.99 — costco.com, N Fresno warehouse — Warehouse Only (pricing may vary); other: Silk Organic Unsweet Vanilla Almondmilk, 3 × 64 fl oz $10.99 ($3.66/half gal)","size":"bulk pack"},
+      "costcoclovis": {"p":3.66,"t":"online","v":"2026-12-17","note":"Silk Organic Almond Milk Unsweetened, Half Gallon, 3-count, 3 × ½ gal $10.99 — costco.com, Clovis warehouse — Best per-unit ½-gallon almond milk; Silk Organic Unsweet Vanilla Almondmilk 64 fl oz 3-ct $10.99 (Out of Stock) is same size/per-unit; Califia Farms Cafe Almond Milk 32 oz 6-ct $17.99 = $3.00/½ gal but Out of Stock; KS Almond Milk 1 qt 12-ct $16.89 is 1 qt, not ½ gal","size":"bulk pack"}
+    },
+    "alfredo": {
+      "costconfresno": {"p":5.5,"t":"online","v":"2026-12-17","note":"Rao's Homemade Alfredo Sauce, 2-count, 15 oz (2 × 15 oz) $10.99 — costco.com, N Fresno warehouse","size":"bulk pack"}
     },
   },
   deals: [
