@@ -17,8 +17,8 @@ const GPW_COLUMBUS = {
   "city": "Columbus (Easton), OH",
   "kicker": "COLUMBUS (EASTON), OHIO",
   "updated": "2026-12-17",
-  "updatedLabel": "19 stores. Kroger holiday ad Dec 16–29, Marc's + Fresh Thyme Dec 16–24, Giant Eagle Dec 17–23, alcohol deals included where collected. Shelf prices mostly checked Nov 29–30; Worthington stores Dec 8. Shelf prices refreshed Dec 14 (Aldi Easton, Whole Foods, Meijer Hamilton).",
-  "updatedLabelEs": "19 tiendas. Anuncio navideño de Kroger 16–29 de dic., Marc's y Fresh Thyme 16–24 de dic., Giant Eagle 17–23 de dic., ofertas de alcohol incluidas donde se recopilaron. Precios de estante verificados en su mayoría el 29–30 de nov.; tiendas de Worthington el 8 de dic. Precios de estante actualizados el 14 de dic. (Aldi Easton, Whole Foods, Meijer Hamilton).",
+  "updatedLabel": "19 stores. Kroger holiday ad Dec 16–29, Marc's + Fresh Thyme Dec 16–24, Giant Eagle Dec 17–23, alcohol deals included where collected. Shelf prices mostly checked Nov 29–30; Worthington stores Dec 8. Shelf prices refreshed Dec 14 (Aldi Easton, Whole Foods, Meijer Hamilton); Kroger Polaris + Costco Easton refreshed Dec 17.",
+  "updatedLabelEs": "19 tiendas. Anuncio navideño de Kroger 16–29 de dic., Marc's y Fresh Thyme 16–24 de dic., Giant Eagle 17–23 de dic., ofertas de alcohol incluidas donde se recopilaron. Precios de estante verificados en su mayoría el 29–30 de nov.; tiendas de Worthington el 8 de dic. Precios de estante actualizados el 14 de dic. (Aldi Easton, Whole Foods, Meijer Hamilton); Kroger Polaris y Costco Easton actualizados el 17 de dic.",
   "adRollover": "2026-12-23T23:59:00-05:00",
   "adRolloverLabel": "⏰ DEAL CLOCK — GIANT EAGLE AD ENDS",
   "adRolloverLabelEs": "⏰ RELOJ DE OFERTAS — TERMINA EL ANUNCIO DE GIANT EAGLE",
@@ -1997,9 +1997,9 @@ const GPW_COLUMBUS = {
    "costco": {
     "p": 4.66,
     "t": "online",
-    "v": "2026-11-29",
-    "size": "3-pack",
-    "note": "Kirkland Organic A2 Whole Milk, 3 x 64 fl oz $13.99"
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Organic A2 Whole Milk, 3-count, Half Gallon x 3 $13.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    },
    "sams": {
     "p": 4.61,
@@ -2182,8 +2182,8 @@ const GPW_COLUMBUS = {
    "costco": {
     "p": 2.99,
     "t": "online",
-    "v": "2026-11-29",
-    "note": "Kirkland Air-Chilled Boneless Skinless, $2.99/lb; in-warehouse price on costco.com"
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Fresh Boneless Skinless Chicken Breasts, Random weight, 6 lb avg wt $2.99 — costco.com, Easton warehouse"
    },
    "sams": {
     "p": 2.88,
@@ -2567,9 +2567,9 @@ const GPW_COLUMBUS = {
    "costco": {
     "p": 3.87,
     "t": "online",
-    "v": "2026-11-29",
-    "size": "bulk pack",
-    "note": "Kirkland Vegetable Oil, 2 x 3 qt $15.49"
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Vegetable Oil, 3 qt, 2-Count, 3 qt (96 fl oz) x 2 $15.49 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    },
    "sams": {
     "p": 14.98,
@@ -2894,9 +2894,9 @@ const GPW_COLUMBUS = {
    "costco": {
     "p": 5.99,
     "t": "online",
-    "v": "2026-11-29",
-    "size": "110 ct",
-    "note": "Guerrero White Corn Tortillas, 110 ct"
+    "v": "2026-12-17",
+    "note": "Guerrero 6\" Corn Tortillas, White Corn, 110-count, 110-count $5.99 — costco.com, Easton warehouse",
+    "size": "110 ct"
    },
    "wholefoods": {
     "p": 1.99,
@@ -3166,9 +3166,9 @@ const GPW_COLUMBUS = {
    "costco": {
     "p": 1.49,
     "t": "online",
-    "v": "2026-11-29",
-    "size": "3 lb",
-    "note": "Bananas, 3 lb $1.49"
+    "v": "2026-12-17",
+    "note": "Bananas, 3 lbs, 3 lbs $1.49 — costco.com, Easton warehouse",
+    "size": "3 lb"
    },
    "sams": {
     "p": 1.47,
@@ -3463,9 +3463,9 @@ const GPW_COLUMBUS = {
    "costco": {
     "p": 4.99,
     "t": "online",
-    "v": "2026-11-29",
-    "size": "10 lb",
-    "note": "Baking Potatoes (russet), 10 lb $4.99"
+    "v": "2026-12-17",
+    "note": "Baking Potatoes, 10 lbs, 10 lbs $4.99 — costco.com, Easton warehouse",
+    "size": "10 lb"
    },
    "sams": {
     "p": 4.98,
@@ -3833,9 +3833,8 @@ const GPW_COLUMBUS = {
    "costco": {
     "p": 1,
     "t": "online",
-    "v": "2026-11-29",
-    "size": "6 ct",
-    "note": "Mixed Bell Peppers, 6 ct $5.99"
+    "v": "2026-12-17",
+    "note": "Mixed Bell Peppers, 6-count, 6-count $5.99 — costco.com, Easton warehouse"
    },
    "sams": {
     "p": 0.91,
@@ -4544,6 +4543,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-10",
     "note": "Fresh chicken wings, per lb — Online delivery price via Instacart; may vary in store"
+   },
+   "costco": {
+    "p": 24.99,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Chicken Wings, First and Second Sections, 10 lbs, 10 lbs $24.99 — costco.com, Easton warehouse",
+    "size": "10 lb"
    }
   },
   "wholechicken": {
@@ -5831,6 +5837,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® Wild Caught Chunk Light Tuna in Water, 5 oz — kroger.com"
+   },
+   "costco": {
+    "p": 2.5,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Safe Catch Ahi Wild Yellowfin Tuna Steaks, 5 oz, 6-count, 5 oz x 6 $14.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "peanutbutter": {
@@ -6134,9 +6147,9 @@ const GPW_COLUMBUS = {
    "costco": {
     "p": 5,
     "t": "online",
-    "v": "2026-11-29",
-    "size": "bulk pack",
-    "note": "Kirkland Organic Unbleached Flour, 2 x 10 lb $19.99 (Gold Medal 10 lb 2-ct $14.49 with Instant Savings $4.50, ends Dec 6, also listed)"
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Organic Unbleached All Purpose Flour, 10 lbs, 2-count (10 lb bag = 2 x 5 lb), 10 lb x 2 $19.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    },
    "sams": {
     "p": 2.38,
@@ -6233,9 +6246,9 @@ const GPW_COLUMBUS = {
    "costco": {
     "p": 2.75,
     "t": "online",
-    "v": "2026-11-29",
-    "size": "bulk pack",
-    "note": "Kirkland Cheese Pizza, 4 x 18.25 oz $10.99"
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Cheese Pizza, 18.25 oz, 4-count, 18.25 oz (4-ct) $10.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    },
    "sams": {
     "p": 5.82,
@@ -6372,6 +6385,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® Purified Bottled Water, 24 bottles / 16.9 fl oz — kroger.com"
+   },
+   "costco": {
+    "p": 21.99,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "FIJI Natural Artesian Water, 16.9 fl oz, 24-count, 16.9 fl oz (24-ct) $21.99 — costco.com, Easton warehouse"
    }
   },
   "watergal": {
@@ -6772,6 +6791,13 @@ const GPW_COLUMBUS = {
     "t": "member",
     "v": "2026-12-17",
     "note": "Extra-large peeled & deveined shrimp 26/30 ct, uncooked — weekly ad Dec 17–23"
+   },
+   "costco": {
+    "p": 16.99,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Farm-Raised Raw Shrimp, Tail-On, 21-25-count per Pound, 2 lbs, 2 lbs $16.99 — costco.com, Easton warehouse",
+    "size": "2 lb"
    }
   },
   "tilapia": {
@@ -6824,6 +6850,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® Farm Raised Tilapia Fillets Frozen BIG DEAL!, 32 ounces — kroger.com"
+   },
+   "costco": {
+    "p": 19.99,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Tilapia Loins, 3 lbs, 3 lbs $19.99 — costco.com, Easton warehouse",
+    "size": "3 lb"
    }
   },
   "saladkits": {
@@ -6855,9 +6888,9 @@ const GPW_COLUMBUS = {
    "costco": {
     "p": 4.5,
     "t": "online",
-    "v": "2026-11-29",
-    "size": "bulk pack",
-    "note": "Taylor Farms Organic Mediterranean Chopped Kit, 2 x 12 oz $8.99"
+    "v": "2026-12-17",
+    "note": "Taylor Farms Organic Mediterranean Bagged Chopped Salad Kit, 12 oz, 2-count, 12 oz (2-ct) $8.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    },
    "wholefoods": {
     "p": 3.99,
@@ -7391,6 +7424,13 @@ const GPW_COLUMBUS = {
     "t": "shelf",
     "v": "2026-12-17",
     "note": "Del Monte canned tomatoes 14.5 oz — weekly ad Dec 17–23"
+   },
+   "costco": {
+    "p": 1.25,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Kirkland Signature, Organic Diced Tomatoes, 14.5 oz, 8-Count, 14.5 oz (8-ct) $9.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "ranch": {
@@ -7425,6 +7465,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Ghost Zero Sugar Welch's Grape Energy Drink Can, 16 fl oz — sale, was $2.99, ends 2027-01-05 — kroger.com"
+   },
+   "costco": {
+    "p": 1.83,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Bucked Up Energy Drink, Variety Pack, 16 oz, 15-count, 16 oz (15-ct) $27.49 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "grapes": {
@@ -7475,6 +7522,13 @@ const GPW_COLUMBUS = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Red/Green/Black Seedless Grapes, jumbo (ad)"
+   },
+   "costco": {
+    "p": 5.49,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Red Seedless Grapes, 3 lbs, 3 lbs $5.49 — costco.com, Easton warehouse",
+    "size": "3 lb"
    }
   },
   "gatorade": {
@@ -7543,6 +7597,13 @@ const GPW_COLUMBUS = {
     "t": "shelf",
     "v": "2026-12-09",
     "note": "Maruchan Ramen 3 oz, 3/$1 — weekly ad, Dec 9–15"
+   },
+   "costco": {
+    "p": 0.35,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Nissin Top Ramen Chicken Flavor Ramen Noodle Soup, 3 oz, 48-count $16.99 — costco.com, Easton warehouse — other 3 oz option: Indomie Mi Goreng 3 oz 40-ct $23.99 ($0.60/pack)",
+    "size": "bulk pack"
    }
   },
   "soysauce": {
@@ -7687,6 +7748,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Cucumber, 1 ct — kroger.com"
+   },
+   "costco": {
+    "p": 1.5,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Organic English Cucumbers, Greenhouse Grown, 3-count, 3-count $4.49 — costco.com, Easton warehouse"
    }
   },
   "groundbeef73": {
@@ -7789,6 +7856,13 @@ const GPW_COLUMBUS = {
     "t": "shelf",
     "v": "2026-12-17",
     "note": "Nature's Basket cooked shrimp 26/30 ct — weekly ad Dec 17–23"
+   },
+   "costco": {
+    "p": 16.49,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Farm-Raised Cooked Shrimp, Tail-Off, 50-70-count per Pound, 2 lbs, 2 lbs $16.49 — costco.com, Easton warehouse",
+    "size": "2 lb"
    }
   },
   "spiralham": {
@@ -7909,6 +7983,13 @@ const GPW_COLUMBUS = {
     "t": "clip",
     "v": "2026-12-16",
     "note": "LaCroix Sparkling Water, 8-pack 12 fl oz — Was up to $4.49 (ad)"
+   },
+   "costco": {
+    "p": 4,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "LaCroix Sparkling Water, Variety Pack, 12 fl oz, 24-count, 12 fl oz (24-ct), 288 fl oz total $11.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "soda12": {
@@ -7967,6 +8048,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® Gala Apples – 5 Pound Bag, 5 lb — 5 lb bag best per lb; loose $1.49/lb — kroger.com"
+   },
+   "costco": {
+    "p": 4.49,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Organic Gala Apples, 3 lbs, 3 lbs $4.49 — costco.com, Easton warehouse",
+    "size": "3 lb"
    }
   },
   "lemons": {
@@ -8243,6 +8331,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Goldfish Cheddar Crackers, 6.6 oz Bag, 6.6 oz — kroger.com"
+   },
+   "costco": {
+    "p": 1.5,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Goldfish Baked Snack Crackers, Cheddar, 66 oz, 66 oz $14.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "halfhalf": {
@@ -8349,6 +8444,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® Frozen Boneless Skinless Raw Chicken Tenderloins, 2.5 lb — frozen raw tenderloins 2.5 lb; fresh $4.49/lb — kroger.com"
+   },
+   "costco": {
+    "p": 17.99,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Chicken Tenderloins, Boneless Skinless, 6 lbs, 6 lbs $17.99 — costco.com, Easton warehouse",
+    "size": "6 lb"
    }
   },
   "porkloin": {
@@ -8383,6 +8485,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® Louisiana Style Hot Sauce, 12 fl oz — kroger.com"
+   },
+   "costco": {
+    "p": 6,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Cholula, Hot Sauce Original, 12 fl oz, 2-Count, 12 fl oz (2-ct) $11.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "refriedbeans": {
@@ -8613,6 +8722,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Simple Truth® Plant Based Dairy Free Original Almond Milk Half Gallon, 1/2 gal — kroger.com"
+   },
+   "costco": {
+    "p": 3.66,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Silk Organic Almond Milk Unsweetened, Half Gallon, 3-count, Half Gallon x 3 $10.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "englishmuffins": {
@@ -8645,6 +8761,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kraft Original Mac & Cheese, 7.25 oz — kroger.com"
+   },
+   "costco": {
+    "p": 1.06,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Kraft, Macaroni & Cheese Dinner, 7.25 oz, 18-Count $18.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "alfredo": {
@@ -8669,6 +8792,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® Extra Virgin Olive Oil, 25.4 fl oz — 25.4 fl oz (750 ml) — kroger.com"
+   },
+   "costco": {
+    "p": 11.66,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Terra Delyssa First Cold Press Extra Virgin Olive Oil, 25.5 fl oz, 3-pack, 25.5 fl oz (3-pack) $34.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "coconutoil": {
@@ -8677,6 +8807,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Simple Truth Organic® Refined Coconut Oil, 14 fl oz — kroger.com"
+   },
+   "costco": {
+    "p": 4.33,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Kirkland Signature, Organic Virgin Coconut Oil, 84 fl oz, 84 fl oz (= 6 x 14 oz) $25.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "vinegar": {
@@ -8709,6 +8846,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® Complete Buttermilk Pancake & Waffle Mix, 32 oz — kroger.com"
+   },
+   "costco": {
+    "p": 2,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Krusteaz, Complete Buttermilk Pancake Mix, 10 lbs, 10 lbs (160 oz = 5 x 32 oz) $9.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "honey": {
@@ -8717,6 +8861,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® Clover Honey Bear, 12 oz — kroger.com"
+   },
+   "costco": {
+    "p": 3.67,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Kirkland Signature Organic Raw Honey, 24 oz, 3-count, 24 oz (3-ct), 72 oz total $21.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "salt": {
@@ -8765,6 +8916,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® 100% Apple Juice, 64 fl oz — kroger.com"
+   },
+   "costco": {
+    "p": 3.5,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Kirkland Signature, Apple Juice, 128 fl oz, 2-Count, 128 fl oz (2-ct), 256 fl oz total $13.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "catfish": {
@@ -8789,6 +8947,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Smart Way™ Saltines Crackers, 16 oz — kroger.com"
+   },
+   "costco": {
+    "p": 3,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Premium Saltine Crackers, Original, 48 oz, 12-count, 48 oz (12 x 4 oz) $8.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "granolabars": {
@@ -8805,6 +8970,13 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Del Real Foods® Gluten Free Pork Tamales, 6 ct / 24 oz — kroger.com"
+   },
+   "costco": {
+    "p": 8.33,
+    "t": "online",
+    "v": "2026-12-17",
+    "note": "Texas Tamale Co. Pork Tamales 6pk of 12 Each, 72-count, 72 ct (12 x 6) $99.99 — costco.com, Easton warehouse",
+    "size": "bulk pack"
    }
   },
   "broccolicrowns": {
