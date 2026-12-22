@@ -16,9 +16,9 @@ const GPW_COLUMBUS = {
  "meta": {
   "city": "Columbus (Easton), OH",
   "kicker": "COLUMBUS (EASTON), OHIO",
-  "updated": "2026-12-17",
-  "updatedLabel": "19 stores. Kroger holiday ad Dec 16–29, Marc's + Fresh Thyme Dec 16–24, Giant Eagle Dec 17–23, alcohol deals included where collected. Shelf prices mostly checked Nov 29–30; Worthington stores Dec 8. Shelf prices refreshed Dec 14 (Aldi Easton, Whole Foods, Meijer Hamilton); Kroger Polaris, Costco Easton + Meijer Lewis Center refreshed Dec 17.",
-  "updatedLabelEs": "19 tiendas. Anuncio navideño de Kroger 16–29 de dic., Marc's y Fresh Thyme 16–24 de dic., Giant Eagle 17–23 de dic., ofertas de alcohol incluidas donde se recopilaron. Precios de estante verificados en su mayoría el 29–30 de nov.; tiendas de Worthington el 8 de dic. Precios de estante actualizados el 14 de dic. (Aldi Easton, Whole Foods, Meijer Hamilton); Kroger Polaris, Costco Easton y Meijer Lewis Center actualizados el 17 de dic.",
+  "updated": "2026-12-21",
+  "updatedLabel": "19 stores. Kroger holiday ad Dec 16–29, Marc's + Fresh Thyme Dec 16–24, Giant Eagle Dec 17–23, alcohol deals included where collected. Shelf prices mostly checked Nov 29–30; Worthington stores Dec 8. Shelf prices refreshed Dec 14 (Aldi Easton, Whole Foods, Meijer Hamilton); Kroger Polaris, Costco Easton + Meijer Lewis Center refreshed Dec 17. Target Morse Crossing + Polaris pickup prices refreshed Dec 21.",
+  "updatedLabelEs": "19 tiendas. Anuncio navideño de Kroger 16–29 de dic., Marc's y Fresh Thyme 16–24 de dic., Giant Eagle 17–23 de dic., ofertas de alcohol incluidas donde se recopilaron. Precios de estante verificados en su mayoría el 29–30 de nov.; tiendas de Worthington el 8 de dic. Precios de estante actualizados el 14 de dic. (Aldi Easton, Whole Foods, Meijer Hamilton); Kroger Polaris, Costco Easton y Meijer Lewis Center actualizados el 17 de dic. Precios de recogida de Target Morse Crossing y Polaris actualizados el 21 de dic.",
   "adRollover": "2026-12-23T23:59:00-05:00",
   "adRolloverLabel": "⏰ DEAL CLOCK — GIANT EAGLE AD ENDS",
   "adRolloverLabelEs": "⏰ RELOJ DE OFERTAS — TERMINA EL ANUNCIO DE GIANT EAGLE",
@@ -1840,16 +1840,15 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 1.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "12 ct",
-    "note": "Good & Gather Grade A Large"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cage-Free Eggs, 12ct — target.com pickup, Morse Crossing"
    },
    "targetpolaris": {
-    "p": 1.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Grade A Large Eggs - 12ct/1dz (Packaging May Vary), 12ct/1dz"
+    "p": 1.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cage-Free Eggs, 12ct — target.com pickup, Polaris"
    },
    "wholefoods": {
     "p": 3.99,
@@ -1921,10 +1920,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 2.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "18 ct",
-    "note": "Good & Gather Grade A Large"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cage-Free Eggs, 18ct — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 6.42,
@@ -1974,6 +1972,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Cage Free Grade A Large Eggs, 18 Count, 18 ct — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 2.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cage-Free Eggs, 18ct — target.com pickup, Polaris"
    }
   },
   "milkhalf": {
@@ -2067,6 +2071,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Whole Milk, 1/2 Gallon, 1/2 gal — Subscribe & Save option offered — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Whole Milk, 64oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Whole Milk, 64oz — target.com pickup, Polaris"
    }
   },
   "musclemilk": {
@@ -2187,15 +2203,15 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 2.29,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Boneless Skinless, priced per lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Chicken Breast Value Pack, per lb — target.com pickup, Morse Crossing"
    },
    "targetpolaris": {
     "p": 2.29,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Fresh All Natural Boneless & Skinless Chicken Breast Value Pack - 2.5-5.25lbs - price per lb, 2.5-5.25lbs — Final price based on weight"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Chicken Breast Value Pack, per lb — target.com pickup, Polaris"
    },
    "costco": {
     "p": 2.99,
@@ -2278,10 +2294,10 @@ const GPW_COLUMBUS = {
     "note": "6 x 16.9 oz; 3 for $15 mix & match"
    },
    "target": {
-    "p": 5.19,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Coca-Cola 6 x 16.9 oz"
+    "p": 4.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coca-Cola, 6pk 16.9oz — sale, was $5.39 (no end date shown online) — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 4,
@@ -2325,6 +2341,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Coca-Cola Soda Soft Drink Bottles, 16.9 fl oz, 6 Pack, 6 x 16.9 fl oz — Promotion: 3/$15 when you mix or match 3 or more; Subscribe option — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 4.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coca-Cola Bottles, 6pk — sale, was $5.39 (no end date shown online) — target.com pickup, Polaris"
    }
   },
   "broccoli": {
@@ -2356,9 +2378,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 2.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Broccoli Florets, 12 oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Broccoli Florets, 12oz — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 1.84,
@@ -2422,6 +2444,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Fresh from Meijer Broccoli Florets, 12 oz, 12 oz — Subscribe option — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 2.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Broccoli Florets, 12oz — target.com pickup, Polaris"
    }
   },
   "benjerrys": {
@@ -2450,10 +2478,10 @@ const GPW_COLUMBUS = {
     "note": "Half Baked pint, 16 oz"
    },
    "target": {
-    "p": 4,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Half Baked pint; Target Circle 2 for $8, ends tonight"
+    "p": 5.19,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Half Baked, pint — target.com pickup, Morse Crossing"
    },
    "wholefoods": {
     "p": 5.79,
@@ -2484,6 +2512,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Ben & Jerry's Half Baked Ice Cream Pint, 16 oz, 1 pint (16 oz) — Subscribe option; other Half Baked pint: Peanut Butter Half Baked 16 oz $5.39 — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 5.19,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Half Baked, pint — target.com pickup, Polaris"
    }
   },
   "uncrust4": {
@@ -2516,10 +2550,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 3.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "4 ct",
-    "note": "Smucker's PB & Strawberry, 4 ct"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Uncrustables Strawberry, 4ct — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 3.08,
@@ -2551,6 +2584,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Smucker's Uncrustables Peanut Butter & Strawberry Jam Sandwiches, 2 oz, 4 count, 4-pack (4 x 2 oz) — Subscribe option — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Uncrustables Strawberry, 4ct — target.com pickup, Polaris"
    }
   },
   "uncrust8": {
@@ -2568,11 +2607,16 @@ const GPW_COLUMBUS = {
     "note": "Walmart connector, ZIP 43219"
    },
    "target": {
-    "p": 9.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "8 ct",
-    "note": "Smucker's PB & Strawberry 12g Protein, 8 ct"
+    "p": 10.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Uncrustables Protein Strawberry, 8ct — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 10.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Uncrustables Protein Strawberry, 8ct — target.com pickup, Polaris"
    }
   },
   "oil": {
@@ -2602,9 +2646,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 3.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Vegetable Oil, 48 oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Vegetable Oil, 48oz — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 3.87,
@@ -2668,6 +2712,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Vegetable Oil, 48 oz — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Vegetable Oil, 48oz — target.com pickup, Polaris"
    }
   },
   "bustelo": {
@@ -2697,9 +2747,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 6.39,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Cafe Bustelo 10 oz brick"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cafe Bustelo Brick, 10oz — target.com pickup, Morse Crossing"
    },
    "krogerworth": {
     "p": 6.29,
@@ -2724,6 +2774,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Café Bustelo, Espresso Style Dark Roast Ground Coffee, Vacuum-Packed Brick, 10 oz — Save $1.20 — sale, was $6.49 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 6.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cafe Bustelo Brick, 10oz — target.com pickup, Polaris"
    }
   },
   "cheddar": {
@@ -2754,9 +2810,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 1.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Shredded Mild Cheddar, 8 oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Shredded Sharp Cheddar, 8oz — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 1.2,
@@ -2820,6 +2876,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Shredded Sharp Cheddar Cheese, 8 oz — Buy 3 for $6.00; Save $0.19 — sale, was $2.19 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Shredded Sharp Cheddar, 8oz — target.com pickup, Polaris"
    }
   },
   "tortflour": {
@@ -2852,11 +2914,11 @@ const GPW_COLUMBUS = {
     "note": "Meijer Fajita Flour Tortillas, 20 ct; 10 ct $1.99"
    },
    "target": {
-    "p": 2.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "20 ct",
-    "note": "Market Pantry Flour Tortillas, 20 ct"
+    "p": 0.11,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Flour Tortillas 6in, 20ct — $2.19 pack — sale, was $2.49 (no end date shown online) — target.com pickup, Morse Crossing",
+    "size": "20ct"
    },
    "sams": {
     "p": 5.68,
@@ -2920,6 +2982,13 @@ const GPW_COLUMBUS = {
     "v": "2026-12-17",
     "note": "Meijer Fajita Flour Tortillas Family Pack, 20 ct — meijer.com pickup, Lewis Center",
     "size": "20 ct"
+   },
+   "targetpolaris": {
+    "p": 0.28,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mission Taco Flour, 10ct — $2.79 pack — 21+ alcohol — sale, was $2.99 (no end date shown online) — target.com pickup, Polaris",
+    "size": "10ct"
    }
   },
   "tortcorn": {
@@ -2952,11 +3021,11 @@ const GPW_COLUMBUS = {
     "note": "Meijer Yellow Corn Tortillas, 30 ct"
    },
    "target": {
-    "p": 2.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "30 ct",
-    "note": "Mission White Corn Tortillas, 30 ct"
+    "p": 0.08,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mission White Corn, 30ct — $2.49 pack — 21+ alcohol — sale, was $2.79 (no end date shown online) — target.com pickup, Morse Crossing",
+    "size": "30ct"
    },
    "costco": {
     "p": 5.99,
@@ -3013,6 +3082,13 @@ const GPW_COLUMBUS = {
     "v": "2026-12-17",
     "note": "Meijer Yellow Corn Tortillas, 30 ct — meijer.com pickup, Lewis Center",
     "size": "30 ct"
+   },
+   "targetpolaris": {
+    "p": 0.08,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mission White Corn, 30ct — $2.49 pack — 21+ alcohol — sale, was $2.79 (no end date shown online) — target.com pickup, Polaris",
+    "size": "30ct"
    }
   },
   "doritos": {
@@ -3064,17 +3140,16 @@ const GPW_COLUMBUS = {
     "note": "Doritos Nacho Cheese Tortilla Snack Chips, Party Size, 14.5 oz Bag, 14.5 oz — Rollback"
    },
    "target": {
-    "p": 5,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Nacho Cheese Party Size, 14.5 oz; Target Circle 2 for $10, ends tonight"
+    "p": 6.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Doritos Party, 14.5oz — target.com pickup, Morse Crossing"
    },
    "targetpolaris": {
     "p": 6.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "14.5oz",
-    "note": "Doritos Nacho Cheese Flavored Party Size Tortilla Chips - 14.5oz, 14.5oz — Buy 2 for $10 on select chips, snacks & dips"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Doritos Party, 14.5oz — target.com pickup, Polaris"
    },
    "costco": {
     "p": 6.99,
@@ -3150,9 +3225,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 6.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Party Size, 8.25 oz; Target Circle 2 for $10, ends tonight"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Funyuns Party, 8.25oz — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 5.06,
@@ -3192,6 +3267,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Funyuns Onion Flavored Rings Original, 8 1/4 oz — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 6.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Funyuns Party, 8.25oz — target.com pickup, Polaris"
    }
   },
   "bananas": {
@@ -3239,9 +3320,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 0.9,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "2 lb organic bag $1.79; loose $0.29 each, no per-lb price shown"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Bananas, 2lb — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 1.49,
@@ -3321,10 +3402,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 2.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "1 lb pack",
-    "note": "Organic Roma Tomatoes, 1 lb pack; no loose tomatoes"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Roma, 1lb — target.com pickup, Morse Crossing"
    },
    "krogerworth": {
     "p": 2.49,
@@ -3361,6 +3441,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Roma Tomato Extra Large, per lb (Approx. 0.25 lb each) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Roma, 1lb — target.com pickup, Polaris"
    }
   },
   "vinetomatoes": {
@@ -3420,6 +3506,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Tomatoes on the Vine, per lb (Approx. 1.5 lb bag) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Vine, 1lb — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Vine, 1lb — target.com pickup, Polaris"
    }
   },
   "beefsteaktomatoes": {
@@ -3457,10 +3555,10 @@ const GPW_COLUMBUS = {
     "note": "per lb"
    },
    "target": {
-    "p": 1.16,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "3 lb bag $3.49"
+    "p": 2,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Yellow Onions, 2lb — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 6.57,
@@ -3554,9 +3652,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 0.5,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "5 lb bag $2.49; new lower price (was $3.49)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Russet, 5lb — 21+ alcohol — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 4.99,
@@ -3661,9 +3759,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 2.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Iceberg head"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Iceberg Head, each — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 1.87,
@@ -3719,6 +3817,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Iceberg Head Lettuce, 1 head — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 2.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Iceberg Head, each — target.com pickup, Polaris"
    }
   },
   "carrots": {
@@ -3748,9 +3852,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 0.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Baby-Cut Carrots, 1 lb; new lower price (was $1.39)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Baby-Cut Carrots, 1lb — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 1.4,
@@ -3819,6 +3923,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Fresh from Meijer Baby-Cut Carrots, 1 lb — Save $0.20 — sale, was $1.39 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Baby Carrots, 1lb — target.com pickup, Polaris"
    }
   },
   "avocados": {
@@ -3918,6 +4028,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Avocado, extra large, 1 ea (extra large) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 1.19,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Hass Avocado, each — target.com pickup, Polaris"
    }
   },
   "peppers": {
@@ -3946,11 +4062,10 @@ const GPW_COLUMBUS = {
     "note": "Green Bell Pepper, each"
    },
    "target": {
-    "p": 0.95,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "2 ct",
-    "note": "2 ct $1.89; no single pepper listed"
+    "p": 1,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Rainbow Bell Peppers, 3ct — 21+ alcohol — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 1,
@@ -4053,16 +4168,16 @@ const GPW_COLUMBUS = {
     "note": "Ground Beef 80% Lean/20% Fat, All Natural, 4 lb Tray, 4 lb — Rollback"
    },
    "target": {
-    "p": 6.89,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Our Certified 80/20 Ground Chuck, 1 lb"
+    "p": 7.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ground Beef 80/20, 1lb — target.com pickup, Morse Crossing"
    },
    "targetpolaris": {
     "p": 7.39,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Fresh All Natural 80/20 Ground Beef - 1lb, 1lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ground Beef 80/20, 1lb — target.com pickup, Polaris"
    },
    "sams": {
     "p": 5.57,
@@ -4140,9 +4255,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 2.29,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Air Chilled Drumsticks, priced per lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Chicken Drumsticks Value Pack, per lb — drumsticks; thighs $4.99/lb — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 0.98,
@@ -4238,9 +4353,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 4.29,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Bone-in Thin Cut Center Cut, priced per lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Bone-In Thin Pork Chops, per lb — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 2.48,
@@ -4301,6 +4416,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Fresh from Meijer Assorted Bone-In Pork Chops, Approx. 3.75 lb/pkg — Save $1.00/lb — sale, was $14.96 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 5.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Boneless Center-Cut Pork Chops, per lb — target.com pickup, Polaris"
    }
   },
   "steak": {
@@ -4354,9 +4475,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 17.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Choice Angus NY Strip, priced per lb (ribeye $19.99/lb)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "NY Strip, per lb — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 14.12,
@@ -4405,6 +4526,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-10",
     "note": "COV Angus NY strip, per lb — Online delivery price via Instacart; may vary in store"
+   },
+   "targetpolaris": {
+    "p": 17.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "NY Strip, per lb — target.com pickup, Polaris"
    }
   },
   "ribeye": {
@@ -4446,15 +4573,15 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 19.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Choice Angus ribeye, priced per lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ribeye, per lb — target.com pickup, Morse Crossing"
    },
    "targetpolaris": {
     "p": 19.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Fresh USDA Choice Angus Beef Ribeye Steak - 0.62-1.13 lbs - price per lb, 0.62-1.13 lbs — Final price based on weight"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ribeye, per lb — target.com pickup, Polaris"
    },
    "costco": {
     "p": 22.86,
@@ -4502,9 +4629,9 @@ const GPW_COLUMBUS = {
   "sirloin": {
    "target": {
     "p": 12.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather top sirloin, was $14.99/lb, new lower price"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Top Sirloin, per lb — sale, was $14.99 (no end date shown online) — target.com pickup, Morse Crossing"
    },
    "aldi": {
     "p": 9.99,
@@ -4553,6 +4680,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Private Selection Angus Beef Petite Top Sirloin Steak Value Pack (About 2 per Pack), 1 lb — petite top sirloin; top sirloin $13.99/lb sale — kroger.com"
+   },
+   "targetpolaris": {
+    "p": 12.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Top Sirloin, per lb — sale, was $14.99 (no end date shown online) — target.com pickup, Polaris"
    }
   },
   "chuckroast": {
@@ -4564,9 +4697,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 8.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather boneless, was $9.99/lb, new lower price"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Chuck Roast, per lb — target.com pickup, Morse Crossing"
    },
    "aldi": {
     "p": 7.89,
@@ -4650,9 +4783,9 @@ const GPW_COLUMBUS = {
    },
    "targetpolaris": {
     "p": 3.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ No Antibiotics Ever Air Chilled Chicken Wings - 0.75-1.90lbs - price per lb, 0.75-1.90lbs — Final price based on weight"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Tyson Chicken Wings, per lb — target.com pickup, Polaris"
    },
    "aldi": {
     "p": 2.49,
@@ -4835,6 +4968,12 @@ const GPW_COLUMBUS = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Boar's Head Ovengold Turkey Breast or Tavern Ham — Deli turkey breast or ham, same price (ad)"
+   },
+   "target": {
+    "p": 6.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Black Forest Ham Sliced, 16oz — target.com pickup, Morse Crossing"
    }
   },
   "bacon": {
@@ -4896,10 +5035,9 @@ const GPW_COLUMBUS = {
    },
    "targetpolaris": {
     "p": 4.39,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "16oz",
-    "note": "Market Pantry™ Hardwood Smoked Thick Cut Bacon - 16oz, 16oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Thick-Cut Bacon, 16oz — target.com pickup, Polaris"
    },
    "sams": {
     "p": 3.49,
@@ -5047,6 +5185,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer 85/15 Ground Turkey Roll, 16 oz Frozen, 16 oz (1 lb) — Save $1.00; best per-lb price; other option: Jennie-O 85% Lean Fresh Ground Turkey 16 oz Chub $4.49/lb — sale, was $3.99 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 5.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ground Turkey 93/7, 1lb — target.com pickup, Polaris"
    }
   },
   "milkgal": {
@@ -5098,16 +5242,16 @@ const GPW_COLUMBUS = {
     "note": "Great Value Whole Vitamin D Milk, Gallon, 1 gal (128 fl oz)"
    },
    "target": {
-    "p": 2.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Vitamin D Whole Milk, 1 gal"
+    "p": 2.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Whole Milk, 1gal — target.com pickup, Morse Crossing"
    },
    "targetpolaris": {
-    "p": 2.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Vitamin D Whole Milk - 1gal, 1gal"
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Whole Milk, 1gal — target.com pickup, Polaris"
    },
    "sams": {
     "p": 3.87,
@@ -5212,15 +5356,15 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 3.19,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Salted Stick Butter, 1 lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Unsalted Butter, 1lb — target.com pickup, Morse Crossing"
    },
    "targetpolaris": {
     "p": 3.19,
-    "t": "shelf",
-    "v": "2026-11-30",
-    "note": "Good & Gather™ Salted Stick Butter - 1lb, 1lb/4ct — 4-pack $3.19"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Salted Butter, 1lb — target.com pickup, Polaris"
    },
    "costco": {
     "p": 5.5,
@@ -5307,10 +5451,10 @@ const GPW_COLUMBUS = {
     "note": "8 oz"
    },
    "target": {
-    "p": 1.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Mild Cheddar Deli Sliced, 8 oz"
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sliced Colby Jack, 8oz — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 2.25,
@@ -5379,6 +5523,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Sliced Sharp Cheddar Cheese, 8 oz, 8 oz — Buy 3 for $6.00; Save $0.19; lowest-priced 8 oz sliced cheese — sale, was $2.19 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sliced Deli Cheese, 8oz — target.com pickup, Polaris"
    }
   },
   "creamcheese": {
@@ -5441,6 +5591,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Original Cream Cheese, 8 oz, 8 oz — Lowest-priced 8 oz cream cheese — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Philadelphia Cream Cheese, 8oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Philadelphia Cream Cheese, 8oz — target.com pickup, Polaris"
    }
   },
   "whitebread": {
@@ -5495,17 +5657,16 @@ const GPW_COLUMBUS = {
     "note": "Great Value White Sandwich Bread, 20 oz, 1 loaf (20 oz)"
    },
    "target": {
-    "p": 1.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Market Pantry White Sandwich Bread, 20 oz"
+    "p": 2.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Wonder White Bread, 20oz — target.com pickup, Morse Crossing"
    },
    "targetpolaris": {
-    "p": 1.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "20oz loaf",
-    "note": "Market Pantry™ White Sandwich Bread - 20oz, 20oz loaf"
+    "p": 2.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Wonder White Bread, 20oz — target.com pickup, Polaris"
    },
    "sams": {
     "p": 4.98,
@@ -5589,10 +5750,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 1.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "8 ct",
-    "note": "Market Pantry Hamburger Buns, 8 ct"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Hamburger Buns, 8ct — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 1.79,
@@ -5649,6 +5809,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Hamburger Buns, 14 oz, 8 ct, 8 ct (14 oz) — Lowest-priced 8 ct pack — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Pepperidge Farm Hamburger Buns, 8ct — target.com pickup, Polaris"
    }
   },
   "rice": {
@@ -5679,9 +5845,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 3.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Enriched Long Grain White Rice, 5 lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Long Grain White Rice, 5lb — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 15.99,
@@ -5752,6 +5918,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Extra Long Grain Rice, 80 oz, 5 lb (80 oz) — Best per-unit price of the 5 lb white rice rows — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Long Grain White Rice, 5lb — target.com pickup, Polaris"
    }
   },
   "spaghetti": {
@@ -5781,9 +5953,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 1.39,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Pot-Size Spaghetti, 16 oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Spaghetti, 16oz — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 1.59,
@@ -5854,6 +6026,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Spaghetti Pasta, 16 oz, 1 lb (16 oz) box — Lowest-priced 1 lb spaghetti box — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 1.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Spaghetti, 16oz — target.com pickup, Polaris"
    }
   },
   "blackbeans": {
@@ -5883,9 +6061,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 1.19,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Organic Low Sodium Black Beans, 15 oz (GG 15.5 oz $0.99 is cheaper but 15.5 oz)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Black Beans, 15oz — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 1.31,
@@ -5950,6 +6128,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Reduced Sodium Black Beans, 15 oz, 15 oz can — Save $0.10; lowest-priced 15 oz can — sale, was $0.99 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Black Beans, 15.5oz — target.com pickup, Polaris"
    }
   },
   "tuna": {
@@ -6050,6 +6234,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Tuna Chunk Light In Water, 5 oz, 5 oz can — Lowest-priced 5 oz can — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 1.19,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Chunk Light Tuna, 5oz — target.com pickup, Polaris"
    }
   },
   "peanutbutter": {
@@ -6106,17 +6296,16 @@ const GPW_COLUMBUS = {
     "note": "Great Value Natural No Stir Creamy Peanut Butter, 16 oz, 16 oz"
    },
    "target": {
-    "p": 2.29,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Creamy Peanut Butter, 16 oz"
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Jif Creamy, 16oz — target.com pickup, Morse Crossing"
    },
    "targetpolaris": {
-    "p": 2.29,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "16oz",
-    "note": "Good & Gather™ Creamy Peanut Butter - 16oz, 16oz"
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Jif Creamy, 16oz — target.com pickup, Polaris"
    },
    "costco": {
     "p": 2.33,
@@ -6246,9 +6435,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 3.39,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Granulated Sugar, 4 lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Granulated Sugar, 4lb — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 5.6,
@@ -6323,6 +6512,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Granulated Sugar, 4 lbs, 4 lb bag — Save $0.30; lowest-priced 4 lb bag — sale, was $3.19 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Granulated Sugar, 4lb — target.com pickup, Polaris"
    }
   },
   "flour": {
@@ -6352,9 +6547,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 2.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Unbleached All Purpose Flour, 5 lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "All-Purpose Flour, 5lb — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 5,
@@ -6429,6 +6624,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer All-Purpose Bleached Flour, 5 lbs, 5 lb bag — Save $0.60; lowest-priced 5 lb bag — sale, was $2.59 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 2.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "All-Purpose Flour, 5lb — target.com pickup, Polaris"
    }
   },
   "frozenpizza": {
@@ -6456,10 +6657,10 @@ const GPW_COLUMBUS = {
     "v": "2026-12-14"
    },
    "target": {
-    "p": 4.37,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Red Baron Pepperoni, 20.61 oz; Target Circle BOGO 25% off, ends tonight"
+    "p": 7.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "CPK Margherita, 14.7oz — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 2.75,
@@ -6528,6 +6729,12 @@ const GPW_COLUMBUS = {
     "t": "member",
     "v": "2026-12-17",
     "note": "Tombstone or DiGiorno Classic Crust pizza 18.4–20.8 oz — weekly ad Dec 17–23"
+   },
+   "targetpolaris": {
+    "p": 6.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "DiGiorno Rising Crust, 24.6oz — target.com pickup, Polaris"
    }
   },
   "water24": {
@@ -6615,6 +6822,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Purified Drinking Water Bottles 24-Pack, 16.9 oz, 24-Pack, 16.9 oz — Lowest-priced in-stock 24 x 16.9 oz pack (ties with Meijer Natural Spring 24-pack) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 4.19,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Purified Water, 24pk — target.com pickup, Polaris"
    }
   },
   "watergal": {
@@ -6644,9 +6857,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 1.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Purified Water, 1 gal"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Purified Water, 1gal — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 0.98,
@@ -6696,6 +6909,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Purified Drinking Water Gallon, 128 oz, 128 oz (1 gal) — Locked size match; lowest-priced 1-gallon drinking water (ties with Meijer Spring and Distilled 1 gal) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 1.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Purified Water, 1gal — target.com pickup, Polaris"
    }
   },
   "oj": {
@@ -6870,10 +7089,9 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 5,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "2-pack",
-    "note": "Good & Gather Skin-On Atlantic Salmon, 2 x 5 oz $9.99"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Atlantic Salmon Portions, 10oz 2pk — 5 oz portion (2-pack $9.99) — 21+ alcohol — target.com pickup, Morse Crossing"
    },
    "sams": {
     "p": 3.38,
@@ -6976,15 +7194,15 @@ const GPW_COLUMBUS = {
    },
    "target": {
     "p": 8.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather large 16 oz $8.49"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Raw Shrimp, 16oz — target.com pickup, Morse Crossing"
    },
    "targetpolaris": {
     "p": 8.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Large Tail Off Peeled & Deveined Raw Shrimp - Frozen - 41-50ct per lb/16oz, 16oz (41-50ct per lb)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Raw Shrimp, 16oz — target.com pickup, Polaris"
    },
    "aldi": {
     "p": 9.49,
@@ -7169,6 +7387,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Taylor Farms Chopped Salad Kit, Caesar, 11.15 oz — Save $1.60 — sale, was $4.79 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 4.19,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Taylor Farms Chopped Salad Kit, 10.95oz — target.com pickup, Polaris"
    }
   },
   "sausage": {
@@ -7268,10 +7492,10 @@ const GPW_COLUMBUS = {
     "note": "Hint of Lime, 11 oz; Buy 2 Get 2 Free"
    },
    "target": {
-    "p": 4,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Hint of Lime, 11 oz; Target Circle 2 for $8, ends tonight"
+    "p": 4.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Tostitos Hint of Lime, 11oz — target.com pickup, Morse Crossing"
    },
    "aldi": {
     "p": 5.94,
@@ -7309,6 +7533,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Tostitos Flavored Tortilla Chips Hint of Lime, 11 Oz — 2/$7 when you mix or match 2 or more — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 4.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Tostitos Hint of Lime, 11oz — target.com pickup, Polaris"
    }
   },
   "cheetos": {
@@ -7337,10 +7567,10 @@ const GPW_COLUMBUS = {
     "note": "Crunchy Flamin’ Hot, 8.5 oz; Buy 2 Get 2 Free"
    },
    "target": {
-    "p": 4,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Crunchy Flamin’ Hot, 8.5 oz; Target Circle 2 for $8, ends tonight"
+    "p": 4.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cheetos Flamin Hot, 8.5oz — target.com pickup, Morse Crossing"
    },
    "costco": {
     "p": 3.91,
@@ -7386,6 +7616,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Cheetos Crunchy Cheese Flavored Snacks Flamin' Hot Flavored, 8 1/2 Oz — Buy 2 Get 1 Free — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 4.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cheetos Flamin Hot, 8.5oz — target.com pickup, Polaris"
    }
   },
   "ruffles": {
@@ -7476,6 +7712,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Strawberries, 16 oz, 16 oz (1 lb) — Save $1.80 — sale, was $5.79 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 5.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Strawberries, 1lb — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 5.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Strawberries, 1lb — target.com pickup, Polaris"
    }
   },
   "haagendazs": {
@@ -7502,6 +7750,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "HAAGEN-DAZS Butter Pecan Ice Cream, Carton, 14 fl. oz. — Buy 2 for $7.00; Save $0.99 — sale, was $4.49 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 4.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Haagen-Dazs Vanilla, 14oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 4.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Haagen-Dazs, 14oz — target.com pickup, Polaris"
    }
   },
   "icecream": {
@@ -7558,6 +7818,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Purple Cow Vanilla Ice Cream, 48 oz — Lowest-priced in-stock 48 oz vanilla ice cream — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Vanilla Ice Cream, 48oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Vanilla Ice Cream, 48oz — target.com pickup, Polaris"
    }
   },
   "sourcream": {
@@ -7584,6 +7856,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer All Natural Sour Cream, 16 oz, 16 oz — Lowest-priced 16 oz sour cream — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sour Cream, 16oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sour Cream, 16oz — target.com pickup, Polaris"
    }
   },
   "oranges": {
@@ -7610,6 +7894,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kroger® Fresh Navel Oranges Bag, 4 lb — 4 lb bag; loose sold per each only — kroger.com"
+   },
+   "target": {
+    "p": 1.5,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Navel Oranges, 4lb — 21+ alcohol — target.com pickup, Morse Crossing"
    }
   },
   "pretzels": {
@@ -7636,6 +7926,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Sourdough Nibblers Pretzels, 16 oz — Lowest-priced in-stock 16 oz pretzel row — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Pretzel Twists, 16oz — target.com pickup, Morse Crossing"
    }
   },
   "frozenveg": {
@@ -7668,6 +7964,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Steamable Mixed Vegetables, 12 oz — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mixed Vegetables, 12oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mixed Vegetables, 12oz — target.com pickup, Polaris"
    }
   },
   "coffeecreamer": {
@@ -7718,6 +8026,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Planet Oat Caramel Coffee Creamer, 32 oz — Save $1.80; locked size match; lowest-priced in-stock 32 oz creamer (non-dairy oat) — sale, was $4.29 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coffee mate, 32oz — target.com pickup, Polaris"
    }
   },
   "dicedtomatoes": {
@@ -7757,6 +8071,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Diced Tomatoes, 14.5 oz, 14.5 oz can — Save $0.10; lowest-priced 14.5 oz can — sale, was $0.99 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Petite Diced Tomatoes, 14.5oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Diced Tomatoes, 14.5oz — target.com pickup, Polaris"
    }
   },
   "ranch": {
@@ -7783,6 +8109,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kraft Classic Ranch Dressing, 16 fl oz Bottle, 16 fl oz bottle — Buy 2 for $4.00, Save $1.39; lowest-priced 16 oz ranch — sale, was $3.39 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ranch Dressing, 16oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Hidden Valley Ranch, 16oz — target.com pickup, Polaris"
    }
   },
   "energydrink": {
@@ -7810,6 +8148,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Rockstar Original Energy Drink, 16 oz Can — Buy 2 Get 2 Free; locked size match; lowest-priced in-stock 16 oz energy drink — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Monster Energy, 16oz — target.com pickup, Polaris"
    }
   },
   "grapes": {
@@ -7873,6 +8217,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Green Seedless Grapes, approx. 2.5 lb — Save $0.50 /lb — sale, was $7.48 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Green Grapes, 1.5lb — target.com pickup, Morse Crossing"
    }
   },
   "gatorade": {
@@ -7893,6 +8243,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Gatorade Thirst Quencher Cool Blue, 28 Fl Oz — All 23 Gatorade 28 fl oz rows priced $2.19; best_match on first listed — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Gatorade Cool Blue, 28oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Gatorade, 28oz — target.com pickup, Polaris"
    }
   },
   "heavycream": {
@@ -7913,6 +8275,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Heavy Whipping Cream, Pint, 1 pt (16 fl oz) — Lowest-priced pint — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Heavy Whipping Cream, pint — target.com pickup, Polaris"
    }
   },
   "mayo": {
@@ -7951,6 +8319,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Real Mayonnaise, 30 oz, 30 oz jar — Lowest-priced 30 oz jar — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mayonnaise, 30oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mayonnaise, 30oz — target.com pickup, Polaris"
    }
   },
   "ramen": {
@@ -7992,6 +8372,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Soy Sauce, 15 oz, 15 oz bottle — Lowest-priced 15 oz bottle — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 1.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Soy Sauce, 15oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Kikkoman Soy Sauce, 15oz — target.com pickup, Polaris"
    }
   },
   "cookspray": {
@@ -8012,6 +8404,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "PAM Original Canola Oil Blend Non-Stick Cooking Spray, 6 oz — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 5.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Olive Oil Spray, 6oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 5.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Olive Oil Spray, 6oz — target.com pickup, Polaris"
    }
   },
   "pastasauce": {
@@ -8080,6 +8484,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Sweet Marinara Pasta Sauce, 24 oz, 24 oz jar — Buy 3 for $4.00; Save $0.56; lowest-priced 24 oz marinara — sale, was $1.89 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Marinara, 24oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Marinara, 24oz — target.com pickup, Polaris"
    }
   },
   "ketchup": {
@@ -8100,6 +8516,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Ketchup, 20 oz, 20 oz bottle — Lowest-priced 20 oz bottle — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 4.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Smash Kitchen Organic Ketchup, 20oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ketchup, 20oz — target.com pickup, Polaris"
    }
   },
   "groundcoffee": {
@@ -8158,6 +8586,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Cucumber, 1 ea — Save $0.10 — sale, was $0.79 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "English Cucumber, each — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "English Cucumber, each — target.com pickup, Polaris"
    }
   },
   "groundbeef73": {
@@ -8178,6 +8618,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer 73/27 Ground Beef, 5 lb — Only 73% lean rows shown; lowest $/lb — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 6.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ground Beef 73/27, 1lb — target.com pickup, Polaris"
    }
   },
   "reddiwip": {
@@ -8285,6 +8731,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Cooked Salad Shrimp, Peeled & Deveined, Tail-Off, 100-200 per lb, 8oz — Save $1.00; best $/lb cooked shrimp — sale, was $4.99 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 8.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cooked Shrimp, 16oz — target.com pickup, Polaris"
    }
   },
   "spiralham": {
@@ -8341,6 +8793,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Bone In Spiral Sliced Half Ham, Approx. 10.2 lb — Save $2.60/lb; Final Cost by Weight; lowest $/lb spiral sliced ham — sale, was $35.60 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 1.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Spiral Sliced Ham, per lb — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Spiral-Cut Ham, per lb — target.com pickup, Polaris"
    }
   },
   "halfham": {
@@ -8397,6 +8861,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Portion Hams, Approx. 8.4 lb — Save $1.80/lb; Final Cost by Weight; lowest $/lb bone-in portion ham — sale, was $21.76 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 1.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Bone-In Half Spiral Ham, per lb — target.com pickup, Polaris"
    }
   },
   "sparklingwater": {
@@ -8430,6 +8900,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Polar Seltzer Water Original, 12 fl oz cans, 8 pack — mPerks Offer Available; Clip coupon: $1.00 off Each (not clipped); locked size match; lowest-priced in-stock 8 x 12 oz — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sparkling Water, 8pk — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sparkling Water, 8pk — target.com pickup, Polaris"
    }
   },
   "soda12": {
@@ -8468,6 +8950,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Coca-Cola Soda Soft Drink Fridge Pack Cans, 12 fl oz, 12 Pack — Locked size match; first listed 12 x 12 oz can pack at $9.29 — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 8.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coca-Cola Cans, 12-pack — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 8.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coca-Cola Cans, 12-pack — target.com pickup, Polaris"
    }
   },
   "apples": {
@@ -8507,6 +9001,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Gala Apple, approx. 0.75 lb — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 2.2,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Gala, 2lb — target.com pickup, Morse Crossing"
    }
   },
   "lemons": {
@@ -8539,6 +9039,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Lemon, large, 1 ea (large) — Buy 3 for $2.00; Save $0.12 — sale, was $0.79 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 0.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Fresh Lemon, each — target.com pickup, Polaris"
    }
   },
   "limes": {
@@ -8559,6 +9065,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Lime, large, 1 ea (large) — Buy 5 for $2.00; Save $0.09 — sale, was $0.49 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 0.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Fresh Lime, each — target.com pickup, Morse Crossing"
    }
   },
   "zucchini": {
@@ -8641,6 +9153,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Busch Beer, 12 Pack 12 fl. oz. Cans — Save $2.00 — sale, was $14.99 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 15.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Michelob Ultra, 12pk — 21+ alcohol — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 13.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coors Light, 12-pack — 21+ alcohol — target.com pickup, Polaris"
    }
   },
   "ritz": {
@@ -8667,6 +9191,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "RITZ Original Crackers, 13.7 oz — Matches locked 13.7 oz — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ritz Original, 13.7oz — target.com pickup, Polaris"
    }
   },
   "soda2l": {
@@ -8699,6 +9229,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Mr. Pibb Cherry Soda Soft Drink Bottle, 2 Liters — Save $0.50; lowest-priced in-stock 2 L soft drink — sale, was $2.19 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coca-Cola, 2L — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coca-Cola, 2L — target.com pickup, Polaris"
    }
   },
   "dinnerrolls": {
@@ -8755,6 +9297,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Brown And Serve Dinner Rolls, 12 oz, 12 ct, 12 ct (12 oz) — Save $0.30; lowest-priced 12 ct dinner rolls — sale, was $2.49 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "King's Hawaiian Dinner Rolls, 12ct — sale, was $4.89 (no end date shown online) — target.com pickup, Polaris"
    }
   },
   "wheatbread": {
@@ -8775,6 +9323,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Round Top Wheat Bread, 20 oz, 1 loaf (20 oz) — Lowest-priced wheat loaf — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Nature's Own Whole Wheat, loaf — target.com pickup, Polaris"
    }
   },
   "bagels": {
@@ -8795,6 +9349,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Plain Bagels, 20 oz, 6 ct, 6 ct (20 oz) — Lowest-priced plain 6 ct bagels — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Thomas Plain Bagels, 6ct — target.com pickup, Polaris"
    }
   },
   "cottagecheese": {
@@ -8815,6 +9375,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Cottage Cheese, Small Curd, 16 oz, 16 oz — Lowest-priced 16 oz cottage cheese — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 4.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Good Culture Cottage Cheese, 16oz — target.com pickup, Polaris"
    }
   },
   "popcorn": {
@@ -8835,6 +9401,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Movie Theater Butter Microwave Popcorn, 6 Count, 15.3 oz — Lowest-priced in-stock 6-count microwave popcorn — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 4.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Orville Redenbacher, 6ct — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 5.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "SkinnyPop Microwave, 6-pack — target.com pickup, Polaris"
    }
   },
   "goldfish": {
@@ -8862,6 +9440,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Goldfish Cheddar Baked Snack Crackers, Bag, 6.6 Oz — Matches locked 6.6 oz — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Goldfish Cheddar, 6.6oz — target.com pickup, Polaris"
    }
   },
   "halfhalf": {
@@ -8882,6 +9466,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Half & Half Cream, 1 qt, 1 qt — Lowest-priced quart half & half — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 2.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Half & Half, quart — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Half & Half, quart — target.com pickup, Polaris"
    }
   },
   "frozenwaffles": {
@@ -8902,6 +9498,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Blueberry Waffle, 10 count, 12.3 oz — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Eggo Homestyle, 12.3oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Eggo Homestyle, 12.3oz — target.com pickup, Polaris"
    }
   },
   "frozenfries": {
@@ -8940,6 +9548,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Ore-Ida Golden French Fries, French Fried Frozen Potatoes Bag, 32 oz — Buy 2 for $7.00; Save $1.49 — sale, was $4.99 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Straight Cut Fries, 32oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Crinkle-Cut Fries, 32oz — target.com pickup, Polaris"
    }
   },
   "instantmash": {
@@ -9005,6 +9625,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Fresh Boneless Skinless Chicken Breast Tenderloins, 2.5 lb, Approx. 2.5 lb — Per-lb; lowest $/lb chicken tenders — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 5.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Tyson Tenderloins, per lb — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 5.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Tyson Tenderloins, per lb — target.com pickup, Polaris"
    }
   },
   "porkloin": {
@@ -9058,6 +9690,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Louisiana Style Hot Sauce, Cayenne Pepper Sauce, 12 oz, 12 oz bottle — Lowest-priced 12 oz hot sauce — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 4.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Frank's RedHot, 12oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Frank's RedHot, 12oz — target.com pickup, Polaris"
    }
   },
   "refriedbeans": {
@@ -9078,6 +9722,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Traditional Refried Beans, 16 oz, 16 oz can — Lowest-priced 16 oz can — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Refried Beans, 16oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Refried Beans, 16oz — target.com pickup, Polaris"
    }
   },
   "tomatosauce": {
@@ -9098,6 +9754,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Tomato Sauce, 8 oz, 8 oz can — Lowest-priced 8 oz can — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 0.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Tomato Sauce, 8oz — target.com pickup, Polaris"
    }
   },
   "bbqsauce": {
@@ -9118,6 +9780,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Open Pit Blue Label Original BBQ Sauce, 18 oz, 18 oz bottle — Save $0.50; lowest-priced 18 oz bottle — sale, was $1.69 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 2.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Barbecue Sauce, 18oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sweet Baby Ray's, 18oz — target.com pickup, Polaris"
    }
   },
   "celery": {
@@ -9176,6 +9850,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Condensed Chicken Noodle Soup, 10.5 oz, 10.5 oz can — Lowest-priced 10.5 oz can — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 1.19,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Campbell's Chicken Noodle, 10.75oz — sale, was $1.59 (no end date shown online) — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.19,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Campbell's Chicken Noodle, 10.75oz — sale, was $1.59 (no end date shown online) — target.com pickup, Polaris"
    }
   },
   "sweetpotatoes": {
@@ -9240,6 +9926,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Cod Fillets, 2 lb — Best (lowest) $/lb across cod fillet sizes — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 13.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Atlantic Cod, 16oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 13.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Frozen Cod Fillets, 16oz — target.com pickup, Polaris"
    }
   },
   "syrup": {
@@ -9272,6 +9970,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Original Syrup, 24 oz — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Pancake Syrup, 24oz — sale, was $3.89 (no end date shown online) — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Pancake Syrup, 24oz — target.com pickup, Polaris"
    }
   },
   "garlic": {
@@ -9300,6 +10010,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "True Goodness Organic Whole White Mushrooms, 8 oz — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sliced White Mushrooms, 8oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sliced White Mushrooms, 8oz — target.com pickup, Polaris"
    }
   },
   "cabbage": {
@@ -9328,6 +10050,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Hatfield Frozen Ground Pork Brick, 16 oz, 16 oz (1 lb) — Save $1.00; lowest per-lb ground pork — sale, was $4.49 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 4.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ground Pork, 1lb — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 4.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ground Pork, 1lb — target.com pickup, Polaris"
    }
   },
   "yogurt": {
@@ -9342,6 +10076,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Plain Whole Milk Yogurt, 32 oz, 32 oz — Lowest-priced 32 oz plain yogurt — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Greek Plain Nonfat, 32oz — Greek yogurt — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Plain Nonfat Yogurt, 32oz — target.com pickup, Polaris"
    }
   },
   "stringcheese": {
@@ -9356,6 +10102,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Kraft Natural Mozzarella String Cheese, 12 oz, 12 ct, 12 oz / 12 ct — Buy 2 for $7.00; Save $1.69; lowest-priced 12 ct — sale, was $5.19 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "String Cheese, 12ct — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "String Cheese, 12ct — target.com pickup, Polaris"
    }
   },
   "mozzshred": {
@@ -9370,6 +10128,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Shredded Mozzarella Cheese, 8 oz, 8 oz — Buy 3 for $6.00; Save $0.19; lowest-priced 8 oz — sale, was $2.19 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Shredded Mozzarella, 8oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Shredded Mozzarella, 8oz — target.com pickup, Polaris"
    }
   },
   "almondmilk": {
@@ -9391,6 +10161,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "True Goodness Original Almond Milk, 64 fl oz, 64 fl oz / 1/2 gal — Lowest-priced 64 fl oz almond milk — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 2.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Unsweetened Almond Milk, 64oz — target.com pickup, Polaris"
    }
   },
   "englishmuffins": {
@@ -9405,6 +10181,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Original English Muffins, 12 oz, 6 ct, 6 ct (12 oz) — Lowest-priced 6 ct English muffins — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Thomas English Muffins, 6ct — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Thomas English Muffins, 6ct — target.com pickup, Polaris"
    }
   },
   "cannedcorn": {
@@ -9419,6 +10207,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer No Salt Added Kernel Golden Sweet Corn, 15 oz, 15 oz can — Save $0.40; lowest-priced 15 oz can — sale, was $0.89 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 0.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sweet Corn, 15.25oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 0.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Whole Kernel Corn, 15.25oz — target.com pickup, Polaris"
    }
   },
   "greenbeans": {
@@ -9433,6 +10233,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Cut Green Beans, 14.5 oz, 14.5 oz can — Save $0.40; lowest-priced 14.5 oz can — sale, was $0.89 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 0.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cut Green Beans, 14.5oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 0.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cut Green Beans, 14.5oz — target.com pickup, Polaris"
    }
   },
   "maccheese": {
@@ -9454,6 +10266,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Original Macaroni & Cheese, 7.25 oz, 7.25 oz box — Lowest-priced 7.25 oz box — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 1.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Kraft Mac & Cheese, 7.25oz — target.com pickup, Polaris"
    }
   },
   "alfredo": {
@@ -9468,6 +10286,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Classico Creamy Alfredo Pasta Sauce, 15 oz Jar, 15 oz jar — Save $0.20; mPerks Offer Available (not clipped); lowest-priced 15 oz jar — sale, was $3.19 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Alfredo Sauce, 15oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Alfredo Sauce, 15oz — target.com pickup, Polaris"
    }
   },
   "mustard": {
@@ -9482,6 +10312,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Yellow Mustard, 14 oz, 14 oz bottle — Lowest-priced 14 oz bottle — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 0.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Yellow Mustard, 14oz — target.com pickup, Polaris"
    }
   },
   "oliveoil": {
@@ -9503,6 +10339,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "True Goodness Organic Extra Virgin Olive Oil, 25.5 oz, 25.5 oz — Lowest-priced 25.5 oz bottle — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 8.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Extra Light Olive Oil, 25.5oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 8.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Pure Olive Oil, 25.5oz — target.com pickup, Polaris"
    }
   },
   "coconutoil": {
@@ -9524,6 +10372,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "True Goodness Organic Refined Coconut Oil, 14 oz, 14 oz jar — Lowest-priced 14 oz coconut oil — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 7.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Coconut Oil, 14oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 7.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coconut Oil, 14oz — target.com pickup, Polaris"
    }
   },
   "vinegar": {
@@ -9538,6 +10398,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer White Distilled Vinegar, 128 oz, 128 oz (1 gal) — Only 1 gallon white vinegar; next-closest is 64 oz half-gallon — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 4.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Distilled White Vinegar, 1gal — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 4.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Distilled White Vinegar, 1gal — target.com pickup, Polaris"
    }
   },
   "bakingsoda": {
@@ -9552,6 +10424,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Baking Soda, 16 oz, 16 oz box — Buy 1 Get 1 50% Off; lowest-priced 16 oz baking soda — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Baking Soda, 16oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Arm & Hammer Baking Soda, 16oz — target.com pickup, Polaris"
    }
   },
   "oats": {
@@ -9566,6 +10450,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Old Fashioned Oats, 42 oz — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 4.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Quaker Old Fashioned Oats, 42oz — target.com pickup, Polaris"
    }
   },
   "pancakemix": {
@@ -9587,6 +10477,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Original Pancake Mix, 32 oz — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 2.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Buttermilk Pancake Mix, 32oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Pancake Mix, 32oz — target.com pickup, Polaris"
    }
   },
   "honey": {
@@ -9608,6 +10510,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Clover Honey Bear, 12 oz — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Clover Honey, 12oz — target.com pickup, Polaris"
    }
   },
   "salt": {
@@ -9622,6 +10530,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Iodized Salt, 26 oz — Buy 2 Get 1 Free — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 2.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Morton Iodized Salt, 26oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Iodized Salt, 26oz — target.com pickup, Polaris"
    }
   },
   "teabags": {
@@ -9636,6 +10556,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Black Tea Bags, 100 ct — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 4.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Lipton Black Tea, 100ct — target.com pickup, Polaris"
    }
   },
   "frozenbroccoli": {
@@ -9650,6 +10576,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Steamable Frozen Broccoli Florets, 12 oz — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 1.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Frozen Broccoli Florets, 12oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 1.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Frozen Broccoli Florets, 12oz — target.com pickup, Polaris"
    }
   },
   "frozenburritos": {
@@ -9672,6 +10610,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Arizona Sweet Tea Gallon, 128 oz — Locked size match; lowest-priced in-stock gallon iced tea (ties with 3 other Arizona gallon teas) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 3.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "AriZona Green Tea, 1gal — target.com pickup, Polaris"
    }
   },
   "applejuice": {
@@ -9693,6 +10637,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer 100% Apple Juice, 64 oz — Locked size match; lowest-priced in-stock 64 oz apple juice — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Apple Juice, 64oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Apple Juice, 64oz — target.com pickup, Polaris"
    }
   },
   "catfish": {
@@ -9715,6 +10671,18 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Lay's Potato Chips Classic, 8 Oz — 2/$6 when you mix or match 2 or more — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Lay's Classic, 8oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Lay's Classic, 8oz — target.com pickup, Polaris"
    }
   },
   "saltines": {
@@ -9736,6 +10704,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Select Saltine Crackers, 16 oz — Lowest-priced in-stock 16 oz saltine row — meijer.com pickup, Lewis Center"
+   },
+   "target": {
+    "p": 3.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Saltine Crackers, 16oz — target.com pickup, Morse Crossing"
    }
   },
   "granolabars": {
@@ -9787,6 +10761,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Meijer Sriracha Chili Sauce, 7.5 oz — Lowest-priced sriracha chili sauce bottle — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 4.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Huy Fong Sriracha, 17oz — target.com pickup, Polaris"
    }
   },
   "nuggets": {
@@ -9811,6 +10791,12 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Natural Light American Lager Beer, 30 Pack 12 fl. oz. Cans — Save $3.00 — sale, was $22.99 (no end date shown online) — meijer.com pickup, Lewis Center"
+   },
+   "targetpolaris": {
+    "p": 23.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Busch Light, 30-pack — 21+ alcohol — target.com pickup, Polaris"
    }
   },
   "tritip": {
@@ -9827,6 +10813,34 @@ const GPW_COLUMBUS = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Certified Angus Beef Sirloin Tip Steak, Thin Sliced, Approx. 0.99 lb ($13.85/pkg) — Final Cost by Weight; only true sirloin tip steak row — meijer.com pickup, Lewis Center"
+   }
+  },
+  "stewmeat": {
+   "target": {
+    "p": 9.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Stew Meat, 1lb — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 9.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Stew Meat, 1lb — target.com pickup, Polaris"
+   }
+  },
+  "frozenberries": {
+   "target": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mixed Berries, 12oz — target.com pickup, Morse Crossing"
+   },
+   "targetpolaris": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mixed Berries, 12oz — target.com pickup, Polaris"
    }
   }
  },
