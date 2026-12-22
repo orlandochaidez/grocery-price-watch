@@ -12,9 +12,9 @@ const GPW_YOUNGSTOWN = {
  "meta": {
   "city": "Youngstown, OH",
   "kicker": "YOUNGSTOWN, OHIO",
-  "updated": "2026-12-18",
-  "updatedLabel": "11 stores. Marc's holiday ad Dec 16–24, 2026, Giant Eagle Dec 17–23, Sparkle Dec 17–24, alcohol deals included. Shelf prices mostly checked Nov 29–30; Giant Eagle refreshed Dec 17. Aldi Austintown refreshed Dec 14; Meijer Austintown online prices refreshed Dec 17 (items 1–54).",
-  "updatedLabelEs": "11 tiendas. Anuncio navideño de Marc's 16–24 de dic. de 2026, Giant Eagle 17–23 de dic., Sparkle 17–24 de dic., ofertas de alcohol incluidas. Precios de estante verificados en su mayoría el 29–30 de nov.; Giant Eagle actualizado el 17 de dic. Aldi Austintown actualizado el 14 de dic.; precios en línea de Meijer Austintown actualizados el 17 de dic. (artículos 1–54).",
+  "updated": "2026-12-21",
+  "updatedLabel": "11 stores. Marc's holiday ad Dec 16–24, 2026, Giant Eagle Dec 17–23, Sparkle Dec 17–24, alcohol deals included. Shelf prices mostly checked Nov 29–30; Giant Eagle refreshed Dec 17. Aldi Austintown refreshed Dec 14; Meijer Austintown online prices refreshed Dec 17 (items 1–54). Target Boardman pickup prices refreshed Dec 21.",
+  "updatedLabelEs": "11 tiendas. Anuncio navideño de Marc's 16–24 de dic. de 2026, Giant Eagle 17–23 de dic., Sparkle 17–24 de dic., ofertas de alcohol incluidas. Precios de estante verificados en su mayoría el 29–30 de nov.; Giant Eagle actualizado el 17 de dic. Aldi Austintown actualizado el 14 de dic.; precios en línea de Meijer Austintown actualizados el 17 de dic. (artículos 1–54). Precios de recogida de Target Boardman actualizados el 21 de dic.",
   "adRollover": "2026-12-23T23:59:00-05:00",
   "adRolloverLabel": "⏰ DEAL CLOCK — GIANT EAGLE AD ENDS",
   "adRolloverLabelEs": "⏰ RELOJ DE OFERTAS — TERMINA EL ANUNCIO DE GIANT EAGLE",
@@ -1737,10 +1737,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Hillandale Farms Large Eggs, 1 dozen — weekly ad, ends Dec 2"
    },
    "target": {
-    "p": 1.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Grade A Large Eggs - 12ct/1dz (Packaging May Vary), 12 ct — When purchased online"
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Good & Gather Eggs, 12ct — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 1.25,
@@ -1788,10 +1788,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Member's Mark Pasture Raised Grade A Large Brown Eggs, 1.5 dozen, 18 ct (1.5 doz)"
    },
    "target": {
-    "p": 2.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Cage-Free Large White Grade A Eggs (CA SEFS Compliant) - 1.5dz/18ct, 18 ct — Bestseller"
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Good & Gather Eggs, 18ct — target.com pickup, Boardman"
    }
   },
   "milkhalf": {
@@ -1822,10 +1822,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 3.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "64 fl oz",
-    "note": "Good & Gather Organic Whole Milk, 64 fl oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Good & Gather Organic Whole Milk, 64oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 2.59,
@@ -1878,11 +1877,10 @@ const GPW_YOUNGSTOWN = {
     "size": "6 x 16.9 fl oz"
    },
    "target": {
-    "p": 5.59,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "6 pk / 16.9 fl oz",
-    "note": "Coca-Cola Soda - 6pk/16.9 fl oz Bottles, 6 pk / 16.9 fl oz"
+    "p": 4.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coca-Cola Bottles, 6pk 16.9oz — sale, was $5.39 (no end date shown online) — target.com pickup, Boardman"
    }
   },
   "broccoli": {
@@ -1914,10 +1912,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 2.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "12 oz (fresh)",
-    "note": "Good & Gather Fresh Broccoli Florets - 12oz, 12 oz (fresh)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Good & Gather Broccoli Florets, 12oz — target.com pickup, Boardman"
    }
   },
   "benjerrys": {
@@ -1943,10 +1940,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 5.19,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "16 fl oz (1 pt)",
-    "note": "Ben & Jerry's Half Baked Chocolate & Vanilla Ice Cream - 16 fl oz, 16 fl oz (1 pt)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ben & Jerry's Half Baked, pint — target.com pickup, Boardman"
    }
   },
   "uncrust4": {
@@ -1971,10 +1967,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 3.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "8 oz / 4 ct",
-    "note": "Smucker's Uncrustables Whole Wheat Peanut Butter & Strawberry Jam Sandwich - 8oz/4ct, 8 oz / 4 ct"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Uncrustables Strawberry, 4ct — target.com pickup, Boardman"
    }
   },
   "uncrust8": {
@@ -1985,11 +1980,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Smuckers Uncrustables Bright-Eyed Berry Morning Protein Snacks, PB & Strawberry Jam on Wheat Bread, 8 Count, 2.8 oz Each (Frozen), 8-pack"
    },
    "target": {
-    "p": 9.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "22.4 oz / 8 ct",
-    "note": "Smucker's Uncrustables Peanut Butter & Strawberry Jam Sandwich - 12g Protein, 22.4 oz / 8 ct"
+    "p": 10.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Uncrustables Protein Strawberry, 8ct — target.com pickup, Boardman"
    }
   },
   "oil": {
@@ -2029,6 +2023,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-10",
     "note": "Vegetable oil, 48 oz — online price"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Good & Gather Vegetable Oil, 48oz — target.com pickup, Boardman"
    }
   },
   "bustelo": {
@@ -2054,9 +2054,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 6.39,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Cafe Bustelo Espresso Dark Roast Ground Coffee Vacuum-Packed Brick, 10 oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cafe Bustelo Brick, 10oz — target.com pickup, Boardman"
    }
   },
   "cheddar": {
@@ -2093,9 +2093,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 1.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Shredded Sharp Cheddar Cheese - 8oz, 8 oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Good & Gather Shredded Sharp Cheddar, 8oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 1.5,
@@ -2147,11 +2147,11 @@ const GPW_YOUNGSTOWN = {
     "note": "Mission Soft Flour Taco Tortillas, 40 ct., 40 ct"
    },
    "target": {
-    "p": 3.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "23 oz / 20 ct",
-    "note": "Mission Fajita Size Super Soft Flour Tortillas - 23oz/20ct, 23 oz / 20 ct"
+    "p": 0.27,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Market Pantry Flour Tortillas, 8ct — $2.19 pack — 21+ alcohol — sale, was $2.49 (no end date shown online) — target.com pickup, Boardman",
+    "size": "8ct"
    },
    "marcs": {
     "p": 3.39,
@@ -2205,11 +2205,11 @@ const GPW_YOUNGSTOWN = {
     "note": "Pueblo Lindo White Corn Tortillas, 30 ct — Aldi (API.SH)"
    },
    "target": {
-    "p": 2.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "25 oz / 30 ct",
-    "note": "Mission Super Soft White Corn Tortillas - 25oz/30ct: Gluten-Free, 25 oz / 30 ct"
+    "p": 0.08,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mission White Corn Tortillas, 30ct — $2.49 pack — 21+ alcohol — sale, was $2.79 (no end date shown online) — target.com pickup, Boardman",
+    "size": "30ct"
    }
   },
   "doritos": {
@@ -2241,9 +2241,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 6.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Doritos Nacho Cheese Flavored Party Size Tortilla Chips, 14.5 oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Doritos Party Size, 14.5oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 3.99,
@@ -2286,9 +2286,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 6.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Funyuns Onion Flavored Rings Regular Party Size Chips, 8.25 oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Funyuns Party Size, 8.25oz — target.com pickup, Boardman"
    }
   },
   "bananas": {
@@ -2350,9 +2350,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 2.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Fresh Organic Roma Tomatoes - 1lb, 1 lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Roma, 1lb — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 2.89,
@@ -2386,6 +2386,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Tomatoes on the Vine, per lb — Card shows est. $4.49 per cluster — meijer.com pickup, Austintown"
+   },
+   "target": {
+    "p": 3.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Vine, 1lb — target.com pickup, Boardman"
    }
   },
   "onions": {
@@ -2428,9 +2434,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 2,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Organic Yellow Onions - 2lb, 2 lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Yellow Onions, 2lb — 21+ alcohol — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 0.6,
@@ -2477,10 +2483,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Russet Potatoes, 10 lbs., 10 lb"
    },
    "target": {
-    "p": 0.6,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather Fresh Idaho Russet Potatoes - 5lbs (Brand May Vary), 5 lb"
+    "p": 0.5,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Russet Potatoes, 5lb — 21+ alcohol — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 0.64,
@@ -2523,10 +2529,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 2.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "1 head (each)",
-    "note": "Fresh Iceberg Lettuce Head - each, 1 head (each)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Iceberg Head, each — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 2.69,
@@ -2568,11 +2573,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Sparkle weekly ad, Dec 17–24"
    },
    "target": {
-    "p": 1.39,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "1 lb",
-    "note": "Good & Gather™ Fresh Baby-Cut Carrots, 1 lb — New lower price"
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Baby Carrots, 1lb — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 1.99,
@@ -2615,9 +2619,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 1.19,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "West Pak Large Hass Avocado - each, each"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Hass Avocado, each — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 3.99,
@@ -2660,11 +2664,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Green Bell Peppers, 6 ct $4.97"
    },
    "target": {
-    "p": 1.89,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "2 ct",
-    "note": "Good & Gather™ Fresh Green Bell Peppers - 2ct, 2 ct"
+    "p": 0.95,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Green Bell Peppers, 2ct — 21+ alcohol — target.com pickup, Boardman"
    }
   },
   "mushrooms": {
@@ -2685,6 +2688,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-17",
     "note": "True Goodness Organic Whole White Mushrooms, 8 oz, 8 oz — meijer.com pickup, Austintown"
+   },
+   "target": {
+    "p": 1.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "White Mushrooms, 8oz — target.com pickup, Boardman"
    }
   },
   "cucumbers": {
@@ -2705,6 +2714,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Cucumber, each — Sold each — sale, was $0.79 — meijer.com pickup, Austintown"
+   },
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "English Cucumber, each — target.com pickup, Boardman"
    }
   },
   "grapes": {
@@ -2725,6 +2740,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Green Seedless Grapes, per lb (approx. 2.5 lb bag) — Save $0.50/lb; lowest $/lb of grape types; card est. $7.48 was / $6.23 sale — sale, was $2.99, ends 12/24/2026 — meijer.com pickup, Austintown"
+   },
+   "target": {
+    "p": 3.73,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Green Grapes, 1.5lb — 21+ alcohol — target.com pickup, Boardman"
    }
   },
   "chicken": {
@@ -2760,9 +2781,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 2.29,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Fresh All Natural Boneless & Skinless Chicken Breast Value Pack - 2.5-5.25lbs - price per lb, 2.5–5.25 lb (priced per lb) — Bestseller"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Chicken Breast Value Pack, per lb — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 2.66,
@@ -2803,10 +2824,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Member's Mark 80/20 Ground Chuck Roll, Vacuum Pack, priced per pound, per lb"
    },
    "target": {
-    "p": 6.89,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Our Certified 80/20 Ground Chuck Beef - 1lb, 1 lb"
+    "p": 7.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ground Beef 80/20, 1lb — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 4.99,
@@ -2904,9 +2925,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 4.29,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Bone-in Thin Cut Center Cut Pork Chops - 1.20-2.00 lbs - price per lb, 1.20–2.00 lb (priced per lb)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Bone-In Thin Pork Chops, per lb — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 3.99,
@@ -2954,9 +2975,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 17.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Fresh USDA Choice Angus Beef New York Strip Steak - 0.63-1.50 lbs - price per lb, 0.63–1.50 lb (priced per lb)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Angus NY Strip, per lb — target.com pickup, Boardman"
    }
   },
   "bacon": {
@@ -2988,10 +3009,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 4.39,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "16 oz",
-    "note": "Market Pantry™ Hardwood Smoked Thick Cut Bacon - 16oz, 16 oz — Bestseller"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Market Pantry Bacon, 16oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 3.33,
@@ -3039,9 +3059,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 5.29,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather 93/7 All Ground Turkey - 16oz: Lean, High Protein, Gluten-Free, 16 oz (1 lb) — Bestseller"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ground Turkey 93/7, 16oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 2.99,
@@ -3089,9 +3109,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 19.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Fresh USDA Choice Angus Beef Ribeye Steak - 0.62-1.13 lbs - price per lb, 0.62–1.13 lb (priced per lb)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Angus Ribeye, per lb — target.com pickup, Boardman"
    }
   },
   "sirloin": {
@@ -3127,9 +3147,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 12.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Fresh USDA Choice Angus Petite Sirloin Steak - price per lb, 0.60-1.06 lb, sold per lb — New lower price; final price based on weight (was $14.99)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Angus Sirloin, per lb — sale, was $14.99 (no end date shown online) — target.com pickup, Boardman"
    }
   },
   "chuckroast": {
@@ -3162,6 +3182,12 @@ const GPW_YOUNGSTOWN = {
     "t": "member",
     "v": "2026-11-29",
     "note": "Member's Mark USDA Choice Angus Beef Boneless Chuck Roast, priced per pound, priced per lb"
+   },
+   "target": {
+    "p": 8.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Angus Chuck Roast, per lb — target.com pickup, Boardman"
    }
   },
   "wings": {
@@ -3196,10 +3222,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Member's Mark Bone-In Chicken Wings, priced per pound, priced per lb"
    },
    "target": {
-    "p": 3.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ No Antibiotics Ever Air Chilled Chicken Wings - price per lb, 0.75-1.90 lb, sold per lb — Final price based on weight; Sponsored"
+    "p": 3.5,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Frozen Chicken Wings, 48oz — 21+ alcohol — target.com pickup, Boardman"
    }
   },
   "wholechicken": {
@@ -3300,6 +3326,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 6.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sliced Deli Ham, 16oz — target.com pickup, Boardman"
    }
   },
   "milkgal": {
@@ -3336,10 +3368,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Member's Mark Vitamin D Whole Milk, 1 gal., 1 gal."
    },
    "target": {
-    "p": 2.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Vitamin D Whole Milk - 1gal, 1 gal"
+    "p": 3.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Whole Milk, 1gal — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 4.09,
@@ -3401,10 +3433,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 3.19,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "1 lb / 4 sticks",
-    "note": "Good & Gather™ Salted Stick Butter - 1lb, 1 lb / 4 sticks"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Salted Butter Sticks, 1lb — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 1.79,
@@ -3453,11 +3484,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Sparkle weekly ad, Dec 10–16"
    },
    "target": {
-    "p": 1.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "8 oz",
-    "note": "Good & Gather™ Colby Jack Deli Sliced Cheese - 8oz/12 slices, 8 oz"
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sliced American, 8oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 1.99,
@@ -3484,6 +3514,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-11",
     "note": "Sparkle weekly ad, Dec 10–16"
+   },
+   "target": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Shredded Mozzarella, 8oz — target.com pickup, Boardman"
    }
   },
   "whitebread": {
@@ -3515,10 +3551,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 1.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "1 loaf / 20 oz",
-    "note": "Market Pantry™ White Sandwich Bread - 20oz, 1 loaf / 20 oz — Sponsored"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Market Pantry White Bread, 20oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 1.79,
@@ -3576,10 +3611,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 1.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "8 ct / 11 oz",
-    "note": "Market Pantry™ Hamburger Buns - 11oz/8ct, 8 ct / 11 oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Hamburger Buns, 8ct — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 1.5,
@@ -3606,6 +3640,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Hillandale Farms Bagels 6 ct or Soft Cream Cheese 8 oz — Soft cream cheese 8 oz also in group (ad)"
+   },
+   "target": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Lender's Plain Bagels, 6ct — target.com pickup, Boardman"
    }
   },
   "rice": {
@@ -3638,10 +3678,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 3.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "5 lb",
-    "note": "Good & Gather™ Enriched Long Grain White Rice - 5lbs, 5 lb"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Long Grain White Rice, 5lb — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 6.59,
@@ -3686,10 +3725,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 1.39,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "16 oz (1 lb)",
-    "note": "Good & Gather™ Pot-Size Spaghetti - 16oz, 16 oz (1 lb)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Spaghetti, 16oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 1.49,
@@ -3738,10 +3776,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 0.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "15.5 oz can",
-    "note": "Good & Gather™ Low Sodium Black Beans - 15.5oz, 15.5 oz can"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Black Beans, 15.5oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 1.19,
@@ -3794,10 +3831,10 @@ const GPW_YOUNGSTOWN = {
     "note": "StarKist Chunk Light Tuna in Water, 5 oz., 12 pk., 5 oz. cans, 12 pk. — 12-pack $10.98"
    },
    "target": {
-    "p": 1.19,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Chunk Light Tuna in Water - 5oz, 5 oz can"
+    "p": 1.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "StarKist Chunk Light, 5oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 1.39,
@@ -3840,11 +3877,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Peanut Delight No-Stir Creamy Peanut Butter, 16 oz — Aldi (API.SH); 18 oz $1.59"
    },
    "target": {
-    "p": 2.29,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "16 oz",
-    "note": "Good & Gather™ Creamy Peanut Butter - 16oz, 16 oz — Sponsored"
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Jif Creamy, 16oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 2.5,
@@ -3908,11 +3944,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Baker's Corner Granulated Sugar, 4 lb — Aldi (API.SH)"
    },
    "target": {
-    "p": 3.19,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "4 lb",
-    "note": "Good & Gather™ Granulated Sugar - 4lbs, 4 lb"
+    "p": 3.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Granulated Sugar, 4lb — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 2.5,
@@ -3962,10 +3997,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 2.69,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "5 lb",
-    "note": "Good & Gather™ Unbleached All Purpose Flour - 5lbs, 5 lb — Sponsored"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "All-Purpose Flour, 5lb — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 2.5,
@@ -3992,6 +4026,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-11",
     "note": "Sparkle weekly ad, Dec 10–16"
+   },
+   "target": {
+    "p": 0.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Canned Corn, 15.25oz — target.com pickup, Boardman"
    }
   },
   "greenbeans": {
@@ -4000,6 +4040,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-11",
     "note": "Sparkle weekly ad, Dec 10–16"
+   },
+   "target": {
+    "p": 0.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Canned Green Beans, 14.5oz — target.com pickup, Boardman"
    }
   },
   "dicedtomatoes": {
@@ -4014,6 +4060,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-11",
     "note": "Sparkle weekly ad, Dec 10–16"
+   },
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Diced Tomatoes, 14.5oz — target.com pickup, Boardman"
    }
   },
   "pastasauce": {
@@ -4040,6 +4092,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-10",
     "note": "Pasta sauce, 24 oz — online price"
+   },
+   "target": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Marinara, 24oz — target.com pickup, Boardman"
    }
   },
   "ketchup": {
@@ -4060,6 +4118,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Totally Tomato Ketchup, 24 oz — 24 oz bottle (tracked 20 oz) (ad)"
+   },
+   "target": {
+    "p": 1.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ketchup, 20oz — target.com pickup, Boardman"
    }
   },
   "frozenpizza": {
@@ -4090,11 +4154,10 @@ const GPW_YOUNGSTOWN = {
     "note": "DiGiorno Pizza, assorted, 14.1-29.3 oz — weekly ad, ends Dec 2"
    },
    "target": {
-    "p": 3.89,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "1 pizza / 14.3 oz",
-    "note": "Jack's Original Thin Crust Pepperoni Frozen Pizza - 14.3oz, 1 pizza / 14.3 oz"
+    "p": 4.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Red Baron Pepperoni, 20.61oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 3.99,
@@ -4127,6 +4190,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Essential Everyday Waffles, 12.3 oz (ad)"
+   },
+   "target": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Eggo Waffles, 12.3oz — target.com pickup, Boardman"
    }
   },
   "icecream": {
@@ -4159,6 +4228,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-14",
     "note": "Vanilla ice cream, 48 oz — Aldi (API.SH)"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Vanilla Ice Cream, 48oz — target.com pickup, Boardman"
    }
   },
   "water24": {
@@ -4190,10 +4265,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 4.19,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "size": "24 × 16.9 fl oz",
-    "note": "Good & Gather™ Purified Drinking Water - 24pk/16.9 fl oz Bottles, 24 × 16.9 fl oz"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Purified Water, 24pk — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 3.5,
@@ -4242,9 +4316,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 1.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Purified Water - 128 fl oz (1 gal), 1 gal"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Distilled Water, 1gal — target.com pickup, Boardman"
    }
   },
   "oj": {
@@ -4369,9 +4443,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 8.49,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Large Tail Off Peeled & Deveined Raw Shrimp - Frozen - 41-50ct per lb/16oz, 1 lb (16 oz)"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Raw Shrimp, 16oz — target.com pickup, Boardman"
    },
    "marcs": {
     "p": 9,
@@ -4414,9 +4488,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 6.66,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Good & Gather™ Tilapia Skinless Fillets - Frozen - 24oz, 24 oz (1.5 lb) — Sponsored"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Tilapia Fillets, 24oz — 21+ alcohol — target.com pickup, Boardman"
    }
   },
   "saladkits": {
@@ -4469,9 +4543,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 6.99,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Johnsonville Mild Italian Fresh Sausage Links - 19oz/5ct, 19 oz — Buy 2 for $10 Johnsonville sausages & bratwurst"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Johnsonville Bratwurst, 19oz — target.com pickup, Boardman"
    }
   },
   "tostitos": {
@@ -4501,10 +4575,10 @@ const GPW_YOUNGSTOWN = {
     "note": "Tostitos Hint of Lime Bite Size Rounds, 17 oz — Aldi (API.SH)"
    },
    "target": {
-    "p": 4.59,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Tostitos Hint Of Lime Tortilla Chips - 11oz, 11 oz — Buy 2 for $8 Tostitos and Lay's chips and dips"
+    "p": 4.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Tostitos Hint of Lime, 11oz — target.com pickup, Boardman"
    }
   },
   "cheetos": {
@@ -4529,9 +4603,9 @@ const GPW_YOUNGSTOWN = {
    },
    "target": {
     "p": 4.79,
-    "t": "shelf",
-    "v": "2026-11-29",
-    "note": "Cheetos Crunchy Flamin Hot - 8.5oz, 8.5 oz — Buy 2 for $8 Cheetos snacks"
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cheetos Flamin Hot, 8.5oz — target.com pickup, Boardman"
    }
   },
   "ruffles": {
@@ -4556,6 +4630,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-09",
     "note": "Gatorade Thirst Quencher 28 oz, 5/$5, limit 10 — weekly ad, Dec 9–15"
+   },
+   "target": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Gatorade, 28oz — target.com pickup, Boardman"
    }
   },
   "oats": {
@@ -4564,6 +4644,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-09",
     "note": "Quaker Oats 42 oz — weekly ad, Dec 9–15"
+   },
+   "target": {
+    "p": 4.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Old Fashioned Oats, 42oz — target.com pickup, Boardman"
    }
   },
   "maccheese": {
@@ -4578,6 +4664,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-11",
     "note": "Sparkle weekly ad, Dec 10–16"
+   },
+   "target": {
+    "p": 1.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Kraft Mac & Cheese, 7.25oz — target.com pickup, Boardman"
    }
   },
   "popcorn": {
@@ -4586,6 +4678,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Pop•Secret Microwave Popcorn, 6 pk (ad)"
+   },
+   "target": {
+    "p": 4.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Orville Redenbacher, 6-pack — target.com pickup, Boardman"
    }
   },
   "mayo": {
@@ -4600,6 +4698,12 @@ const GPW_YOUNGSTOWN = {
     "t": "clip",
     "v": "2026-12-17",
     "note": "Hellmann's mayonnaise 20–30 oz — weekly ad Dec 17–23"
+   },
+   "target": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mayonnaise, 30oz — target.com pickup, Boardman"
    }
   },
   "ramen": {
@@ -4608,6 +4712,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-09",
     "note": "Maruchan Ramen 3 oz, 3/$1 — weekly ad, Dec 9–15"
+   },
+   "target": {
+    "p": 0.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Maruchan Ramen, 3oz — target.com pickup, Boardman"
    }
   },
   "soysauce": {
@@ -4616,6 +4726,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-09",
     "note": "Kikkoman Soy Sauce 15 oz — weekly ad, Dec 9–15"
+   },
+   "target": {
+    "p": 1.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Soy Sauce, 15oz — target.com pickup, Boardman"
    }
   },
   "ranch": {
@@ -4624,6 +4740,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-09",
     "note": "Hidden Valley Ranch Dressing 16 oz — weekly ad, Dec 9–15"
+   },
+   "target": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ranch Dressing, 16oz — target.com pickup, Boardman"
    }
   },
   "cookspray": {
@@ -4638,6 +4760,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-17",
     "note": "PAM Original Canola Oil Blend Non-Stick Cooking Spray, 6 oz., 6 oz. — meijer.com pickup, Austintown"
+   },
+   "target": {
+    "p": 5.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Good & Gather Olive Oil Spray, 6oz — target.com pickup, Boardman"
    }
   },
   "oranges": {
@@ -4658,6 +4786,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Navel Oranges, 4 lb, 4 lb — Best $/lb of navel sizes; 8 lb bag $9.99 ($1.25/lb) and Organic 4 lb bag $5.99 ($1.50/lb) are the other sizes — sale, was $6.29 — meijer.com pickup, Austintown"
+   },
+   "target": {
+    "p": 1.5,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Navel Oranges, 4lb — 21+ alcohol — target.com pickup, Boardman"
    }
   },
   "creamcheese": {
@@ -4678,6 +4812,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 1.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cream Cheese, 8oz — target.com pickup, Boardman"
    }
   },
   "sourcream": {
@@ -4692,6 +4832,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Daisy Sour Cream, 16 oz (ad)"
+   },
+   "target": {
+    "p": 2.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Daisy Sour Cream, 16oz — target.com pickup, Boardman"
    }
   },
   "cottagecheese": {
@@ -4714,6 +4860,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-09",
     "note": "Häagen-Dazs Ice Cream 14 oz — weekly ad, Dec 9–15"
+   },
+   "target": {
+    "p": 4.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Haagen-Dazs, 14oz — target.com pickup, Boardman"
    }
   },
   "pretzels": {
@@ -4722,6 +4874,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Utz Pretzels, 12-16 oz (ad)"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Pretzels, 16oz — target.com pickup, Boardman"
    }
   },
   "groundcoffee": {
@@ -4738,6 +4896,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 4.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Lipton Black Tea, 100ct — target.com pickup, Boardman"
    }
   },
   "groundbeef73": {
@@ -4752,6 +4916,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-10",
     "note": "Ground beef 73% lean, per lb — online price"
+   },
+   "target": {
+    "p": 6.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ground Beef 73/27, 1lb — target.com pickup, Boardman"
    }
   },
   "reddiwip": {
@@ -4792,6 +4962,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 1.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Spiral Sliced Ham, per lb — target.com pickup, Boardman"
    }
   },
   "halfham": {
@@ -4812,6 +4988,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 1.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Bone-In Spiral Half Ham, per lb — target.com pickup, Boardman"
    }
   },
   "broccolicrowns": {
@@ -4834,6 +5016,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-10",
     "note": "Soda, 12-pack cans — online price"
+   },
+   "target": {
+    "p": 8.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coca-Cola Cans, 12-pack — target.com pickup, Boardman"
    }
   },
   "apples": {
@@ -4848,6 +5036,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Gala Apples, 3 lb, 3 lb — Best $/lb of Gala sizes; loose Gala Apple is $1.89 /lb — meijer.com pickup, Austintown"
+   },
+   "target": {
+    "p": 2.2,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Gala, 2lb — 21+ alcohol — target.com pickup, Boardman"
    }
   },
   "lemons": {
@@ -4888,6 +5082,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 0.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Fresh Lime, each — target.com pickup, Boardman"
    }
   },
   "zucchini": {
@@ -4936,6 +5136,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "King's Hawaiian Dinner Rolls, 12ct — sale, was $4.89 (no end date shown online) — target.com pickup, Boardman"
    }
   },
   "frozenveg": {
@@ -4950,6 +5156,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mixed Vegetables, 12oz — target.com pickup, Boardman"
    }
   },
   "cookedshrimp": {
@@ -4964,6 +5176,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-17",
     "note": "Nature's Basket cooked shrimp 26/30 ct — weekly ad Dec 17–23"
+   },
+   "target": {
+    "p": 8.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cooked Shrimp, 16oz — target.com pickup, Boardman"
    }
   },
   "soda2l": {
@@ -4978,6 +5196,12 @@ const GPW_YOUNGSTOWN = {
     "t": "member",
     "v": "2026-12-17",
     "note": "Pepsi products 2 liter — weekly ad Dec 17–23"
+   },
+   "target": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coca-Cola, 2L — target.com pickup, Boardman"
    }
   },
   "wheatbread": {
@@ -4986,6 +5210,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Nature's Own Honey Wheat/Butter/100% Bread, 20 oz — Honey wheat/butter/100% bread (ad)"
+   },
+   "target": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Wheat Bread, 20oz — target.com pickup, Boardman"
    }
   },
   "coffeecreamer": {
@@ -5006,6 +5236,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "International Delight, 32oz — target.com pickup, Boardman"
    }
   },
   "goldfish": {
@@ -5014,6 +5250,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Pepperidge Farm Goldfish Crackers, 4-6.6 oz (ad)"
+   },
+   "target": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Goldfish, 6.6oz — target.com pickup, Boardman"
    }
   },
   "halfhalf": {
@@ -5028,6 +5270,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 2.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Half & Half, quart — target.com pickup, Boardman"
    }
   },
   "frozenfries": {
@@ -5042,6 +5290,12 @@ const GPW_YOUNGSTOWN = {
     "t": "member",
     "v": "2026-12-17",
     "note": "Ore-Ida fries or hash browns 19–32 oz — weekly ad Dec 17–23"
+   },
+   "target": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "French Fries, 32oz — target.com pickup, Boardman"
    }
   },
   "instantmash": {
@@ -5050,6 +5304,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Idahoan Mashed Potatoes, 13.75 oz (ad)"
+   },
+   "target": {
+    "p": 2.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Idahoan Instant Mashed, 13.75oz — target.com pickup, Boardman"
    }
   },
   "chickentenders": {
@@ -5064,6 +5324,12 @@ const GPW_YOUNGSTOWN = {
     "t": "member",
     "v": "2026-12-17",
     "note": "Nature's Basket fresh boneless chicken tenders or thin-sliced chicken breasts — weekly ad Dec 17–23"
+   },
+   "target": {
+    "p": 3.8,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Frozen Chicken Tenders, 40oz — 21+ alcohol — target.com pickup, Boardman"
    }
   },
   "hotsauce": {
@@ -5072,6 +5338,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Frank's RedHot/Wing Sauce, 12 oz (ad)"
+   },
+   "target": {
+    "p": 4.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Frank's RedHot, 12oz — target.com pickup, Boardman"
    }
   },
   "refriedbeans": {
@@ -5080,6 +5352,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Ortega Refried Beans, 16 oz (ad)"
+   },
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Refried Beans, 16oz — target.com pickup, Boardman"
    }
   },
   "tomatosauce": {
@@ -5088,6 +5366,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "Tuttorosso Tomato Sauce, 8 oz (ad)"
+   },
+   "target": {
+    "p": 0.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Tomato Sauce, 8oz — target.com pickup, Boardman"
    }
   },
   "bbqsauce": {
@@ -5096,6 +5380,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-16",
     "note": "City Barbeque Sauce, 19.5 oz — 19.5 oz bottle (tracked 18 oz) (ad)"
+   },
+   "target": {
+    "p": 2.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Barbecue Sauce, 18oz — target.com pickup, Boardman"
    }
   },
   "celery": {
@@ -5150,6 +5440,12 @@ const GPW_YOUNGSTOWN = {
     "t": "shelf",
     "v": "2026-12-18",
     "note": "Sparkle weekly ad, Dec 17–24"
+   },
+   "target": {
+    "p": 13.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Cod Fillets, 16oz — target.com pickup, Boardman"
    }
   },
   "syrup": {
@@ -5158,6 +5454,12 @@ const GPW_YOUNGSTOWN = {
     "t": "member",
     "v": "2026-12-17",
     "note": "Log Cabin or Mrs. Butterworth's syrup 24 oz — weekly ad Dec 17–23"
+   },
+   "target": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Pancake Syrup, 24oz — target.com pickup, Boardman"
    }
   },
   "garlic": {
@@ -5166,6 +5468,12 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Garlic, large, 1 head (large) — Sold by the head — meijer.com pickup, Austintown"
+   },
+   "target": {
+    "p": 0.96,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Organic Garlic, 3ct — 21+ alcohol — target.com pickup, Boardman"
    }
   },
   "cabbage": {
@@ -5182,6 +5490,244 @@ const GPW_YOUNGSTOWN = {
     "t": "online",
     "v": "2026-12-17",
     "note": "Strawberries, 16 oz, 16 oz (1 lb) — Fresh clamshell — sale, was $5.79 — meijer.com pickup, Austintown"
+   },
+   "target": {
+    "p": 5.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Fresh Strawberries, 1lb — target.com pickup, Boardman"
+   }
+  },
+  "beefsteaktomatoes": {
+   "target": {
+    "p": 3.68,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Beefsteak 2ct, 13oz — 21+ alcohol — target.com pickup, Boardman"
+   }
+  },
+  "stewmeat": {
+   "target": {
+    "p": 9.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Angus Stew Meat, 1lb — target.com pickup, Boardman"
+   }
+  },
+  "groundpork": {
+   "target": {
+    "p": 4.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ground Pork, 1lb — target.com pickup, Boardman"
+   }
+  },
+  "yogurt": {
+   "target": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Plain Nonfat Greek Yogurt, 32oz — Greek yogurt — target.com pickup, Boardman"
+   }
+  },
+  "heavycream": {
+   "target": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Heavy Whipping Cream, pint — target.com pickup, Boardman"
+   }
+  },
+  "stringcheese": {
+   "target": {
+    "p": 3.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "String Cheese, 12ct — target.com pickup, Boardman"
+   }
+  },
+  "almondmilk": {
+   "target": {
+    "p": 2.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Almond Milk, 64oz — target.com pickup, Boardman"
+   }
+  },
+  "englishmuffins": {
+   "target": {
+    "p": 3.39,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Thomas English Muffins, 6ct — target.com pickup, Boardman"
+   }
+  },
+  "cannedsoup": {
+   "target": {
+    "p": 1.19,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Campbell's Chicken Noodle, 10.75oz — sale, was $1.59 (no end date shown online) — target.com pickup, Boardman"
+   }
+  },
+  "alfredo": {
+   "target": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Alfredo Sauce, 15oz — target.com pickup, Boardman"
+   }
+  },
+  "mustard": {
+   "target": {
+    "p": 0.79,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Yellow Mustard, 14oz — target.com pickup, Boardman"
+   }
+  },
+  "oliveoil": {
+   "target": {
+    "p": 9.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Extra Virgin Olive Oil, 25.5oz — target.com pickup, Boardman"
+   }
+  },
+  "coconutoil": {
+   "target": {
+    "p": 7.49,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Coconut Oil, 14oz — target.com pickup, Boardman"
+   }
+  },
+  "vinegar": {
+   "target": {
+    "p": 4.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Distilled White Vinegar, 1gal — target.com pickup, Boardman"
+   }
+  },
+  "bakingsoda": {
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Baking Soda, 16oz — target.com pickup, Boardman"
+   }
+  },
+  "pancakemix": {
+   "target": {
+    "p": 2.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Pancake Mix, 32oz — target.com pickup, Boardman"
+   }
+  },
+  "honey": {
+   "target": {
+    "p": 3.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Pure Clover Honey, 12oz — target.com pickup, Boardman"
+   }
+  },
+  "salt": {
+   "target": {
+    "p": 0.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Iodized Salt, 26oz — target.com pickup, Boardman"
+   }
+  },
+  "frozenbroccoli": {
+   "target": {
+    "p": 1.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Frozen Broccoli, 12oz — target.com pickup, Boardman"
+   }
+  },
+  "frozenberries": {
+   "target": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Mixed Berries, 12oz — target.com pickup, Boardman"
+   }
+  },
+  "icedtea": {
+   "target": {
+    "p": 3.89,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "AriZona Arnold Palmer, 1gal — target.com pickup, Boardman"
+   }
+  },
+  "applejuice": {
+   "target": {
+    "p": 2.59,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Apple Juice, 64oz — target.com pickup, Boardman"
+   }
+  },
+  "sparklingwater": {
+   "target": {
+    "p": 3.69,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Sparkling Water, 8pk 12oz — target.com pickup, Boardman"
+   }
+  },
+  "energydrink": {
+   "target": {
+    "p": 2.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Monster Energy, 16oz — target.com pickup, Boardman"
+   }
+  },
+  "lays": {
+   "target": {
+    "p": 3.29,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Lay's Classic, 8oz — target.com pickup, Boardman"
+   }
+  },
+  "ritz": {
+   "target": {
+    "p": 3.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Ritz Original, 13.7oz — target.com pickup, Boardman"
+   }
+  },
+  "saltines": {
+   "target": {
+    "p": 1.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Saltine Crackers, 16oz — target.com pickup, Boardman"
+   }
+  },
+  "granolabars": {
+   "target": {
+    "p": 3.19,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Quaker Chewy, 8ct — target.com pickup, Boardman"
+   }
+  },
+  "sriracha": {
+   "target": {
+    "p": 4.99,
+    "t": "online",
+    "v": "2026-12-21",
+    "note": "Huy Fong Sriracha, 17oz — target.com pickup, Boardman"
    }
   }
  },
