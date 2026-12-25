@@ -6,6 +6,14 @@
 <title>Grocery Price Watch — Bakersfield</title>
 <meta name="description" content="Every grocery price in Bakersfield, verified. Cheapest store per item, timed deals with real countdowns, and a basket that tells you where to shop.">
 <link rel="stylesheet" href="styles.css?v=28">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#029adb">
+<link rel="icon" type="image/png" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Grocery Prices">
 </head>
 <body>
 
@@ -15,6 +23,7 @@
       <div class="masthead-left">
         <button class="view-btn" id="filter-btn" type="button" aria-label="Open filters">☰ <span id="filter-btn-label">Filters</span><span class="filter-dot" id="filter-dot" hidden></span></button>
         <button class="view-btn" id="lang-toggle" type="button">Español</button>
+        <button class="view-btn" id="install-btn" type="button" hidden>📲 Install app</button>
       </div>
       <button id="cart-btn" class="cart-btn" aria-label="Open your cart"><span id="cart-btn-label">🛒 Cart</span> <span class="cart-count" id="cart-count" hidden>0</span></button>
     </div>
@@ -187,5 +196,33 @@
 <script src="data-history.js?v=35"></script>
 <script src="i18n.js?v=20"></script>
 <script src="app.js?v=40"></script>
+<script>
+(function () {
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register("sw.js").catch(function () {});
+    });
+  }
+  var btn = document.getElementById("install-btn");
+  var deferred = null;
+  function label() {
+    if (btn) btn.textContent = (typeof GPW_LANG !== "undefined" && GPW_LANG === "es") ? "📲 Instalar app" : "📲 Install app";
+  }
+  label();
+  var langBtn = document.getElementById("lang-toggle");
+  if (langBtn) langBtn.addEventListener("click", function () { setTimeout(label, 0); });
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault();
+    deferred = e;
+    if (btn) btn.hidden = false;
+  });
+  if (btn) btn.addEventListener("click", function () {
+    if (!deferred) return;
+    deferred.prompt();
+    deferred.userChoice.then(function () { deferred = null; btn.hidden = true; });
+  });
+  window.addEventListener("appinstalled", function () { if (btn) btn.hidden = true; });
+})();
+</script>
 </body>
 </html>
