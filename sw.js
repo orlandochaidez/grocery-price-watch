@@ -1,7 +1,7 @@
 /* Grocery Price Watch service worker.
    Bump CACHE version whenever shell files change (index/cart/styles/app/cart/i18n/icons).
    Data files (data*.js) are network-first, so price flips are never served stale online. */
-const CACHE = "gpw-v1";
+const CACHE = "gpw-v2";
 const SHELL = [
   "./",
   "index.html",
@@ -14,6 +14,7 @@ const SHELL = [
   "data-columbus.js",
   "data-youngstown.js",
   "data-california.js",
+  "data-losangeles.js",
   "data-history.js",
   "manifest.webmanifest",
   "icon-192.png",
