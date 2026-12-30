@@ -569,7 +569,7 @@ var GPW_ZIP_PREFIXES = {
   // Zone A — Southern California (Bakersfield dataset): 900 LA, 921 San
   // Diego, 922 Palm Springs, 925 Riverside, 928 Orange, 930 Ventura,
   // 931 Santa Barbara, 933 Bakersfield, 934 San Luis Obispo.
-  "900": "bakersfield", "921": "bakersfield", "922": "bakersfield",
+  "921": "bakersfield", "922": "bakersfield",
   "925": "bakersfield", "928": "bakersfield", "930": "bakersfield",
   "931": "bakersfield", "933": "bakersfield", "934": "bakersfield",
   // Zone B — Fresno (Vons): 937 tested, 936 Fresno County.
@@ -582,6 +582,14 @@ var GPW_ZIP_PREFIXES = {
   // Zone D check — Stockton (Safeway): 952 tested; its own dataset
   // (apples $0.99/lb vs $1.49 in Sacramento).
   "952": "ca_stockton",
+  // Los Angeles (LA-lite anchors, Dec 30 2026): 900-905/907/908 core,
+  // 910-912 Pasadena/Glendale, 913-916 Valley, 917/918 SGV.
+  "900": "ca_losangeles", "901": "ca_losangeles", "902": "ca_losangeles",
+  "903": "ca_losangeles", "904": "ca_losangeles", "905": "ca_losangeles",
+  "907": "ca_losangeles", "908": "ca_losangeles", "910": "ca_losangeles",
+  "911": "ca_losangeles", "912": "ca_losangeles", "913": "ca_losangeles",
+  "914": "ca_losangeles", "915": "ca_losangeles", "916": "ca_losangeles",
+  "917": "ca_losangeles", "918": "ca_losangeles",
 };
 function resolveZip(zip) {
   const digits = String(zip || "").replace(/\D/g, "");
