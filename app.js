@@ -174,9 +174,10 @@ let CITY = "bakersfield";
 const CITIES = {
   bakersfield: GPW_BAKERSFIELD, ca_fresno: GPW_CA_FRESNO, ca_sf: GPW_CA_SF,
   ca_sacramento: GPW_CA_SACRAMENTO, ca_stockton: GPW_CA_STOCKTON,
+  ca_losangeles: GPW_CA_LOSANGELES,
   columbus: GPW_COLUMBUS, youngstown: GPW_YOUNGSTOWN,
 };
-const CITY_IDS = ["bakersfield", "ca_fresno", "ca_sf", "ca_sacramento", "ca_stockton", "columbus", "youngstown"];
+const CITY_IDS = ["bakersfield", "ca_fresno", "ca_sf", "ca_sacramento", "ca_stockton", "ca_losangeles", "columbus", "youngstown"];
 function regionFor(city) {
   return (city === "columbus" || city === "youngstown") ? "ohio" : "california";
 }
@@ -1787,6 +1788,7 @@ document.getElementById("city-ca-fresno").addEventListener("click", () => switch
 document.getElementById("city-ca-sf").addEventListener("click", () => switchCity("ca_sf"));
 document.getElementById("city-ca-sacramento").addEventListener("click", () => switchCity("ca_sacramento"));
 document.getElementById("city-ca-stockton").addEventListener("click", () => switchCity("ca_stockton"));
+document.getElementById("city-ca-losangeles").addEventListener("click", () => switchCity("ca_losangeles"));
 document.getElementById("city-columbus").addEventListener("click", () => switchCity("columbus"));
 document.getElementById("city-youngstown").addEventListener("click", () => switchCity("youngstown"));
 const regionCaBtn = document.getElementById("region-california");
