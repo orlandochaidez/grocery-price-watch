@@ -28,8 +28,8 @@ const GPW_CA_FRESNO = {
   "city": "Fresno, CA",
   "kicker": "FRESNO, CALIFORNIA",
   "updated": "2026-12-30",
-  "updatedLabel": "Ads verified Dec 30: Vons, Save Mart, El Super, Foods Co, FoodMaxx + Smart & Final Dec 30–Jan 5, Vallarta Dec 25–31, Sprouts Dec 26–Jan 5, Whole Foods Dec 25–Jan 1 — 41 stores, alcohol deals included. Trader Joe's alcohol re-verified Dec 29. Costco Shaw/N Abby + coupon book refreshed Dec 30.",
-  "updatedLabelEs": "Anuncios verificados el 30 de dic.: Vons, Save Mart, El Super, Foods Co, FoodMaxx y Smart & Final 30 de dic.–5 de ene., Vallarta 25–31 de dic., Sprouts 26 de dic.–5 de ene., Whole Foods 25 de dic.–1 de ene. — 41 tiendas, ofertas de alcohol incluidas. Alcohol de Trader Joe's reverificado el 29 de dic. Costco Shaw/N Abby y libro de cupones actualizados el 30 de dic.",
+  "updatedLabel": "Ads verified Dec 30: Vons, Save Mart, El Super, Foods Co, FoodMaxx + Smart & Final Dec 30–Jan 5, Vallarta Dec 25–31, Sprouts Dec 26–Jan 5, Whole Foods Dec 25–Jan 1 — 41 stores, alcohol deals included. Trader Joe's alcohol re-verified Dec 29. Costco Shaw/N Abby + coupon book refreshed Dec 30. Costco Clovis refreshed Dec 30.",
+  "updatedLabelEs": "Anuncios verificados el 30 de dic.: Vons, Save Mart, El Super, Foods Co, FoodMaxx y Smart & Final 30 de dic.–5 de ene., Vallarta 25–31 de dic., Sprouts 26 de dic.–5 de ene., Whole Foods 25 de dic.–1 de ene. — 41 tiendas, ofertas de alcohol incluidas. Alcohol de Trader Joe's reverificado el 29 de dic. Costco Shaw/N Abby y libro de cupones actualizados el 30 de dic. Costco Clovis actualizado el 30 de dic.",
   "adRollover": "2026-12-31T23:59:00-08:00",
   "adRolloverLabel": "⏰ DEAL CLOCK — VALLARTA AD ENDS",
   "adRolloverLabelEs": "⏰ RELOJ DE OFERTAS — TERMINA EL ANUNCIO DE VALLARTA",
@@ -2966,8 +2966,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 4.8,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Organic A2 Whole Milk, Half Gallon, 3-count, 1/2 gal x 3 $14.39 — costco.com, Clovis warehouse",
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Organic A2 Whole Milk, Half Gallon, 1/2 gal, 3-count $14.39 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    }
   },
@@ -3370,9 +3370,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 3.87,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature, Vegetable Oil, 3 qt, 2-Count, 3 qt (96 oz) x 2 = 192 oz $15.49 — costco.com, Clovis warehouse",
-    "size": "bulk pack"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Vegetable Oil, 3 qt (96 fl oz), 2-count $15.49 — costco.com, Clovis warehouse"
    }
   },
   "bustelo": {
@@ -3876,8 +3875,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 5.99,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Guerrero 8\" Flour Tortillas, 40-count, 40-ct $5.99 — costco.com, Clovis warehouse",
+    "v": "2026-12-30",
+    "note": "Guerrero 8\" Flour Tortillas, 40-count $5.99 — costco.com, Clovis warehouse",
     "size": "40 ct"
    },
    "elsuperblackstone": {
@@ -4158,8 +4157,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 5.99,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Guerrero 6\" Corn Tortillas, 100-count, 100-ct $5.99 — costco.com, Clovis warehouse",
+    "v": "2026-12-30",
+    "note": "Guerrero 6\" Corn Tortillas, 100-count $5.99 — costco.com, Clovis warehouse",
     "size": "100 ct"
    }
   },
@@ -4613,11 +4612,10 @@ const GPW_CA_FRESNO = {
     "note": "Bananas, 3 lbs $1.49 — costco.com, N Fresno warehouse"
    },
    "costcoclovis": {
-    "p": 1.49,
+    "p": 0.5,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Bananas, 3 lbs, 3 lb bag $1.49 — costco.com, Clovis warehouse — Organic Bananas 3 lbs $2.19 ($0.73/lb) also fits; conventional is best per-unit",
-    "size": "3 lb"
+    "v": "2026-12-30",
+    "note": "Bananas, 3 lbs $1.49 — costco.com, Clovis warehouse"
    }
   },
   "onions": {
@@ -5058,11 +5056,10 @@ const GPW_CA_FRESNO = {
     "note": "Baking Potatoes (russet-type), 10 lbs $4.99 — costco.com, N Fresno warehouse"
    },
    "costcoclovis": {
-    "p": 4.99,
+    "p": 0.5,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Baking Potatoes, 10 lbs, 10 lb bag $4.99 — costco.com, Clovis warehouse — Gold Potatoes 10 lbs $5.79 ($0.58/lb) also a baking-potato row; Baking Potatoes best per-unit",
-    "size": "10 lb"
+    "v": "2026-12-30",
+    "note": "Baking Potatoes, 10 lbs $4.99 — costco.com, Clovis warehouse"
    }
   },
   "lettuce": {
@@ -5665,6 +5662,12 @@ const GPW_CA_FRESNO = {
     "t": "online",
     "v": "2026-12-30",
     "note": "Mixed Bell Peppers, 6-count $5.99 — costco.com, N Fresno warehouse"
+   },
+   "costcoclovis": {
+    "p": 1,
+    "t": "online",
+    "v": "2026-12-30",
+    "note": "Mixed Bell Peppers, 6-count $5.99 — costco.com, Clovis warehouse"
    }
   },
   "garlic": {
@@ -6853,8 +6856,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 2.26,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Organic English Cucumbers, Greenhouse Grown, 3-count, 3-ct $6.79 — costco.com, Clovis warehouse — Best per-unit per-each row; Cocktail Cucumber row sold by weight"
+    "v": "2026-12-30",
+    "note": "Organic English Cucumbers, Greenhouse Grown, 3-count $6.79 — costco.com, Clovis warehouse"
    }
   },
   "oranges": {
@@ -7280,11 +7283,10 @@ const GPW_CA_FRESNO = {
     "note": "Organic Gala Apples, 3 lbs $3.49 — costco.com, N Fresno warehouse"
    },
    "costcoclovis": {
-    "p": 3.49,
+    "p": 1.16,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Organic Gala Apples, 3 lbs, 3 lb bag $3.49 — costco.com, Clovis warehouse — Only gala apple row",
-    "size": "3 lb"
+    "v": "2026-12-30",
+    "note": "Organic Gala Apples, 3 lbs $3.49 — costco.com, Clovis warehouse"
    }
   },
   "grapes": {
@@ -7415,11 +7417,10 @@ const GPW_CA_FRESNO = {
     "note": "Red Seedless Grapes, 3 lbs $6.99 — costco.com, N Fresno warehouse"
    },
    "costcoclovis": {
-    "p": 6.99,
+    "p": 2.33,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Red Seedless Grapes, 3 lbs, 3 lb $6.99 — costco.com, Clovis warehouse — Green Seedless Grapes 3 lbs $7.99 ($2.66/lb) also fits; Red best per-unit",
-    "size": "3 lb"
+    "v": "2026-12-30",
+    "note": "Red Seedless Grapes, 3 lbs $6.99 — costco.com, Clovis warehouse"
    },
    "smartfinalblackstone": {
     "p": 2.5,
@@ -7675,10 +7676,10 @@ const GPW_CA_FRESNO = {
     "note": "Kirkland Signature Thin Sliced Chicken Breasts, Boneless Skinless, 10 lbs $24.99 — costco.com, N Fresno warehouse"
    },
    "costcoclovis": {
-    "p": 2.5,
+    "p": 2.99,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Thin Sliced Chicken Breasts, Boneless Skinless, 10 lbs, 10 lb $24.99 — costco.com, Clovis warehouse — KS Fresh Boneless Skinless Chicken Breasts 8.96 lb avg wt shows $2.99 with no /lb unit and a \"Price Update\" flag (implausible pack total), so not marked; Thin Sliced best verified per-unit"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Fresh Boneless Skinless Chicken Breasts, per lb (avg wt pack) $2.99 — costco.com, Clovis warehouse"
    }
   },
   "groundbeef": {
@@ -8606,6 +8607,12 @@ const GPW_CA_FRESNO = {
     "t": "online",
     "v": "2026-12-30",
     "note": "Jaindl Premium Ground Turkey, 12 Pack, 1 lb each, 12 lbs total $109.99 — costco.com, N Fresno warehouse"
+   },
+   "costcoclovis": {
+    "p": 9.17,
+    "t": "online",
+    "v": "2026-12-30",
+    "note": "Jaindl Premium Ground Turkey 12 Pack - 1 lb each, 12 packs, 12 lbs $109.99 — costco.com, Clovis warehouse"
    }
   },
   "wings": {
@@ -8798,11 +8805,10 @@ const GPW_CA_FRESNO = {
     "note": "Kirkland Signature Chicken Wings, First and Second Sections, 10 lbs $24.99 — costco.com, N Fresno warehouse"
    },
    "costcoclovis": {
-    "p": 24.99,
+    "p": 2.5,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Chicken Wings, First and Second Sections, 10 lbs, 10 lb $24.99 — costco.com, Clovis warehouse — Only raw whole wings row; crispy/cooked wing rows excluded",
-    "size": "10 lb"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Chicken Wings, First and Second Sections, 10 lbs $24.99 — costco.com, Clovis warehouse"
    }
   },
   "wholechicken": {
@@ -9151,8 +9157,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 5.14,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Uncured Black Forest Ham, 28 oz, 28 oz (1.75 lb) $8.99 — costco.com, Clovis warehouse — Only sliced-delivery-ham row (product page: \"Sliced from Premium Whole Smoked Uncured Hams\", Deli > Deli Meat, Warehouse Only, $8.99 at Clovis). Labeled uncured (no nitrites/nitrates added)"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Uncured Black Forest Ham, 28 oz (1.75 lb) $8.99 — costco.com, Clovis warehouse"
    },
    "savemartwest": {
     "p": 6.49,
@@ -9365,8 +9371,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 3,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Chicken Tenderloins, Boneless Skinless, 6 lbs, 6 lbs $17.99 — costco.com, Clovis warehouse — Only raw tenderloin/tender row (all other rows breaded, cooked, strips or nuggets)"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Chicken Tenderloins, Boneless Skinless, 6 lbs $17.99 — costco.com, Clovis warehouse"
    }
   },
   "milkgal": {
@@ -9754,10 +9760,10 @@ const GPW_CA_FRESNO = {
     "size": "bulk pack"
    },
    "costcoclovis": {
-    "p": 4.5,
+    "p": 3.5,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Grass-Fed Butter, 8 oz, 4-count, 4 × 8 oz = 2 lbs $8.99 — costco.com, Clovis warehouse — Exact whole-number multiple (2 × 1 lb) of locked size, 4-count; best per-unit butter row. Others: Kerrygold Pure Irish Butter Salted 8 oz 4-ct $14.99 and Kerrygold Pure Unsalted 8 oz 4-ct $14.99 (both also 2 lbs, higher per-unit)",
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Grass-Fed Butter, 8 oz × 4-count (2 lbs) $6.99 — costco.com, Clovis warehouse — sale, was $8.99, no end date shown — After $2 OFF",
     "size": "bulk pack"
    },
    "elsuperblackstone": {
@@ -10149,8 +10155,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 1.67,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Philadelphia Cream Cheese, 8 oz, 6 count, 6 × 8 oz $9.99 — costco.com, Clovis warehouse — Locked 8 oz size in a 6-count (exact whole-number multiple); only brick cream cheese row. Others: Philadelphia Original Cream Cheese Spread 48 oz $8.99 (spread, different product)",
+    "v": "2026-12-30",
+    "note": "Philadelphia Cream Cheese, 8 oz, 6-count (48 oz) $9.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    },
    "smartfinalblackstone": {
@@ -11284,11 +11290,10 @@ const GPW_CA_FRESNO = {
     "note": "Kirkland Signature Farm-Raised Raw Shrimp, Tail-On, 21-25-count per Pound, 2 lbs $16.99 — costco.com, N Fresno warehouse"
    },
    "costcoclovis": {
-    "p": 17.59,
+    "p": 8.49,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Farm-Raised Raw Shrimp, Tail-On, 21-25-count per Pound, 2 lbs, 2 lbs $17.59 — costco.com, Clovis warehouse",
-    "size": "2 lb"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Farm-Raised Raw Shrimp, Tail-On, 21-25-count per Pound, 2 lbs, 2 lbs $16.99 — costco.com, Clovis warehouse"
    }
   },
   "saladkits": {
@@ -11397,9 +11402,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 4.5,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Taylor Farms Organic Mediterranean Bagged Chopped Salad Kit, 12 oz, 2-count, 12 oz × 2 kits $8.99 — costco.com, Clovis warehouse",
-    "size": "bulk pack"
+    "v": "2026-12-30",
+    "note": "Taylor Farms Organic Mediterranean Bagged Chopped Salad Kit, 12 oz, 2-count, 2-count (= 2 kits) $8.99 — costco.com, Clovis warehouse"
    },
    "sproutsfresno": {
     "p": 2.99,
@@ -12033,10 +12037,10 @@ const GPW_CA_FRESNO = {
     "size": "bulk pack"
    },
    "costcoclovis": {
-    "p": 2.17,
+    "p": 1.62,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Skippy Peanut Butter, Creamy, 48 oz, 2-count, 2 × 48 oz (96 oz) $12.99 — costco.com, Clovis warehouse — Tied per-unit with Skippy Super Chunk 48 oz 2-ct $12.99 (same size/price); KS Organic PB 28 oz 2-ct $11.69 is a different size (28 oz)",
+    "v": "2026-12-30",
+    "note": "Skippy Peanut Butter, Super Chunk, 48 oz, 2-count (2 × 48 oz = 6 × 16 oz) $9.69 — costco.com, Clovis warehouse — sale, was $12.99, no end date shown — After $3.30 OFF",
     "size": "bulk pack"
    }
   },
@@ -12782,6 +12786,13 @@ const GPW_CA_FRESNO = {
     "v": "2026-12-30",
     "note": "Homai California Calrose Rice, 25 lbs $17.99 — costco.com, N Fresno warehouse",
     "size": "bulk pack"
+   },
+   "costcoclovis": {
+    "p": 3.6,
+    "t": "online",
+    "v": "2026-12-30",
+    "note": "Homai California Calrose Rice, 25 lbs (5 × 5 lb) $17.99 — costco.com, Clovis warehouse",
+    "size": "bulk pack"
    }
   },
   "cheerios": {
@@ -13309,9 +13320,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 5,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Organic Unbleached All Purpose Flour, 10 lbs, 2-count, 2 × 10 lbs (20 lbs) $19.99 — costco.com, Clovis warehouse — 10 lb bag = exact whole-number multiple (2 × 5 lb); only all-purpose flour row",
-    "size": "bulk pack"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Organic Unbleached All Purpose Flour, 10 lbs, 2-count (2 × 10 lbs = 4 × 5 lb) $19.99 — costco.com, Clovis warehouse"
    }
   },
   "spaghetti": {
@@ -13537,6 +13547,13 @@ const GPW_CA_FRESNO = {
     "t": "clip",
     "v": "2026-12-30",
     "note": "Barilla Pasta 12-16 oz — With for U coupon (ad)"
+   },
+   "costcoclovis": {
+    "p": 1.4,
+    "t": "online",
+    "v": "2026-12-30",
+    "note": "Santa Maria Spaghetti Pasta, 10 lbs (= 10 × 1 lb) $13.99 — costco.com, Clovis warehouse",
+    "size": "bulk pack"
    }
   },
   "pastasauce": {
@@ -13926,8 +13943,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 3.5,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Wild Planet Albacore Wild Tuna, 5 oz, 6-count, 6 × 5 oz $20.99 — costco.com, Clovis warehouse — Only row at the locked 5 oz canned size (6-count = exact whole-number multiple of one can)",
+    "v": "2026-12-30",
+    "note": "Wild Planet Albacore Wild Tuna, 5 oz, 6-count (6 × 5 oz) $20.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    }
   },
@@ -14516,8 +14533,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 23.69,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "FIJI Natural Artesian Water, 16.9 fl oz, 24-count, 16.9 fl oz (24-ct) $23.69 — costco.com, Clovis warehouse"
+    "v": "2026-12-30",
+    "note": "FIJI Natural Artesian Water, 16.9 fl oz, 24-count, 24-count $23.69 — costco.com, Clovis warehouse"
    }
   },
   "carrots": {
@@ -14944,11 +14961,10 @@ const GPW_CA_FRESNO = {
     "note": "Kirkland Signature Tilapia Loins, 3 lbs $19.99 — costco.com, N Fresno warehouse"
    },
    "costcoclovis": {
-    "p": 19.99,
+    "p": 6.66,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Tilapia Loins, 3 lbs, 3 lbs $19.99 — costco.com, Clovis warehouse",
-    "size": "3 lb"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Tilapia Loins, 3 lbs, 3 lbs $19.99 — costco.com, Clovis warehouse"
    }
   },
   "strawberries": {
@@ -14985,8 +15001,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 3,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Organic Strawberries, 4 lbs, 4 lb $11.99 — costco.com, Clovis warehouse — Strawberries, 2 lbs $9.99 ($5.00/lb) also fits; KS Organic best per-unit",
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Organic Strawberries, 4 lbs $11.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    },
    "vonsfresno": {
@@ -15179,8 +15195,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 1.31,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "S&W, Organic Black Beans, 15 oz, 8-Count, 8 × 15 oz $10.49 — costco.com, Clovis warehouse — Only canned black-bean row; locked 15 oz can in an 8-count (exact whole-number multiple)",
+    "v": "2026-12-30",
+    "note": "S&W Organic Black Beans, 15 oz, 8-Count (8 × 15 oz) $10.49 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    },
    "vonsfresno": {
@@ -16080,8 +16096,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 25.09,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Straight Bourbon Whiskey, Kentucky, 1.75 L, 1.75 L $25.09 — costco.com, Clovis warehouse"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Straight Bourbon Whiskey, Kentucky, 1.75 L $25.09 — costco.com, Clovis warehouse"
    },
    "elsuperblackstone": {
     "p": 15.97,
@@ -16979,11 +16995,10 @@ const GPW_CA_FRESNO = {
     "note": "Kirkland Signature Farm-Raised Cooked Shrimp, Tail-Off, 50-70-count per Pound, 2 lbs $16.49 — costco.com, N Fresno warehouse"
    },
    "costcoclovis": {
-    "p": 16.59,
+    "p": 8.25,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Farm-Raised Cooked Shrimp, Tail-Off, 50-70-count per Pound, 2 lbs, 2 lbs $16.59 — costco.com, Clovis warehouse",
-    "size": "2 lb"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Farm-Raised Cooked Shrimp, Tail-Off, 50-70-count per Pound, 2 lbs $16.49 — costco.com, Clovis warehouse"
    },
    "smartfinalblackstone": {
     "p": 9.99,
@@ -17562,6 +17577,12 @@ const GPW_CA_FRESNO = {
     "t": "clip",
     "v": "2026-12-30",
     "note": "Topo Chico Soda, 8-pack, 12 oz — With digital coupon; sale price $7.49, digital coupon -$0.50 (ad)"
+   },
+   "costcoclovis": {
+    "p": 3.73,
+    "t": "online",
+    "v": "2026-12-30",
+    "note": "La Croix Sparkling Water, Beach Plum, Guava Sao Paulo and Black Razz Berry Variety Pack, 12 fl oz, 24-count, 24-count (= 3 × 8-can packs) $11.19 — costco.com, Clovis warehouse"
    }
   },
   "oreos": {
@@ -18018,9 +18039,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 3,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Tree Top, 100% Apple Juice, 1 Gallon, 2-Count, 1 gal (128 fl oz) × 2 $11.99 — costco.com, Clovis warehouse",
-    "size": "bulk pack"
+    "v": "2026-12-30",
+    "note": "Tree Top, 100% Apple Juice, 1 Gallon (128 fl oz = 2 × 64 oz), 2-Count, 2-Count $11.99 — costco.com, Clovis warehouse"
    },
    "vonsfresno": {
     "p": 2.99,
@@ -18387,8 +18407,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 1.17,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Del Monte, Canned Cut Green Beans, 14.5 oz, 12-Count, 14.5 oz (12-ct) $13.99 — costco.com, Clovis warehouse",
+    "v": "2026-12-30",
+    "note": "Del Monte, Canned Cut Green Beans, 14.5 oz, 12-Count (12 × 14.5 oz) $13.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    }
   },
@@ -18864,8 +18884,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 0.35,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Nissin Top Ramen Chicken Flavor Ramen Noodle Soup, 3 oz, 48-count, 3 oz (48-ct) $16.99 — costco.com, Clovis warehouse",
+    "v": "2026-12-30",
+    "note": "Nissin Top Ramen Chicken Flavor Ramen Noodle Soup, 3 oz, 48-count (48 × 3 oz) $16.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    }
   },
@@ -18905,8 +18925,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 1.25,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature, Organic Diced Tomatoes, 14.5 oz, 8-Count, 14.5 oz (8-ct) $9.99 — costco.com, Clovis warehouse",
+    "v": "2026-12-30",
+    "note": "Kirkland Signature, Organic Diced Tomatoes, 14.5 oz, 8-Count (8 × 14.5 oz) $9.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    },
    "savemartwest": {
@@ -19038,10 +19058,10 @@ const GPW_CA_FRESNO = {
     "size": "bulk pack"
    },
    "costcoclovis": {
-    "p": 1.44,
+    "p": 1.83,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Ghost Energy Drink, Variety Pack, 16 fl oz, 18-count, 16 fl oz (18-ct) $25.99 — costco.com, Clovis warehouse — After $7 OFF",
+    "v": "2026-12-30",
+    "note": "Bucked Up Energy Drink, Variety Pack, 16 oz, 15-count, 15-count $27.49 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    }
   },
@@ -19264,6 +19284,12 @@ const GPW_CA_FRESNO = {
     "t": "online",
     "v": "2026-12-30",
     "note": "Krusteaz, Complete Buttermilk Pancake Mix, 10 lbs $9.99 — costco.com, N Fresno warehouse"
+   },
+   "costcoclovis": {
+    "p": 2,
+    "t": "online",
+    "v": "2026-12-30",
+    "note": "Krusteaz, Complete Buttermilk Pancake Mix, 10 lbs (160 oz = 5 × 32 oz), 1 $9.99 — costco.com, Clovis warehouse"
    }
   },
   "syrup": {
@@ -19302,8 +19328,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 3.67,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Organic Raw Honey, 24 oz, 3-count, 24 oz (3-ct) $21.99 — costco.com, Clovis warehouse",
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Organic Raw Honey, 24 oz, 3-count (= 2 × 12 oz each), 3-count $21.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    },
    "costcoshaw": {
@@ -19351,8 +19377,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 1.06,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kraft, Macaroni & Cheese Dinner, 7.25 oz, 18-Count, 7.25 oz (18-ct) $18.99 — costco.com, Clovis warehouse",
+    "v": "2026-12-30",
+    "note": "Kraft, Macaroni & Cheese Dinner, 7.25 oz, 18-Count (18 × 7.25 oz) $18.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    },
    "savemartwest": {
@@ -19601,11 +19627,10 @@ const GPW_CA_FRESNO = {
     "note": "Kirkland Signature Shredded Mozzarella Cheese, 2.5 lbs, 2-count (80 oz total) $12.49 — costco.com, N Fresno warehouse"
    },
    "costcoclovis": {
-    "p": 1.2,
+    "p": 1.25,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Kirkland Signature Shredded Mozzarella Cheese, 2.5 lbs, 2-count, 2 × 2.5 lbs (40 oz each, 80 oz) $11.99 — costco.com, Clovis warehouse — Only shredded-mozzarella row; 40 oz is an exact whole-number multiple (5 × 8 oz) of the locked size. After $2 OFF shown on tile",
-    "size": "bulk pack"
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Shredded Mozzarella Cheese, 2.5 lbs, 2-count (5 lbs / 80 oz) $12.49 — costco.com, Clovis warehouse"
    }
   },
   "wheatbread": {
@@ -19645,8 +19670,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 1.56,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Rosarita Organic Refried Beans, 16 oz., 8-count, 16 oz (8-ct) $12.49 — costco.com, Clovis warehouse",
+    "v": "2026-12-30",
+    "note": "Rosarita Organic Refried Beans, 16 oz, 8-count (8 × 16 oz) $12.49 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    }
   },
@@ -19676,8 +19701,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 6,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Cholula, Hot Sauce Original, 12 fl oz, 2-Count, 12 fl oz (2-ct) $11.99 — costco.com, Clovis warehouse",
+    "v": "2026-12-30",
+    "note": "Cholula, Hot Sauce Original, 12 fl oz, 2-Count (2 × 12 fl oz) $11.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    },
    "elsuperblackstone": {
@@ -19707,6 +19732,13 @@ const GPW_CA_FRESNO = {
     "v": "2026-12-30",
     "note": "Kirkland Signature, Organic Virgin Coconut Oil, 84 fl oz $25.99 — costco.com, N Fresno warehouse",
     "size": "bulk pack"
+   },
+   "costcoclovis": {
+    "p": 4.33,
+    "t": "online",
+    "v": "2026-12-30",
+    "note": "Kirkland Signature, Organic Virgin Coconut Oil, 84 fl oz (= 6 × 14 fl oz), 1 $25.99 — costco.com, Clovis warehouse",
+    "size": "bulk pack"
    }
   },
   "saltines": {
@@ -19719,9 +19751,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 3,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Premium Saltine Crackers, Original, 48 oz, 12-count, 48 oz total (12 × 4 sq. packets) $8.99 — costco.com, Clovis warehouse",
-    "size": "bulk pack"
+    "v": "2026-12-30",
+    "note": "Premium Saltine Crackers, Original, 48 oz, 12-count, 48 oz (12-count; = 3 × 16 oz) $8.99 — costco.com, Clovis warehouse"
    }
   },
   "almondmilk": {
@@ -19735,8 +19766,8 @@ const GPW_CA_FRESNO = {
    "costcoclovis": {
     "p": 3.66,
     "t": "online",
-    "v": "2026-12-17",
-    "note": "Silk Organic Almond Milk Unsweetened, Half Gallon, 3-count, 3 × ½ gal $10.99 — costco.com, Clovis warehouse — Best per-unit ½-gallon almond milk; Silk Organic Unsweet Vanilla Almondmilk 64 fl oz 3-ct $10.99 (Out of Stock) is same size/per-unit; Califia Farms Cafe Almond Milk 32 oz 6-ct $17.99 = $3.00/½ gal but Out of Stock; KS Almond Milk 1 qt 12-ct $16.89 is 1 qt, not ½ gal",
+    "v": "2026-12-30",
+    "note": "Silk Organic Almond Milk Unsweetened, Half Gallon, 3-count (3 × ½ gal) $10.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    },
    "vallartaclinton": {
@@ -20031,6 +20062,12 @@ const GPW_CA_FRESNO = {
     "t": "online",
     "v": "2026-12-30",
     "note": "Kirkland Signature Soft & Chewy Granola Bars, 0.85 oz, 64-count $12.59 — costco.com, N Fresno warehouse"
+   },
+   "costcoclovis": {
+    "p": 1.57,
+    "t": "online",
+    "v": "2026-12-30",
+    "note": "Kirkland Signature Soft & Chewy Granola Bars, 0.85 oz, 64-count $12.59 — costco.com, Clovis warehouse"
    }
   },
   "catfish": {
@@ -20261,6 +20298,13 @@ const GPW_CA_FRESNO = {
     "t": "online",
     "v": "2026-12-30",
     "note": "Goldfish Baked Snack Crackers, Cheddar, 66 oz $14.99 — costco.com, Fresno Shaw warehouse",
+    "size": "bulk pack"
+   },
+   "costcoclovis": {
+    "p": 1.5,
+    "t": "online",
+    "v": "2026-12-30",
+    "note": "Goldfish Baked Snack Crackers, Cheddar, 66 oz, 66 oz (= 10 × 6.6 oz) $14.99 — costco.com, Clovis warehouse",
     "size": "bulk pack"
    }
   }
@@ -76368,6 +76412,38 @@ const GPW_CA_FRESNO = {
    "expires": "2027-01-18T23:59:00-08:00",
    "verified": "2026-12-30",
    "src": "https://www.costco.com/p/-/pulmuone-teriyaki-stir-fry-udon--30-9-oz/4201009632"
+  },
+  {
+   "itemId": "butter",
+   "storeId": "costcoclovis",
+   "price": 3.5,
+   "was": 4.5,
+   "type": "online",
+   "dealType": "monthly",
+   "title": "Kirkland Signature Grass-Fed Butter, 8 oz × 4-count (2 lbs) — $3.50",
+   "titleEs": "Kirkland Signature Grass-Fed Butter, 8 oz × 4-count (2 lbs) — $3.50",
+   "terms": "costco.com, Clovis warehouse. Sale price (Costco coupon book Dec 21–Jan 18). Ends 2027-01-18.",
+   "termsEs": "costco.com, Clovis warehouse. Precio de oferta (libro de cupones de Costco, 21 de dic–18 de ene). Termina el 2027-01-18.",
+   "qty": "",
+   "expires": "2027-01-18T23:59:00-08:00",
+   "verified": "2026-12-30",
+   "src": "https://www.costco.com/p/-/kirkland-signature-grass-fed-butter-8-oz-4-count/100713067"
+  },
+  {
+   "itemId": "peanutbutter",
+   "storeId": "costcoclovis",
+   "price": 1.62,
+   "was": 2.17,
+   "type": "online",
+   "dealType": "monthly",
+   "title": "Skippy Peanut Butter, Super Chunk, 48 oz, 2-count (2 × 48 oz = 6 × 16 oz) — $1.62",
+   "titleEs": "Skippy Peanut Butter, Super Chunk, 48 oz, 2-count (2 × 48 oz = 6 × 16 oz) — $1.62",
+   "terms": "costco.com, Clovis warehouse. Sale price (Costco coupon book Dec 21–Jan 18). Ends 2027-01-18.",
+   "termsEs": "costco.com, Clovis warehouse. Precio de oferta (libro de cupones de Costco, 21 de dic–18 de ene). Termina el 2027-01-18.",
+   "qty": "",
+   "expires": "2027-01-18T23:59:00-08:00",
+   "verified": "2026-12-30",
+   "src": "https://www.costco.com/p/-/skippy-peanut-butter-super-chunk-48-oz-2-count/100368215"
   }
  ]
 };
